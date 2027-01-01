@@ -33,12 +33,17 @@
           --timeline: 0px;
         }
         .player,
-        .timeline {
+        .timeline,
+        [data-view],
+        canvas {
           display: none;
         }
       </style>
     </noscript>
     <script src="media/song.js" defer></script>
+    <script src="shaders.js" defer></script>
+    <script src="stage.js" defer></script>
+    <script src="views.js" defer></script>
     <script src="main.js" defer></script>
   </head>
   <body>
@@ -64,31 +69,25 @@
           </header>
 
           <div class="stage">
-            <video
-              class="stage-film"
-              poster="media/dark.webp"
-              playsinline
-              muted
-              preload="auto"
-              tabindex="-1"
-            >
-              <source src="media/song.webm" type='video/webm; codecs="av01.0.08M.08, opus"' />
-              <source src="media/song.mp4" type="video/mp4" />
-            </video>
+            <canvas class="stage-light" data-still="media/end.webp" aria-hidden="true"></canvas>
+            <audio class="sound" preload="auto">
+              <source src="media/song.ogg" type='audio/ogg; codecs="opus"' />
+              <source src="media/song.m4a" type="audio/mp4" />
+            </audio>
           </div>
 
           <div class="step is-on">
             <h1>Make light the way you make music.</h1>
             <p>
-              Lumeton is DMX software that puts your light show on a timeline, right under the song. For
-              bands, solo musicians and DJs, on your own lamps or the ones in the venue. Free and open source.
+              Lumeton is DMX software that puts your light show on a timeline, right under the song.
+              <span class="more">For bands, solo musicians and DJs, on your own lamps or the ones in the venue.</span> Free and open source.
             </p>
           </div>
           <div class="step" data-beat="68">
             <h2>Put an effect on a track.</h2>
             <p>
-              Every group of lamps is a track. Put Big Pulse on the PARs and they beat with the
-              kick.
+              Every group of lamps is a track. Put Big Pulse on the PARs and they pump on
+              every beat.
             </p>
           </div>
           <div class="step" data-beat="76">
@@ -97,11 +96,11 @@
           </div>
           <div class="step" data-beat="84">
             <h2>Then let the heads move.</h2>
-            <p>Tilt Wave swings the moving heads, one after the other.</p>
+            <p>One clip of Tilt Wave, and they swing like they rehearsed it.</p>
           </div>
           <div class="step" data-beat="92">
-            <h2>Now everything plays.</h2>
-            <p>The stage on the screen shows the light that goes out to your lamps.</p>
+            <h2>Yep. That's your show.</h2>
+            <p>And you haven't even plugged in a lamp yet.</p>
           </div>
 
           <div class="keys transport">
@@ -134,7 +133,7 @@
             <div class="ruler"></div>
             <div class="readout"></div>
             <div class="wave">
-              <svg preserveAspectRatio="none"><path /></svg>
+              <canvas></canvas>
             </div>
             <div class="wave-end"></div>
             <div class="lanes"></div>
@@ -164,36 +163,8 @@
             mouse or a MIDI controller. They land on the beat, even if you don't.
           </p>
         </div>
-        <video
-          class="picture is-right whole-view"
-          poster="media/perform.webp"
-          width="2006"
-          height="1174"
-          muted
-          loop
-          playsinline
-          preload="none"
-          data-loop
-          aria-label="The perform view: colored pads above the mixer, and the light they make"
-        >
-          <source src="media/perform.webm" type='video/webm; codecs="av01.0.08M.08"' />
-          <source src="media/perform.mp4" type="video/mp4" />
-        </video>
-        <video
-          class="picture pads-view"
-          poster="media/pads.webp"
-          width="1062"
-          height="936"
-          muted
-          loop
-          playsinline
-          preload="none"
-          data-loop
-          aria-label="Colored pads, and the light they make on the stage below"
-        >
-          <source src="media/pads.webm" type='video/webm; codecs="av01.0.05M.08"' />
-          <source src="media/pads.mp4" type="video/mp4" />
-        </video>
+        <div class="picture is-right whole-view" data-view="perform"><canvas aria-hidden="true"></canvas></div>
+        <div class="picture pads-view" data-view="pads"><canvas aria-hidden="true"></canvas></div>
       </section>
 
       <section class="rooms">
@@ -206,23 +177,21 @@
         </div>
         <div class="rooms-pair">
           <figure>
-            <img
-              src="media/club.webp"
-              width="1600"
-              height="948"
-              loading="lazy"
-              alt="A moment of the show in a club: four moving heads stand on the floor"
-            />
+            <canvas
+              data-stage="club"
+              data-still="media/club.webp"
+              role="img"
+              aria-label="A moment of the show in a club: four moving heads stand on the floor"
+            ></canvas>
             <figcaption>Club</figcaption>
           </figure>
           <figure>
-            <img
-              src="media/wedding.webp"
-              width="1600"
-              height="948"
-              loading="lazy"
-              alt="The same moment at a wedding: the moving heads hang from the truss"
-            />
+            <canvas
+              data-stage="wedding"
+              data-still="media/wedding.webp"
+              role="img"
+              aria-label="The same moment at a wedding: the moving heads hang from the truss"
+            ></canvas>
             <figcaption>Wedding</figcaption>
           </figure>
         </div>
@@ -236,14 +205,7 @@
             or build your own.
           </p>
         </div>
-        <img
-          class="picture is-left"
-          src="media/effect.webp"
-          width="2096"
-          height="752"
-          loading="lazy"
-          alt="The effect Pulse as a network: a sine makes the lamps breathe on the beat"
-        />
+        <div class="picture is-left" data-view="effect"></div>
       </section>
 
       <section class="panel works-with" id="works-with">
@@ -287,7 +249,7 @@
       </section>
 
       <section class="end" id="download">
-        <img src="media/end.webp" alt="" loading="lazy" />
+        <canvas class="end-light" data-still="media/end.webp" aria-hidden="true"></canvas>
         <div>
           <h2>Download Lumeton</h2>
           <p>Free and open source, under the AGPL.</p>

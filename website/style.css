@@ -182,15 +182,13 @@ svg.outline {
   inset: 0 0 var(--timeline);
   overflow: hidden;
 }
-/* The film fills the stage, but in a low window it shrinks, so its upper lamps always hang 120px below the
-   edge and clear of the menu. They are 71 % up the film, which is 2.07 times as wide as high. */
-.stage-film {
-  --room: calc(100svh - var(--timeline));
+.stage-light {
   position: absolute;
-  inset: auto 0 0 auto;
-  width: min(max(100%, var(--room) * 2.074), (var(--room) - 120px) * 2.93);
-  max-width: none;
-  height: auto;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: right bottom;
 }
 /* Both keep the words readable: the beams fade out before the menu and before the text. */
 .stage::before {
@@ -351,11 +349,10 @@ svg.outline {
     ),
     var(--panel-deep);
 }
-.wave svg {
+.wave canvas {
   display: block;
   width: 100%;
   height: 100%;
-  fill: var(--ink-faint);
 }
 .wave-end {
   grid-area: 2 / 2;
@@ -473,6 +470,30 @@ svg.outline {
   border: 1px solid var(--print-line);
   background: var(--panel-deep);
 }
+[data-view] {
+  position: relative;
+}
+[data-view] svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+/* The light lies in the preview of the drawn view. */
+.whole-view canvas {
+  position: absolute;
+  top: 58.78%;
+  left: 75.87%;
+  width: 23.39%;
+  height: 39.97%;
+  border-radius: 3px;
+}
+.pads-view canvas {
+  position: absolute;
+  top: 36.54%;
+  left: 0;
+  width: 100%;
+  height: 63.46%;
+}
 /* The phone shows only the pads and the stage. */
 .pads-view {
   display: none;
@@ -505,12 +526,17 @@ svg.outline {
   display: grid;
   grid-template-columns: 1fr 1fr;
 }
-.rooms-pair img {
+.rooms-pair :is(canvas, img) {
   display: block;
   width: 100%;
   height: auto;
-  /* An even fade would still show where the beams begin. */
-  mask-image: linear-gradient(transparent, rgb(0 0 0 / 10%) 6%, rgb(0 0 0 / 45%) 13%, #000 22%);
+  aspect-ratio: 1600 / 930;
+  /* An even fade would still show where the beams begin. At the sides the haze of both rooms runs out, so no edge
+     stands between them. */
+  mask-image:
+    linear-gradient(transparent, rgb(0 0 0 / 10%) 6%, rgb(0 0 0 / 45%) 13%, #000 22%),
+    linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent);
+  mask-composite: intersect;
 }
 figcaption {
   padding: 16px var(--edge) 20px;
@@ -550,13 +576,14 @@ dd {
   overflow: hidden;
   border-top: 1px solid var(--print-line);
 }
-.end img {
+.end-light {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: right bottom;
+  mask-image: linear-gradient(transparent, rgb(0 0 0 / 45%) 9%, #000 20%);
 }
 .end > div {
   position: relative;
@@ -613,30 +640,30 @@ footer a:hover {
   color: var(--ink);
 }
 
-/* A tablet on its side: the lights, which start 90vh into the picture, begin beside the words, and the picture
-   runs out at the right. */
-@media (min-aspect-ratio: 101/100) and (max-aspect-ratio: 8/5) {
-  .end img {
-    object-position: calc(42vw - 90vh) bottom;
-  }
-}
-
-/* Upright: the words stand above the stage, and the film shows only its lit part. */
+/* Upright: the words stand above the stage. */
 @media (max-aspect-ratio: 1) {
-  .stage-film,
-  .end img {
-    --film: 152%;
-    /* The middle of the stage is at two thirds of the film. */
-    inset: auto calc(50% - var(--film) * 0.33) 0 auto;
-    width: var(--film);
+  /* The beams end below the words, and the floor fades out behind the keys. */
+  .stage-light {
+    mask-image: linear-gradient(
+      transparent calc(var(--words, 0px) - 46px),
+      #000 calc(var(--words, 0px) + 8px),
+      #000 calc(100% - 92px),
+      transparent calc(100% - 40px)
+    );
+  }
+  .end-light {
+    mask-image: linear-gradient(transparent calc(100% - 74vw), #000 calc(100% - 58vw));
+  }
+  /* The picture that stands in for the drawing: its stage is at two thirds of its width. */
+  img:is(.stage-light, .end-light) {
+    inset: auto -0.16% 0 auto;
+    width: 152%;
     max-width: none;
     height: auto;
     mask-image: linear-gradient(transparent, #000 22%);
   }
-  /* The light on the floor stands above the keys, and the floor in front of it fades out behind them. */
-  .stage-film {
-    margin-bottom: calc(80px - var(--film) * 0.028);
-    mask-image: linear-gradient(transparent, #000 22%, #000 94%, transparent);
+  img.stage-light {
+    margin-bottom: 38px;
   }
   .stage::after,
   .end::after {
@@ -742,12 +769,34 @@ footer a:hover {
   .step p {
     font-size: 15px;
   }
-  .stage-film {
-    --film: 124%;
-    mask-image:
-      linear-gradient(transparent, #000 22%, #000 94%, transparent),
-      linear-gradient(90deg, #000 90%, transparent);
-    mask-composite: intersect;
+}
+
+/* The smallest phones: a lower timeline and fewer words leave room for the stage. */
+@media (max-aspect-ratio: 1) and (max-height: 660px) {
+  .song-view {
+    --row: 11px;
+    --wave: 20px;
+    --ruler: 26px;
+  }
+  .timeline {
+    font-size: 9px;
+  }
+  .step {
+    top: 72px;
+  }
+  h1,
+  .step h2 {
+    font-size: 29px;
+  }
+  .step p {
+    margin-top: 10px;
+    font-size: 14px;
+    line-height: 1.4;
+  }
+}
+@media (max-aspect-ratio: 1) and (max-height: 600px) {
+  .more {
+    display: none;
   }
 }
 
@@ -760,11 +809,6 @@ footer a:hover {
   }
   .stage::before {
     height: 84px;
-  }
-  /* Smaller, so the lamps hang below the menu and their light falls beside the keys. */
-  .stage-film {
-    left: auto;
-    width: 76%;
   }
   header {
     padding-block: 10px;
