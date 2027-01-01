@@ -1,0 +1,251 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "American DJ",
+  "parts": [],
+  "defaults": [
+    128,
+    128,
+    11,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -83.0,
+        "toDeg": 83.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -27.0,
+        "toDeg": 27.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 5
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 4
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 7,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Gobo 1",
+          "dmxFrom": 8,
+          "dmxTo": 14,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Gobo 2",
+          "dmxFrom": 15,
+          "dmxTo": 21,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Gobo 3",
+          "dmxFrom": 22,
+          "dmxTo": 28,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Gobo 4",
+          "dmxFrom": 29,
+          "dmxTo": 35,
+          "color": {
+            "hue": 0.5555555,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Gobo 5",
+          "dmxFrom": 36,
+          "dmxTo": 42
+        },
+        {
+          "name": "Gobo 6",
+          "dmxFrom": 43,
+          "dmxTo": 49,
+          "color": {
+            "hue": 0.91699344,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Gobo 7",
+          "dmxFrom": 50,
+          "dmxTo": 56,
+          "color": {
+            "hue": 0.5,
+            "saturation": 0.3333333
+          }
+        },
+        {
+          "name": "Gobo 8",
+          "dmxFrom": 57,
+          "dmxTo": 63
+        },
+        {
+          "name": "Open shake",
+          "dmxFrom": 64,
+          "dmxTo": 71,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Gobo 1 Shake",
+          "dmxFrom": 72,
+          "dmxTo": 78,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Gobo 2 Shake",
+          "dmxFrom": 79,
+          "dmxTo": 85,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Gobo 3 Shake",
+          "dmxFrom": 86,
+          "dmxTo": 92,
+          "color": {
+            "hue": 0.25,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Gobo 4 Shake",
+          "dmxFrom": 93,
+          "dmxTo": 99,
+          "color": {
+            "hue": 0.5555555,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Gobo 5 Shake",
+          "dmxFrom": 100,
+          "dmxTo": 106
+        },
+        {
+          "name": "Gobo 6 Shake",
+          "dmxFrom": 107,
+          "dmxTo": 113,
+          "color": {
+            "hue": 0.91699344,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Gobo 7 Shake",
+          "dmxFrom": 114,
+          "dmxTo": 120,
+          "color": {
+            "hue": 0.5,
+            "saturation": 0.3333333
+          }
+        },
+        {
+          "name": "Gobo 8 Shake",
+          "dmxFrom": 121,
+          "dmxTo": 127
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 16,
+        "dmxTo": 131
+      },
+      "settings": [
+        {
+          "name": "Blackout",
+          "dmxFrom": 0,
+          "dmxTo": 7,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 8,
+          "dmxTo": 15
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 132,
+          "dmxTo": 139
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 182,
+          "dmxTo": 189
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 232,
+          "dmxTo": 239
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 248,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

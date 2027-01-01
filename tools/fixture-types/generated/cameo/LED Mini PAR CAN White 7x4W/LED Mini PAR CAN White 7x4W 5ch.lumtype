@@ -1,0 +1,38 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "cameo",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+/* The name must not move when the field opens, so the field reaches 4px out to the left. */
+.inline-edit {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  margin-left: calc(-1 * var(--ui-space-2));
+  font-size: var(--ui-fs-body);
+  font-weight: var(--ui-fw-medium);
+}
+
+.inline-edit-field {
+  flex: 1;
+  min-width: 0;
+  height: var(--control-h);
+  padding: 0 var(--ui-space-2);
+  border-radius: var(--ui-radius-key);
+  background: var(--ui-panel-deep);
+  color: var(--ui-ink);
+  letter-spacing: inherit;
+}
+
+.inline-edit-field:hover {
+  background: var(--ui-well-hover);
+}
+
+.inline-edit-field:focus {
+  box-shadow: inset 0 -1px 0 var(--ui-ink);
+}

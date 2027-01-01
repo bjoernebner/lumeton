@@ -1,0 +1,38 @@
+/* `BeatGrid` writes the gradients, one per meter of the program; only the colors are set here. */
+.beat-grid {
+  --beat-grid-finest: color-mix(in srgb, var(--ui-ink) 4%, transparent);
+  --beat-grid-beat: color-mix(in srgb, var(--ui-ink) 8%, transparent);
+  --beat-grid-bar: color-mix(in srgb, var(--ui-ink) 22%, transparent);
+  --beat-grid-opacity: 0.55;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.beat-grid-run {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  overflow: hidden;
+}
+
+.beat-grid-lines {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  opacity: var(--beat-grid-opacity);
+  background-image:
+    var(--beat-grid-bar-lines), var(--beat-grid-beat-lines), var(--beat-grid-finest-lines);
+}
+
+/* Stronger behind a curve, where the grid is needed to read it. */
+.beat-grid.is-strong {
+  --beat-grid-finest: color-mix(in srgb, var(--ui-ink) 5%, transparent);
+  --beat-grid-beat: color-mix(in srgb, var(--ui-ink) 12%, transparent);
+  --beat-grid-bar: color-mix(in srgb, var(--ui-ink) 28%, transparent);
+  --beat-grid-opacity: 1;
+}

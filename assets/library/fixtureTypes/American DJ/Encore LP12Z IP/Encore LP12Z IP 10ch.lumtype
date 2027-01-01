@@ -1,0 +1,117 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "American DJ",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "red": {
+          "ch": {
+            "coarse": 1,
+            "fine": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "green": {
+          "ch": {
+            "coarse": 3,
+            "fine": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "blue": {
+          "ch": {
+            "coarse": 5,
+            "fine": 6
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "lime": {
+          "ch": {
+            "coarse": 7,
+            "fine": 8
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "virtualDimmer"
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "zoom",
+      "range": {
+        "ch": {
+          "coarse": 9
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "zoom",
+      "range": {
+        "ch": {
+          "coarse": 10
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Normal",
+          "dmxFrom": 0,
+          "dmxTo": 20
+        },
+        {
+          "name": "Very Narrow Spot",
+          "dmxFrom": 21,
+          "dmxTo": 40
+        },
+        {
+          "name": "Narrow",
+          "dmxFrom": 41,
+          "dmxTo": 60
+        },
+        {
+          "name": "Medium Flood",
+          "dmxFrom": 61,
+          "dmxTo": 80
+        },
+        {
+          "name": "Wide Flood",
+          "dmxFrom": 81,
+          "dmxTo": 100
+        },
+        {
+          "name": "Very Wide Flood",
+          "dmxFrom": 101,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "formatVersion": 1,
+  "description": "Very slow, deep breathing. A Sine that starts dark; a Curve lets it rest in the dark.",
+  "type": "dim",
+  "nodes": [
+    {
+      "id": "ddce39ba-4856-5b20-9979-d551c8adaeea",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "20e53e48-882b-554c-ad78-c54fdf07761e",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 4,
+                "denominator": 1
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "9995279b-b737-5835-bd7d-6d4f2690f662",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "56d888c2-c906-5333-8083-9235df08ccd2",
+            "name": "Size",
+            "default": {
+              "percent": 0.85
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "292a2d8e-ac7c-5b82-8a61-e8601d75288f",
+      "type": "Place",
+      "place": {
+        "form": "point"
+      }
+    },
+    {
+      "id": "fe3beecf-8252-5bb1-9180-c10e472c90a5",
+      "type": "PhaseShift",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Start breathing in",
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "ddce39ba-4856-5b20-9979-d551c8adaeea",
+            "result": "phase"
+          }
+        },
+        "shift": {
+          "assign": {
+            "percent": 0.75
+          }
+        }
+      }
+    },
+    {
+      "id": "bdbcb7bd-273e-52da-9533-2eb2eb69fae9",
+      "type": "Sine",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "pins": {
+        "phase": {
+          "wire": {
+            "node": "fe3beecf-8252-5bb1-9180-c10e472c90a5",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "b5cfa7eb-284b-5bc5-85a5-c009a346a928",
+      "type": "Curve",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "label": "Rest in the dark",
+      "pins": {
+        "bend": {
+          "assign": {
+            "percent": 0.6
+          }
+        },
+        "input": {
+          "wire": {
+            "node": "bdbcb7bd-273e-52da-9533-2eb2eb69fae9",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "7273b6c3-acf0-54db-adec-96ff700ad626",
+      "type": "Mix",
+      "position": {
+        "x": 760.0,
+        "y": 40.0
+      },
+      "label": "Dip by Size",
+      "pins": {
+        "a": {
+          "assign": {
+            "percent": 1.0
+          }
+        },
+        "amount": {
+          "wire": {
+            "node": "9995279b-b737-5835-bd7d-6d4f2690f662",
+            "result": "out"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "b5cfa7eb-284b-5bc5-85a5-c009a346a928",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "level": {
+      "wire": {
+        "node": "7273b6c3-acf0-54db-adec-96ff700ad626",
+        "result": "out"
+      }
+    }
+  }
+}

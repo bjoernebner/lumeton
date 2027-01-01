@@ -1,0 +1,247 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Eurolite",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    128
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 1
+      },
+      "settings": [
+        {
+          "name": "No function",
+          "dmxFrom": 0,
+          "dmxTo": 9,
+          "dark": true
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 10,
+          "dmxTo": 19,
+          "color": {
+            "hue": 0,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 20,
+          "dmxTo": 29,
+          "color": {
+            "hue": 0.3333333333333333,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 30,
+          "dmxTo": 39,
+          "color": {
+            "hue": 0.6666666666666666,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "White",
+          "dmxFrom": 40,
+          "dmxTo": 49,
+          "color": {
+            "hue": 0,
+            "saturation": 0
+          }
+        },
+        {
+          "name": "Amber",
+          "dmxFrom": 50,
+          "dmxTo": 59,
+          "color": {
+            "hue": 0.12483660130718954,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "UV",
+          "dmxFrom": 60,
+          "dmxTo": 69,
+          "color": {
+            "hue": 0.7555555555555555,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Red + Green",
+          "dmxFrom": 70,
+          "dmxTo": 79,
+          "color": {
+            "hue": 0.16666666666666666,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Red + Blue",
+          "dmxFrom": 80,
+          "dmxTo": 89,
+          "color": {
+            "hue": 0.8333333333333334,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Red + White",
+          "dmxFrom": 90,
+          "dmxTo": 99,
+          "color": {
+            "hue": 0,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Red + Amber",
+          "dmxFrom": 100,
+          "dmxTo": 109,
+          "color": {
+            "hue": 0.06274509803921575,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Red + UV",
+          "dmxFrom": 110,
+          "dmxTo": 119
+        },
+        {
+          "name": "Green + Blue",
+          "dmxFrom": 120,
+          "dmxTo": 129,
+          "color": {
+            "hue": 0.5,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Green + White",
+          "dmxFrom": 130,
+          "dmxTo": 139,
+          "color": {
+            "hue": 0.3333333333333333,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Green + Amber",
+          "dmxFrom": 140,
+          "dmxTo": 149,
+          "color": {
+            "hue": 0.23790849673202616,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Green + UV",
+          "dmxFrom": 150,
+          "dmxTo": 159
+        },
+        {
+          "name": "Blue + White",
+          "dmxFrom": 160,
+          "dmxTo": 169,
+          "color": {
+            "hue": 0.6666666666666666,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Blue + Amber",
+          "dmxFrom": 170,
+          "dmxTo": 179,
+          "color": {
+            "hue": 0.8333333333333334,
+            "saturation": 0.25098039215686274
+          }
+        },
+        {
+          "name": "Blue + UV",
+          "dmxFrom": 180,
+          "dmxTo": 189
+        },
+        {
+          "name": "White + Amber",
+          "dmxFrom": 190,
+          "dmxTo": 199,
+          "color": {
+            "hue": 0.12467191601049876,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "White + UV",
+          "dmxFrom": 200,
+          "dmxTo": 209
+        },
+        {
+          "name": "Amber + UV",
+          "dmxFrom": 210,
+          "dmxTo": 219
+        },
+        {
+          "name": "Red + Green + Blue",
+          "dmxFrom": 220,
+          "dmxTo": 229,
+          "color": {
+            "hue": 0,
+            "saturation": 0
+          }
+        },
+        {
+          "name": "Red + Blue + Amber",
+          "dmxFrom": 230,
+          "dmxTo": 239,
+          "color": {
+            "hue": 0.9664570230607966,
+            "saturation": 0.6235294117647059
+          }
+        },
+        {
+          "name": "Green + White + UV",
+          "dmxFrom": 240,
+          "dmxTo": 249
+        },
+        {
+          "name": "All",
+          "dmxFrom": 250,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "virtualDimmer"
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 10,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 10,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

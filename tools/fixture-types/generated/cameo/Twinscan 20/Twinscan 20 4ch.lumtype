@@ -1,0 +1,130 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "cameo",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    128,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 3
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -27.5,
+        "toDeg": 27.5
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 10,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 9
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 0,
+        "dmxTo": 63
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 6
+        },
+        {
+          "name": "Gobo 1 Yellow",
+          "dmxFrom": 7,
+          "dmxTo": 12,
+          "image": "Gobo 1 Yellow"
+        },
+        {
+          "name": "Gobo 2 Green",
+          "dmxFrom": 13,
+          "dmxTo": 18,
+          "image": "Gobo 2 Green"
+        },
+        {
+          "name": "Gobo 3 Four color",
+          "dmxFrom": 19,
+          "dmxTo": 25,
+          "image": "Gobo 3 Four color"
+        },
+        {
+          "name": "Gobo 4 Magenta",
+          "dmxFrom": 26,
+          "dmxTo": 31,
+          "image": "Gobo 4 Magenta"
+        },
+        {
+          "name": "Gobo 5 White",
+          "dmxFrom": 32,
+          "dmxTo": 37,
+          "image": "Gobo 5 White"
+        },
+        {
+          "name": "Gobo 6 Blue",
+          "dmxFrom": 38,
+          "dmxTo": 44,
+          "image": "Gobo 6 Blue"
+        },
+        {
+          "name": "Gobo 7 Orange",
+          "dmxFrom": 45,
+          "dmxTo": 50,
+          "image": "Gobo 7 Orange"
+        },
+        {
+          "name": "Gobo 8 GreenYellow",
+          "dmxFrom": 51,
+          "dmxTo": 56,
+          "image": "Gobo 8 GreenYellow"
+        },
+        {
+          "name": "Gobo 9 Blue Green",
+          "dmxFrom": 57,
+          "dmxTo": 63,
+          "image": "Gobo 9 Blue Green"
+        }
+      ]
+    }
+  ]
+}

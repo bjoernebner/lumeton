@@ -1,0 +1,359 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Robe",
+  "parts": [],
+  "defaults": [
+    128,
+    128,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    47,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -270.0,
+        "toDeg": 270.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -130.0,
+        "toDeg": 130.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 17
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorMixer",
+      "colorSpace": "cmy",
+      "ranges": {
+        "cyan": {
+          "ch": {
+            "coarse": 6
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "magenta": {
+          "ch": {
+            "coarse": 7
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "yellow": {
+          "ch": {
+            "coarse": 8
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 11
+        },
+        "dmxFrom": 0,
+        "dmxTo": 0
+      },
+      "settings": [
+        {
+          "name": "Open/hole (6.5°)",
+          "dmxFrom": 0,
+          "dmxTo": 0
+        },
+        {
+          "name": "Beam reducer (5.5)",
+          "dmxFrom": 7,
+          "dmxTo": 7,
+          "image": "76239a0db5281cfd9e3042ca1e56d33677b7f68009c3ef1d27f08d25c8ee8579"
+        },
+        {
+          "name": "Beam reducer (4.5)",
+          "dmxFrom": 14,
+          "dmxTo": 14,
+          "image": "d1b13ea62b48f8e375c78a62525cbf803b941707a110546bc38927ea2faa5e65"
+        },
+        {
+          "name": "Beam reducer (3)",
+          "dmxFrom": 21,
+          "dmxTo": 21,
+          "image": "aebac63d07fc64baf5a9a5789d3e2d760a9736b0c02ba8f6ec4971741b633007"
+        },
+        {
+          "name": "Beam reducer (1.5)",
+          "dmxFrom": 28,
+          "dmxTo": 28,
+          "image": "45aac045a8af537d283a9b47f8e141bab1a95846f374e1dda0dc2976b34e518c"
+        },
+        {
+          "name": "Gobo 1",
+          "dmxFrom": 35,
+          "dmxTo": 35,
+          "image": "b2f079a369831c1466cb1917ee5f95ddd9cd70afb8aabed9ac13c1ed0ecc3055"
+        },
+        {
+          "name": "Gobo 2",
+          "dmxFrom": 42,
+          "dmxTo": 42,
+          "image": "8d098b21494e2420fbf4a535b1b268a6bde4c65d4cdc75e7b0b2eaf6bff1da23"
+        },
+        {
+          "name": "Gobo 3",
+          "dmxFrom": 49,
+          "dmxTo": 49,
+          "image": "ad59226521a9db6a946e24929765dd343d9d7568b92c57e65d0d33756dcc1152"
+        },
+        {
+          "name": "Gobo 4",
+          "dmxFrom": 56,
+          "dmxTo": 56,
+          "image": "c1dc9105e06770b1cc69b97720e351b6f56fd3d032c6d8b862aea9714376be81"
+        },
+        {
+          "name": "Open/hole",
+          "dmxFrom": 64,
+          "dmxTo": 64
+        },
+        {
+          "name": "Beam reducer (5.5°)",
+          "dmxFrom": 65,
+          "dmxTo": 70,
+          "image": "76239a0db5281cfd9e3042ca1e56d33677b7f68009c3ef1d27f08d25c8ee8579"
+        },
+        {
+          "name": "Beam reducer (4.5°)",
+          "dmxFrom": 71,
+          "dmxTo": 75,
+          "image": "d1b13ea62b48f8e375c78a62525cbf803b941707a110546bc38927ea2faa5e65"
+        },
+        {
+          "name": "Beam reducer (3°)",
+          "dmxFrom": 76,
+          "dmxTo": 81,
+          "image": "aebac63d07fc64baf5a9a5789d3e2d760a9736b0c02ba8f6ec4971741b633007"
+        },
+        {
+          "name": "Beam reducer (1.5°)",
+          "dmxFrom": 82,
+          "dmxTo": 86,
+          "image": "45aac045a8af537d283a9b47f8e141bab1a95846f374e1dda0dc2976b34e518c"
+        },
+        {
+          "name": "Gobo 1",
+          "dmxFrom": 87,
+          "dmxTo": 92,
+          "image": "b2f079a369831c1466cb1917ee5f95ddd9cd70afb8aabed9ac13c1ed0ecc3055"
+        },
+        {
+          "name": "Gobo 2",
+          "dmxFrom": 93,
+          "dmxTo": 97,
+          "image": "8d098b21494e2420fbf4a535b1b268a6bde4c65d4cdc75e7b0b2eaf6bff1da23"
+        },
+        {
+          "name": "Gobo 3",
+          "dmxFrom": 98,
+          "dmxTo": 103,
+          "image": "ad59226521a9db6a946e24929765dd343d9d7568b92c57e65d0d33756dcc1152"
+        },
+        {
+          "name": "Gobo 4",
+          "dmxFrom": 104,
+          "dmxTo": 109,
+          "image": "c1dc9105e06770b1cc69b97720e351b6f56fd3d032c6d8b862aea9714376be81"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 12
+        },
+        "dmxFrom": 0,
+        "dmxTo": 59
+      },
+      "settings": [
+        {
+          "name": "Indexed open/hole",
+          "dmxFrom": 0,
+          "dmxTo": 3
+        },
+        {
+          "name": "Indexed 1",
+          "dmxFrom": 4,
+          "dmxTo": 7,
+          "image": "31461374361ec37df2c2da967321d5db3a4c9adc75c2305bd55234d6e703cc6c"
+        },
+        {
+          "name": "Indexed 2",
+          "dmxFrom": 8,
+          "dmxTo": 11,
+          "image": "c638ea7b3563ced2451bfd03f148f4ce1b725fde05a31b01e07c0d75771a229f"
+        },
+        {
+          "name": "Indexed 3",
+          "dmxFrom": 12,
+          "dmxTo": 15,
+          "image": "ff6f44cc8519e5144f901325c39a3aad7847bb0ff8189eca5fde46bd867ed9b6"
+        },
+        {
+          "name": "Indexed 4",
+          "dmxFrom": 16,
+          "dmxTo": 19,
+          "image": "b7aaddd35c37da5ea873a2219742073b1d2a01810edeb614522c4eed039913c3"
+        },
+        {
+          "name": "Indexed 5",
+          "dmxFrom": 20,
+          "dmxTo": 23,
+          "image": "83e79c8208e4f94b468516f46409f637a4e934f791b0ae5f9fa49fd66bab90d3"
+        },
+        {
+          "name": "Indexed 6",
+          "dmxFrom": 24,
+          "dmxTo": 27,
+          "image": "89ea7e7a7f6e71ca2bc04a46597ae21c2e37c6d04a18abf32eed9e5893ccd945"
+        },
+        {
+          "name": "Indexed 7",
+          "dmxFrom": 28,
+          "dmxTo": 31,
+          "image": "c5ea17ad7b9ad241dbf4f0e2c233604dd867ad505497cf1aee10400bacf80efc"
+        },
+        {
+          "name": "Rotation 1",
+          "dmxFrom": 32,
+          "dmxTo": 35,
+          "image": "31461374361ec37df2c2da967321d5db3a4c9adc75c2305bd55234d6e703cc6c"
+        },
+        {
+          "name": "Rotation 2",
+          "dmxFrom": 36,
+          "dmxTo": 39,
+          "image": "c638ea7b3563ced2451bfd03f148f4ce1b725fde05a31b01e07c0d75771a229f"
+        },
+        {
+          "name": "Rotation 3",
+          "dmxFrom": 40,
+          "dmxTo": 43,
+          "image": "ff6f44cc8519e5144f901325c39a3aad7847bb0ff8189eca5fde46bd867ed9b6"
+        },
+        {
+          "name": "Rotation 4",
+          "dmxFrom": 44,
+          "dmxTo": 47,
+          "image": "b7aaddd35c37da5ea873a2219742073b1d2a01810edeb614522c4eed039913c3"
+        },
+        {
+          "name": "Rotation 5",
+          "dmxFrom": 48,
+          "dmxTo": 51,
+          "image": "83e79c8208e4f94b468516f46409f637a4e934f791b0ae5f9fa49fd66bab90d3"
+        },
+        {
+          "name": "Rotation 6",
+          "dmxFrom": 52,
+          "dmxTo": 55,
+          "image": "89ea7e7a7f6e71ca2bc04a46597ae21c2e37c6d04a18abf32eed9e5893ccd945"
+        },
+        {
+          "name": "Rotation 7",
+          "dmxFrom": 56,
+          "dmxTo": 59,
+          "image": "c5ea17ad7b9ad241dbf4f0e2c233604dd867ad505497cf1aee10400bacf80efc"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "focus",
+      "range": {
+        "ch": {
+          "coarse": 15
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 16
+        },
+        "dmxFrom": 64,
+        "dmxTo": 95
+      },
+      "settings": [
+        {
+          "name": "Closed, lamp power reduced to 180W",
+          "dmxFrom": 0,
+          "dmxTo": 31,
+          "dark": true
+        },
+        {
+          "name": "Open, full lamp power",
+          "dmxFrom": 32,
+          "dmxTo": 63
+        },
+        {
+          "name": "Open, lamp power reduced to 180W",
+          "dmxFrom": 96,
+          "dmxTo": 127
+        },
+        {
+          "name": "Open, full lamp power",
+          "dmxFrom": 224,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

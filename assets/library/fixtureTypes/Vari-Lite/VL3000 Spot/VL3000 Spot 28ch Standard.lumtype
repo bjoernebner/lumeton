@@ -1,0 +1,429 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Vari-Lite",
+  "parts": [],
+  "defaults": [
+    0,
+    128,
+    0,
+    128,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 2,
+            "fine": 3
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -270.0,
+        "toDeg": 270.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 4,
+            "fine": 5
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -135.0,
+        "toDeg": 135.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorMixer",
+      "colorSpace": "cmy",
+      "ranges": {
+        "cyan": {
+          "ch": {
+            "coarse": 9
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "magenta": {
+          "ch": {
+            "coarse": 11
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "yellow": {
+          "ch": {
+            "coarse": 10
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "colorTemperature",
+      "range": {
+        "ch": {
+          "coarse": 8
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "focus",
+      "range": {
+        "ch": {
+          "coarse": 6
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "zoom",
+      "range": {
+        "ch": {
+          "coarse": 7
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 13
+        },
+        "dmxFrom": 0,
+        "dmxTo": 209
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 7
+        },
+        {
+          "name": "Alpha Rays",
+          "dmxFrom": 8,
+          "dmxTo": 25,
+          "image": "656a63b4ae384f1cf8e24a8069cba8a62cedff40a0192beb4482725d98100888"
+        },
+        {
+          "name": "Night Sky",
+          "dmxFrom": 26,
+          "dmxTo": 44,
+          "image": "23189b70b0add99294f2821a1f95e9e60abd2eee9adab95c7e119f665cb6091f"
+        },
+        {
+          "name": "Tribal Break-up",
+          "dmxFrom": 45,
+          "dmxTo": 63,
+          "image": "a6f70384fd9bd315e32d90756a71155b8a08206aafc1558c65e56c21716080e0"
+        },
+        {
+          "name": "Pebbles",
+          "dmxFrom": 64,
+          "dmxTo": 82,
+          "image": "31ea1a2a4143eb3157a36057ca9fbc1cfc154f44b8997942b090270c2b594a19"
+        },
+        {
+          "name": "Glacier Gag",
+          "dmxFrom": 83,
+          "dmxTo": 99,
+          "image": "9939f924d121e498af00efd24f3dcc3b4c2711b2047b52f045d41d114a0b0b57"
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 100,
+          "dmxTo": 116
+        },
+        {
+          "name": "Alpha Rays",
+          "dmxFrom": 117,
+          "dmxTo": 134,
+          "image": "656a63b4ae384f1cf8e24a8069cba8a62cedff40a0192beb4482725d98100888"
+        },
+        {
+          "name": "Night Sky",
+          "dmxFrom": 135,
+          "dmxTo": 153,
+          "image": "23189b70b0add99294f2821a1f95e9e60abd2eee9adab95c7e119f665cb6091f"
+        },
+        {
+          "name": "Tribal Break-up",
+          "dmxFrom": 154,
+          "dmxTo": 172,
+          "image": "a6f70384fd9bd315e32d90756a71155b8a08206aafc1558c65e56c21716080e0"
+        },
+        {
+          "name": "Pebbles",
+          "dmxFrom": 173,
+          "dmxTo": 191,
+          "image": "31ea1a2a4143eb3157a36057ca9fbc1cfc154f44b8997942b090270c2b594a19"
+        },
+        {
+          "name": "Glacier Gag",
+          "dmxFrom": 192,
+          "dmxTo": 209,
+          "image": "9939f924d121e498af00efd24f3dcc3b4c2711b2047b52f045d41d114a0b0b57"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000008",
+      "kind": "goboRotation",
+      "range": {
+        "ch": {
+          "coarse": 14,
+          "fine": 15
+        },
+        "dmxFrom": 0,
+        "dmxTo": 65535
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000009",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 16
+        },
+        "dmxFrom": 0,
+        "dmxTo": 209
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 7
+        },
+        {
+          "name": "Palm Leaves",
+          "dmxFrom": 8,
+          "dmxTo": 25,
+          "image": "3073fc884fc229f33fbdf4de0e9fe8793286bdf3b2f5fbd8123c5884e76e9648"
+        },
+        {
+          "name": "Shock Break-up",
+          "dmxFrom": 26,
+          "dmxTo": 44,
+          "image": "3a52adc574630520f91165068999a143be1e79d49bc1faf2332e447540d02f81"
+        },
+        {
+          "name": "Uneven Bars",
+          "dmxFrom": 45,
+          "dmxTo": 63,
+          "image": "b1cc3a609766b8072fbf3cc050d5596bec530a3f760f77afe042be1d6f8d470e"
+        },
+        {
+          "name": "Ice Blocks Gag",
+          "dmxFrom": 64,
+          "dmxTo": 82,
+          "image": "7b29950bc926d86c0591df9c95da5ddc09ef17d5e91d86cfe43e39914df0d7a6"
+        },
+        {
+          "name": "Droplets Gag",
+          "dmxFrom": 83,
+          "dmxTo": 99,
+          "image": "34d0998369c637aa1270d8f6bedffe8e64f8f5f25f4d45f354c06ba4e65c4b7d"
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 100,
+          "dmxTo": 116
+        },
+        {
+          "name": "Palm Leaves",
+          "dmxFrom": 117,
+          "dmxTo": 134,
+          "image": "3073fc884fc229f33fbdf4de0e9fe8793286bdf3b2f5fbd8123c5884e76e9648"
+        },
+        {
+          "name": "Shock Break-up",
+          "dmxFrom": 135,
+          "dmxTo": 153,
+          "image": "3a52adc574630520f91165068999a143be1e79d49bc1faf2332e447540d02f81"
+        },
+        {
+          "name": "Uneven Bars",
+          "dmxFrom": 154,
+          "dmxTo": 172,
+          "image": "b1cc3a609766b8072fbf3cc050d5596bec530a3f760f77afe042be1d6f8d470e"
+        },
+        {
+          "name": "Ice Blocks Gag",
+          "dmxFrom": 173,
+          "dmxTo": 191,
+          "image": "7b29950bc926d86c0591df9c95da5ddc09ef17d5e91d86cfe43e39914df0d7a6"
+        },
+        {
+          "name": "Droplets Gag",
+          "dmxFrom": 192,
+          "dmxTo": 209,
+          "image": "34d0998369c637aa1270d8f6bedffe8e64f8f5f25f4d45f354c06ba4e65c4b7d"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000a",
+      "kind": "goboRotation",
+      "range": {
+        "ch": {
+          "coarse": 17,
+          "fine": 18
+        },
+        "dmxFrom": 0,
+        "dmxTo": 65535
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000b",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 19
+        },
+        "dmxFrom": 0,
+        "dmxTo": 206
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 10
+        },
+        {
+          "name": "3-Side Prism",
+          "dmxFrom": 11,
+          "dmxTo": 33,
+          "image": "87c57cc114190674e234a9210ca4276e12d5dce7e0defab1d568de79912b3a58"
+        },
+        {
+          "name": "Color Gobo",
+          "dmxFrom": 34,
+          "dmxTo": 54,
+          "image": "3ddf117fc0b6bfa47636b7e32c16e31e5acacc05c968a85711119f0dfec92ce4"
+        },
+        {
+          "name": "Triangle Break-up",
+          "dmxFrom": 55,
+          "dmxTo": 75,
+          "image": "745163e54c3e446d3986259bf14c9f367322b938136198654d80dedeebd3b7a6"
+        },
+        {
+          "name": "Circle of Ovals",
+          "dmxFrom": 76,
+          "dmxTo": 97,
+          "image": "e8e196497b15205b5fe404f94aefd8a9d775b4fc5861fcab7fcc68831f24c1bb"
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 98,
+          "dmxTo": 119
+        },
+        {
+          "name": "3-Side Prism",
+          "dmxFrom": 120,
+          "dmxTo": 141,
+          "image": "87c57cc114190674e234a9210ca4276e12d5dce7e0defab1d568de79912b3a58"
+        },
+        {
+          "name": "Color Gobo",
+          "dmxFrom": 142,
+          "dmxTo": 163,
+          "image": "3ddf117fc0b6bfa47636b7e32c16e31e5acacc05c968a85711119f0dfec92ce4"
+        },
+        {
+          "name": "Triangle Break-up",
+          "dmxFrom": 164,
+          "dmxTo": 184,
+          "image": "745163e54c3e446d3986259bf14c9f367322b938136198654d80dedeebd3b7a6"
+        },
+        {
+          "name": "Circle of Ovals",
+          "dmxFrom": 185,
+          "dmxTo": 206,
+          "image": "e8e196497b15205b5fe404f94aefd8a9d775b4fc5861fcab7fcc68831f24c1bb"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000c",
+      "kind": "goboRotation",
+      "range": {
+        "ch": {
+          "coarse": 20,
+          "fine": 21
+        },
+        "dmxFrom": 0,
+        "dmxTo": 65535
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000d",
+      "kind": "iris",
+      "range": {
+        "ch": {
+          "coarse": 22
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    }
+  ]
+}

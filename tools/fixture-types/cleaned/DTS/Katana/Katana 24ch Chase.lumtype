@@ -1,0 +1,144 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "DTS",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    14,
+    0,
+    0,
+    0,
+    0,
+    128,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 10,
+            "fine": 11
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -92,
+        "toDeg": 92
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 6,
+          "fine": 7
+        },
+        "dmxFrom": 0,
+        "dmxTo": 65535
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "red": {
+          "ch": {
+            "coarse": 1
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "green": {
+          "ch": {
+            "coarse": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "blue": {
+          "ch": {
+            "coarse": 3
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "white": {
+          "ch": {
+            "coarse": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 5
+        },
+        "dmxFrom": 30,
+        "dmxTo": 119
+      },
+      "settings": [
+        {
+          "name": "Black-out",
+          "dmxFrom": 0,
+          "dmxTo": 9,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 10,
+          "dmxTo": 19
+        },
+        {
+          "name": "Black-out",
+          "dmxFrom": 20,
+          "dmxTo": 29,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 230,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "zoom",
+      "range": {
+        "ch": {
+          "coarse": 15
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    }
+  ]
+}

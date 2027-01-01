@@ -1,0 +1,14 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Sun Star",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    127,
+    127,
+    0,
+    0
+  ],
+  "capabilities": []
+}

@@ -1,0 +1,67 @@
+/* The dots on empty parts of the panel. Each container is a flex column whose `::after` takes the remaining
+   room, so the dots are never below text and a click on them hits the container. */
+
+:is(
+  .inspector-body,
+  .browser-list,
+  .type-tree,
+  .graph-rail,
+  .arrangement-gutter,
+  .arrangement-timeline,
+  .perform-empty-column,
+  .workspace-effect:empty
+) {
+  display: flex;
+  flex-direction: column;
+}
+
+:is(
+    .inspector-body,
+    .browser-list,
+    .type-tree,
+    .graph-rail,
+    .arrangement-gutter,
+    .arrangement-timeline
+  )
+  > * {
+  flex: none;
+}
+
+:where(
+  .inspector-body,
+  .browser-list,
+  .type-tree:not(:has(> .empty-state)),
+  .graph-rail,
+  .arrangement-gutter,
+  .arrangement-timeline,
+  .perform-column-pads,
+  .perform-cues-keys,
+  .perform-ghost-place,
+  .perform-empty-column,
+  .mixer-empty-strip,
+  .workspace-effect:empty
+)::after {
+  content: '';
+  flex: 1 1 0;
+  min-height: 0;
+  /* A whole number of tiles, so no dot is cut off. */
+  width: round(down, 100% - 2 * var(--ui-space-2), 8px);
+  margin: var(--ui-space-2);
+  background: var(--ui-panel-dots);
+}
+
+/* Without a line between them the dots continue from one place to the next. */
+:is(.perform-ghost-place, .perform-empty-column, .mixer-empty-strip)::after {
+  width: 100%;
+  margin-inline: 0;
+  background-position-x: calc(-1 * var(--place-left, 0px));
+}
+
+/* No dots behind the text. */
+.fx-chain:has(> .empty-state) {
+  background: var(--ui-panel-dots);
+}
+
+.fx-chain > .empty-state {
+  background: var(--ui-panel);
+}

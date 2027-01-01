@@ -1,0 +1,56 @@
+.volume-knob {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ui-space-2);
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+  color: var(--ui-ink-muted);
+}
+
+.volume-knob-mute {
+  flex: none;
+  height: 20px;
+  padding: 0 var(--ui-space-2);
+  border-radius: var(--ui-radius-clip);
+  transition:
+    color var(--ui-snap),
+    background var(--ui-snap);
+  display: inline-grid;
+  align-items: center;
+}
+
+.volume-knob-word {
+  grid-area: 1 / 1;
+}
+
+.volume-knob-word.is-hidden {
+  visibility: hidden;
+}
+
+.volume-knob:has(.knob-dial:hover, .is-held) .volume-knob-mute:not(.is-on),
+.volume-knob-mute:hover {
+  color: var(--ui-ink);
+}
+
+.volume-knob-mute.is-on {
+  background: var(--ui-ink);
+  color: var(--ui-clip-ink);
+}
+
+.volume-knob-figure {
+  width: 34px;
+  font-family: var(--ui-font-mono);
+  font-size: var(--ui-fs-body);
+  font-weight: var(--ui-fw-regular);
+  font-variant-numeric: tabular-nums;
+  color: var(--ui-ink);
+}
+
+.volume-knob.is-resting,
+.volume-knob.is-resting :is(.volume-knob-mute, .volume-knob-figure) {
+  color: var(--ui-ink-faint);
+}
+
+.volume-knob.is-resting .knob {
+  --knob-accent: var(--ui-ink-faint);
+}

@@ -1,0 +1,70 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Mac Mah",
+  "parts": [],
+  "defaults": [
+    255,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "red": {
+          "ch": {
+            "coarse": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "green": {
+          "ch": {
+            "coarse": 3
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "blue": {
+          "ch": {
+            "coarse": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "virtualDimmer"
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 5
+        },
+        "dmxFrom": 5,
+        "dmxTo": 253
+      },
+      "settings": [
+        {
+          "name": "Nothing",
+          "dmxFrom": 0,
+          "dmxTo": 4
+        },
+        {
+          "name": "Full intensity",
+          "dmxFrom": 254,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

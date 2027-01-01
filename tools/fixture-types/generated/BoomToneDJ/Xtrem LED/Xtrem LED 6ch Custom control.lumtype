@@ -1,0 +1,95 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "BoomToneDJ",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 3
+      },
+      "settings": [
+        {
+          "name": "Red",
+          "dmxFrom": 1,
+          "dmxTo": 28,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 29,
+          "dmxTo": 57,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 58,
+          "dmxTo": 86,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red + Green",
+          "dmxFrom": 87,
+          "dmxTo": 115
+        },
+        {
+          "name": "Red + Blue",
+          "dmxFrom": 116,
+          "dmxTo": 144
+        },
+        {
+          "name": "Green + Blue",
+          "dmxFrom": 145,
+          "dmxTo": 173
+        },
+        {
+          "name": "Red + Green + Blue",
+          "dmxFrom": 174,
+          "dmxTo": 202
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 6
+        },
+        "dmxFrom": 1,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 1,
+          "dmxTo": 255
+        },
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 0,
+          "dark": true
+        }
+      ]
+    }
+  ]
+}

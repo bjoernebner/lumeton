@@ -1,0 +1,16 @@
+.setting-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.setting-section {
+  padding: 0 var(--ui-space-5) var(--ui-space-3) var(--ui-space-4);
+}
+
+.setting-section.is-headless {
+  padding-top: var(--ui-space-3);
+}
+
+.setting-section + .setting-section {
+  border-top: 1px solid var(--ui-panel-deep);
+}

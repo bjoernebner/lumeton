@@ -1,0 +1,231 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "DTS",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    128,
+    128,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 5
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -270,
+        "toDeg": 270
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 6
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -159.5,
+        "toDeg": 159.5
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 0,
+        "dmxTo": 85
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "custom",
+      "name": "Color",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 197
+      },
+      "settings": [
+        {
+          "name": "Colour1",
+          "dmxFrom": 0,
+          "dmxTo": 10
+        },
+        {
+          "name": "Bicolour 1/2",
+          "dmxFrom": 11,
+          "dmxTo": 21
+        },
+        {
+          "name": "Colour2",
+          "dmxFrom": 22,
+          "dmxTo": 32
+        },
+        {
+          "name": "Bicolour 2/3",
+          "dmxFrom": 33,
+          "dmxTo": 43
+        },
+        {
+          "name": "Colour3",
+          "dmxFrom": 44,
+          "dmxTo": 54
+        },
+        {
+          "name": "Bicolour 3/4",
+          "dmxFrom": 55,
+          "dmxTo": 65
+        },
+        {
+          "name": "Colour4",
+          "dmxFrom": 66,
+          "dmxTo": 76
+        },
+        {
+          "name": "Bicolour 4/5",
+          "dmxFrom": 77,
+          "dmxTo": 87
+        },
+        {
+          "name": "Colour5",
+          "dmxFrom": 88,
+          "dmxTo": 98
+        },
+        {
+          "name": "Bicolour 5/6",
+          "dmxFrom": 99,
+          "dmxTo": 109
+        },
+        {
+          "name": "Colour6",
+          "dmxFrom": 110,
+          "dmxTo": 120
+        },
+        {
+          "name": "Bicolour 6/7",
+          "dmxFrom": 121,
+          "dmxTo": 131
+        },
+        {
+          "name": "Colour7",
+          "dmxFrom": 132,
+          "dmxTo": 142
+        },
+        {
+          "name": "Bicolour 7/8",
+          "dmxFrom": 143,
+          "dmxTo": 153
+        },
+        {
+          "name": "Colour8",
+          "dmxFrom": 154,
+          "dmxTo": 164
+        },
+        {
+          "name": "Bicolour 8/9",
+          "dmxFrom": 165,
+          "dmxTo": 175
+        },
+        {
+          "name": "Colour9",
+          "dmxFrom": 176,
+          "dmxTo": 186
+        },
+        {
+          "name": "Bicolour 9/1",
+          "dmxFrom": 187,
+          "dmxTo": 197
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 0,
+        "dmxTo": 207
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 25
+        },
+        {
+          "name": "Gobo 1",
+          "dmxFrom": 26,
+          "dmxTo": 51,
+          "image": "Gobo 1"
+        },
+        {
+          "name": "Gobo 2",
+          "dmxFrom": 52,
+          "dmxTo": 77,
+          "image": "Gobo 2"
+        },
+        {
+          "name": "Gobo 3",
+          "dmxFrom": 78,
+          "dmxTo": 103,
+          "image": "Gobo 3"
+        },
+        {
+          "name": "Gobo 4",
+          "dmxFrom": 104,
+          "dmxTo": 129,
+          "image": "Gobo 4"
+        },
+        {
+          "name": "Gobo 5",
+          "dmxFrom": 130,
+          "dmxTo": 155,
+          "image": "Gobo 5"
+        },
+        {
+          "name": "Gobo 6",
+          "dmxFrom": 156,
+          "dmxTo": 181,
+          "image": "Gobo 6"
+        },
+        {
+          "name": "Gobo 7",
+          "dmxFrom": 182,
+          "dmxTo": 207,
+          "image": "Gobo 7"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 96,
+        "dmxTo": 155
+      },
+      "settings": []
+    }
+  ]
+}

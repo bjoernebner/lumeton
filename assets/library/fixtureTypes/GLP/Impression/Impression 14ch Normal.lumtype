@@ -1,0 +1,115 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "GLP",
+  "parts": [],
+  "defaults": [
+    128,
+    0,
+    128,
+    0,
+    0,
+    0,
+    0,
+    0,
+    246,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1,
+            "fine": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -330.0,
+        "toDeg": 330.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 3,
+            "fine": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -150.0,
+        "toDeg": 150.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 10
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "red": {
+          "ch": {
+            "coarse": 6
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "green": {
+          "ch": {
+            "coarse": 7
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "blue": {
+          "ch": {
+            "coarse": 8
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 9
+        },
+        "dmxFrom": 48,
+        "dmxTo": 239
+      },
+      "settings": [
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 15,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 240,
+          "dmxTo": 253
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+# Builds the packages and tests each on a fresh machine (tools/app-test.mjs). Runs by hand and
+# before each release.
+name: Packages
+
+on:
+  workflow_dispatch:
+  workflow_call:
+    inputs:
+      version:
+        description: The number of the release. Without one the packages show the 0.0.0 of package.json.
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  linux:
+    name: Build for Linux
+    # The AppImage needs at least the C library of this runner: Ubuntu 22.04, Debian 12 and newer.
+    # GitHub retires the runner in April 2027; then use a container of ubuntu:22.04.
+    runs-on: ubuntu-22.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install the development files and flatpak-builder
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            cmake libclang-dev pkg-config libasound2-dev libdbus-1-dev flatpak flatpak-builder
+          flatpak remote-add --user flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+      - run: rustup toolchain install
+        working-directory: src
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+        with:
+          workspaces: src
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: src/ui/.nvmrc
+          cache: npm
+          cache-dependency-path: src/ui/package-lock.json
+      - name: Set the version
+        if: inputs.version
+        run: npm version "${{ inputs.version }}" --no-git-tag-version
+        working-directory: src/ui
+      - run: ./build.sh --linux --flatpak
+        working-directory: src
+      - uses: actions/upload-artifact@v7
+        with:
+          name: packages-linux
+          path: src/build/desktop/Lumeton-*
+          if-no-files-found: error
+          compression-level: 0
+          # A release keeps its own packages.
+          retention-days: 3
+
+  windows:
+    name: Build for Windows
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - run: rustup toolchain install
+        working-directory: src
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+        with:
+          workspaces: src
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: src/ui/.nvmrc
+          cache: npm
+          cache-dependency-path: src/ui/package-lock.json
+      - name: Set the version
+        if: inputs.version
+        run: npm version "${{ inputs.version }}" --no-git-tag-version
+        working-directory: src/ui
+      - run: ./build.sh --windows
+        working-directory: src
+        shell: bash
+      - uses: actions/upload-artifact@v7
+        with:
+          name: packages-windows
+          path: src/build/desktop/Lumeton-*
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 3
+
+  # One computer builds for both chips, so the UI is built only once.
+  mac:
+    name: Build for Mac
+    runs-on: macos-15
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - run: rustup toolchain install
+        working-directory: src
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+        with:
+          workspaces: src
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: src/ui/.nvmrc
+          cache: npm
+          cache-dependency-path: src/ui/package-lock.json
+      - name: Set the version
+        if: inputs.version
+        run: npm version "${{ inputs.version }}" --no-git-tag-version
+        working-directory: src/ui
+      - run: ./build.sh --mac
+        working-directory: src
+      - uses: actions/upload-artifact@v7
+        with:
+          name: packages-mac
+          path: src/build/desktop/Lumeton-*
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 3
+
+  test:
+    name: Try ${{ matrix.package }}
+    needs: [linux, windows, mac]
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { package: linux.AppImage, built: packages-linux, runner: ubuntu-latest }
+          - { package: linux.flatpak, built: packages-linux, runner: ubuntu-latest }
+          - { package: windows.zip, built: packages-windows, runner: windows-latest }
+          - { package: windows-setup.exe, built: packages-windows, runner: windows-latest }
+          - { package: mac-apple.dmg, built: packages-mac, runner: macos-15 }
+          - { package: mac-intel.dmg, built: packages-mac, runner: macos-15-intel }
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: src/ui/.nvmrc
+      - name: Set the version
+        if: inputs.version
+        run: npm version "${{ inputs.version }}" --no-git-tag-version
+        working-directory: src/ui
+      - uses: actions/download-artifact@v8
+        with:
+          name: ${{ matrix.built }}
+          path: packages
+      - name: Try it on Windows
+        if: runner.os == 'Windows'
+        run: node tools/app-test.mjs packages/Lumeton-${{ matrix.package }} result
+      - name: Try it on Mac
+        if: runner.os == 'macOS'
+        run: node tools/app-test.mjs packages/Lumeton-${{ matrix.package }} result
+      - name: Try it on Linux
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            desktop-file-utils flatpak fuse3 libasound2t64 libglib2.0-bin libgtk-3-0t64 libnss3 xdg-user-dirs xvfb
+          flatpak remote-add --user flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+          xdg-user-dirs-update
+          dbus-run-session -- xvfb-run --server-args="-screen 0 1920x1080x24" \
+            node tools/app-test.mjs packages/Lumeton-${{ matrix.package }} result
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: result-${{ matrix.package }}
+          path: result

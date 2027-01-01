@@ -1,0 +1,11 @@
+.choice-list-mark {
+  display: inline-block;
+  width: 12px;
+  color: var(--ui-ink);
+}
+
+.choice-list-number {
+  font-family: var(--ui-font-mono);
+  font-size: var(--ui-fs-figure-small);
+  text-align: right;
+}

@@ -1,0 +1,47 @@
+.log-list {
+  display: flex;
+  flex-direction: column;
+  font-family: var(--ui-font-mono);
+  font-size: var(--ui-fs-body);
+}
+
+.log-line {
+  display: grid;
+  grid-template-columns: 11ch 8ch minmax(0, 1fr);
+  column-gap: 1ch;
+  align-items: baseline;
+  line-height: var(--ui-lh-normal);
+  padding: var(--ui-space-2) 0;
+}
+
+.log-line:hover {
+  background: var(--ui-panel-control);
+}
+
+.log-time,
+.log-cat {
+  color: var(--ui-ink-faint);
+}
+
+.log-msg {
+  white-space: pre-wrap;
+  word-break: break-word;
+  color: var(--ui-ink);
+}
+
+/* Only for errors, not for hints. */
+.log-msg.is-error {
+  color: color-mix(in srgb, var(--ui-status-bad) 55%, var(--ui-ink));
+}
+
+/* The error that the user was led here for. */
+.log-line.is-revealed {
+  background: color-mix(in srgb, var(--ui-status-bad) 18%, var(--ui-panel));
+}
+
+.log-field-body {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: var(--ui-space-2) var(--ui-space-4);
+}

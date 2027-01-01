@@ -1,0 +1,364 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Chauvet DJ",
+  "parts": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "name": "Pars / Derby",
+      "offset": {
+        "x": 0.0,
+        "y": 0.1693,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "parts": [
+        {
+          "id": "00000000-0000-0000-0000-000000000002",
+          "name": "Derby",
+          "offset": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "parts": []
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "name": "Laser",
+      "offset": {
+        "x": 0.0,
+        "y": -0.1693,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "parts": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "name": "Strobe",
+      "offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "parts": []
+    }
+  ],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "partId": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 5
+        },
+        "dmxFrom": 0,
+        "dmxTo": 127
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "partId": "00000000-0000-0000-0000-000000000001",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "red": {
+          "ch": {
+            "coarse": 1
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "green": {
+          "ch": {
+            "coarse": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "blue": {
+          "ch": {
+            "coarse": 3
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "partId": "00000000-0000-0000-0000-000000000001",
+      "kind": "custom",
+      "name": "UV",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000008",
+      "partId": "00000000-0000-0000-0000-000000000002",
+      "kind": "custom",
+      "name": "Rotation",
+      "range": {
+        "ch": {
+          "coarse": 6
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Stop",
+          "dmxFrom": 0,
+          "dmxTo": 4
+        },
+        {
+          "name": "Clockwise",
+          "dmxFrom": 5,
+          "dmxTo": 127
+        },
+        {
+          "name": "Stop",
+          "dmxFrom": 128,
+          "dmxTo": 133
+        },
+        {
+          "name": "Counterclockwise",
+          "dmxFrom": 134,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000009",
+      "partId": "00000000-0000-0000-0000-000000000003",
+      "kind": "custom",
+      "name": "Red Laser",
+      "range": {
+        "ch": {
+          "coarse": 7
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Off",
+          "dmxFrom": 0,
+          "dmxTo": 4
+        },
+        {
+          "name": "On",
+          "dmxFrom": 5,
+          "dmxTo": 54
+        },
+        {
+          "name": "Strobe",
+          "dmxFrom": 55,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000a",
+      "partId": "00000000-0000-0000-0000-000000000003",
+      "kind": "custom",
+      "name": "Green Laser",
+      "range": {
+        "ch": {
+          "coarse": 8
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Off",
+          "dmxFrom": 0,
+          "dmxTo": 4
+        },
+        {
+          "name": "On",
+          "dmxFrom": 5,
+          "dmxTo": 54
+        },
+        {
+          "name": "Strobe",
+          "dmxFrom": 55,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000b",
+      "partId": "00000000-0000-0000-0000-000000000003",
+      "kind": "custom",
+      "name": "Rotation",
+      "range": {
+        "ch": {
+          "coarse": 9
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Stop",
+          "dmxFrom": 0,
+          "dmxTo": 4
+        },
+        {
+          "name": "Clockwise",
+          "dmxFrom": 5,
+          "dmxTo": 127
+        },
+        {
+          "name": "Stop",
+          "dmxFrom": 128,
+          "dmxTo": 133
+        },
+        {
+          "name": "Counterclockwise",
+          "dmxFrom": 134,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000c",
+      "partId": "00000000-0000-0000-0000-000000000004",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "white": {
+          "ch": {
+            "coarse": 10
+          },
+          "dmxFrom": 0,
+          "dmxTo": 54
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000d",
+      "partId": "00000000-0000-0000-0000-000000000004",
+      "kind": "virtualDimmer"
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000e",
+      "partId": "00000000-0000-0000-0000-000000000004",
+      "kind": "custom",
+      "name": "UV",
+      "range": {
+        "ch": {
+          "coarse": 11
+        },
+        "dmxFrom": 0,
+        "dmxTo": 54
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000f",
+      "partId": "00000000-0000-0000-0000-000000000001",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 5
+        },
+        "dmxFrom": 128,
+        "dmxTo": 239
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 128,
+          "dmxTo": 239
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 250,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000010",
+      "partId": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 10
+        },
+        "dmxFrom": 55,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 55,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000011",
+      "partId": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 11
+        },
+        "dmxFrom": 55,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 55,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

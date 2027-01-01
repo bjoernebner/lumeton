@@ -1,0 +1,91 @@
+.settings-table {
+  display: grid;
+  gap: var(--ui-space-2);
+}
+
+.setting-line {
+  min-width: 0;
+}
+
+.setting-line-fields {
+  display: grid;
+  grid-template-columns: 48px 48px 24px minmax(0, 1fr);
+  column-gap: var(--ui-space-2);
+  align-items: center;
+  height: var(--control-h);
+}
+
+.setting-line-dmx {
+  color: var(--ui-ink-muted);
+  font-family: var(--ui-font-mono);
+  font-size: var(--ui-fs-figure-small);
+  font-variant-numeric: tabular-nums;
+}
+
+.setting-line-mark {
+  display: flex;
+  justify-content: center;
+}
+
+.setting-line-name {
+  min-width: 0;
+  font-size: var(--ui-fs-body);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.setting-line-end.number-field {
+  padding: 0 var(--ui-space-2);
+}
+
+.setting-line-key {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: var(--control-h);
+  border-radius: var(--ui-radius-key);
+  background: var(--ui-panel-deep);
+}
+
+.setting-line-key:hover {
+  background: var(--ui-well-hover);
+}
+
+.setting-line-key-face {
+  display: flex;
+}
+
+/* With room for the sibling number at the right. */
+.setting-line-name-well {
+  position: relative;
+  min-width: 0;
+}
+
+.setting-line-name-field.value-field {
+  font-family: var(--ui-font);
+  display: block;
+}
+
+.setting-line-name-field:has(+ .setting-line-number) {
+  padding-right: 24px;
+}
+
+.setting-line-number {
+  position: absolute;
+  top: 0;
+  right: var(--ui-space-3);
+  line-height: var(--control-h);
+  pointer-events: none;
+  color: var(--ui-ink-faint);
+  font-family: var(--ui-font-mono);
+  font-size: var(--ui-fs-figure-small);
+}
+
+.settings-head,
+.mixer-color-head {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ui-space-3);
+}

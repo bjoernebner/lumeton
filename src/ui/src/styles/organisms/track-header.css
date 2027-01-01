@@ -1,0 +1,78 @@
+.track-header {
+  position: relative;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--ui-panel);
+  border-bottom: 1px solid var(--ui-panel-deep);
+  color: var(--ui-ink);
+  cursor: pointer;
+}
+
+.track-header.selected {
+  background: var(--ui-panel-control);
+}
+
+.track-header-slab {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: var(--track-color);
+}
+
+/* The row is 32px high with its border. The line is 31px both folded and unfolded, so its keys do not move. */
+.track-header-line {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-3);
+  height: calc(var(--ui-row-h) - 1px);
+  padding: 0 var(--ui-space-4) 0 var(--arrangement-chevron-left);
+}
+
+.track-name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: var(--ui-fs-body);
+  font-weight: var(--ui-fw-medium);
+}
+
+.track-header .inline-edit-field {
+  height: 20px;
+}
+
+.track-fold {
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  /* Makes room for the name. */
+  margin-right: calc(-1 * var(--ui-space-3));
+  flex-shrink: 0;
+  color: var(--ui-ink-muted);
+}
+
+.track-fold:hover {
+  color: var(--ui-ink);
+}
+
+/* A hit area of 5px over the border of the row. */
+.track-height-grip {
+  position: absolute;
+  z-index: 3;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 5px;
+  cursor: row-resize;
+}
+
+.track-height-grip:hover,
+.track-height-grip:active {
+  box-shadow: inset 0 -1px 0 var(--ui-print-line);
+}

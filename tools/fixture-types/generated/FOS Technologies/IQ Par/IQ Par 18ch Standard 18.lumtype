@@ -1,0 +1,78 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "FOS Technologies",
+  "parts": [],
+  "defaults": [
+    0,
+    47,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 64,
+        "dmxTo": 95
+      },
+      "settings": [
+        {
+          "name": "Shutter Closed",
+          "dmxFrom": 0,
+          "dmxTo": 31,
+          "dark": true
+        },
+        {
+          "name": "Shutter Opened",
+          "dmxFrom": 32,
+          "dmxTo": 63
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 96,
+          "dmxTo": 127
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 160,
+          "dmxTo": 191
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 224,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

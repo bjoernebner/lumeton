@@ -1,0 +1,26 @@
+.remote-code {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--ui-space-4);
+  color: var(--ui-ink-faint);
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+}
+
+.remote-code-field {
+  /* As wide as `000 000`. */
+  width: calc(7ch + 2 * var(--ui-space-7));
+  /* For a finger. */
+  height: 44px;
+  padding: 0 var(--ui-space-7);
+  background: var(--ui-panel);
+  /* Below 16px a tablet zooms the page to the field. */
+  font-size: var(--ui-fs-readout);
+  font-weight: var(--ui-fw-medium);
+  text-align: center;
+}
+
+.remote-code-refusal {
+  color: var(--ui-ink);
+}

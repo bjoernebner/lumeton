@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- For the Flatpak. Must match fileAssociations in electron-builder.yml. -->
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/x-lumeton-show">
+    <comment>Lumeton show</comment>
+    <icon name="lighting.lumeton.Lumeton-lum"/>
+    <glob pattern="*.lum"/>
+  </mime-type>
+  <mime-type type="application/x-lumeton-controller-profile">
+    <comment>Lumeton controller profile</comment>
+    <icon name="lighting.lumeton.Lumeton-lumctrl"/>
+    <glob pattern="*.lumctrl"/>
+  </mime-type>
+  <mime-type type="application/x-lumeton-effect">
+    <comment>Lumeton effect</comment>
+    <icon name="lighting.lumeton.Lumeton-lumfx"/>
+    <glob pattern="*.lumfx"/>
+  </mime-type>
+  <mime-type type="application/x-lumeton-stage">
+    <comment>Lumeton stage</comment>
+    <icon name="lighting.lumeton.Lumeton-lumstage"/>
+    <glob pattern="*.lumstage"/>
+  </mime-type>
+  <mime-type type="application/x-lumeton-fixture-type">
+    <comment>Lumeton fixture type</comment>
+    <icon name="lighting.lumeton.Lumeton-lumtype"/>
+    <glob pattern="*.lumtype"/>
+  </mime-type>
+</mime-info>

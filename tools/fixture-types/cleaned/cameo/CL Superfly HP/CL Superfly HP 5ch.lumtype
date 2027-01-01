@@ -1,0 +1,247 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "cameo",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 1
+      },
+      "settings": [
+        {
+          "name": "Red",
+          "dmxFrom": 0,
+          "dmxTo": 7,
+          "color": {
+            "hue": 0,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 8,
+          "dmxTo": 15,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 16,
+          "dmxTo": 23,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "White",
+          "dmxFrom": 24,
+          "dmxTo": 31,
+          "color": {
+            "hue": 0,
+            "saturation": 0
+          }
+        },
+        {
+          "name": "Amber",
+          "dmxFrom": 32,
+          "dmxTo": 39,
+          "color": {
+            "hue": 0.1248366,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Red/Green",
+          "dmxFrom": 40,
+          "dmxTo": 47
+        },
+        {
+          "name": "Red/Blue",
+          "dmxFrom": 48,
+          "dmxTo": 55
+        },
+        {
+          "name": "Red/White",
+          "dmxFrom": 56,
+          "dmxTo": 63
+        },
+        {
+          "name": "Red/Amber",
+          "dmxFrom": 64,
+          "dmxTo": 71
+        },
+        {
+          "name": "Green/Blue",
+          "dmxFrom": 72,
+          "dmxTo": 79
+        },
+        {
+          "name": "Green/White",
+          "dmxFrom": 80,
+          "dmxTo": 87
+        },
+        {
+          "name": "Green/Amber",
+          "dmxFrom": 88,
+          "dmxTo": 95
+        },
+        {
+          "name": "Blue/White",
+          "dmxFrom": 96,
+          "dmxTo": 103
+        },
+        {
+          "name": "Blue/Amber",
+          "dmxFrom": 104,
+          "dmxTo": 111
+        },
+        {
+          "name": "Red/Green/Blue",
+          "dmxFrom": 112,
+          "dmxTo": 119
+        },
+        {
+          "name": "Red/Green/White",
+          "dmxFrom": 120,
+          "dmxTo": 127
+        },
+        {
+          "name": "Red/Green/Amber",
+          "dmxFrom": 128,
+          "dmxTo": 135
+        },
+        {
+          "name": "Red/Blue/White",
+          "dmxFrom": 136,
+          "dmxTo": 143
+        },
+        {
+          "name": "Red/Blue/Amber",
+          "dmxFrom": 144,
+          "dmxTo": 151
+        },
+        {
+          "name": "Red/White/Amber",
+          "dmxFrom": 152,
+          "dmxTo": 159
+        },
+        {
+          "name": "Blue/White/Amber",
+          "dmxFrom": 160,
+          "dmxTo": 167
+        },
+        {
+          "name": "Green/Blue/White",
+          "dmxFrom": 168,
+          "dmxTo": 175
+        },
+        {
+          "name": "Green/Blue/Amber",
+          "dmxFrom": 176,
+          "dmxTo": 183
+        },
+        {
+          "name": "Green/White/Amber",
+          "dmxFrom": 184,
+          "dmxTo": 191
+        },
+        {
+          "name": "Red/Green/Blue/White",
+          "dmxFrom": 192,
+          "dmxTo": 199
+        },
+        {
+          "name": "Red/Blue/White/Amber",
+          "dmxFrom": 200,
+          "dmxTo": 207
+        },
+        {
+          "name": "Red/Green/White/Amber",
+          "dmxFrom": 208,
+          "dmxTo": 215
+        },
+        {
+          "name": "Red/Green/Blue/Amber",
+          "dmxFrom": 216,
+          "dmxTo": 223
+        },
+        {
+          "name": "Green/Blue/White/Amber",
+          "dmxFrom": 224,
+          "dmxTo": 231
+        },
+        {
+          "name": "Red/Green/White/Amber",
+          "dmxFrom": 232,
+          "dmxTo": 239
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "custom",
+      "name": "Rotation",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Stop",
+          "dmxFrom": 0,
+          "dmxTo": 9
+        },
+        {
+          "name": "Rotation",
+          "dmxFrom": 10,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 2,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "No strobe",
+          "dmxFrom": 0,
+          "dmxTo": 1
+        }
+      ]
+    }
+  ]
+}

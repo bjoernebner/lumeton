@@ -1,0 +1,196 @@
+{
+  "formatVersion": 1,
+  "description": "Fades softly between A and B. A Triangle moves the Color Mix from A to B and back.",
+  "type": "color",
+  "nodes": [
+    {
+      "id": "0ad302c0-7902-5726-b72f-b22081a1294f",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "f034d735-6c3d-5671-8476-896ccab06d45",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 2,
+                "denominator": 1
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "c185bf24-0953-5014-856e-602584dbf8ac",
+      "type": "Control",
+      "control": {
+        "kind": "color",
+        "parameters": [
+          {
+            "id": "e60804eb-573f-566b-b7b8-9d70c9ac0c6d",
+            "name": "A",
+            "default": {
+              "percent": 0.6666667
+            }
+          },
+          {
+            "id": "c50c7e9e-3780-51ba-8269-53d628007036",
+            "name": "A Sat",
+            "default": {
+              "percent": 1.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "c4c76246-4abf-5e26-8f4c-9228dd072849",
+      "type": "Control",
+      "control": {
+        "kind": "color",
+        "parameters": [
+          {
+            "id": "a29646e5-c548-50a5-aaea-712fa20151de",
+            "name": "B",
+            "default": {
+              "percent": 0.8888889
+            }
+          },
+          {
+            "id": "f1e7986d-218a-59ed-a101-3ecc11202ebc",
+            "name": "B Sat",
+            "default": {
+              "percent": 1.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "651ec633-b345-5903-8d6a-609a12cdc4af",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "3d14f8ee-a279-5671-9b51-cdcba46a049b",
+            "name": "Spread",
+            "default": {
+              "percent": 0.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "501613f8-ab4d-5a11-a204-2087f5e8d47d",
+      "type": "Place",
+      "place": {
+        "form": "line"
+      }
+    },
+    {
+      "id": "43622d66-9511-5a0e-818b-cecaf58f1a45",
+      "type": "Spread",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Phase per light",
+      "pins": {
+        "phase": {
+          "wire": {
+            "node": "0ad302c0-7902-5726-b72f-b22081a1294f",
+            "result": "phase"
+          }
+        },
+        "position": {
+          "wire": {
+            "node": "501613f8-ab4d-5a11-a204-2087f5e8d47d",
+            "result": "x"
+          }
+        },
+        "spread": {
+          "wire": {
+            "node": "651ec633-b345-5903-8d6a-609a12cdc4af",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "595119ba-05a5-569b-abe7-fa0782729ecf",
+      "type": "Triangle",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "label": "To B and back",
+      "pins": {
+        "phase": {
+          "wire": {
+            "node": "43622d66-9511-5a0e-818b-cecaf58f1a45",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "732bf12f-2837-5e84-9bfa-23b94a169ae6",
+      "type": "ColorMix",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "label": "A to B",
+      "pins": {
+        "aHue": {
+          "wire": {
+            "node": "c185bf24-0953-5014-856e-602584dbf8ac",
+            "result": "hue"
+          }
+        },
+        "aSaturation": {
+          "wire": {
+            "node": "c185bf24-0953-5014-856e-602584dbf8ac",
+            "result": "saturation"
+          }
+        },
+        "amount": {
+          "wire": {
+            "node": "595119ba-05a5-569b-abe7-fa0782729ecf",
+            "result": "out"
+          }
+        },
+        "bHue": {
+          "wire": {
+            "node": "c4c76246-4abf-5e26-8f4c-9228dd072849",
+            "result": "hue"
+          }
+        },
+        "bSaturation": {
+          "wire": {
+            "node": "c4c76246-4abf-5e26-8f4c-9228dd072849",
+            "result": "saturation"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "hue": {
+      "wire": {
+        "node": "732bf12f-2837-5e84-9bfa-23b94a169ae6",
+        "result": "hue"
+      }
+    },
+    "saturation": {
+      "wire": {
+        "node": "732bf12f-2837-5e84-9bfa-23b94a169ae6",
+        "result": "saturation"
+      }
+    }
+  }
+}

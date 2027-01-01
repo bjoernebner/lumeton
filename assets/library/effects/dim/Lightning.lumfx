@@ -1,0 +1,203 @@
+{
+  "formatVersion": 1,
+  "description": "Rare, irregular bursts of flashes. One Random Step decides per cycle whether lightning strikes, another rolls the brightness of sixteen moments.",
+  "type": "dim",
+  "nodes": [
+    {
+      "id": "4d6b37a3-faf0-5fa2-9d31-6b14a4e2d3fd",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "831fd8ec-615e-5c46-8e9a-ee2f0b5af64b",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 1,
+                "denominator": 2
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "c7a090f7-22e4-58b9-9647-441b78646cf7",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "fe54cc0a-1974-5ad0-b82d-0bd22f7cc84f",
+            "name": "Width",
+            "default": {
+              "percent": 0.1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "8e749ac5-27fd-5c40-b20c-ab3031f5caac",
+      "type": "Place",
+      "place": {
+        "form": "point"
+      }
+    },
+    {
+      "id": "f01cc071-4261-5637-9934-352de65f35ca",
+      "type": "Quantize",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Sixteen moments",
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "4d6b37a3-faf0-5fa2-9d31-6b14a4e2d3fd",
+            "result": "phase"
+          }
+        },
+        "steps": {
+          "assign": {
+            "step": 16
+          }
+        }
+      }
+    },
+    {
+      "id": "2ac178e1-8464-5295-8031-87b165c82372",
+      "type": "RandomStep",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "label": "Roll per moment",
+      "seed": 0,
+      "pins": {
+        "step": {
+          "wire": {
+            "node": "4d6b37a3-faf0-5fa2-9d31-6b14a4e2d3fd",
+            "result": "step"
+          }
+        },
+        "x": {
+          "wire": {
+            "node": "f01cc071-4261-5637-9934-352de65f35ca",
+            "result": "out"
+          }
+        },
+        "y": {
+          "assign": {
+            "percent": 0.0
+          }
+        }
+      }
+    },
+    {
+      "id": "ee665e41-12fe-5ae9-a253-c05a59c516fd",
+      "type": "Curve",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "label": "Few bright ones",
+      "pins": {
+        "bend": {
+          "assign": {
+            "percent": 0.85
+          }
+        },
+        "input": {
+          "wire": {
+            "node": "2ac178e1-8464-5295-8031-87b165c82372",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "de8ecc46-53e6-5075-9e3e-63f62d300658",
+      "type": "RandomStep",
+      "position": {
+        "x": 40.0,
+        "y": 200.0
+      },
+      "label": "Roll per cycle",
+      "seed": 1930,
+      "pins": {
+        "step": {
+          "wire": {
+            "node": "4d6b37a3-faf0-5fa2-9d31-6b14a4e2d3fd",
+            "result": "step"
+          }
+        },
+        "x": {
+          "assign": {
+            "percent": 0.0
+          }
+        },
+        "y": {
+          "assign": {
+            "percent": 0.0
+          }
+        }
+      }
+    },
+    {
+      "id": "1ed49b09-36bd-5f81-b1db-3b2729c55f77",
+      "type": "LessThan",
+      "position": {
+        "x": 280.0,
+        "y": 220.0
+      },
+      "label": "Strike under Width",
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "de8ecc46-53e6-5075-9e3e-63f62d300658",
+            "result": "out"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "c7a090f7-22e4-58b9-9647-441b78646cf7",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "4863084b-78bc-5888-a7ad-cf931fe85f73",
+      "type": "Multiply",
+      "position": {
+        "x": 760.0,
+        "y": 40.0
+      },
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "ee665e41-12fe-5ae9-a253-c05a59c516fd",
+            "result": "out"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "1ed49b09-36bd-5f81-b1db-3b2729c55f77",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "level": {
+      "wire": {
+        "node": "4863084b-78bc-5888-a7ad-cf931fe85f73",
+        "result": "out"
+      }
+    }
+  }
+}

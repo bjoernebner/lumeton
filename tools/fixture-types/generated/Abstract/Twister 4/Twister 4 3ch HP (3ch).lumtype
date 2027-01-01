@@ -1,0 +1,201 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Abstract",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    124
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "onOff",
+      "ch": {
+        "coarse": 3
+      },
+      "settings": [
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 23,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 24,
+          "dmxTo": 225
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 2
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 10,
+          "dmxTo": 25,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Red [Dot Tunnel]",
+          "dmxFrom": 26,
+          "dmxTo": 42,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue [Slash]",
+          "dmxFrom": 43,
+          "dmxTo": 58,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green [Segment]",
+          "dmxFrom": 59,
+          "dmxTo": 74,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Yellow [Triangle]",
+          "dmxFrom": 75,
+          "dmxTo": 90,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Cyan [Tunnel]",
+          "dmxFrom": 91,
+          "dmxTo": 107,
+          "color": {
+            "hue": 0.5,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Orange [Bubbles]",
+          "dmxFrom": 108,
+          "dmxTo": 123,
+          "color": {
+            "hue": 0.08300654,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Pink [Stars]",
+          "dmxFrom": 124,
+          "dmxTo": 139,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Multicolor [Quadrant]",
+          "dmxFrom": 140,
+          "dmxTo": 155
+        },
+        {
+          "name": "Orange [Bubbles]",
+          "dmxFrom": 156,
+          "dmxTo": 172,
+          "color": {
+            "hue": 0.08300654,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Cyan [Tunnel]",
+          "dmxFrom": 173,
+          "dmxTo": 188,
+          "color": {
+            "hue": 0.5,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Yellow [Triangle]",
+          "dmxFrom": 189,
+          "dmxTo": 220,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue [Slash]",
+          "dmxFrom": 221,
+          "dmxTo": 237,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 238,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 238,
+          "dmxTo": 253
+        },
+        {
+          "name": "Strobe",
+          "dmxFrom": 254,
+          "dmxTo": 255
+        },
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 9,
+          "dark": true
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 226,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 226,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

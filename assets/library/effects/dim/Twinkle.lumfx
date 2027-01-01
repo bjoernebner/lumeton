@@ -1,0 +1,136 @@
+{
+  "formatVersion": 1,
+  "description": "Lights glow softly, each in its own time. Random shifts the phase per light, a Window glows for Width of the cycle.",
+  "type": "dim",
+  "nodes": [
+    {
+      "id": "11c27cbb-a4b6-5d91-a973-b6cf6132b4b5",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "23986cd9-bdfd-56d6-ac2e-585ede5ef557",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 2,
+                "denominator": 1
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "8b323201-f46e-5393-b2b9-d27b07ce993e",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "83b9c667-0a5e-5748-80da-2480cc69b577",
+            "name": "Width",
+            "default": {
+              "percent": 0.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "83d7bf5f-b7d9-5189-90d0-f324e8d7b7b9",
+      "type": "Place",
+      "place": {
+        "form": "area"
+      }
+    },
+    {
+      "id": "f8d8257b-be7e-5bad-a29d-d45233c8ea8f",
+      "type": "Random",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Own time",
+      "seed": 174,
+      "pins": {
+        "x": {
+          "wire": {
+            "node": "83d7bf5f-b7d9-5189-90d0-f324e8d7b7b9",
+            "result": "x"
+          }
+        },
+        "y": {
+          "wire": {
+            "node": "83d7bf5f-b7d9-5189-90d0-f324e8d7b7b9",
+            "result": "y"
+          }
+        }
+      }
+    },
+    {
+      "id": "ee2d15a4-200b-58aa-a90d-a73a56c76235",
+      "type": "PhaseShift",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "11c27cbb-a4b6-5d91-a973-b6cf6132b4b5",
+            "result": "phase"
+          }
+        },
+        "shift": {
+          "wire": {
+            "node": "f8d8257b-be7e-5bad-a29d-d45233c8ea8f",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "edc70030-97ba-5a01-bbe6-4ad1a20690c8",
+      "type": "Window",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "label": "Glow for Width",
+      "pins": {
+        "center": {
+          "assign": {
+            "percent": 0.5
+          }
+        },
+        "feather": {
+          "assign": {
+            "percent": 0.7
+          }
+        },
+        "pos": {
+          "wire": {
+            "node": "ee2d15a4-200b-58aa-a90d-a73a56c76235",
+            "result": "out"
+          }
+        },
+        "width": {
+          "wire": {
+            "node": "8b323201-f46e-5393-b2b9-d27b07ce993e",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "level": {
+      "wire": {
+        "node": "edc70030-97ba-5a01-bbe6-4ad1a20690c8",
+        "result": "out"
+      }
+    }
+  }
+}

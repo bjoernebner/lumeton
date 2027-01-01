@@ -1,0 +1,246 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Minuit Une",
+  "parts": [],
+  "defaults": [
+    191,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    127,
+    255,
+    0,
+    0,
+    0,
+    0,
+    0,
+    127,
+    255,
+    0,
+    0,
+    0,
+    0,
+    0,
+    127,
+    255,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 9,
+            "fine": 10
+          },
+          "dmxFrom": 3328,
+          "dmxTo": 65535
+        },
+        "fromDeg": -180.0,
+        "toDeg": 180.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "red": {
+          "ch": {
+            "coarse": 5
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "green": {
+          "ch": {
+            "coarse": 6
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "blue": {
+          "ch": {
+            "coarse": 7
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "custom",
+      "name": "Red Rotation",
+      "range": {
+        "ch": {
+          "coarse": 22
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Stop",
+          "dmxFrom": 0,
+          "dmxTo": 12
+        },
+        {
+          "name": "Counterclockwise",
+          "dmxFrom": 13,
+          "dmxTo": 122
+        },
+        {
+          "name": "Stop",
+          "dmxFrom": 123,
+          "dmxTo": 133
+        },
+        {
+          "name": "Clockwise",
+          "dmxFrom": 134,
+          "dmxTo": 242
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "custom",
+      "name": "Green Rotation",
+      "range": {
+        "ch": {
+          "coarse": 29
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Stop",
+          "dmxFrom": 0,
+          "dmxTo": 12
+        },
+        {
+          "name": "Counterclockwise",
+          "dmxFrom": 13,
+          "dmxTo": 122
+        },
+        {
+          "name": "Stop",
+          "dmxFrom": 123,
+          "dmxTo": 133
+        },
+        {
+          "name": "Clockwise",
+          "dmxFrom": 134,
+          "dmxTo": 242
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "custom",
+      "name": "Blue Rotation",
+      "range": {
+        "ch": {
+          "coarse": 36
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Stop",
+          "dmxFrom": 0,
+          "dmxTo": 12
+        },
+        {
+          "name": "Counterclockwise",
+          "dmxFrom": 13,
+          "dmxTo": 122
+        },
+        {
+          "name": "Stop",
+          "dmxFrom": 123,
+          "dmxTo": 133
+        },
+        {
+          "name": "Clockwise",
+          "dmxFrom": 134,
+          "dmxTo": 242
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 8
+        },
+        "dmxFrom": 28,
+        "dmxTo": 227
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 28,
+          "dmxTo": 227
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 14
+        },
+        {
+          "name": "Closed",
+          "dmxFrom": 15,
+          "dmxTo": 27,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 228,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Chauvet",
+  "parts": [],
+  "defaults": [
+    128,
+    128,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    47,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1,
+            "fine": 3
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -265.0,
+        "toDeg": 265.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 2,
+            "fine": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -140.0,
+        "toDeg": 140.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 13
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 7
+      },
+      "settings": [
+        {
+          "name": "White Open",
+          "dmxFrom": 0,
+          "dmxTo": 15,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Cyan",
+          "dmxFrom": 16,
+          "dmxTo": 31,
+          "color": {
+            "hue": 0.5,
+            "saturation": 0.8284519
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 32,
+          "dmxTo": 47,
+          "color": {
+            "hue": 0.33698297,
+            "saturation": 0.8616352
+          }
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 48,
+          "dmxTo": 63,
+          "color": {
+            "hue": 0.15846995,
+            "saturation": 0.7922078
+          }
+        },
+        {
+          "name": "Magenta",
+          "dmxFrom": 64,
+          "dmxTo": 79,
+          "color": {
+            "hue": 0.8801314,
+            "saturation": 0.8826087
+          }
+        },
+        {
+          "name": "Pink",
+          "dmxFrom": 80,
+          "dmxTo": 95,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.24409448
+          }
+        },
+        {
+          "name": "Orange",
+          "dmxFrom": 96,
+          "dmxTo": 111,
+          "color": {
+            "hue": 0.07110093,
+            "saturation": 0.86166006
+          }
+        },
+        {
+          "name": "Dark Blue",
+          "dmxFrom": 112,
+          "dmxTo": 127,
+          "color": {
+            "hue": 0.6556604,
+            "saturation": 0.9814815
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 9
+        },
+        "dmxFrom": 0,
+        "dmxTo": 223
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 31
+        },
+        {
+          "name": "Gobo 1",
+          "dmxFrom": 32,
+          "dmxTo": 63,
+          "image": "bfb764235c4b0c3c1aa1a97f019ea1fdfc3c415758116cd8de1e85f5541e14e3"
+        },
+        {
+          "name": "Gobo 2",
+          "dmxFrom": 64,
+          "dmxTo": 95,
+          "image": "c07776f4fc75c44265c2e9d696da65ad5f975b0ce161b91c15319f5091374734"
+        },
+        {
+          "name": "Gobo 3",
+          "dmxFrom": 96,
+          "dmxTo": 127,
+          "image": "cfc26d9e447b27698c039423264e7e148c3c43a2b0f750ef4c80148038231677"
+        },
+        {
+          "name": "Gobo 4",
+          "dmxFrom": 128,
+          "dmxTo": 159,
+          "image": "78d40da854498c8b04e8172b110a5c68f617560f52945b7ab014c15fe405d83a"
+        },
+        {
+          "name": "Gobo 5",
+          "dmxFrom": 160,
+          "dmxTo": 223,
+          "image": "6f3b72389af505d90bc0255d71280eed5225ebf6e0cf72ca5056cbc147e14cc3"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "focus",
+      "range": {
+        "ch": {
+          "coarse": 11
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    }
+  ]
+}

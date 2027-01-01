@@ -1,0 +1,228 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "JB Systems",
+  "parts": [],
+  "defaults": [
+    11,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 5
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 3
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 7,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Dark Green",
+          "dmxFrom": 8,
+          "dmxTo": 15,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Dark Magenta",
+          "dmxFrom": 23,
+          "dmxTo": 30,
+          "color": {
+            "hue": 0.87532806,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Light Blue",
+          "dmxFrom": 38,
+          "dmxTo": 45,
+          "color": {
+            "hue": 0.5555555,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 53,
+          "dmxTo": 60,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Orange",
+          "dmxFrom": 68,
+          "dmxTo": 75,
+          "color": {
+            "hue": 0.09477124,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Dark Blue",
+          "dmxFrom": 83,
+          "dmxTo": 90,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Purple",
+          "dmxFrom": 98,
+          "dmxTo": 105,
+          "color": {
+            "hue": 0.75,
+            "saturation": 0.6666666
+          }
+        },
+        {
+          "name": "Light Green",
+          "dmxFrom": 113,
+          "dmxTo": 120,
+          "color": {
+            "hue": 0.27734375,
+            "saturation": 0.50196075
+          }
+        },
+        {
+          "name": "Light Magenta",
+          "dmxFrom": 121,
+          "dmxTo": 127,
+          "color": {
+            "hue": 0.86090225,
+            "saturation": 0.52569175
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 16,
+        "dmxTo": 131
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 16,
+          "dmxTo": 131
+        },
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 7,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 8,
+          "dmxTo": 15
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 248,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 127
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 15
+        },
+        {
+          "name": "Gobo 2",
+          "dmxFrom": 16,
+          "dmxTo": 31,
+          "image": "7f68c80a6b4b4ac4c172a9949979c16146a3e7ce670571c6e88d126fa4c5269e"
+        },
+        {
+          "name": "Shattered",
+          "dmxFrom": 32,
+          "dmxTo": 47,
+          "image": "Shattered"
+        },
+        {
+          "name": "Frost 4",
+          "dmxFrom": 48,
+          "dmxTo": 63
+        },
+        {
+          "name": "3D Donut",
+          "dmxFrom": 64,
+          "dmxTo": 79,
+          "image": "3D Donut"
+        },
+        {
+          "name": "Gobo 6",
+          "dmxFrom": 80,
+          "dmxTo": 95,
+          "image": "a42f1bbb6a3bdf60768cfd5a82e8853be0729d75d3ff7d93af40593d2d4d5ecf"
+        },
+        {
+          "name": "Color 7",
+          "dmxFrom": 96,
+          "dmxTo": 111
+        },
+        {
+          "name": "Color 8",
+          "dmxFrom": 112,
+          "dmxTo": 127
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "goboRotation",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 10,
+        "dmxTo": 245
+      },
+      "settings": []
+    }
+  ]
+}

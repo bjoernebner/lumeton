@@ -1,0 +1,192 @@
+.time-strip {
+  position: relative;
+  background: var(--ui-panel-deep);
+  overflow: hidden;
+}
+
+.time-strip-bars {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.time-strip-bar {
+  position: absolute;
+  top: 0;
+  font-family: var(--ui-font-mono);
+  height: 100%;
+  padding: var(--ui-space-1) 0 0 var(--ui-space-2);
+  border-left: 1px solid var(--ui-print-line);
+  font-size: var(--ui-fs-figure-small);
+  line-height: 12px;
+  color: var(--ui-ink-muted);
+  white-space: nowrap;
+}
+
+/* A marker cuts this bar short. */
+.time-strip-short-bar {
+  position: absolute;
+  top: 0;
+  height: 16px;
+  background: repeating-linear-gradient(
+    -45deg,
+    transparent,
+    transparent 3px,
+    color-mix(in srgb, var(--ui-ink-faint) 35%, transparent) 3px,
+    color-mix(in srgb, var(--ui-ink-faint) 35%, transparent) 5px
+  );
+}
+
+/* The hit area reaches 4px to each side. */
+.time-strip-marker-line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-left: 1px solid var(--ui-ink-muted);
+  pointer-events: auto;
+  cursor: grab;
+  z-index: 4;
+}
+
+.time-strip-marker-line::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -5px;
+  width: 9px;
+}
+
+.time-strip-marker-line.selected {
+  border-left-color: var(--ui-ink);
+}
+
+/* The start marker cannot be dragged. */
+.time-strip-marker-line.is-start,
+.time-strip-marker-text.is-start {
+  cursor: default;
+}
+
+/* Above the lines, so none runs through the text. */
+.time-strip-marker-text {
+  position: absolute;
+  height: 14px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding: 0 var(--ui-space-2);
+  background: var(--ui-panel-deep);
+  font-size: var(--ui-fs-figure-small);
+  line-height: 14px;
+  white-space: nowrap;
+  cursor: grab;
+  pointer-events: auto;
+  z-index: 5;
+}
+
+.time-strip-marker-text.selected {
+  outline: 1px solid var(--ui-ink);
+  outline-offset: -1px;
+}
+
+.time-strip-marker-name {
+  font-weight: var(--ui-fw-medium);
+  color: var(--ui-ink);
+}
+
+.time-strip-marker-value {
+  font-family: var(--ui-font-mono);
+  color: var(--ui-ink-muted);
+}
+
+.time-strip-marker-name + .time-strip-marker-value,
+.time-strip-marker-value + .time-strip-marker-value {
+  margin-left: var(--ui-space-2);
+}
+
+.time-strip-marker-field {
+  position: absolute;
+  top: 1px;
+  display: flex;
+  pointer-events: auto;
+  z-index: 6;
+  --control-h: 18px;
+  font-size: var(--ui-fs-body);
+}
+
+.time-strip-marker-field .inline-edit-field::placeholder {
+  color: var(--ui-ink-faint);
+}
+
+.time-strip-seek {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  z-index: 4;
+  cursor: ew-resize;
+}
+
+.time-strip-wave {
+  position: absolute;
+  left: 0;
+  right: 0;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.time-strip-wave.selected {
+  background: var(--ui-panel-raised);
+}
+
+.time-strip.drop-target {
+  outline: 1px solid var(--ui-ink);
+  outline-offset: -1px;
+}
+
+.time-strip-placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  /* The markers leave the bottom row free (`MarkerLines`). */
+  align-items: flex-end;
+  /* At the start, not in the middle of the whole timeline. */
+  padding: 0 var(--ui-space-5) 1px;
+  /* Above the bar lines (3) and the marker lines (4). */
+  z-index: 5;
+  font-size: var(--ui-fs-label);
+  color: var(--ui-ink-faint);
+  pointer-events: none;
+}
+
+/* The background keeps the lines out of the text. */
+.time-strip-placeholder > span {
+  padding: 0 var(--ui-space-2);
+  background: var(--ui-panel-deep);
+}
+
+.time-strip-wave.selected .time-strip-placeholder > span {
+  background: var(--ui-panel-raised);
+}
+
+.time-strip-canvas {
+  position: absolute;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.time-strip-past-end {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  background: repeating-linear-gradient(
+    -45deg,
+    transparent,
+    transparent 4px,
+    color-mix(in srgb, var(--ui-ink-faint) 12%, transparent) 4px,
+    color-mix(in srgb, var(--ui-ink-faint) 12%, transparent) 8px
+  );
+  z-index: 1;
+}

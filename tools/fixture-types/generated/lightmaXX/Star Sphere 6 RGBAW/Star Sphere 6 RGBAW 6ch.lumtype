@@ -1,0 +1,33 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "lightmaXX",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 10,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "No strobe",
+          "dmxFrom": 0,
+          "dmxTo": 9
+        }
+      ]
+    }
+  ]
+}

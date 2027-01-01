@@ -1,0 +1,130 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Stairville",
+  "parts": [],
+  "defaults": [
+    228,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "custom",
+      "name": "Laser",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Off",
+          "dmxFrom": 0,
+          "dmxTo": 4
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 5,
+          "dmxTo": 20
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 21,
+          "dmxTo": 35
+        },
+        {
+          "name": "Red + Green",
+          "dmxFrom": 36,
+          "dmxTo": 50
+        },
+        {
+          "name": "Red Strobe",
+          "dmxFrom": 51,
+          "dmxTo": 80
+        },
+        {
+          "name": "Green Strobe",
+          "dmxFrom": 81,
+          "dmxTo": 110
+        },
+        {
+          "name": "Red Strobe + Green Strobe",
+          "dmxFrom": 111,
+          "dmxTo": 140
+        },
+        {
+          "name": "Red + Green Strobe",
+          "dmxFrom": 141,
+          "dmxTo": 170
+        },
+        {
+          "name": "Red Strobe + Green",
+          "dmxFrom": 171,
+          "dmxTo": 200
+        },
+        {
+          "name": "Alternating Strobe",
+          "dmxFrom": 201,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "custom",
+      "name": "Rotation",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Stop",
+          "dmxFrom": 0,
+          "dmxTo": 4
+        },
+        {
+          "name": "Clockwise",
+          "dmxFrom": 5,
+          "dmxTo": 127
+        },
+        {
+          "name": "Stop",
+          "dmxFrom": 128,
+          "dmxTo": 133
+        },
+        {
+          "name": "Counterclockwise",
+          "dmxFrom": 134,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 5
+        },
+        "dmxFrom": 5,
+        "dmxTo": 254
+      },
+      "settings": [
+        {
+          "name": "No function",
+          "dmxFrom": 0,
+          "dmxTo": 4
+        }
+      ]
+    }
+  ]
+}

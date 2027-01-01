@@ -1,0 +1,329 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Martin",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    128,
+    128,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -115.0,
+        "toDeg": 115.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 5
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -38.5,
+        "toDeg": 38.5
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "onOff",
+      "ch": {
+        "coarse": 1
+      },
+      "settings": [
+        {
+          "name": "Shutter closed",
+          "dmxFrom": 0,
+          "dmxTo": 9,
+          "dark": true
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 20,
+          "dmxTo": 99
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 2
+      },
+      "settings": [
+        {
+          "name": "White",
+          "dmxFrom": 0,
+          "dmxTo": 5,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Light blue",
+          "dmxFrom": 12,
+          "dmxTo": 17,
+          "color": {
+            "hue": 0.5826772,
+            "saturation": 0.49803922
+          }
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 36,
+          "dmxTo": 41,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 48,
+          "dmxTo": 53,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Magenta",
+          "dmxFrom": 60,
+          "dmxTo": 65,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Deep orange",
+          "dmxFrom": 84,
+          "dmxTo": 89,
+          "color": {
+            "hue": 0.08366013,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Light green",
+          "dmxFrom": 96,
+          "dmxTo": 101,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 0.49803922
+          }
+        },
+        {
+          "name": "Cyan",
+          "dmxFrom": 108,
+          "dmxTo": 113,
+          "color": {
+            "hue": 0.5,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Pink",
+          "dmxFrom": 120,
+          "dmxTo": 125,
+          "color": {
+            "hue": 0.9160105,
+            "saturation": 0.49803922
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 132,
+          "dmxTo": 137,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Amber",
+          "dmxFrom": 144,
+          "dmxTo": 149,
+          "color": {
+            "hue": 0.1248366,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Primary red",
+          "dmxFrom": 156,
+          "dmxTo": 161,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Primary green",
+          "dmxFrom": 168,
+          "dmxTo": 173,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Orange",
+          "dmxFrom": 180,
+          "dmxTo": 185,
+          "color": {
+            "hue": 0.08366013,
+            "saturation": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 100,
+        "dmxTo": 159
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 0,
+        "dmxTo": 215
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 11
+        },
+        {
+          "name": "Worms 2",
+          "dmxFrom": 12,
+          "dmxTo": 23,
+          "image": "Worms 2"
+        },
+        {
+          "name": "Web",
+          "dmxFrom": 24,
+          "dmxTo": 35,
+          "image": "Web"
+        },
+        {
+          "name": "Petals",
+          "dmxFrom": 36,
+          "dmxTo": 47,
+          "image": "Petals"
+        },
+        {
+          "name": "Spokes",
+          "dmxFrom": 48,
+          "dmxTo": 59,
+          "image": "Spokes"
+        },
+        {
+          "name": "Cone 2",
+          "dmxFrom": 60,
+          "dmxTo": 71,
+          "image": "Cone 2"
+        },
+        {
+          "name": "Maze",
+          "dmxFrom": 72,
+          "dmxTo": 83,
+          "image": "Maze"
+        },
+        {
+          "name": "Crater",
+          "dmxFrom": 84,
+          "dmxTo": 95,
+          "image": "Crater"
+        },
+        {
+          "name": "Holes 2",
+          "dmxFrom": 96,
+          "dmxTo": 107,
+          "image": "Holes 2"
+        },
+        {
+          "name": "Cross 2",
+          "dmxFrom": 108,
+          "dmxTo": 119,
+          "image": "Cross 2"
+        },
+        {
+          "name": "Jagged cross",
+          "dmxFrom": 120,
+          "dmxTo": 131,
+          "image": "Jagged cross"
+        },
+        {
+          "name": "Atomic",
+          "dmxFrom": 132,
+          "dmxTo": 143,
+          "image": "Atomic"
+        },
+        {
+          "name": "Dot circle",
+          "dmxFrom": 144,
+          "dmxTo": 155,
+          "image": "Dot circle"
+        },
+        {
+          "name": "Nordic",
+          "dmxFrom": 156,
+          "dmxTo": 167,
+          "image": "Nordic"
+        },
+        {
+          "name": "Aim",
+          "dmxFrom": 168,
+          "dmxTo": 179,
+          "image": "Aim"
+        },
+        {
+          "name": "Spokes 2",
+          "dmxFrom": 180,
+          "dmxTo": 191,
+          "image": "Spokes 2"
+        },
+        {
+          "name": "Tie",
+          "dmxFrom": 192,
+          "dmxTo": 203,
+          "image": "Tie"
+        },
+        {
+          "name": "Nova",
+          "dmxFrom": 204,
+          "dmxTo": 215,
+          "image": "Nova"
+        }
+      ]
+    }
+  ]
+}

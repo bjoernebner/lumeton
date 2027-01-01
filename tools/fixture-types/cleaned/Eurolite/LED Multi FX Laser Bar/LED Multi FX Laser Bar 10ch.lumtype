@@ -1,0 +1,178 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Eurolite",
+  "parts": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "name": "UV 1",
+      "offset": {
+        "x": -0.2533,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "parts": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "name": "UV 2",
+      "offset": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "parts": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "name": "Laser",
+      "offset": {
+        "x": 0.2533,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "parts": []
+    }
+  ],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "partId": "00000000-0000-0000-0000-000000000001",
+      "kind": "custom",
+      "name": "UV",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "partId": "00000000-0000-0000-0000-000000000002",
+      "kind": "custom",
+      "name": "UV",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "partId": "00000000-0000-0000-0000-000000000003",
+      "kind": "custom",
+      "name": "Laser",
+      "range": {
+        "ch": {
+          "coarse": 6
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Off",
+          "dmxFrom": 0,
+          "dmxTo": 5
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 6,
+          "dmxTo": 48
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 49,
+          "dmxTo": 89
+        },
+        {
+          "name": "Red + green",
+          "dmxFrom": 90,
+          "dmxTo": 131
+        },
+        {
+          "name": "Red strobe + green",
+          "dmxFrom": 132,
+          "dmxTo": 173
+        },
+        {
+          "name": "Red + green strobe",
+          "dmxFrom": 174,
+          "dmxTo": 215
+        },
+        {
+          "name": "Red strobe + green strobe alternating",
+          "dmxFrom": 216,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "partId": "00000000-0000-0000-0000-000000000003",
+      "kind": "custom",
+      "name": "Rotation",
+      "range": {
+        "ch": {
+          "coarse": 8
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Stop",
+          "dmxFrom": 0,
+          "dmxTo": 0
+        },
+        {
+          "name": "Clockwise",
+          "dmxFrom": 1,
+          "dmxTo": 127
+        },
+        {
+          "name": "Stop",
+          "dmxFrom": 128,
+          "dmxTo": 128
+        },
+        {
+          "name": "Counterclockwise",
+          "dmxFrom": 129,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

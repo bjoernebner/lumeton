@@ -1,0 +1,204 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Prolights",
+  "parts": [],
+  "defaults": [
+    128,
+    0,
+    128,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    11,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1,
+            "fine": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -270.0,
+        "toDeg": 270.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 3,
+            "fine": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -135.0,
+        "toDeg": 135.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 9
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 13
+      },
+      "settings": [
+        {
+          "name": "White",
+          "dmxFrom": 0,
+          "dmxTo": 7,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 8,
+          "dmxTo": 14,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green + magenta",
+          "dmxFrom": 15,
+          "dmxTo": 22
+        },
+        {
+          "name": "Magenta",
+          "dmxFrom": 23,
+          "dmxTo": 29,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Light blue",
+          "dmxFrom": 30,
+          "dmxTo": 37,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 0.24705881
+          }
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 38,
+          "dmxTo": 44,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 45,
+          "dmxTo": 52,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue + red",
+          "dmxFrom": 53,
+          "dmxTo": 59
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 60,
+          "dmxTo": 67,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "UV purple",
+          "dmxFrom": 68,
+          "dmxTo": 74,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Deep green",
+          "dmxFrom": 75,
+          "dmxTo": 82,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green + orange",
+          "dmxFrom": 83,
+          "dmxTo": 89
+        },
+        {
+          "name": "Orange",
+          "dmxFrom": 90,
+          "dmxTo": 97,
+          "color": {
+            "hue": 0.08366013,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Yellow + orange",
+          "dmxFrom": 98,
+          "dmxTo": 104
+        },
+        {
+          "name": "Yellow 2",
+          "dmxFrom": 105,
+          "dmxTo": 112,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Yellow + pink",
+          "dmxFrom": 113,
+          "dmxTo": 119
+        },
+        {
+          "name": "Pink",
+          "dmxFrom": 120,
+          "dmxTo": 127,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.24705881
+          }
+        }
+      ]
+    }
+  ]
+}

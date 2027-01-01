@@ -1,0 +1,208 @@
+.inspector-pane {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  height: 100%;
+  background: var(--ui-panel);
+}
+
+.inspector-body {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  /* Without it the values would jump when the content starts to scroll. */
+  scrollbar-gutter: stable;
+  padding: 0 0 var(--ui-space-7);
+}
+
+/* The scrollbar gutter is the right margin already. */
+.inspector-body .setting-section {
+  padding-right: 0;
+}
+
+.inspector-body .list-rows {
+  margin-right: 0;
+}
+
+.inspector-body .list-row {
+  padding-right: var(--ui-space-3);
+}
+
+.setting-gradient-bar {
+  display: block;
+  height: 12px;
+  margin: var(--ui-space-2) 0;
+  border-radius: var(--ui-radius-clip);
+}
+
+.setting-description {
+  color: var(--ui-ink-muted);
+  font-size: var(--ui-fs-label);
+  line-height: var(--ui-lh-normal);
+}
+
+.setting-row-label .pin-glyph.plugged .pin-glyph-ring {
+  fill: var(--ui-ink-muted);
+  stroke: var(--ui-ink-muted);
+}
+
+.effect-used-by .list-row-value {
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: none;
+  font-family: var(--ui-font);
+  font-size: var(--ui-fs-label);
+}
+
+.effect-used-by .list-row-name {
+  flex: 0 0 auto;
+  max-width: 45%;
+}
+
+.gradient-stops-keys {
+  display: flex;
+  gap: var(--ui-space-1);
+}
+
+.limited-key {
+  display: inline-flex;
+}
+
+/* The frame around a disabled key carries the tooltip. */
+.limited-key .button-tiny:disabled {
+  pointer-events: none;
+}
+
+.clip-settings .select-input-label {
+  text-transform: lowercase;
+}
+
+.clip-parameter-curve-key .curve-glyph {
+  width: 10px;
+  height: 8px;
+}
+
+.clip-parameter-note {
+  flex: 1;
+  min-width: 0;
+}
+
+.clip-parameter-note .select-input-label {
+  font-family: var(--ui-font-mono);
+}
+
+.inspector-missing {
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-4);
+  min-width: 0;
+  color: var(--ui-ink);
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+  text-align: left;
+}
+
+.inspector-missing-text {
+  min-width: 0;
+  text-decoration: underline;
+  text-decoration-color: var(--ui-ink-faint);
+  text-underline-offset: 3px;
+}
+
+.group-left-out {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: var(--ui-space-3);
+  min-width: 0;
+}
+
+.group-left-out > button {
+  margin-left: auto;
+}
+
+.group-left-out .setting-text {
+  color: var(--ui-ink-faint);
+}
+
+/* The sentence wraps instead of being shortened. */
+.group-not-set-up {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--ui-space-2);
+  min-width: 0;
+}
+
+.group-not-set-up-line {
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-3);
+  min-width: 0;
+}
+
+.group-not-set-up-text {
+  min-width: 0;
+  color: var(--ui-ink);
+  font-size: var(--ui-fs-body);
+  line-height: var(--ui-lh-tight);
+  overflow-wrap: anywhere;
+}
+
+.group-set-up-keys {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--ui-space-3);
+}
+
+.mixer-add {
+  height: 26px;
+  padding: 0 var(--ui-space-5);
+  font-weight: var(--ui-fw-medium);
+  text-align: left;
+}
+
+.type-defaults {
+  display: grid;
+  gap: var(--ui-space-2);
+}
+
+.type-default {
+  display: grid;
+  grid-template-columns: 24px 64px minmax(0, 1fr);
+  column-gap: var(--ui-space-4);
+  align-items: center;
+  height: var(--control-h);
+  /* Else the tracks touch the scrollbar. */
+  padding-right: var(--ui-space-4);
+}
+
+.type-default-channel {
+  color: var(--ui-ink-faint);
+  font-family: var(--ui-font-mono);
+  font-size: var(--ui-fs-figure-small);
+  text-align: right;
+}
+
+/* The heads stand in the columns of the rows. */
+.section-head > .type-default {
+  flex: 1;
+}
+
+.type-default-head-channel {
+  text-align: right;
+}
+
+/* The figure ends where it does in a number field. */
+.type-default-head-value,
+.type-default-value {
+  padding-right: var(--ui-space-3);
+  text-align: right;
+}
+
+.type-default-value {
+  font-family: var(--ui-font-mono);
+  font-size: var(--ui-fs-figure-small);
+  font-variant-numeric: tabular-nums;
+}

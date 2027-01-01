@@ -1,0 +1,44 @@
+{
+  "formatVersion": 1,
+  "description": "A white from warm through neutral to cold. The Temperature control gives hue and saturation.",
+  "type": "color",
+  "nodes": [
+    {
+      "id": "4cd17eb8-84e4-5ec9-b010-ab80c091e6cf",
+      "type": "Control",
+      "control": {
+        "kind": "temperature",
+        "parameters": [
+          {
+            "id": "60285747-f49f-5dfd-a93e-1f8d02e87280",
+            "name": "Temperature",
+            "default": {
+              "percent": 0.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1900d37c-4f92-569c-8613-92f8747da24d",
+      "type": "Place",
+      "place": {
+        "form": "point"
+      }
+    }
+  ],
+  "output": {
+    "hue": {
+      "wire": {
+        "node": "4cd17eb8-84e4-5ec9-b010-ab80c091e6cf",
+        "result": "hue"
+      }
+    },
+    "saturation": {
+      "wire": {
+        "node": "4cd17eb8-84e4-5ec9-b010-ab80c091e6cf",
+        "result": "saturation"
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+.metronome-lamps {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ui-space-3);
+  padding: 0 var(--ui-space-4);
+}
+
+/* One plate of three keys, parted like the readouts beside it. */
+.tap-keys {
+  display: inline-flex;
+  height: 28px;
+  border: 1px solid var(--ui-print-line);
+  border-radius: var(--ui-radius-key);
+}
+
+.press-key {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  color: var(--ui-ink);
+  touch-action: none;
+}
+
+.press-key + .press-key {
+  border-left: 1px solid var(--ui-print-line);
+}
+
+.press-key.tap-key {
+  width: 40px;
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+}
+
+.press-key:hover {
+  background: var(--ui-panel-raised);
+}
+
+.press-key:active {
+  background: var(--ui-ink);
+  color: var(--ui-clip-ink);
+}
+
+.press-key:is(:focus-visible, [data-focus-visible]) {
+  outline: 1px solid var(--ui-ink);
+  outline-offset: -1px;
+}

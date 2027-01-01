@@ -1,0 +1,120 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "SGM",
+  "parts": [],
+  "defaults": [
+    11,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 2,
+          "fine": 3
+        },
+        "dmxFrom": 0,
+        "dmxTo": 65535
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "red": {
+          "ch": {
+            "coarse": 5,
+            "fine": 6
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "green": {
+          "ch": {
+            "coarse": 7,
+            "fine": 8
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "blue": {
+          "ch": {
+            "coarse": 9,
+            "fine": 10
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorTemperature",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "5600K",
+          "dmxFrom": 0,
+          "dmxTo": 0
+        },
+        {
+          "name": "Raw",
+          "dmxFrom": 1,
+          "dmxTo": 4
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 151,
+        "dmxTo": 16
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 16,
+          "dmxTo": 151
+        },
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 7,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 8,
+          "dmxTo": 15
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 245,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "formatVersion": 1,
+  "description": "The line fills and empties again. Fill with a Triangle as its progress.",
+  "type": "dim",
+  "nodes": [
+    {
+      "id": "cbccee08-310a-5211-b845-4b8f9b5517c6",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "76a01ce4-229c-5b18-8f68-1a88e7d2e511",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 2,
+                "denominator": 1
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "f24cb97f-4af1-562f-b52d-c8fbaf65d0a1",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "5e3cf02c-42cb-5daa-9b5c-8c42ba49c6ec",
+            "name": "Soft",
+            "default": {
+              "percent": 0.2
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "7aecc1e5-e226-5eab-991d-0e8f7b0e41ff",
+      "type": "Place",
+      "place": {
+        "form": "line"
+      }
+    },
+    {
+      "id": "d8c1e51b-4570-57f5-97dd-01239fbfed05",
+      "type": "Map",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Never quite hard",
+      "pins": {
+        "inMax": {
+          "assign": {
+            "percent": 1.0
+          }
+        },
+        "inMin": {
+          "assign": {
+            "percent": 0.0
+          }
+        },
+        "input": {
+          "wire": {
+            "node": "f24cb97f-4af1-562f-b52d-c8fbaf65d0a1",
+            "result": "out"
+          }
+        },
+        "outMax": {
+          "assign": {
+            "percent": 1.0
+          }
+        },
+        "outMin": {
+          "assign": {
+            "percent": 0.02
+          }
+        }
+      }
+    },
+    {
+      "id": "c6344fd7-1ac6-574f-93c4-f7bce3c1f006",
+      "type": "Invert",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "d8c1e51b-4570-57f5-97dd-01239fbfed05",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "9afec275-f41e-54a1-a331-875e5192f323",
+      "type": "Multiply",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "label": "Start of the glow",
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "7aecc1e5-e226-5eab-991d-0e8f7b0e41ff",
+            "result": "x"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "c6344fd7-1ac6-574f-93c4-f7bce3c1f006",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "3630152d-f655-5c01-abb8-a7d1b2d74ffa",
+      "type": "Mix",
+      "position": {
+        "x": 280.0,
+        "y": 180.0
+      },
+      "label": "Where it is full",
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "7aecc1e5-e226-5eab-991d-0e8f7b0e41ff",
+            "result": "x"
+          }
+        },
+        "amount": {
+          "wire": {
+            "node": "d8c1e51b-4570-57f5-97dd-01239fbfed05",
+            "result": "out"
+          }
+        },
+        "b": {
+          "assign": {
+            "percent": 1.0
+          }
+        }
+      }
+    },
+    {
+      "id": "a0d997ea-1e24-56d7-8531-57378ca40cf5",
+      "type": "Triangle",
+      "position": {
+        "x": 40.0,
+        "y": 260.0
+      },
+      "label": "Up and down",
+      "pins": {
+        "phase": {
+          "wire": {
+            "node": "cbccee08-310a-5211-b845-4b8f9b5517c6",
+            "result": "phase"
+          }
+        }
+      }
+    },
+    {
+      "id": "9b7c89fe-f655-5aad-979a-24914b8324a4",
+      "type": "Map",
+      "position": {
+        "x": 760.0,
+        "y": 40.0
+      },
+      "label": "Glow start to full",
+      "pins": {
+        "inMax": {
+          "wire": {
+            "node": "3630152d-f655-5c01-abb8-a7d1b2d74ffa",
+            "result": "out"
+          }
+        },
+        "inMin": {
+          "wire": {
+            "node": "9afec275-f41e-54a1-a331-875e5192f323",
+            "result": "out"
+          }
+        },
+        "input": {
+          "wire": {
+            "node": "a0d997ea-1e24-56d7-8531-57378ca40cf5",
+            "result": "out"
+          }
+        },
+        "outMax": {
+          "assign": {
+            "percent": 1.0
+          }
+        },
+        "outMin": {
+          "assign": {
+            "percent": 0.0
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "level": {
+      "wire": {
+        "node": "9b7c89fe-f655-5aad-979a-24914b8324a4",
+        "result": "out"
+      }
+    }
+  }
+}

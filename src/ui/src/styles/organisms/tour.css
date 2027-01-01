@@ -1,0 +1,185 @@
+.tour-start,
+.tour-frame,
+.tour-stage {
+  --tour-glow: 0 0 14px color-mix(in srgb, var(--ui-lit) 45%, transparent);
+}
+
+.tour-start {
+  width: 900px;
+  margin-top: 178px;
+  padding: 28px 32px 20px;
+  border: 0;
+  border-radius: var(--ui-radius-key);
+  outline: none;
+  background: var(--ui-panel);
+  box-shadow: var(--ui-popover-shadow);
+  color: var(--ui-ink);
+  font-size: var(--ui-fs-body);
+  line-height: var(--ui-lh-normal);
+}
+
+.tour-start::backdrop {
+  background: color-mix(in srgb, var(--ui-panel-deep) 72%, transparent);
+}
+
+.tour-start-logo {
+  display: block;
+  height: 30px;
+  margin-bottom: 22px;
+}
+
+.tour-start-title {
+  margin-bottom: var(--ui-space-3);
+  font-size: var(--ui-fs-readout);
+  font-weight: var(--ui-fw-bold);
+}
+
+.tour-text {
+  color: var(--ui-ink-muted);
+}
+
+.tour-stages {
+  display: flex;
+  gap: var(--ui-space-7);
+  margin-top: 20px;
+}
+
+.tour-stage {
+  flex: 1;
+  overflow: hidden;
+  border-radius: var(--ui-radius-key);
+  outline: 1px solid var(--ui-panel-control);
+  background: var(--ui-panel-deep);
+  text-align: left;
+}
+
+.tour-stage:hover {
+  outline: 2px solid var(--ui-lit);
+  box-shadow: var(--tour-glow);
+}
+
+.tour-stage img {
+  display: block;
+  width: 100%;
+  height: 151px;
+  object-fit: cover;
+}
+
+.tour-stage span {
+  display: block;
+  padding: 0 var(--ui-space-6);
+}
+
+.tour-stage-name {
+  margin-top: var(--ui-space-5);
+  font-weight: var(--ui-fw-medium);
+}
+
+.tour-stage-lamps {
+  margin: var(--ui-space-1) 0 var(--ui-space-5);
+  color: var(--ui-ink-faint);
+  font-size: var(--ui-fs-label);
+}
+
+.tour-keys {
+  display: flex;
+  margin-top: var(--ui-space-7);
+}
+
+.tour-start .tour-keys {
+  margin-top: 20px;
+}
+
+.tour-skip {
+  margin-left: auto;
+}
+
+/* Under the rows the steps use, and at every width right of the column with the color pad. */
+.workspace-perform {
+  position: relative;
+}
+
+.tour-card {
+  position: absolute;
+  z-index: 30;
+  top: 116px;
+  /* The cue column and the scrollbar beside it (`rowGeometry.ts`), then 27px of panel. */
+  right: calc(143px + var(--ui-scrollbar) + 27px);
+  width: 392px;
+  padding: var(--ui-space-7) 18px 14px;
+  border-radius: var(--ui-radius-key);
+  background: var(--ui-panel-raised);
+  font-size: var(--ui-fs-body);
+  line-height: var(--ui-lh-normal);
+}
+
+.tour-bars {
+  display: flex;
+  gap: var(--ui-space-2);
+}
+
+.tour-bar {
+  width: 22px;
+  height: 3px;
+  background: var(--ui-print-line);
+}
+
+.tour-bar.is-lit {
+  background: var(--ui-lit);
+}
+
+.tour-card-title {
+  margin: 14px 0 var(--ui-space-2);
+  font-size: var(--ui-fs-title);
+  font-weight: var(--ui-fw-bold);
+}
+
+.tour-frame,
+.tour-drag {
+  position: fixed;
+  z-index: 35;
+  pointer-events: none;
+}
+
+.tour-frame {
+  top: 0;
+  left: 0;
+  border-radius: var(--ui-radius-key);
+  outline: 2px solid var(--ui-lit);
+  box-shadow: var(--tour-glow);
+}
+
+.tour-drag {
+  height: var(--ui-clip-h);
+  margin-top: calc(var(--ui-clip-h) / -2);
+  padding-left: 26px;
+  border-radius: var(--ui-radius-clip);
+  color: var(--ui-clip-ink);
+  font-size: var(--ui-fs-body);
+  font-weight: var(--ui-fw-medium);
+  line-height: var(--ui-clip-h);
+  animation: tour-drag 3.2s ease-in-out infinite;
+}
+
+@keyframes tour-drag {
+  0%,
+  8% {
+    opacity: 0;
+    transform: none;
+  }
+
+  14% {
+    opacity: 0.85;
+  }
+
+  58% {
+    opacity: 0.85;
+    transform: translate(var(--drag-x), var(--drag-y));
+  }
+
+  72%,
+  100% {
+    opacity: 0;
+    transform: translate(var(--drag-x), var(--drag-y));
+  }
+}

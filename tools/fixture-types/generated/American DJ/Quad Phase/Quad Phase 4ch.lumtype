@@ -1,0 +1,33 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "American DJ",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    135
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "onOff",
+      "ch": {
+        "coarse": 4
+      },
+      "settings": [
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 15,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 16,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

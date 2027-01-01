@@ -1,0 +1,283 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Robe",
+  "parts": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "name": "Zone 1",
+      "offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "parts": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "name": "Zone 2",
+      "offset": {
+        "x": 0.0,
+        "y": 0.0699,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "parts": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "name": "Zone 3",
+      "offset": {
+        "x": 0.0,
+        "y": -0.0699,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "parts": []
+    }
+  ],
+  "defaults": [
+    128,
+    0,
+    128,
+    0,
+    0,
+    0,
+    239,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1,
+            "fine": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -225.0,
+        "toDeg": 225.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 3,
+            "fine": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -150.0,
+        "toDeg": 150.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 8,
+          "fine": 9
+        },
+        "dmxFrom": 0,
+        "dmxTo": 65535
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "colorTemperature",
+      "range": {
+        "ch": {
+          "coarse": 10
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "partId": "00000000-0000-0000-0000-000000000001",
+      "kind": "colorMixer",
+      "colorSpace": "cmy",
+      "ranges": {
+        "cyan": {
+          "ch": {
+            "coarse": 12,
+            "fine": 13
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "magenta": {
+          "ch": {
+            "coarse": 14,
+            "fine": 15
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "yellow": {
+          "ch": {
+            "coarse": 16,
+            "fine": 17
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000008",
+      "partId": "00000000-0000-0000-0000-000000000001",
+      "kind": "virtualDimmer"
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000009",
+      "partId": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorMixer",
+      "colorSpace": "cmy",
+      "ranges": {
+        "cyan": {
+          "ch": {
+            "coarse": 20,
+            "fine": 21
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "magenta": {
+          "ch": {
+            "coarse": 22,
+            "fine": 23
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "yellow": {
+          "ch": {
+            "coarse": 24,
+            "fine": 25
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000a",
+      "partId": "00000000-0000-0000-0000-000000000002",
+      "kind": "virtualDimmer"
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000b",
+      "partId": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorMixer",
+      "colorSpace": "cmy",
+      "ranges": {
+        "cyan": {
+          "ch": {
+            "coarse": 28,
+            "fine": 29
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "magenta": {
+          "ch": {
+            "coarse": 30,
+            "fine": 31
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "yellow": {
+          "ch": {
+            "coarse": 32,
+            "fine": 33
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000c",
+      "partId": "00000000-0000-0000-0000-000000000003",
+      "kind": "virtualDimmer"
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000d",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 7
+        },
+        "dmxFrom": 32,
+        "dmxTo": 63
+      },
+      "settings": [
+        {
+          "name": "Strobe (Zones 2 and 3 only)",
+          "dmxFrom": 32,
+          "dmxTo": 63
+        },
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 31,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 224,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

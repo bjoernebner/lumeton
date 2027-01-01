@@ -1,0 +1,125 @@
+{
+  "formatVersion": 1,
+  "description": "The color circle runs along the line. The place times Spread is the hue, the cycle shifts it.",
+  "type": "color",
+  "nodes": [
+    {
+      "id": "0845be29-4790-566c-b52b-fcbf7e7a107e",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "2f6dbbaf-2acd-5961-b434-0a638649a753",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 4,
+                "denominator": 1
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "58906c39-cd25-55ca-8d61-f1b6bab7cca5",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "a3a2ce5f-7954-5163-a813-8f01bdc25464",
+            "name": "Spread",
+            "default": {
+              "percent": 1.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "d7b21f17-2667-510d-8609-252843c6f8cc",
+      "type": "Place",
+      "place": {
+        "form": "line"
+      }
+    },
+    {
+      "id": "944ae8cd-b932-5933-8f46-ae6d0832b0c3",
+      "type": "Multiply",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Span of the circle",
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "d7b21f17-2667-510d-8609-252843c6f8cc",
+            "result": "x"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "58906c39-cd25-55ca-8d61-f1b6bab7cca5",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "6266eebb-7e25-5af8-80e7-36d2a18d187c",
+      "type": "Invert",
+      "position": {
+        "x": 40.0,
+        "y": 180.0
+      },
+      "label": "Run forward",
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "0845be29-4790-566c-b52b-fcbf7e7a107e",
+            "result": "phase"
+          }
+        }
+      }
+    },
+    {
+      "id": "96dfb06d-516c-520b-80b8-5447c6d51deb",
+      "type": "PhaseShift",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "label": "Around the circle",
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "944ae8cd-b932-5933-8f46-ae6d0832b0c3",
+            "result": "out"
+          }
+        },
+        "shift": {
+          "wire": {
+            "node": "6266eebb-7e25-5af8-80e7-36d2a18d187c",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "hue": {
+      "wire": {
+        "node": "96dfb06d-516c-520b-80b8-5447c6d51deb",
+        "result": "out"
+      }
+    },
+    "saturation": {
+      "assign": {
+        "percent": 1.0
+      }
+    }
+  }
+}

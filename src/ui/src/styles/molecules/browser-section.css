@@ -1,0 +1,48 @@
+/* At the edge of the panel. */
+.browser-section .browser-row.is-place::before {
+  left: calc(-1 * var(--ui-space-2));
+}
+
+.browser-section-head {
+  display: flex;
+  align-items: center;
+  height: 24px;
+  padding: 0 var(--ui-space-3) 0 var(--ui-space-2);
+  box-shadow: inset 0 1px 0 var(--ui-panel-deep);
+}
+
+.browser-section:first-child > .browser-section-head {
+  box-shadow: none;
+}
+
+.browser-section-fold {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-2);
+  height: 24px;
+  padding: 0 var(--ui-space-2);
+  color: var(--ui-ink-faint);
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+  text-align: left;
+}
+
+.browser-section-fold:hover {
+  color: var(--ui-ink);
+}
+
+/* The children of a folder start below its name. 16px is the arrow (20px minus 3px on each side) with its 2px
+   gap. */
+.browser-section .tree-list {
+  padding-left: var(--ui-space-2);
+}
+
+.browser-section .tree-list--nested {
+  padding-left: var(--ui-space-7);
+}
+
+.browser-section .tree-node-row > span.tree-node-expand {
+  display: none;
+}

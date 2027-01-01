@@ -1,0 +1,7 @@
+/* The frame around the bank of a MIDI controller. It takes no pointer events. */
+.bank-frame-outline {
+  position: absolute;
+  border: 1px solid var(--ui-ink);
+  pointer-events: none;
+  z-index: 2;
+}

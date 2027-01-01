@@ -1,0 +1,283 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "American DJ",
+  "parts": [],
+  "defaults": [
+    128,
+    128,
+    11,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -90.0,
+        "toDeg": 90.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -35.0,
+        "toDeg": 35.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 7
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 4
+      },
+      "settings": [
+        {
+          "name": "White",
+          "dmxFrom": 0,
+          "dmxTo": 14,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "White/Red",
+          "dmxFrom": 15,
+          "dmxTo": 21
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 22,
+          "dmxTo": 28,
+          "color": {
+            "hue": 0.9869432,
+            "saturation": 0.95594716
+          }
+        },
+        {
+          "name": "Red/Orange",
+          "dmxFrom": 29,
+          "dmxTo": 35
+        },
+        {
+          "name": "Orange",
+          "dmxFrom": 36,
+          "dmxTo": 42,
+          "color": {
+            "hue": 0.05121951,
+            "saturation": 0.8760684
+          }
+        },
+        {
+          "name": "Orange/Yellow",
+          "dmxFrom": 43,
+          "dmxTo": 49
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 50,
+          "dmxTo": 56,
+          "color": {
+            "hue": 0.15339966,
+            "saturation": 0.7913386
+          }
+        },
+        {
+          "name": "Yellow/Green",
+          "dmxFrom": 57,
+          "dmxTo": 63
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 64,
+          "dmxTo": 70,
+          "color": {
+            "hue": 0.38266668,
+            "saturation": 0.8680556
+          }
+        },
+        {
+          "name": "Green/Cyan",
+          "dmxFrom": 71,
+          "dmxTo": 77
+        },
+        {
+          "name": "Cyan",
+          "dmxFrom": 78,
+          "dmxTo": 84,
+          "color": {
+            "hue": 0.5498442,
+            "saturation": 0.4458333
+          }
+        },
+        {
+          "name": "Cyan/Magenta",
+          "dmxFrom": 85,
+          "dmxTo": 91
+        },
+        {
+          "name": "Magenta",
+          "dmxFrom": 92,
+          "dmxTo": 98,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Magenta/Light Blue",
+          "dmxFrom": 99,
+          "dmxTo": 105
+        },
+        {
+          "name": "Light Blue",
+          "dmxFrom": 106,
+          "dmxTo": 112,
+          "color": {
+            "hue": 0.5747475,
+            "saturation": 0.9166667
+          }
+        },
+        {
+          "name": "Light Blue/Purple",
+          "dmxFrom": 113,
+          "dmxTo": 119
+        },
+        {
+          "name": "Purple",
+          "dmxFrom": 120,
+          "dmxTo": 127,
+          "color": {
+            "hue": 0.79797983,
+            "saturation": 0.7615385
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 16,
+        "dmxTo": 131
+      },
+      "settings": [
+        {
+          "name": "Blackout",
+          "dmxFrom": 0,
+          "dmxTo": 7,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 8,
+          "dmxTo": 15
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 132,
+          "dmxTo": 139
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 182,
+          "dmxTo": 189
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 232,
+          "dmxTo": 239
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 248,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 5
+        },
+        "dmxFrom": 0,
+        "dmxTo": 63
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 9
+        },
+        {
+          "name": "Gobo 1",
+          "dmxFrom": 10,
+          "dmxTo": 18,
+          "image": "7c7c3afc0c15454b86d569bb035a1bbb0896ba156acbd177ca7d41caa02acb32"
+        },
+        {
+          "name": "Gobo 2",
+          "dmxFrom": 19,
+          "dmxTo": 27,
+          "image": "07c1ac0466ce544cff748f9e5dfdd470a6e130e3b187f5bf1e070b9a7379d27f"
+        },
+        {
+          "name": "Gobo 3",
+          "dmxFrom": 28,
+          "dmxTo": 36,
+          "image": "c3cec8f6056c6fb5df537feae875851ce37d1035fe0794a19fc555a024d43503"
+        },
+        {
+          "name": "Gobo 4",
+          "dmxFrom": 37,
+          "dmxTo": 45,
+          "image": "89ea7e7a7f6e71ca2bc04a46597ae21c2e37c6d04a18abf32eed9e5893ccd945"
+        },
+        {
+          "name": "Gobo 5",
+          "dmxFrom": 46,
+          "dmxTo": 54,
+          "image": "318b3404261c655b6a2095e75ac9569cb62e527207ee8165c663d6014d281f90"
+        },
+        {
+          "name": "Gobo 6",
+          "dmxFrom": 55,
+          "dmxTo": 63,
+          "image": "642fc21ada7e22e7cd7bcef18b114340a64854ec6dbc56d9c056146f3cd7ed44"
+        }
+      ]
+    }
+  ]
+}

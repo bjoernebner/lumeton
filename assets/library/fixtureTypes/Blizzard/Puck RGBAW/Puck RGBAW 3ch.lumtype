@@ -1,0 +1,330 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Blizzard",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 3
+      },
+      "settings": [
+        {
+          "name": "R",
+          "dmxFrom": 1,
+          "dmxTo": 4,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "G",
+          "dmxFrom": 5,
+          "dmxTo": 8,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "B",
+          "dmxFrom": 9,
+          "dmxTo": 12,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "A",
+          "dmxFrom": 13,
+          "dmxTo": 16,
+          "color": {
+            "hue": 0.1248366,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "W",
+          "dmxFrom": 17,
+          "dmxTo": 20,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "RG",
+          "dmxFrom": 21,
+          "dmxTo": 24,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "RB",
+          "dmxFrom": 25,
+          "dmxTo": 28,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "RA",
+          "dmxFrom": 29,
+          "dmxTo": 31,
+          "color": {
+            "hue": 0.0627451,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "RW",
+          "dmxFrom": 32,
+          "dmxTo": 35,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.4980392
+          }
+        },
+        {
+          "name": "GB",
+          "dmxFrom": 36,
+          "dmxTo": 39,
+          "color": {
+            "hue": 0.5,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "GA",
+          "dmxFrom": 40,
+          "dmxTo": 43,
+          "color": {
+            "hue": 0.23790848,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "GW",
+          "dmxFrom": 44,
+          "dmxTo": 47,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 0.4980392
+          }
+        },
+        {
+          "name": "BA",
+          "dmxFrom": 48,
+          "dmxTo": 51,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 0.25098038
+          }
+        },
+        {
+          "name": "BW",
+          "dmxFrom": 52,
+          "dmxTo": 55,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 0.4980392
+          }
+        },
+        {
+          "name": "AW",
+          "dmxFrom": 56,
+          "dmxTo": 59,
+          "color": {
+            "hue": 0.12467191,
+            "saturation": 0.4980392
+          }
+        },
+        {
+          "name": "BAW",
+          "dmxFrom": 60,
+          "dmxTo": 62,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 0.12549019
+          }
+        },
+        {
+          "name": "GAW",
+          "dmxFrom": 63,
+          "dmxTo": 66,
+          "color": {
+            "hue": 0.23765431,
+            "saturation": 0.6352941
+          }
+        },
+        {
+          "name": "GBW",
+          "dmxFrom": 67,
+          "dmxTo": 70,
+          "color": {
+            "hue": 0.5,
+            "saturation": 0.4980392
+          }
+        },
+        {
+          "name": "GBA",
+          "dmxFrom": 71,
+          "dmxTo": 74,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 0.42745095
+          }
+        },
+        {
+          "name": "RAW",
+          "dmxFrom": 75,
+          "dmxTo": 78,
+          "color": {
+            "hue": 0.0627451,
+            "saturation": 0.6666666
+          }
+        },
+        {
+          "name": "RBW",
+          "dmxFrom": 79,
+          "dmxTo": 82,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 0.4980392
+          }
+        },
+        {
+          "name": "RBA",
+          "dmxFrom": 83,
+          "dmxTo": 86,
+          "color": {
+            "hue": 0.96645707,
+            "saturation": 0.62352943
+          }
+        },
+        {
+          "name": "RGW",
+          "dmxFrom": 87,
+          "dmxTo": 90,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 0.4980392
+          }
+        },
+        {
+          "name": "RGA",
+          "dmxFrom": 91,
+          "dmxTo": 93,
+          "color": {
+            "hue": 0.14575164,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "RGB",
+          "dmxFrom": 94,
+          "dmxTo": 97,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "RGBA",
+          "dmxFrom": 98,
+          "dmxTo": 101,
+          "color": {
+            "hue": 0.12467191,
+            "saturation": 0.4980392
+          }
+        },
+        {
+          "name": "RGBW",
+          "dmxFrom": 102,
+          "dmxTo": 105,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "RGAW",
+          "dmxFrom": 106,
+          "dmxTo": 109,
+          "color": {
+            "hue": 0.14607845,
+            "saturation": 0.6666666
+          }
+        },
+        {
+          "name": "RBAW",
+          "dmxFrom": 110,
+          "dmxTo": 113,
+          "color": {
+            "hue": 0.9669811,
+            "saturation": 0.41568625
+          }
+        },
+        {
+          "name": "GBAW",
+          "dmxFrom": 114,
+          "dmxTo": 117,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 0.27058822
+          }
+        },
+        {
+          "name": "RGBAW",
+          "dmxFrom": 118,
+          "dmxTo": 120,
+          "color": {
+            "hue": 0.1254902,
+            "saturation": 0.3333333
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 16,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 16,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "U`King",
+  "parts": [],
+  "defaults": [
+    128,
+    128,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -270.0,
+        "toDeg": 270.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -135.0,
+        "toDeg": 135.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 6
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 3
+      },
+      "settings": [
+        {
+          "name": "White",
+          "dmxFrom": 0,
+          "dmxTo": 9,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 10,
+          "dmxTo": 19,
+          "color": {
+            "hue": 0.9694555,
+            "saturation": 0.99603176
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 20,
+          "dmxTo": 29,
+          "color": {
+            "hue": 0.3288889,
+            "saturation": 0.88235295
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 30,
+          "dmxTo": 39,
+          "color": {
+            "hue": 0.675817,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 40,
+          "dmxTo": 49,
+          "color": {
+            "hue": 0.17076503,
+            "saturation": 0.95686275
+          }
+        },
+        {
+          "name": "Amber",
+          "dmxFrom": 50,
+          "dmxTo": 59,
+          "color": {
+            "hue": 0.12013889,
+            "saturation": 0.9448819
+          }
+        },
+        {
+          "name": "Cyan",
+          "dmxFrom": 60,
+          "dmxTo": 69,
+          "color": {
+            "hue": 0.503937,
+            "saturation": 0.4980392
+          }
+        },
+        {
+          "name": "Magenta",
+          "dmxFrom": 70,
+          "dmxTo": 79,
+          "color": {
+            "hue": 0.8867684,
+            "saturation": 0.51778656
+          }
+        },
+        {
+          "name": "Magenta / Cyan",
+          "dmxFrom": 80,
+          "dmxTo": 89
+        },
+        {
+          "name": "Cyan / Amber",
+          "dmxFrom": 90,
+          "dmxTo": 99
+        },
+        {
+          "name": "Amber / Yellow",
+          "dmxFrom": 100,
+          "dmxTo": 109
+        },
+        {
+          "name": "Yellow / Blue",
+          "dmxFrom": 110,
+          "dmxTo": 119
+        },
+        {
+          "name": "Blue / Green",
+          "dmxFrom": 120,
+          "dmxTo": 129
+        },
+        {
+          "name": "Green / Red",
+          "dmxFrom": 130,
+          "dmxTo": 139
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 0,
+        "dmxTo": 127
+      },
+      "settings": [
+        {
+          "name": "Pattern 1 - Clear",
+          "dmxFrom": 0,
+          "dmxTo": 7
+        },
+        {
+          "name": "Pattern 2 - Flower",
+          "dmxFrom": 8,
+          "dmxTo": 15,
+          "image": "39e66ff8923d5a36fb1b0b384d8bce55990375138c13987402c6d532ae228dfa"
+        },
+        {
+          "name": "Pattern 3 - Circles",
+          "dmxFrom": 16,
+          "dmxTo": 23,
+          "image": "8bc0187528f43fe8d994c1c5c03ab89b0853847b8c7f1b6892f2cfe0acce70ce"
+        },
+        {
+          "name": "Pattern 4 - Triangle",
+          "dmxFrom": 24,
+          "dmxTo": 31,
+          "image": "6b91162b0c3157d0c240f47e112311c84d607e46c27d1014d77ffed06522b083"
+        },
+        {
+          "name": "Pattern 5 - Star",
+          "dmxFrom": 32,
+          "dmxTo": 39,
+          "image": "5ef2af440a274437a57c4d67bea79bdcf8d496b3b336895196dd44b424d96bed"
+        },
+        {
+          "name": "Pattern 6 - Sunburst",
+          "dmxFrom": 40,
+          "dmxTo": 47,
+          "image": "21e02403c6f0dcc1ef5bd6fda1c85414965b258e66b28310e9551481cc43112e"
+        },
+        {
+          "name": "Pattern 7 - Spiral",
+          "dmxFrom": 48,
+          "dmxTo": 55,
+          "image": "5362050a8dfb0d96d9884901b329f3f716804ff41dd36f6a5ee1e18858483975"
+        },
+        {
+          "name": "Pattern 8 - Triangle Breakup",
+          "dmxFrom": 56,
+          "dmxTo": 63,
+          "image": "eafa088d40c1d8524ac90678dad2b21208095e5de61f64cda688549869fe537f"
+        },
+        {
+          "name": "Pattern 1 Dither slow to fast",
+          "dmxFrom": 64,
+          "dmxTo": 71
+        },
+        {
+          "name": "Pattern 2 Dither slow to fast",
+          "dmxFrom": 72,
+          "dmxTo": 79,
+          "image": "39e66ff8923d5a36fb1b0b384d8bce55990375138c13987402c6d532ae228dfa"
+        },
+        {
+          "name": "Pattern 3 Dither slow to fast",
+          "dmxFrom": 80,
+          "dmxTo": 87,
+          "image": "8bc0187528f43fe8d994c1c5c03ab89b0853847b8c7f1b6892f2cfe0acce70ce"
+        },
+        {
+          "name": "Pattern 4 Dither slow to fast",
+          "dmxFrom": 88,
+          "dmxTo": 95,
+          "image": "6b91162b0c3157d0c240f47e112311c84d607e46c27d1014d77ffed06522b083"
+        },
+        {
+          "name": "Pattern 5 Dither slow to fast",
+          "dmxFrom": 96,
+          "dmxTo": 103,
+          "image": "5ef2af440a274437a57c4d67bea79bdcf8d496b3b336895196dd44b424d96bed"
+        },
+        {
+          "name": "Pattern 6 Dither slow to fast",
+          "dmxFrom": 104,
+          "dmxTo": 111,
+          "image": "21e02403c6f0dcc1ef5bd6fda1c85414965b258e66b28310e9551481cc43112e"
+        },
+        {
+          "name": "Pattern 7 Dither slow to fast",
+          "dmxFrom": 112,
+          "dmxTo": 119,
+          "image": "5362050a8dfb0d96d9884901b329f3f716804ff41dd36f6a5ee1e18858483975"
+        },
+        {
+          "name": "Pattern 8 Dither slow to fast",
+          "dmxFrom": 120,
+          "dmxTo": 127,
+          "image": "eafa088d40c1d8524ac90678dad2b21208095e5de61f64cda688549869fe537f"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 5
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    }
+  ]
+}

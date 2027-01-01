@@ -1,0 +1,395 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "SGM",
+  "parts": [],
+  "defaults": [
+    128,
+    0,
+    128,
+    0,
+    0,
+    0,
+    0,
+    238,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1,
+            "fine": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -270.0,
+        "toDeg": 270.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 3,
+            "fine": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -120.0,
+        "toDeg": 120.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 9
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorMixer",
+      "colorSpace": "cmy",
+      "ranges": {
+        "cyan": {
+          "ch": {
+            "coarse": 30
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "magenta": {
+          "ch": {
+            "coarse": 31
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "yellow": {
+          "ch": {
+            "coarse": 32
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "iris",
+      "range": {
+        "ch": {
+          "coarse": 5
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 7
+        },
+        "dmxFrom": 0,
+        "dmxTo": 189
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 20
+        },
+        {
+          "name": "Gobo1 1",
+          "dmxFrom": 21,
+          "dmxTo": 41,
+          "image": "9e97ea1b3350e1e7247d22eee44d77714159d9cf9ae335e6f50a5ae1fc9be813"
+        },
+        {
+          "name": "Gobo1 2",
+          "dmxFrom": 42,
+          "dmxTo": 62,
+          "image": "b82cc48942c568e1f7bb8fc5e5bed920dc813978416e65713dd2a98b8b6ab0a1"
+        },
+        {
+          "name": "Gobo1 3",
+          "dmxFrom": 63,
+          "dmxTo": 83,
+          "image": "95fcb82ba32943be54542a55a78ad300aa046949d10b49d8885e2c1a63595cb2"
+        },
+        {
+          "name": "Gobo1 4",
+          "dmxFrom": 84,
+          "dmxTo": 104,
+          "image": "4f95251a4ce046534cb6a94f111e2da963c7cb2a10eeea4218bcf2087802a463"
+        },
+        {
+          "name": "Gobo1 5",
+          "dmxFrom": 105,
+          "dmxTo": 125,
+          "image": "93e3dc4a6f9a50ca16a8e2be3bbe7cf82effb091cd2eea239f3da8473583bd35"
+        },
+        {
+          "name": "Gobo1 6",
+          "dmxFrom": 126,
+          "dmxTo": 146,
+          "image": "62f2bc6bd3f27754c7161aba0601d7aec49d89449c202a378d7b7b4106617192"
+        },
+        {
+          "name": "Gobo1 7",
+          "dmxFrom": 147,
+          "dmxTo": 167,
+          "image": "18ef6e1dc824c630056424aadca59fd4a1ed92ebfba3092555e7a2df3ac4ecc0"
+        },
+        {
+          "name": "Gobo1 8",
+          "dmxFrom": 168,
+          "dmxTo": 189,
+          "image": "ac2cd26acb533a2169211acc6fc57382901641cf7909b2e6c1096dd0e375514f"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 8
+        },
+        "dmxFrom": 8,
+        "dmxTo": 119
+      },
+      "settings": [
+        {
+          "name": "Strobe 1.00 Hz",
+          "dmxFrom": 8,
+          "dmxTo": 15
+        },
+        {
+          "name": "Strobe 1.38 Hz",
+          "dmxFrom": 16,
+          "dmxTo": 23
+        },
+        {
+          "name": "Strobe 1.60 Hz",
+          "dmxFrom": 24,
+          "dmxTo": 31
+        },
+        {
+          "name": "Strobe 1.90 Hz",
+          "dmxFrom": 32,
+          "dmxTo": 39
+        },
+        {
+          "name": "Strobe 2.30 Hz",
+          "dmxFrom": 40,
+          "dmxTo": 47
+        },
+        {
+          "name": "Strobe 2.70 Hz",
+          "dmxFrom": 48,
+          "dmxTo": 55
+        },
+        {
+          "name": "Strobe 3.40 Hz",
+          "dmxFrom": 56,
+          "dmxTo": 63
+        },
+        {
+          "name": "Strobe 4.00 Hz",
+          "dmxFrom": 64,
+          "dmxTo": 71
+        },
+        {
+          "name": "Strobe 5.00 Hz",
+          "dmxFrom": 72,
+          "dmxTo": 79
+        },
+        {
+          "name": "Strobe 6.00 Hz",
+          "dmxFrom": 80,
+          "dmxTo": 87
+        },
+        {
+          "name": "Strobe 7.00 Hz",
+          "dmxFrom": 88,
+          "dmxTo": 95
+        },
+        {
+          "name": "Strobe 8.00 Hz",
+          "dmxFrom": 96,
+          "dmxTo": 103
+        },
+        {
+          "name": "Strobe 9.00 Hz",
+          "dmxFrom": 104,
+          "dmxTo": 111
+        },
+        {
+          "name": "Strobe 10.0 Hz",
+          "dmxFrom": 112,
+          "dmxTo": 119
+        },
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 7,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 222,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "kind": "prism",
+      "range": {
+        "ch": {
+          "coarse": 11
+        },
+        "dmxFrom": 128,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Prism",
+          "dmxFrom": 128,
+          "dmxTo": 191
+        },
+        {
+          "name": "Prism and Frost",
+          "dmxFrom": 192,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000008",
+      "kind": "focus",
+      "range": {
+        "ch": {
+          "coarse": 13
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000009",
+      "kind": "zoom",
+      "range": {
+        "ch": {
+          "coarse": 14
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000a",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 24
+        },
+        "dmxFrom": 0,
+        "dmxTo": 189
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 20
+        },
+        {
+          "name": "Gobo2 1",
+          "dmxFrom": 21,
+          "dmxTo": 41,
+          "image": "bdd1beb4903eee5ef7127696b823d86a907404e55b21f32f40e81c3e87bd53be"
+        },
+        {
+          "name": "Gobo2 2",
+          "dmxFrom": 42,
+          "dmxTo": 62,
+          "image": "f9204882efc7b325903b9013d1c995e7916ac4c84c61bd5a4455528451ae481d"
+        },
+        {
+          "name": "Gobo2 3",
+          "dmxFrom": 63,
+          "dmxTo": 83,
+          "image": "60680d7952532982be21f69d7862ed9c84717c711daac97918ab72a52cafe9eb"
+        },
+        {
+          "name": "Gobo2 4",
+          "dmxFrom": 84,
+          "dmxTo": 104,
+          "image": "62f2bc6bd3f27754c7161aba0601d7aec49d89449c202a378d7b7b4106617192"
+        },
+        {
+          "name": "Gobo2 5",
+          "dmxFrom": 105,
+          "dmxTo": 125,
+          "image": "429f6eeacd3d1e0ba4baaf8e183b2e6f0f9f8c88119ff28d7678d25c35a95d63"
+        },
+        {
+          "name": "Gobo2 6",
+          "dmxFrom": 126,
+          "dmxTo": 146,
+          "image": "0edeccd539175dc23b7ffb9f40a56c75305e2429a50a533760c0029828702182"
+        },
+        {
+          "name": "Gobo2 7",
+          "dmxFrom": 147,
+          "dmxTo": 167,
+          "image": "9408f2ab99da19cf240e0798dc7dd4af0c38be80ec4bf8646f382c76f67dbca1"
+        },
+        {
+          "name": "Gobo2 8",
+          "dmxFrom": 168,
+          "dmxTo": 189,
+          "image": "b091e5905e4a697a4953511c5b3bfc8df9b3087b83cf96e8d111cb8a4fa1f533"
+        }
+      ]
+    }
+  ]
+}

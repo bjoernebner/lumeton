@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Stairville",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 5
+        },
+        "dmxFrom": 5,
+        "dmxTo": 254
+      },
+      "settings": [
+        {
+          "name": "No function",
+          "dmxFrom": 0,
+          "dmxTo": 4
+        }
+      ]
+    }
+  ]
+}

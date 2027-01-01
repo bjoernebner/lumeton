@@ -1,0 +1,167 @@
+{
+  "formatVersion": 1,
+  "description": "A double beat, then a pause. Two Windows on the phase, the second a little weaker, joined by Maximum.",
+  "type": "dim",
+  "nodes": [
+    {
+      "id": "0506dca9-4615-5370-899e-c13dd3c0dd95",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "acc42060-365c-5a33-834f-a01dfdd9da34",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 1,
+                "denominator": 2
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "00b6a8fc-9b45-51d6-b319-08e45a8874f3",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "728095c0-7e24-54b5-b9b3-60482e5ea9c0",
+            "name": "Soft",
+            "default": {
+              "percent": 0.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "865a036a-7abb-5e26-8dc0-601dbfed545e",
+      "type": "Place",
+      "place": {
+        "form": "point"
+      }
+    },
+    {
+      "id": "bbbc46e4-5014-5a70-b109-9912a320af51",
+      "type": "Window",
+      "position": {
+        "x": 40.0,
+        "y": 220.0
+      },
+      "label": "First beat",
+      "pins": {
+        "center": {
+          "assign": {
+            "percent": 0.06
+          }
+        },
+        "feather": {
+          "wire": {
+            "node": "00b6a8fc-9b45-51d6-b319-08e45a8874f3",
+            "result": "out"
+          }
+        },
+        "pos": {
+          "wire": {
+            "node": "0506dca9-4615-5370-899e-c13dd3c0dd95",
+            "result": "phase"
+          }
+        },
+        "width": {
+          "assign": {
+            "percent": 0.24
+          }
+        }
+      }
+    },
+    {
+      "id": "21c53868-59b6-543f-be9c-a16ba3d140e2",
+      "type": "Window",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Second beat",
+      "pins": {
+        "center": {
+          "assign": {
+            "percent": 0.34
+          }
+        },
+        "feather": {
+          "wire": {
+            "node": "00b6a8fc-9b45-51d6-b319-08e45a8874f3",
+            "result": "out"
+          }
+        },
+        "pos": {
+          "wire": {
+            "node": "0506dca9-4615-5370-899e-c13dd3c0dd95",
+            "result": "phase"
+          }
+        },
+        "width": {
+          "assign": {
+            "percent": 0.24
+          }
+        }
+      }
+    },
+    {
+      "id": "f8bfb118-1321-52c4-b0ca-43dd286c7267",
+      "type": "Multiply",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "label": "A little weaker",
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "21c53868-59b6-543f-be9c-a16ba3d140e2",
+            "result": "out"
+          }
+        },
+        "b": {
+          "assign": {
+            "percent": 0.7
+          }
+        }
+      }
+    },
+    {
+      "id": "2dd93d51-dd5a-590b-ae4b-9b9b2e20967f",
+      "type": "Maximum",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "bbbc46e4-5014-5a70-b109-9912a320af51",
+            "result": "out"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "f8bfb118-1321-52c4-b0ca-43dd286c7267",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "level": {
+      "wire": {
+        "node": "2dd93d51-dd5a-590b-ae4b-9b9b2e20967f",
+        "result": "out"
+      }
+    }
+  }
+}

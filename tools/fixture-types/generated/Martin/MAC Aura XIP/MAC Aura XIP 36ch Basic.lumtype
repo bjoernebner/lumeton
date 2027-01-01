@@ -1,0 +1,266 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Martin",
+  "parts": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "name": "Head 1",
+      "offset": {
+        "x": -0.0845,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "parts": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "name": "Head 2",
+      "offset": {
+        "x": 0.0845,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "parts": []
+    }
+  ],
+  "defaults": [
+    30,
+    0,
+    0,
+    255,
+    255,
+    255,
+    255,
+    255,
+    255,
+    128,
+    128,
+    0,
+    128,
+    128,
+    128,
+    128,
+    128,
+    128,
+    0,
+    128,
+    0,
+    0,
+    128,
+    0,
+    128,
+    36,
+    30,
+    0,
+    0,
+    255,
+    255,
+    255,
+    128,
+    128,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 15,
+            "fine": 16
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -270.0,
+        "toDeg": 270.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 17,
+            "fine": 18
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -110.0,
+        "toDeg": 110.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "partId": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 2,
+          "fine": 3
+        },
+        "dmxFrom": 0,
+        "dmxTo": 65535
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "partId": "00000000-0000-0000-0000-000000000001",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "red": {
+          "ch": {
+            "coarse": 4,
+            "fine": 5
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "green": {
+          "ch": {
+            "coarse": 6,
+            "fine": 7
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "blue": {
+          "ch": {
+            "coarse": 8,
+            "fine": 9
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "partId": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 28,
+          "fine": 29
+        },
+        "dmxFrom": 0,
+        "dmxTo": 65535
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "partId": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "red": {
+          "ch": {
+            "coarse": 30
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "green": {
+          "ch": {
+            "coarse": 31
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "blue": {
+          "ch": {
+            "coarse": 32
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000008",
+      "partId": "00000000-0000-0000-0000-000000000001",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 50,
+        "dmxTo": 200
+      },
+      "settings": [
+        {
+          "name": "Shutter closed",
+          "dmxFrom": 0,
+          "dmxTo": 19,
+          "dark": true
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 20,
+          "dmxTo": 49
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 201,
+          "dmxTo": 210
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000009",
+      "kind": "zoom",
+      "range": {
+        "ch": {
+          "coarse": 13,
+          "fine": 14
+        },
+        "dmxFrom": 0,
+        "dmxTo": 65535
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000a",
+      "partId": "00000000-0000-0000-0000-000000000002",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 27
+        },
+        "dmxFrom": 50,
+        "dmxTo": 200
+      },
+      "settings": [
+        {
+          "name": "Shutter closed",
+          "dmxFrom": 0,
+          "dmxTo": 19,
+          "dark": true
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 20,
+          "dmxTo": 49
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 201,
+          "dmxTo": 210
+        }
+      ]
+    }
+  ]
+}

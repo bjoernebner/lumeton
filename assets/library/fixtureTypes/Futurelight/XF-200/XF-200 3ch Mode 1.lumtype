@@ -1,0 +1,61 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Futurelight",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "onOff",
+      "ch": {
+        "coarse": 1
+      },
+      "settings": [
+        {
+          "name": "Blackout",
+          "dmxFrom": 0,
+          "dmxTo": 10,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 11,
+          "dmxTo": 21
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "custom",
+      "name": "Rotation",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Stop",
+          "dmxFrom": 0,
+          "dmxTo": 15
+        },
+        {
+          "name": "Clockwise",
+          "dmxFrom": 16,
+          "dmxTo": 130
+        },
+        {
+          "name": "Counterclockwise",
+          "dmxFrom": 131,
+          "dmxTo": 245
+        }
+      ]
+    }
+  ]
+}

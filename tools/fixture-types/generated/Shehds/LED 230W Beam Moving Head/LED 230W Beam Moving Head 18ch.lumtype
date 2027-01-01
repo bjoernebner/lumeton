@@ -1,0 +1,350 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Shehds",
+  "parts": [],
+  "defaults": [
+    128,
+    0,
+    128,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1,
+            "fine": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -270.0,
+        "toDeg": 270.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 3,
+            "fine": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -135.0,
+        "toDeg": 135.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 6
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 8
+      },
+      "settings": [
+        {
+          "name": "White",
+          "dmxFrom": 5,
+          "dmxTo": 13,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "White / Red",
+          "dmxFrom": 14,
+          "dmxTo": 22
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 23,
+          "dmxTo": 31,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red / Yellow",
+          "dmxFrom": 32,
+          "dmxTo": 40
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 41,
+          "dmxTo": 49,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Yellow / Green",
+          "dmxFrom": 50,
+          "dmxTo": 58
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 59,
+          "dmxTo": 67,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green / Blue",
+          "dmxFrom": 68,
+          "dmxTo": 76
+        },
+        {
+          "name": "Blue / Lemon yellow",
+          "dmxFrom": 77,
+          "dmxTo": 85
+        },
+        {
+          "name": "Lemon yellow",
+          "dmxFrom": 86,
+          "dmxTo": 94,
+          "color": {
+            "hue": 0.16200466,
+            "saturation": 0.56078434
+          }
+        },
+        {
+          "name": "Lemon yellow / Sky blue",
+          "dmxFrom": 95,
+          "dmxTo": 103
+        },
+        {
+          "name": "Sky blue",
+          "dmxFrom": 104,
+          "dmxTo": 112,
+          "color": {
+            "hue": 0.54833335,
+            "saturation": 0.4255319
+          }
+        },
+        {
+          "name": "Sky blue / Pink",
+          "dmxFrom": 113,
+          "dmxTo": 121
+        },
+        {
+          "name": "Pink",
+          "dmxFrom": 122,
+          "dmxTo": 130,
+          "color": {
+            "hue": 0.9708995,
+            "saturation": 0.24705881
+          }
+        },
+        {
+          "name": "White",
+          "dmxFrom": 131,
+          "dmxTo": 139,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 7
+        },
+        "dmxFrom": 5,
+        "dmxTo": 250
+      },
+      "settings": [
+        {
+          "name": "No function",
+          "dmxFrom": 0,
+          "dmxTo": 4
+        },
+        {
+          "name": "Open light",
+          "dmxFrom": 251,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 9
+        },
+        "dmxFrom": 0,
+        "dmxTo": 77
+      },
+      "settings": [
+        {
+          "name": "Solid",
+          "dmxFrom": 0,
+          "dmxTo": 7
+        },
+        {
+          "name": "Wave",
+          "dmxFrom": 8,
+          "dmxTo": 17,
+          "image": "c574f1c9d72786575aebc8aa69f6890c5718997447fba59e5eda497ad6fb6fbe"
+        },
+        {
+          "name": "Woven square",
+          "dmxFrom": 18,
+          "dmxTo": 27,
+          "image": "c5c30a994f16928728505f34cf9d115ab5fe478812fad25a7a4282159c3146ca"
+        },
+        {
+          "name": "Circle",
+          "dmxFrom": 28,
+          "dmxTo": 37,
+          "image": "e2a0c141f25ecf84e5421c72b1b73aea3bf1bf8ff05fb397d4717307ccc07425"
+        },
+        {
+          "name": "Darts",
+          "dmxFrom": 38,
+          "dmxTo": 47,
+          "image": "768ef10a6e3cdaf08b18686ef757dd10cd6ea0a74dcb7150aac8150632c16818"
+        },
+        {
+          "name": "Circular",
+          "dmxFrom": 48,
+          "dmxTo": 57,
+          "image": "1b18f665ca7f31827c554b4cb94c825f2abf925abb6126a0df852c06b45127b9"
+        },
+        {
+          "name": "Weaving circle",
+          "dmxFrom": 58,
+          "dmxTo": 67,
+          "image": "f3da21375588edbbad92ed8b09cb359cec33fd77b243e21fd19c4141eb2e1731"
+        },
+        {
+          "name": "Snowflake",
+          "dmxFrom": 68,
+          "dmxTo": 77,
+          "image": "4181e5bb9b8c547c7fa638245b3d2fcc1accbe9aa4b94de10683bb4468d4453f"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 10
+        },
+        "dmxFrom": 0,
+        "dmxTo": 77
+      },
+      "settings": [
+        {
+          "name": "Solid",
+          "dmxFrom": 0,
+          "dmxTo": 7
+        },
+        {
+          "name": "Knot",
+          "dmxFrom": 8,
+          "dmxTo": 17,
+          "image": "465c90b26059bac940326bee60e01b287649ff4b31025d2e0bf1d42c10464150"
+        },
+        {
+          "name": "Machete",
+          "dmxFrom": 18,
+          "dmxTo": 27,
+          "image": "db0d84a8da0649ddcc4c82bc1648ecbf6bada8062b14f20cdd964ef5caba40d2"
+        },
+        {
+          "name": "Sunshine",
+          "dmxFrom": 28,
+          "dmxTo": 37,
+          "image": "8aefc0af45e07c7dafcbb6cdcb2c44b43e321a78ca2e272738b732a2ac2c300c"
+        },
+        {
+          "name": "Star",
+          "dmxFrom": 38,
+          "dmxTo": 47,
+          "image": "7d8f7305d4544afc3b192f70de3412a95c1e2f6904644a697aea9921ab35242c"
+        },
+        {
+          "name": "Bar circle",
+          "dmxFrom": 48,
+          "dmxTo": 57,
+          "image": "e85b69565d38043710c640959bceb30a1e06de6da2633863b5e92ad8a0da2c3f"
+        },
+        {
+          "name": "Darts",
+          "dmxFrom": 58,
+          "dmxTo": 67,
+          "image": "eb877bfb21e2dbb05902807ed610d448c0883517a026fdb21852090e62aaa25e"
+        },
+        {
+          "name": "Lollipop",
+          "dmxFrom": 68,
+          "dmxTo": 77,
+          "image": "9e42ec6657f8420a31fac5bd8a5a55ea420a7ab40730be52da82965de46663b8"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "kind": "zoom",
+      "range": {
+        "ch": {
+          "coarse": 12
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000008",
+      "kind": "focus",
+      "range": {
+        "ch": {
+          "coarse": 13
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    }
+  ]
+}

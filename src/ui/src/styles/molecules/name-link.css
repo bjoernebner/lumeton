@@ -1,0 +1,37 @@
+/* The negative margin undoes the padding, so the text lines up with plain text. */
+.name-link {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: calc(100% + 8px);
+  margin: 0 calc(-1 * var(--ui-space-2));
+  padding: 1px var(--ui-space-2);
+  overflow: hidden;
+  border-radius: var(--ui-radius-clip);
+  color: var(--ui-ink);
+  font-size: var(--ui-fs-body);
+  text-align: left;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.name-link > .name-text,
+.name-link > span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.name-link:hover {
+  background: var(--ui-panel-control);
+}
+
+/* `--ui-ink-faint` has less than 4.5:1 contrast on this background. */
+.name-link:hover .name-number {
+  color: var(--ui-ink-muted);
+}
+
+.name-link:focus-visible {
+  outline-offset: 0;
+}

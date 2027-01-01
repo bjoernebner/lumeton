@@ -1,0 +1,42 @@
+.name-number,
+.name-suffix {
+  color: var(--ui-ink-faint);
+  font-weight: var(--ui-fw-regular);
+}
+
+/* The suffix is shortened first, then the name, but never the number. */
+.name-shortens {
+  display: inline-flex;
+  min-width: 0;
+  max-width: 100%;
+  white-space: nowrap;
+}
+
+.name-shortens > .name-text {
+  flex: 0 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.name-shortens > .name-number {
+  flex: none;
+  white-space: pre;
+}
+
+.name-shortens > .name-suffix {
+  flex: 0 100000 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: pre;
+}
+
+/* `--ui-ink-faint` has less than 4.5:1 contrast on a selected row. */
+:is(.browser-row-main, .tree-node-row, .track-header, .select-input-option):is(
+    .selected,
+    .is-selected
+  )
+  :is(.name-number, .name-suffix) {
+  color: var(--ui-ink-muted);
+}

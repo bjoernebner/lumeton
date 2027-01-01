@@ -1,0 +1,82 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Evolight",
+  "parts": [],
+  "defaults": [
+    128,
+    128,
+    0,
+    0,
+    139,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -175.0,
+        "toDeg": 175.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -52.5,
+        "toDeg": 52.5
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 5
+        },
+        "dmxFrom": 11,
+        "dmxTo": 128
+      },
+      "settings": [
+        {
+          "name": "Shutter Closed",
+          "dmxFrom": 0,
+          "dmxTo": 10,
+          "dark": true
+        },
+        {
+          "name": "Shutter Open",
+          "dmxFrom": 129,
+          "dmxTo": 150
+        },
+        {
+          "name": "Shutter Open",
+          "dmxFrom": 201,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

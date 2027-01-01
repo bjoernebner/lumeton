@@ -1,0 +1,912 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Briteq",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1,
+          "fine": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 65535
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 7
+      },
+      "settings": [
+        {
+          "name": "Filter LEE 004 (Medium bastard amber)",
+          "dmxFrom": 6,
+          "dmxTo": 7,
+          "color": {
+            "hue": 0.044444446,
+            "saturation": 0.29411763
+          }
+        },
+        {
+          "name": "Filter LEE 009 (Pale amber gold)",
+          "dmxFrom": 8,
+          "dmxTo": 9,
+          "color": {
+            "hue": 0.1,
+            "saturation": 0.372549
+          }
+        },
+        {
+          "name": "Filter LEE 017 (Surprise peach)",
+          "dmxFrom": 10,
+          "dmxTo": 11,
+          "color": {
+            "hue": 0.06540085,
+            "saturation": 0.3098039
+          }
+        },
+        {
+          "name": "Filter LEE 019 (Fire)",
+          "dmxFrom": 12,
+          "dmxTo": 13,
+          "color": {
+            "hue": 0.052287582,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Filter LEE 021 (Gold amber)",
+          "dmxFrom": 14,
+          "dmxTo": 15,
+          "color": {
+            "hue": 0.08914729,
+            "saturation": 0.84313726
+          }
+        },
+        {
+          "name": "Filter LEE 025 (Sunset red)",
+          "dmxFrom": 16,
+          "dmxTo": 17,
+          "color": {
+            "hue": 0.036036033,
+            "saturation": 0.7254902
+          }
+        },
+        {
+          "name": "Filter LEE 26 (Bright red)",
+          "dmxFrom": 18,
+          "dmxTo": 19,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.92
+          }
+        },
+        {
+          "name": "Filter LEE 29 (Plasa red)",
+          "dmxFrom": 20,
+          "dmxTo": 21,
+          "color": {
+            "hue": 0.9673913,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Filter LEE 35 (Light pink)",
+          "dmxFrom": 22,
+          "dmxTo": 23,
+          "color": {
+            "hue": 0.969697,
+            "saturation": 0.21568626
+          }
+        },
+        {
+          "name": "Filter LEE 36 (Medium pink)",
+          "dmxFrom": 24,
+          "dmxTo": 25,
+          "color": {
+            "hue": 0.9537037,
+            "saturation": 0.35294116
+          }
+        },
+        {
+          "name": "Filter LEE 49 (Medium purple)",
+          "dmxFrom": 26,
+          "dmxTo": 27,
+          "color": {
+            "hue": 0.7708333,
+            "saturation": 0.8
+          }
+        },
+        {
+          "name": "Filter LEE 52 (Light lavender)",
+          "dmxFrom": 28,
+          "dmxTo": 29,
+          "color": {
+            "hue": 0.75,
+            "saturation": 0.16666666
+          }
+        },
+        {
+          "name": "Filter LEE 58 (Lavender)",
+          "dmxFrom": 30,
+          "dmxTo": 31,
+          "color": {
+            "hue": 0.7638889,
+            "saturation": 0.26666665
+          }
+        },
+        {
+          "name": "Filter LEE 68 (Sky blue)",
+          "dmxFrom": 32,
+          "dmxTo": 33,
+          "color": {
+            "hue": 0.54761904,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Filter LEE 71 (Tokyo blue)",
+          "dmxFrom": 34,
+          "dmxTo": 35,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Filter LEE 75 (Evening blue)",
+          "dmxFrom": 36,
+          "dmxTo": 37,
+          "color": {
+            "hue": 0.5980392,
+            "saturation": 0.9444445
+          }
+        },
+        {
+          "name": "Filter LEE 79 (Just blue)",
+          "dmxFrom": 38,
+          "dmxTo": 39,
+          "color": {
+            "hue": 0.62083334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Filter LEE 88 (Lime green)",
+          "dmxFrom": 40,
+          "dmxTo": 41,
+          "color": {
+            "hue": 0.20325203,
+            "saturation": 0.87234044
+          }
+        },
+        {
+          "name": "Filter LEE 89 (Moss green)",
+          "dmxFrom": 42,
+          "dmxTo": 43,
+          "color": {
+            "hue": 0.25,
+            "saturation": 0.7777778
+          }
+        },
+        {
+          "name": "Filter LEE 90 (Dark yellow green)",
+          "dmxFrom": 44,
+          "dmxTo": 45,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Filter LEE 102 (Light amber)",
+          "dmxFrom": 46,
+          "dmxTo": 47,
+          "color": {
+            "hue": 0.12903225,
+            "saturation": 0.60784316
+          }
+        },
+        {
+          "name": "Filter LEE 103 (Straw)",
+          "dmxFrom": 48,
+          "dmxTo": 49,
+          "color": {
+            "hue": 0.11764706,
+            "saturation": 0.3333333
+          }
+        },
+        {
+          "name": "Filter LEE 106 (Primary red)",
+          "dmxFrom": 50,
+          "dmxTo": 51,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Filter LEE 108 (English rose)",
+          "dmxFrom": 52,
+          "dmxTo": 53,
+          "color": {
+            "hue": 0.032258067,
+            "saturation": 0.60784316
+          }
+        },
+        {
+          "name": "Filter LEE 111 (Dark pink)",
+          "dmxFrom": 54,
+          "dmxTo": 55,
+          "color": {
+            "hue": 0.9313726,
+            "saturation": 0.7083333
+          }
+        },
+        {
+          "name": "Filter LEE 113 (Magenta)",
+          "dmxFrom": 56,
+          "dmxTo": 57,
+          "color": {
+            "hue": 0.8888889,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Filter LEE 115 (Peacock blue)",
+          "dmxFrom": 58,
+          "dmxTo": 59,
+          "color": {
+            "hue": 0.50877196,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Filter LEE 116 (Med blue-green)",
+          "dmxFrom": 60,
+          "dmxTo": 61,
+          "color": {
+            "hue": 0.475,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Filter LEE 117 (Steel blue)",
+          "dmxFrom": 62,
+          "dmxTo": 63,
+          "color": {
+            "hue": 0.48809525,
+            "saturation": 0.27999997
+          }
+        },
+        {
+          "name": "Filter LEE 118 (Light blue)",
+          "dmxFrom": 64,
+          "dmxTo": 65,
+          "color": {
+            "hue": 0.5333333,
+            "saturation": 0.6521739
+          }
+        },
+        {
+          "name": "Filter LEE 119 (Dark blue)",
+          "dmxFrom": 66,
+          "dmxTo": 67,
+          "color": {
+            "hue": 0.6481481,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Filter LEE 121 (LEE green)",
+          "dmxFrom": 68,
+          "dmxTo": 69,
+          "color": {
+            "hue": 0.39583334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Filter LEE 122 (Fern green)",
+          "dmxFrom": 70,
+          "dmxTo": 71,
+          "color": {
+            "hue": 0.32142857,
+            "saturation": 0.55999994
+          }
+        },
+        {
+          "name": "Filter LEE 124 (Dark green)",
+          "dmxFrom": 72,
+          "dmxTo": 73,
+          "color": {
+            "hue": 0.41666666,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Filter LEE 126 (Mauve)",
+          "dmxFrom": 74,
+          "dmxTo": 75,
+          "color": {
+            "hue": 0.82539684,
+            "saturation": 0.67741936
+          }
+        },
+        {
+          "name": "Filter LEE 127 (Smokey pink)",
+          "dmxFrom": 76,
+          "dmxTo": 77,
+          "color": {
+            "hue": 0.9776903,
+            "saturation": 0.5644444
+          }
+        },
+        {
+          "name": "Filter LEE 128 (Bright pink)",
+          "dmxFrom": 78,
+          "dmxTo": 79,
+          "color": {
+            "hue": 0.90476197,
+            "saturation": 0.6862745
+          }
+        },
+        {
+          "name": "Filter LEE 131 (Marine blue)",
+          "dmxFrom": 80,
+          "dmxTo": 81,
+          "color": {
+            "hue": 0.50537634,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Filter LEE 132 (Medium blue)",
+          "dmxFrom": 82,
+          "dmxTo": 83,
+          "color": {
+            "hue": 0.5980392,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Filter LEE 134 (Golden amber)",
+          "dmxFrom": 84,
+          "dmxTo": 85,
+          "color": {
+            "hue": 0.08148149,
+            "saturation": 0.88235295
+          }
+        },
+        {
+          "name": "Filter LEE 135 (Deep golden amber)",
+          "dmxFrom": 86,
+          "dmxTo": 87,
+          "color": {
+            "hue": 0.06666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Filter LEE 136 (Pale lavender)",
+          "dmxFrom": 88,
+          "dmxTo": 89,
+          "color": {
+            "hue": 0.8666666,
+            "saturation": 0.20833331
+          }
+        },
+        {
+          "name": "Filter LEE 137 (Special lavender)",
+          "dmxFrom": 90,
+          "dmxTo": 91,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 0.16666666
+          }
+        },
+        {
+          "name": "Filter LEE 138 (Pale green)",
+          "dmxFrom": 92,
+          "dmxTo": 93,
+          "color": {
+            "hue": 0.23611112,
+            "saturation": 0.24999999
+          }
+        },
+        {
+          "name": "Filter LEE 139 (Primary green)",
+          "dmxFrom": 94,
+          "dmxTo": 95,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Filter LEE 140 (Summer blue)",
+          "dmxFrom": 96,
+          "dmxTo": 97,
+          "color": {
+            "hue": 0.55128205,
+            "saturation": 0.5416666
+          }
+        },
+        {
+          "name": "Filter LEE 141 (Bright blue)",
+          "dmxFrom": 98,
+          "dmxTo": 99,
+          "color": {
+            "hue": 0.557971,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Filter LEE 143 (Pale navy blue)",
+          "dmxFrom": 100,
+          "dmxTo": 101,
+          "color": {
+            "hue": 0.58974355,
+            "saturation": 0.65
+          }
+        },
+        {
+          "name": "Filter LEE 147 (Apricot)",
+          "dmxFrom": 102,
+          "dmxTo": 103,
+          "color": {
+            "hue": 0.080459766,
+            "saturation": 0.5686275
+          }
+        },
+        {
+          "name": "Filter LEE 148 (Bright rose)",
+          "dmxFrom": 104,
+          "dmxTo": 105,
+          "color": {
+            "hue": 0.945946,
+            "saturation": 0.7254902
+          }
+        },
+        {
+          "name": "Filter LEE 152 (Pale gold)",
+          "dmxFrom": 106,
+          "dmxTo": 107,
+          "color": {
+            "hue": 0.08888889,
+            "saturation": 0.29411763
+          }
+        },
+        {
+          "name": "Filter LEE 154 (Pale rose)",
+          "dmxFrom": 108,
+          "dmxTo": 109,
+          "color": {
+            "hue": 0.020833334,
+            "saturation": 0.18823528
+          }
+        },
+        {
+          "name": "Filter LEE 157 (Pink)",
+          "dmxFrom": 110,
+          "dmxTo": 111,
+          "color": {
+            "hue": 0.9740061,
+            "saturation": 0.42745095
+          }
+        },
+        {
+          "name": "Filter LEE 158 (Deep orange)",
+          "dmxFrom": 112,
+          "dmxTo": 113,
+          "color": {
+            "hue": 0.049645394,
+            "saturation": 0.92156863
+          }
+        },
+        {
+          "name": "Filter LEE 161 (State blue)",
+          "dmxFrom": 114,
+          "dmxTo": 115,
+          "color": {
+            "hue": 0.5185185,
+            "saturation": 0.42857143
+          }
+        },
+        {
+          "name": "Filter LEE 162 (Bastard amber)",
+          "dmxFrom": 116,
+          "dmxTo": 117,
+          "color": {
+            "hue": 0.060606062,
+            "saturation": 0.21568626
+          }
+        },
+        {
+          "name": "Filter LEE 164 (Flame red)",
+          "dmxFrom": 118,
+          "dmxTo": 119,
+          "color": {
+            "hue": 0.03267974,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Filter LEE 165 (Daylight blue)",
+          "dmxFrom": 120,
+          "dmxTo": 121,
+          "color": {
+            "hue": 0.54022986,
+            "saturation": 0.6170213
+          }
+        },
+        {
+          "name": "Filter LEE 169 (Lilac tint)",
+          "dmxFrom": 122,
+          "dmxTo": 123,
+          "color": {
+            "hue": 0.75,
+            "saturation": 0.08333333
+          }
+        },
+        {
+          "name": "Filter LEE 170 (Deep lavender)",
+          "dmxFrom": 124,
+          "dmxTo": 125,
+          "color": {
+            "hue": 0.7083333,
+            "saturation": 0.38095236
+          }
+        },
+        {
+          "name": "Filter LEE 172 (Lagoon blue)",
+          "dmxFrom": 126,
+          "dmxTo": 127,
+          "color": {
+            "hue": 0.5370371,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Filter LEE 174 (Dark steel blue)",
+          "dmxFrom": 128,
+          "dmxTo": 129,
+          "color": {
+            "hue": 0.5555555,
+            "saturation": 0.29999998
+          }
+        },
+        {
+          "name": "Filter LEE 180 (Dark lavender)",
+          "dmxFrom": 130,
+          "dmxTo": 131,
+          "color": {
+            "hue": 0.77272725,
+            "saturation": 0.6875
+          }
+        },
+        {
+          "name": "Filter LEE 181 (Congo blue)",
+          "dmxFrom": 132,
+          "dmxTo": 133,
+          "color": {
+            "hue": 0.724359,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Filter LEE 182 (Light red)",
+          "dmxFrom": 134,
+          "dmxTo": 135,
+          "color": {
+            "hue": 0.99242425,
+            "saturation": 0.9166667
+          }
+        },
+        {
+          "name": "Filter LEE 194 (Surprise pink)",
+          "dmxFrom": 136,
+          "dmxTo": 137,
+          "color": {
+            "hue": 0.75,
+            "saturation": 0.41666663
+          }
+        },
+        {
+          "name": "Filter LEE 197 (Alice blue)",
+          "dmxFrom": 138,
+          "dmxTo": 139,
+          "color": {
+            "hue": 0.54761904,
+            "saturation": 0.29166666
+          }
+        },
+        {
+          "name": "Filter LEE 200 (Double C.T. blue)",
+          "dmxFrom": 140,
+          "dmxTo": 141,
+          "color": {
+            "hue": 0.58956385,
+            "saturation": 0.963964
+          }
+        },
+        {
+          "name": "Filter LEE 201 (Full C.T. blue)",
+          "dmxFrom": 142,
+          "dmxTo": 143,
+          "color": {
+            "hue": 0.5972222,
+            "saturation": 0.5
+          }
+        },
+        {
+          "name": "Filter LEE 202 (Half C.T. blue)",
+          "dmxFrom": 144,
+          "dmxTo": 145,
+          "color": {
+            "hue": 0.59999996,
+            "saturation": 0.30612242
+          }
+        },
+        {
+          "name": "Filter LEE 203 (Quarter C.T. blue)",
+          "dmxFrom": 146,
+          "dmxTo": 147,
+          "color": {
+            "hue": 0.6041667,
+            "saturation": 0.16
+          }
+        },
+        {
+          "name": "Filter LEE 204 (Full C.T. orange)",
+          "dmxFrom": 148,
+          "dmxTo": 149,
+          "color": {
+            "hue": 0.07526882,
+            "saturation": 0.60784316
+          }
+        },
+        {
+          "name": "Filter LEE 205 (Half C.T. orange)",
+          "dmxFrom": 150,
+          "dmxTo": 151,
+          "color": {
+            "hue": 0.07936508,
+            "saturation": 0.41176468
+          }
+        },
+        {
+          "name": "Filter LEE 206 (Quarter C.T. orange)",
+          "dmxFrom": 152,
+          "dmxTo": 153,
+          "color": {
+            "hue": 0.07692308,
+            "saturation": 0.25490195
+          }
+        },
+        {
+          "name": "Filter LEE 219 (Fluorescent green)",
+          "dmxFrom": 154,
+          "dmxTo": 155,
+          "color": {
+            "hue": 0.25641027,
+            "saturation": 0.27659574
+          }
+        },
+        {
+          "name": "Filter LEE 241 (LEE fluor 5700K)",
+          "dmxFrom": 156,
+          "dmxTo": 157,
+          "color": {
+            "hue": 0.5833333,
+            "saturation": 0.12244897
+          }
+        },
+        {
+          "name": "Filter LEE 241 (LEE fluor 4300K)",
+          "dmxFrom": 158,
+          "dmxTo": 159,
+          "color": {
+            "hue": 0.27777776,
+            "saturation": 0.06382978
+          }
+        },
+        {
+          "name": "Filter LEE 247 (LEE minus green)",
+          "dmxFrom": 160,
+          "dmxTo": 161,
+          "color": {
+            "hue": 0.90740746,
+            "saturation": 0.18367346
+          }
+        },
+        {
+          "name": "Filter LEE 248 (Half minus green)",
+          "dmxFrom": 162,
+          "dmxTo": 163,
+          "color": {
+            "hue": 0.8833334,
+            "saturation": 0.12244897
+          }
+        },
+        {
+          "name": "Filter LEE 281 (Three Quarter C.T. Blue)",
+          "dmxFrom": 164,
+          "dmxTo": 165,
+          "color": {
+            "hue": 0.59365076,
+            "saturation": 0.4285714
+          }
+        },
+        {
+          "name": "Filter LEE 285 (Three Quarter C.T. Orange)",
+          "dmxFrom": 166,
+          "dmxTo": 167,
+          "color": {
+            "hue": 0.075641036,
+            "saturation": 0.5098039
+          }
+        },
+        {
+          "name": "Filter LEE 328 (Follies pink)",
+          "dmxFrom": 168,
+          "dmxTo": 169,
+          "color": {
+            "hue": 0.89247316,
+            "saturation": 0.60784316
+          }
+        },
+        {
+          "name": "Filter LEE 352 (Glacier blue)",
+          "dmxFrom": 170,
+          "dmxTo": 171,
+          "color": {
+            "hue": 0.5384615,
+            "saturation": 0.26530612
+          }
+        },
+        {
+          "name": "Filter LEE 353 (Lighter blue)",
+          "dmxFrom": 172,
+          "dmxTo": 173,
+          "color": {
+            "hue": 0.5378788,
+            "saturation": 0.4583333
+          }
+        },
+        {
+          "name": "Filter LEE 363 (Special medium blue)",
+          "dmxFrom": 174,
+          "dmxTo": 175,
+          "color": {
+            "hue": 0.5925926,
+            "saturation": 0.90000004
+          }
+        },
+        {
+          "name": "Filter LEE 507 (Madge)",
+          "dmxFrom": 176,
+          "dmxTo": 177,
+          "color": {
+            "hue": 0.9682539,
+            "saturation": 0.41176468
+          }
+        },
+        {
+          "name": "Filter LEE 706 (Kink false lavender)",
+          "dmxFrom": 178,
+          "dmxTo": 179,
+          "color": {
+            "hue": 0.7407408,
+            "saturation": 0.19999999
+          }
+        },
+        {
+          "name": "Filter LEE 711 (Cold blue)",
+          "dmxFrom": 180,
+          "dmxTo": 181,
+          "color": {
+            "hue": 0.54545456,
+            "saturation": 0.5238095
+          }
+        },
+        {
+          "name": "Filter LEE 724 (Ocean blue)",
+          "dmxFrom": 182,
+          "dmxTo": 183,
+          "color": {
+            "hue": 0.53749996,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Filter LEE 728 (Steel green)",
+          "dmxFrom": 184,
+          "dmxTo": 185,
+          "color": {
+            "hue": 0.3809524,
+            "saturation": 0.14893617
+          }
+        },
+        {
+          "name": "Filter LEE 747 (Easy white)",
+          "dmxFrom": 186,
+          "dmxTo": 187,
+          "color": {
+            "hue": 0.050387595,
+            "saturation": 0.3510204
+          }
+        },
+        {
+          "name": "Filter LEE 778 (Millennium gold)",
+          "dmxFrom": 188,
+          "dmxTo": 189,
+          "color": {
+            "hue": 0.102564104,
+            "saturation": 0.7647059
+          }
+        },
+        {
+          "name": "Filter LEE 793 (Vanity fair)",
+          "dmxFrom": 190,
+          "dmxTo": 191,
+          "color": {
+            "hue": 0.7916667,
+            "saturation": 0.59999996
+          }
+        },
+        {
+          "name": "Filter LEE 798 (Chrysalis pink)",
+          "dmxFrom": 192,
+          "dmxTo": 193,
+          "color": {
+            "hue": 0.8518519,
+            "saturation": 0.42857143
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 6,
+        "dmxTo": 125
+      },
+      "settings": [
+        {
+          "name": "Open (no strobe)",
+          "dmxFrom": 0,
+          "dmxTo": 5
+        },
+        {
+          "name": "Open (no strobe)",
+          "dmxFrom": 126,
+          "dmxTo": 135
+        }
+      ]
+    }
+  ]
+}

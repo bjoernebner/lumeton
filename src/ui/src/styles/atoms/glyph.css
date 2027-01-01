@@ -1,0 +1,127 @@
+.pin-glyph,
+.knob-glyph,
+.cycle-glyph,
+.category-symbol,
+.form-icon,
+.play-mode-glyph,
+.direction-glyph {
+  display: block;
+  flex: none;
+}
+
+/* Filled once it has a wire. */
+.pin-glyph-ring {
+  fill: var(--ui-panel);
+  stroke: var(--ui-ink-muted);
+  stroke-width: 1.5;
+}
+
+.pin-glyph.plugged .pin-glyph-ring {
+  fill: var(--ui-ink);
+  stroke: var(--ui-ink);
+}
+
+.pin-glyph.needs-wire .pin-glyph-ring {
+  stroke: var(--ui-ink);
+  stroke-dasharray: 2 1.5;
+}
+
+.color-swatch {
+  display: inline-block;
+  flex-shrink: 0;
+  vertical-align: middle;
+  width: 8px;
+  height: 8px;
+  border-radius: var(--ui-radius-clip);
+}
+
+.type-symbol {
+  display: block;
+  flex: none;
+  width: 12px;
+  height: 12px;
+  color: var(--ui-ink-muted);
+}
+
+.browser-row-leading .type-symbol {
+  color: inherit;
+}
+
+/* The cells of the form, in front of the 3 x 3 grid. */
+.form-icon {
+  shape-rendering: crispEdges;
+}
+
+.form-icon-lit {
+  fill: currentColor;
+}
+
+.form-icon-off {
+  fill: var(--ui-print-line);
+}
+
+.missing-mark {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  height: 18px;
+  padding: 0 var(--ui-space-3);
+  border-radius: var(--ui-radius-key);
+  background: var(--ui-ink);
+  color: var(--ui-clip-ink);
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+  line-height: var(--ui-lh-none);
+}
+
+.play-mode-glyph path {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.direction-glyph path {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.warning-mark {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+}
+
+.warning-mark-frame {
+  fill: var(--ui-panel-ground);
+  stroke: var(--ui-accent-amber);
+}
+
+.warning-mark-sign {
+  fill: var(--ui-accent-amber);
+}
+
+.info-mark {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  color: var(--ui-ink-faint);
+  cursor: default;
+}
+
+.info-mark:hover {
+  color: var(--ui-ink-muted);
+}
+
+.info-mark-ring {
+  fill: none;
+  stroke: currentColor;
+}
+
+.info-mark-sign {
+  fill: currentColor;
+}

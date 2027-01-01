@@ -1,0 +1,202 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Chauvet",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "custom",
+      "name": "Laser",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Off",
+          "dmxFrom": 0,
+          "dmxTo": 4
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 5,
+          "dmxTo": 15
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 16,
+          "dmxTo": 25
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 26,
+          "dmxTo": 35
+        },
+        {
+          "name": "Red + Green",
+          "dmxFrom": 36,
+          "dmxTo": 45
+        },
+        {
+          "name": "Green + Blue",
+          "dmxFrom": 46,
+          "dmxTo": 55
+        },
+        {
+          "name": "Red + Blue",
+          "dmxFrom": 56,
+          "dmxTo": 65
+        },
+        {
+          "name": "Red + Green, Blue",
+          "dmxFrom": 66,
+          "dmxTo": 75
+        },
+        {
+          "name": "Red on, Green Strobing",
+          "dmxFrom": 76,
+          "dmxTo": 85
+        },
+        {
+          "name": "Green on, Blue strobing",
+          "dmxFrom": 86,
+          "dmxTo": 95
+        },
+        {
+          "name": "Blue on, Red strobing",
+          "dmxFrom": 96,
+          "dmxTo": 105
+        },
+        {
+          "name": "Red + Green, alternate strobing",
+          "dmxFrom": 106,
+          "dmxTo": 115
+        },
+        {
+          "name": "Green + Blue, alternate strobing",
+          "dmxFrom": 116,
+          "dmxTo": 125
+        },
+        {
+          "name": "Blue + Red, alternate strobing",
+          "dmxFrom": 126,
+          "dmxTo": 135
+        },
+        {
+          "name": "Red + Green on, Blue strobing",
+          "dmxFrom": 136,
+          "dmxTo": 145
+        },
+        {
+          "name": "Blue + Green on, Red strobing",
+          "dmxFrom": 146,
+          "dmxTo": 155
+        },
+        {
+          "name": "Red + Blue on, Green strobing",
+          "dmxFrom": 156,
+          "dmxTo": 165
+        },
+        {
+          "name": "Blue on, Green + Red strobing",
+          "dmxFrom": 166,
+          "dmxTo": 175
+        },
+        {
+          "name": "Red on, Green + Blue strobing",
+          "dmxFrom": 176,
+          "dmxTo": 185
+        },
+        {
+          "name": "Green on, Red + Blue strobing",
+          "dmxFrom": 186,
+          "dmxTo": 195
+        },
+        {
+          "name": "Blue on, Red + Green alternate strobing",
+          "dmxFrom": 196,
+          "dmxTo": 205
+        },
+        {
+          "name": "Red on, Green + Blue alternate strobing",
+          "dmxFrom": 206,
+          "dmxTo": 215
+        },
+        {
+          "name": "Green on, Red + Blue alternate strobing",
+          "dmxFrom": 216,
+          "dmxTo": 225
+        },
+        {
+          "name": "Red + Green + Blue alternate strobing",
+          "dmxFrom": 226,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "custom",
+      "name": "Rotation",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Stop",
+          "dmxFrom": 0,
+          "dmxTo": 4
+        },
+        {
+          "name": "Clockwise",
+          "dmxFrom": 5,
+          "dmxTo": 127
+        },
+        {
+          "name": "Stop",
+          "dmxFrom": 128,
+          "dmxTo": 133
+        },
+        {
+          "name": "Counterclockwise",
+          "dmxFrom": 134,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 5,
+        "dmxTo": 254
+      },
+      "settings": [
+        {
+          "name": "No function",
+          "dmxFrom": 0,
+          "dmxTo": 4
+        }
+      ]
+    }
+  ]
+}

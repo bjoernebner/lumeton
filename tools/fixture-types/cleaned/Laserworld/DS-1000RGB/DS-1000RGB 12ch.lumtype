@@ -1,0 +1,112 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Laserworld",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "custom",
+      "name": "Laser",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Off",
+          "dmxFrom": 0,
+          "dmxTo": 63
+        },
+        {
+          "name": "On",
+          "dmxFrom": 192,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "custom",
+      "name": "Color",
+      "range": {
+        "ch": {
+          "coarse": 12
+        },
+        "dmxFrom": 0,
+        "dmxTo": 138
+      },
+      "settings": [
+        {
+          "name": "White",
+          "dmxFrom": 0,
+          "dmxTo": 19
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 20,
+          "dmxTo": 39
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 40,
+          "dmxTo": 59
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 60,
+          "dmxTo": 79
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 80,
+          "dmxTo": 99
+        },
+        {
+          "name": "Magenta",
+          "dmxFrom": 100,
+          "dmxTo": 119
+        },
+        {
+          "name": "Cyan",
+          "dmxFrom": 120,
+          "dmxTo": 138
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 255,
+        "dmxTo": 1
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 1,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+/* The rows of the lists in the Inspector. */
+
+.list-rows {
+  margin: 0 calc(-1 * var(--ui-space-5));
+}
+
+.list-row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 28px;
+  padding: 0 var(--ui-space-5) 0 13px;
+  color: var(--ui-ink);
+  font-size: var(--ui-fs-body);
+  white-space: nowrap;
+}
+
+.list-row.is-link:hover {
+  background: var(--ui-panel-control);
+}
+
+/* `--ui-ink-faint` has less than 4.5:1 contrast on this background. */
+.list-row.is-link:hover :is(.list-row-value, .name-number, .name-suffix) {
+  color: var(--ui-ink-muted);
+}
+
+.list-row.is-selected,
+.list-row.is-selected.is-link:hover {
+  background: var(--ui-panel-control);
+}
+
+.list-row.has-accent::before {
+  content: '';
+  position: absolute;
+  top: 3px;
+  bottom: 3px;
+  left: 0;
+  width: 3px;
+  background: var(--list-row-accent);
+}
+
+.list-row-main {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: var(--ui-space-4);
+  min-width: 0;
+  height: 100%;
+  text-align: left;
+}
+
+.list-row-detail {
+  flex: none;
+  color: var(--ui-ink-muted);
+  font-size: var(--ui-fs-label);
+}
+
+.list-row-value {
+  flex: none;
+  max-width: 50%;
+  overflow: hidden;
+  margin-left: auto;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  padding-left: var(--ui-space-4);
+  color: var(--ui-ink-faint);
+  font-family: var(--ui-font-mono);
+  font-size: var(--ui-fs-figure-small);
+  font-variant-numeric: tabular-nums;
+}
+
+/* The same distance as between setting rows. */
+.list-row + .list-row {
+  margin-top: var(--ui-space-1);
+}
+
+.list-rows-heading {
+  display: flex;
+  align-items: center;
+  height: 28px;
+  margin: var(--ui-space-1) 0 0;
+  color: var(--ui-ink-faint);
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+}
+
+.list-rows + .list-rows-heading {
+  margin-top: var(--ui-space-1);
+}
+
+.section-head + .list-rows-heading {
+  margin-top: 0;
+}
+
+.list-rows-heading + .list-rows {
+  margin-top: var(--ui-space-1);
+}

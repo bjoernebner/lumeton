@@ -1,0 +1,449 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Elation",
+  "parts": [],
+  "defaults": [
+    128,
+    0,
+    128,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    11
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1,
+            "fine": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -90.0,
+        "toDeg": 90.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 3,
+            "fine": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -90.0,
+        "toDeg": 90.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 16
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 7
+      },
+      "settings": [
+        {
+          "name": "White",
+          "dmxFrom": 0,
+          "dmxTo": 2,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Spilt White / Light Red",
+          "dmxFrom": 3,
+          "dmxTo": 4
+        },
+        {
+          "name": "Light Red",
+          "dmxFrom": 5,
+          "dmxTo": 6,
+          "color": {
+            "hue": 0.99614644,
+            "saturation": 0.8046512
+          }
+        },
+        {
+          "name": "Split Light Red / Blue",
+          "dmxFrom": 7,
+          "dmxTo": 8
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 9,
+          "dmxTo": 11,
+          "color": {
+            "hue": 0.5657143,
+            "saturation": 0.9020619
+          }
+        },
+        {
+          "name": "Split Blue / Green",
+          "dmxFrom": 12,
+          "dmxTo": 13
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 14,
+          "dmxTo": 15,
+          "color": {
+            "hue": 0.3994709,
+            "saturation": 0.8630137
+          }
+        },
+        {
+          "name": "Split Green / Yellow",
+          "dmxFrom": 16,
+          "dmxTo": 17
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 18,
+          "dmxTo": 20,
+          "color": {
+            "hue": 0.15893471,
+            "saturation": 0.7886179
+          }
+        },
+        {
+          "name": "Split Yellow / Orange",
+          "dmxFrom": 21,
+          "dmxTo": 22
+        },
+        {
+          "name": "Orange",
+          "dmxFrom": 23,
+          "dmxTo": 24,
+          "color": {
+            "hue": 0.072758034,
+            "saturation": 0.84549356
+          }
+        },
+        {
+          "name": "Split Orange / Magenta",
+          "dmxFrom": 25,
+          "dmxTo": 26
+        },
+        {
+          "name": "Magenta",
+          "dmxFrom": 27,
+          "dmxTo": 29,
+          "color": {
+            "hue": 0.91543514,
+            "saturation": 0.9144144
+          }
+        },
+        {
+          "name": "Split Magenta / Lavendar",
+          "dmxFrom": 30,
+          "dmxTo": 31
+        },
+        {
+          "name": "Lavendar",
+          "dmxFrom": 32,
+          "dmxTo": 33,
+          "color": {
+            "hue": 0.6960785,
+            "saturation": 0.27717388
+          }
+        },
+        {
+          "name": "Split Lavendar / Light Pink",
+          "dmxFrom": 34,
+          "dmxTo": 35
+        },
+        {
+          "name": "Light Pink",
+          "dmxFrom": 36,
+          "dmxTo": 38,
+          "color": {
+            "hue": 0.9898374,
+            "saturation": 0.3445378
+          }
+        },
+        {
+          "name": "Split Light Pink / Yellow Green",
+          "dmxFrom": 39,
+          "dmxTo": 40
+        },
+        {
+          "name": "Yellow Green",
+          "dmxFrom": 41,
+          "dmxTo": 42,
+          "color": {
+            "hue": 0.22282608,
+            "saturation": 0.42396313
+          }
+        },
+        {
+          "name": "Split Yellow Green / Peacock Blue",
+          "dmxFrom": 43,
+          "dmxTo": 44
+        },
+        {
+          "name": "Peacock Blue",
+          "dmxFrom": 45,
+          "dmxTo": 47,
+          "color": {
+            "hue": 0.4931973,
+            "saturation": 0.7777778
+          }
+        },
+        {
+          "name": "Split Peacock Blue / Medium Pink",
+          "dmxFrom": 48,
+          "dmxTo": 49
+        },
+        {
+          "name": "Medium Pink",
+          "dmxFrom": 50,
+          "dmxTo": 51,
+          "color": {
+            "hue": 0.9398496,
+            "saturation": 0.55186725
+          }
+        },
+        {
+          "name": "Split Medium Pink / Medium Purple",
+          "dmxFrom": 52,
+          "dmxTo": 53
+        },
+        {
+          "name": "Medium Purple",
+          "dmxFrom": 54,
+          "dmxTo": 56,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 0.51592356
+          }
+        },
+        {
+          "name": "Split Medium Purple / Pineapple Yellow",
+          "dmxFrom": 57,
+          "dmxTo": 58
+        },
+        {
+          "name": "Pineapple Yellow",
+          "dmxFrom": 59,
+          "dmxTo": 60,
+          "color": {
+            "hue": 0.15860215,
+            "saturation": 0.5020243
+          }
+        },
+        {
+          "name": "Split Pineapple Yellow / Congo Blue",
+          "dmxFrom": 61,
+          "dmxTo": 62
+        },
+        {
+          "name": "Congo Blue",
+          "dmxFrom": 63,
+          "dmxTo": 65,
+          "color": {
+            "hue": 0.68,
+            "saturation": 0.64655167
+          }
+        },
+        {
+          "name": "White",
+          "dmxFrom": 66,
+          "dmxTo": 67,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 8
+        },
+        "dmxFrom": 8,
+        "dmxTo": 133
+      },
+      "settings": [
+        {
+          "name": "Gobo 1",
+          "dmxFrom": 8,
+          "dmxTo": 14,
+          "image": "a488ea2c6981f6deac8b7d2f102491399e30609e0a307974d263a35e61184519"
+        },
+        {
+          "name": "Gobo 2",
+          "dmxFrom": 15,
+          "dmxTo": 22,
+          "image": "c999568e9deca480b31ec27081502ccd414e4df4210b039076ab4a9a4378fa06"
+        },
+        {
+          "name": "Gobo 3",
+          "dmxFrom": 23,
+          "dmxTo": 29,
+          "image": "7e2eae380ce294282e6382ec9c50dab9352609e2a9b5506cacbb0a8b09319bf3"
+        },
+        {
+          "name": "Gobo 4",
+          "dmxFrom": 30,
+          "dmxTo": 37,
+          "image": "ddee2f606c0cbb3b5c99ccfc9798997fb1ced9a5de0957731c34409bc8bb348d"
+        },
+        {
+          "name": "Gobo 5",
+          "dmxFrom": 38,
+          "dmxTo": 44,
+          "image": "5bd1be6dac13f32040821cd6a74823aa14346402d7e02c0b02e25a0d801aab0c"
+        },
+        {
+          "name": "Gobo 6",
+          "dmxFrom": 45,
+          "dmxTo": 52,
+          "image": "90d6f10092a1b9a81594696bd25fac7e1bb71bb83fe94e5fe3b5aef1f8cc0fa6"
+        },
+        {
+          "name": "Gobo 7",
+          "dmxFrom": 53,
+          "dmxTo": 59,
+          "image": "d1b89c6c793f5b1cc94faf595e0579c5246cbcc50091824db886100280b2f0b9"
+        },
+        {
+          "name": "Gobo 8",
+          "dmxFrom": 60,
+          "dmxTo": 67,
+          "image": "c07776f4fc75c44265c2e9d696da65ad5f975b0ce161b91c15319f5091374734"
+        },
+        {
+          "name": "Gobo 9",
+          "dmxFrom": 68,
+          "dmxTo": 74,
+          "image": "ddee2f606c0cbb3b5c99ccfc9798997fb1ced9a5de0957731c34409bc8bb348d"
+        },
+        {
+          "name": "Gobo 10",
+          "dmxFrom": 75,
+          "dmxTo": 82,
+          "image": "4a2b51262715d8b9d979a412ddb6156965f6ac9d727c74effdc388d9febc86ff"
+        },
+        {
+          "name": "Gobo 11",
+          "dmxFrom": 83,
+          "dmxTo": 89,
+          "image": "56e63a49488eaa5aaf11963dd43de52f1cbbed20d924f73265d3268e50a7fd07"
+        },
+        {
+          "name": "Gobo 12",
+          "dmxFrom": 90,
+          "dmxTo": 97,
+          "image": "b1cc3a609766b8072fbf3cc050d5596bec530a3f760f77afe042be1d6f8d470e"
+        },
+        {
+          "name": "Gobo 13",
+          "dmxFrom": 98,
+          "dmxTo": 104,
+          "image": "c3cec8f6056c6fb5df537feae875851ce37d1035fe0794a19fc555a024d43503"
+        },
+        {
+          "name": "Gobo 14",
+          "dmxFrom": 105,
+          "dmxTo": 112,
+          "image": "bf4d2d0c9143e479b033aa0d851cc44807481a5fd337032f93964087c9abe2c5"
+        },
+        {
+          "name": "Gobo 15",
+          "dmxFrom": 113,
+          "dmxTo": 119,
+          "image": "27f0a59cbfa3b3baa2933adf93cb9e03fda9581afa7711fffcae0f527062884c"
+        },
+        {
+          "name": "Gobo 16",
+          "dmxFrom": 120,
+          "dmxTo": 126,
+          "image": "7c7c3afc0c15454b86d569bb035a1bbb0896ba156acbd177ca7d41caa02acb32"
+        },
+        {
+          "name": "Gobo 17",
+          "dmxFrom": 127,
+          "dmxTo": 133,
+          "image": "318b3404261c655b6a2095e75ac9569cb62e527207ee8165c663d6014d281f90"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 18
+        },
+        "dmxFrom": 16,
+        "dmxTo": 131
+      },
+      "settings": [
+        {
+          "name": "Blackout",
+          "dmxFrom": 0,
+          "dmxTo": 7,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 8,
+          "dmxTo": 15
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 132,
+          "dmxTo": 139
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 182,
+          "dmxTo": 189
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 232,
+          "dmxTo": 239
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 248,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

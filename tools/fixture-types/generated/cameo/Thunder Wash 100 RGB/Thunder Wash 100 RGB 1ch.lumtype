@@ -1,0 +1,34 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "cameo",
+  "parts": [],
+  "defaults": [
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 11,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 11,
+          "dmxTo": 255
+        },
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 10,
+          "dark": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+/* Also used by selects. */
+.value-field {
+  width: 100%;
+  height: var(--control-h);
+  padding: 0 var(--ui-space-4);
+  border-radius: var(--ui-radius-key);
+  background: var(--ui-panel-deep);
+  color: var(--ui-ink);
+  font-size: var(--ui-fs-body);
+  line-height: calc(var(--control-h) - 1px);
+  font-family: var(--ui-font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.value-field::placeholder {
+  color: var(--ui-ink-faint);
+}
+
+.value-field:hover {
+  background: var(--ui-well-hover);
+}
+
+.value-field:is(:focus, [data-focus-visible]) {
+  box-shadow: inset 0 -1px 0 var(--ui-ink);
+}
+
+.value-field:disabled {
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--ui-panel-control);
+  color: var(--ui-ink-faint);
+  cursor: default;
+}
+
+.value-field--wide {
+  font-family: var(--ui-font);
+  font-variant-numeric: normal;
+}
+
+/* Grows from three lines to eight. */
+.value-field--text-area {
+  height: auto;
+  min-height: calc(3 * 1.4em + 2 * var(--ui-space-3));
+  max-height: calc(8 * 1.4em + 2 * var(--ui-space-3));
+  padding: var(--ui-space-3) var(--ui-space-4);
+  field-sizing: content;
+  line-height: 1.4;
+  resize: none;
+}

@@ -1,0 +1,197 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "cameo",
+  "parts": [],
+  "defaults": [
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 2
+      },
+      "settings": [
+        {
+          "name": "Color off",
+          "dmxFrom": 0,
+          "dmxTo": 5
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 6,
+          "dmxTo": 13,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Amber",
+          "dmxFrom": 14,
+          "dmxTo": 21,
+          "color": {
+            "hue": 0.1248366,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Yellow warm",
+          "dmxFrom": 22,
+          "dmxTo": 29,
+          "color": {
+            "hue": 0.14903846,
+            "saturation": 0.42622948
+          }
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 30,
+          "dmxTo": 37,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 38,
+          "dmxTo": 45,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Turquoise",
+          "dmxFrom": 46,
+          "dmxTo": 53,
+          "color": {
+            "hue": 0.48333335,
+            "saturation": 0.7142857
+          }
+        },
+        {
+          "name": "Cyan",
+          "dmxFrom": 54,
+          "dmxTo": 61,
+          "color": {
+            "hue": 0.5,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 62,
+          "dmxTo": 69,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Lavender",
+          "dmxFrom": 70,
+          "dmxTo": 77,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 0.08
+          }
+        },
+        {
+          "name": "Mauve",
+          "dmxFrom": 78,
+          "dmxTo": 85,
+          "color": {
+            "hue": 0.7679325,
+            "saturation": 0.3098039
+          }
+        },
+        {
+          "name": "Magenta",
+          "dmxFrom": 86,
+          "dmxTo": 93,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Pink",
+          "dmxFrom": 94,
+          "dmxTo": 101,
+          "color": {
+            "hue": 0.9708995,
+            "saturation": 0.24705881
+          }
+        },
+        {
+          "name": "Warm White",
+          "dmxFrom": 102,
+          "dmxTo": 109,
+          "color": {
+            "hue": 0.11594203,
+            "saturation": 0.09623431
+          }
+        },
+        {
+          "name": "White",
+          "dmxFrom": 110,
+          "dmxTo": 117,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Cold White",
+          "dmxFrom": 118,
+          "dmxTo": 125,
+          "color": {
+            "hue": 0.51666665,
+            "saturation": 0.039215684
+          }
+        },
+        {
+          "name": "User Color_1",
+          "dmxFrom": 202,
+          "dmxTo": 207
+        },
+        {
+          "name": "User Color_2",
+          "dmxFrom": 208,
+          "dmxTo": 213
+        },
+        {
+          "name": "User Color_3",
+          "dmxFrom": 214,
+          "dmxTo": 219
+        },
+        {
+          "name": "User Color_4",
+          "dmxFrom": 220,
+          "dmxTo": 225
+        },
+        {
+          "name": "UV",
+          "dmxFrom": 226,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

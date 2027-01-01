@@ -1,0 +1,8 @@
+Fixture types and gobo pictures from QLC+
+
+Most of the fixture types in assets/library/fixtureTypes and of the gobo pictures in
+assets/library/gobos are made from files of QLC+ (https://www.qlcplus.org), Copyright (c) Heikki
+Junnila, Massimo Callegari, licensed under the Apache License, Version 2.0.
+
+They are changed: tools/fixture-types.sh turns the fixture definitions into fixture types of Lumeton
+and draws the pictures anew, small and in gray.

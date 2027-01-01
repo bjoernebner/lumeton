@@ -1,0 +1,164 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "JB Systems",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 199
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "custom",
+      "name": "Color",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "01",
+          "dmxFrom": 0,
+          "dmxTo": 16
+        },
+        {
+          "name": "02",
+          "dmxFrom": 17,
+          "dmxTo": 33
+        },
+        {
+          "name": "03",
+          "dmxFrom": 34,
+          "dmxTo": 50
+        },
+        {
+          "name": "04",
+          "dmxFrom": 51,
+          "dmxTo": 67
+        },
+        {
+          "name": "05",
+          "dmxFrom": 68,
+          "dmxTo": 84
+        },
+        {
+          "name": "06",
+          "dmxFrom": 85,
+          "dmxTo": 101
+        },
+        {
+          "name": "07",
+          "dmxFrom": 102,
+          "dmxTo": 118
+        },
+        {
+          "name": "08",
+          "dmxFrom": 119,
+          "dmxTo": 135
+        },
+        {
+          "name": "09",
+          "dmxFrom": 136,
+          "dmxTo": 152
+        },
+        {
+          "name": "10",
+          "dmxFrom": 153,
+          "dmxTo": 169
+        },
+        {
+          "name": "11",
+          "dmxFrom": 170,
+          "dmxTo": 186
+        },
+        {
+          "name": "12",
+          "dmxFrom": 187,
+          "dmxTo": 203
+        },
+        {
+          "name": "13",
+          "dmxFrom": 204,
+          "dmxTo": 220
+        },
+        {
+          "name": "14",
+          "dmxFrom": 221,
+          "dmxTo": 237
+        },
+        {
+          "name": "15",
+          "dmxFrom": 238,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "custom",
+      "name": "Rotation",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Stop",
+          "dmxFrom": 0,
+          "dmxTo": 9
+        },
+        {
+          "name": "Clockwise",
+          "dmxFrom": 10,
+          "dmxTo": 120
+        },
+        {
+          "name": "Stop",
+          "dmxFrom": 121,
+          "dmxTo": 134
+        },
+        {
+          "name": "Counterclockwise",
+          "dmxFrom": 135,
+          "dmxTo": 245
+        },
+        {
+          "name": "Stop",
+          "dmxFrom": 246,
+          "dmxTo": 249
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 247,
+        "dmxTo": 200
+      },
+      "settings": []
+    }
+  ]
+}

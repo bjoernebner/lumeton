@@ -1,0 +1,121 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Briteq",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1,
+          "fine": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 65535
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "red": {
+          "ch": {
+            "coarse": 9,
+            "fine": 10
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "green": {
+          "ch": {
+            "coarse": 11,
+            "fine": 12
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "blue": {
+          "ch": {
+            "coarse": 13,
+            "fine": 14
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "cyan": {
+          "ch": {
+            "coarse": 19,
+            "fine": 20
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "amber": {
+          "ch": {
+            "coarse": 15,
+            "fine": 16
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "lime": {
+          "ch": {
+            "coarse": 17,
+            "fine": 18
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 6,
+        "dmxTo": 125
+      },
+      "settings": [
+        {
+          "name": "Open (no strobe)",
+          "dmxFrom": 0,
+          "dmxTo": 5
+        },
+        {
+          "name": "Open (no strobe)",
+          "dmxFrom": 126,
+          "dmxTo": 135
+        }
+      ]
+    }
+  ]
+}

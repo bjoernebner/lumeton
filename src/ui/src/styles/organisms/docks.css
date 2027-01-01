@@ -1,0 +1,24 @@
+.browser-dock {
+  flex: 0 0 216px;
+  width: 216px;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  background: var(--ui-panel);
+  border-right: 1px solid var(--ui-panel-deep);
+}
+
+.inspector-dock {
+  flex: 0 0 272px;
+  width: 272px;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  background: var(--ui-panel);
+  border-left: 1px solid var(--ui-panel-deep);
+}
+
+.inspector-dock > .inspector-pane {
+  flex: 1;
+  overflow: hidden;
+}

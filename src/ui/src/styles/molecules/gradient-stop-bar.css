@@ -1,0 +1,47 @@
+.gradient-stop-bar {
+  position: relative;
+  height: 46px;
+  margin: var(--ui-space-1) 0 var(--ui-space-3);
+  touch-action: none;
+}
+
+.gradient-stop-bar-colors {
+  position: absolute;
+  left: 5px;
+  right: 5px;
+  top: 0;
+  height: 24px;
+  border-radius: var(--ui-radius-key);
+  cursor: pointer;
+}
+
+/* The hit area is larger than the flag. The bar is inset by 5px, so the flags at both ends are not cut off. */
+.gradient-stop-flag {
+  position: absolute;
+  top: 24px;
+  left: calc(5px + (100% - 10px) * var(--stop-share) + var(--stop-lean));
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  margin-left: -10px;
+  cursor: grab;
+}
+
+.gradient-stop-flag.is-selected {
+  z-index: 1;
+}
+
+.gradient-stop-flag path {
+  stroke: var(--ui-print-line);
+  stroke-width: 1;
+}
+
+.gradient-stop-flag.is-selected path {
+  stroke: var(--ui-ink);
+  stroke-width: 1.6;
+}
+
+.gradient-stop-flag:is(:focus-visible, [data-focus-visible]) {
+  outline-offset: -2px;
+}

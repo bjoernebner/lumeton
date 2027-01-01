@@ -1,0 +1,361 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "GLP",
+  "parts": [],
+  "defaults": [
+    128,
+    0,
+    128,
+    0,
+    0,
+    0,
+    0,
+    0,
+    248,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1,
+            "fine": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -330.0,
+        "toDeg": 330.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 3,
+            "fine": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -140.0,
+        "toDeg": 140.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 10
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "red": {
+          "ch": {
+            "coarse": 6
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "green": {
+          "ch": {
+            "coarse": 7
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "blue": {
+          "ch": {
+            "coarse": 8
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "colorTemperature",
+      "range": {
+        "ch": {
+          "coarse": 11
+        },
+        "dmxFrom": 255,
+        "dmxTo": 8
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 9
+        },
+        "dmxFrom": 200,
+        "dmxTo": 241
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 200,
+          "dmxTo": 241
+        },
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 15,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 242,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "zoom",
+      "range": {
+        "ch": {
+          "coarse": 15
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "kind": "focus",
+      "range": {
+        "ch": {
+          "coarse": 16
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000008",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 17
+        },
+        "dmxFrom": 0,
+        "dmxTo": 126
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 15
+        },
+        {
+          "name": "4 Circles",
+          "dmxFrom": 16,
+          "dmxTo": 31,
+          "image": "4 Circles"
+        },
+        {
+          "name": "Vertical Bars",
+          "dmxFrom": 32,
+          "dmxTo": 47,
+          "image": "Vertical Bars"
+        },
+        {
+          "name": "Two Light Tunnels",
+          "dmxFrom": 48,
+          "dmxTo": 63,
+          "image": "Two Light Tunnels"
+        },
+        {
+          "name": "Triangles Random",
+          "dmxFrom": 64,
+          "dmxTo": 79,
+          "image": "Triangles Random"
+        },
+        {
+          "name": "Dash Mini",
+          "dmxFrom": 80,
+          "dmxTo": 95,
+          "image": "Dash Mini"
+        },
+        {
+          "name": "Dots Medium",
+          "dmxFrom": 96,
+          "dmxTo": 111,
+          "image": "Dots Medium"
+        },
+        {
+          "name": "Starry Night Dense",
+          "dmxFrom": 112,
+          "dmxTo": 126,
+          "image": "Starry Night Dense"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000009",
+      "kind": "goboRotation",
+      "range": {
+        "ch": {
+          "coarse": 18
+        },
+        "dmxFrom": 0,
+        "dmxTo": 127
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000a",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 19
+        },
+        "dmxFrom": 0,
+        "dmxTo": 126
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 15
+        },
+        {
+          "name": "Cone",
+          "dmxFrom": 16,
+          "dmxTo": 31,
+          "image": "Cone"
+        },
+        {
+          "name": "Leaves Foliage",
+          "dmxFrom": 32,
+          "dmxTo": 47,
+          "image": "Leaves Foliage"
+        },
+        {
+          "name": "Teeth",
+          "dmxFrom": 48,
+          "dmxTo": 63,
+          "image": "Teeth"
+        },
+        {
+          "name": "Shreds",
+          "dmxFrom": 64,
+          "dmxTo": 79,
+          "image": "Shreds"
+        },
+        {
+          "name": "Angry Hurricane",
+          "dmxFrom": 80,
+          "dmxTo": 95,
+          "image": "Angry Hurricane"
+        },
+        {
+          "name": "Shredded Earth",
+          "dmxFrom": 96,
+          "dmxTo": 111,
+          "image": "Shredded Earth"
+        },
+        {
+          "name": "Diamond Pattern",
+          "dmxFrom": 112,
+          "dmxTo": 126,
+          "image": "Diamond Pattern"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000b",
+      "kind": "goboRotation",
+      "range": {
+        "ch": {
+          "coarse": 20
+        },
+        "dmxFrom": 0,
+        "dmxTo": 127
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000c",
+      "kind": "prism",
+      "range": {
+        "ch": {
+          "coarse": 23
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Prism swing out",
+          "dmxFrom": 0,
+          "dmxTo": 5
+        },
+        {
+          "name": "Prism 0deg to 540deg",
+          "dmxFrom": 6,
+          "dmxTo": 127
+        },
+        {
+          "name": "Prism slow CCW to fast CCW",
+          "dmxFrom": 128,
+          "dmxTo": 192
+        },
+        {
+          "name": "Prism fast CCW to slow CCW",
+          "dmxFrom": 193,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000d",
+      "kind": "iris",
+      "range": {
+        "ch": {
+          "coarse": 24
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": [
+        {
+          "name": "4%",
+          "dmxFrom": 132,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

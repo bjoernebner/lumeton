@@ -1,0 +1,201 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Chauvet",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 10
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 2
+      },
+      "settings": [
+        {
+          "name": "Blackout",
+          "dmxFrom": 0,
+          "dmxTo": 4,
+          "dark": true
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 5,
+          "dmxTo": 28,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 29,
+          "dmxTo": 56,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red + Green",
+          "dmxFrom": 57,
+          "dmxTo": 84
+        },
+        {
+          "name": "Green Strobe",
+          "dmxFrom": 85,
+          "dmxTo": 112,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red Strobe",
+          "dmxFrom": 113,
+          "dmxTo": 140,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red + Green Strobe",
+          "dmxFrom": 141,
+          "dmxTo": 168
+        },
+        {
+          "name": "Red Strobe + Green",
+          "dmxFrom": 169,
+          "dmxTo": 197
+        },
+        {
+          "name": "Red Strobe + Green Strobe",
+          "dmxFrom": 198,
+          "dmxTo": 224
+        },
+        {
+          "name": "Alternating Strobe",
+          "dmxFrom": 225,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 7
+      },
+      "settings": [
+        {
+          "name": "Red",
+          "dmxFrom": 0,
+          "dmxTo": 127,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Fade in (0~100%)",
+          "dmxFrom": 128,
+          "dmxTo": 169
+        },
+        {
+          "name": "Fade out (100%~0)",
+          "dmxFrom": 170,
+          "dmxTo": 209
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 8
+      },
+      "settings": [
+        {
+          "name": "Green",
+          "dmxFrom": 0,
+          "dmxTo": 127,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Fade in (0~100%)",
+          "dmxFrom": 128,
+          "dmxTo": 169
+        },
+        {
+          "name": "Fade out (100%~0%)",
+          "dmxFrom": 170,
+          "dmxTo": 209,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 9
+      },
+      "settings": [
+        {
+          "name": "Blue",
+          "dmxFrom": 0,
+          "dmxTo": 127,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Fade in (0~100%)",
+          "dmxFrom": 128,
+          "dmxTo": 169
+        },
+        {
+          "name": "Fade out (100%~0)",
+          "dmxFrom": 170,
+          "dmxTo": 209,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        }
+      ]
+    }
+  ]
+}

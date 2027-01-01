@@ -1,0 +1,64 @@
+/* The stroke widths come from `KnobFace`. */
+.knob {
+  --knob-accent: var(--ui-ink);
+  display: inline-flex;
+}
+
+.knob-dial {
+  position: relative;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  cursor: ns-resize;
+  touch-action: none;
+}
+
+.knob-dial.is-small {
+  width: 30px;
+  height: 30px;
+}
+
+.knob-dial:is(:focus-visible, [data-focus-visible]) {
+  outline: var(--ui-focus);
+  outline-offset: 0;
+}
+
+.knob-face {
+  display: block;
+  overflow: visible;
+}
+
+.knob-slot,
+.knob-band {
+  fill: none;
+}
+
+.knob-slot {
+  stroke: var(--ui-panel-deep);
+}
+
+.knob-band {
+  stroke: var(--knob-accent);
+}
+
+.knob-mark {
+  stroke: var(--ui-print-line);
+}
+
+.knob-mark.is-rest {
+  stroke: var(--ui-ink);
+}
+
+.knob-cap {
+  fill: var(--knob-accent);
+  transition: fill var(--ui-snap);
+}
+
+:is(.knob-dial:hover, .knob.is-held) .knob-cap {
+  fill: color-mix(in srgb, var(--knob-accent) 72%, white);
+}
+
+.knob-pointer {
+  stroke: var(--ui-clip-ink);
+  stroke-linecap: round;
+}

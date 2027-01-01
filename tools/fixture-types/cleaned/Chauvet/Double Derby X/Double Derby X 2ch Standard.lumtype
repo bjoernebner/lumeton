@@ -1,0 +1,65 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Chauvet",
+  "parts": [],
+  "defaults": [
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "onOff",
+      "ch": {
+        "coarse": 1
+      },
+      "settings": [
+        {
+          "name": "No function",
+          "dmxFrom": 0,
+          "dmxTo": 14,
+          "dark": true
+        },
+        {
+          "name": "LEDs on",
+          "dmxFrom": 15,
+          "dmxTo": 100
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "custom",
+      "name": "Rotation",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Stop",
+          "dmxFrom": 0,
+          "dmxTo": 0
+        },
+        {
+          "name": "Counterclockwise",
+          "dmxFrom": 1,
+          "dmxTo": 85
+        },
+        {
+          "name": "Clockwise",
+          "dmxFrom": 86,
+          "dmxTo": 170
+        },
+        {
+          "name": "Right-Left-Right",
+          "dmxFrom": 171,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

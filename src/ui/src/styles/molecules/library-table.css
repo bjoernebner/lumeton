@@ -1,0 +1,99 @@
+/* Each row is a grid, with a last column for the key of the selected row. The other settings pages use the
+   same rows. */
+.library-table {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+}
+
+.library-table-head,
+.library-table-row {
+  display: grid;
+  grid-template-columns: var(--library-table-columns);
+  column-gap: var(--ui-space-7);
+}
+
+.settings-line,
+.settings-placeholder,
+.dmx-output-row,
+.midi-controller-row,
+.library-table-row,
+.library-table-placeholder {
+  flex: none;
+  align-items: center;
+  height: 32px;
+  padding: 0 var(--ui-space-3);
+  border-top: 1px solid var(--ui-panel-deep);
+  font-size: var(--ui-fs-body);
+}
+
+.library-table-head {
+  align-items: center;
+  height: 24px;
+  padding: 0 var(--ui-space-3);
+  color: var(--ui-ink-faint);
+  font-size: var(--ui-fs-label);
+}
+
+.settings-group,
+.library-table-group {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: var(--ui-space-6);
+  height: 28px;
+  margin-top: var(--ui-space-6);
+  /* Aligned with the rows below. */
+  padding: 0 var(--ui-space-3);
+  color: var(--ui-ink-faint);
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+}
+
+.settings-placeholder,
+.library-table-placeholder {
+  display: flex;
+  color: var(--ui-ink-faint);
+}
+
+.library-table-row {
+  cursor: default;
+}
+
+.library-table-row:hover {
+  background: var(--ui-panel-raised);
+}
+
+.library-table-row.is-picked {
+  background: var(--ui-panel-control);
+}
+
+.library-table-name {
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-3);
+  min-width: 0;
+  padding-left: calc(var(--library-table-depth, 0) * var(--ui-space-7));
+  font-weight: var(--ui-fw-medium);
+}
+
+/* As wide as one step of the indent. */
+.library-table-branch .library-table-name {
+  gap: var(--ui-space-2);
+}
+
+.library-table-branch .fold-chevron {
+  flex: none;
+  color: var(--ui-ink-muted);
+}
+
+/* Always takes its room, so nothing moves when the key appears. */
+.library-table-key {
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* The device is not connected. */
+.library-table-away {
+  color: var(--ui-ink-faint);
+}

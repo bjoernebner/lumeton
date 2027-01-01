@@ -1,0 +1,7 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "entry": ["electron/preload.cjs", "electron/oops-preload.cjs"],
+  "ignoreBinaries": ["rustc"],
+  "ignoreDependencies": ["electron-builder"],
+  "ignore": ["src/protocol/wireTypes.ts"]
+}

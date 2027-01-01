@@ -1,0 +1,331 @@
+{
+  "formatVersion": 1,
+  "description": "A rocket bursts at a random place, spreads and dies away. Random Step picks the place, a growing Window is the burst, a second Random Step makes the sparks uneven.",
+  "type": "dim",
+  "nodes": [
+    {
+      "id": "d73397f1-6425-5b14-baf9-b5b299585fc4",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "7dbfec18-522e-5050-95ec-22d2a305a1e5",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 1,
+                "denominator": 1
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "bf3133ce-8367-527f-baec-4ce0a10eec68",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "893fa010-316e-5361-aaf0-45decbbb2e1f",
+            "name": "Size",
+            "default": {
+              "percent": 1.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "856fa441-6121-5068-9412-2ff4398b7ffc",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "e50de968-6a8a-558d-b3a5-063f48949c59",
+            "name": "Width",
+            "default": {
+              "percent": 1.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "b5855dd1-42fd-5704-a11f-e8dd31f32c38",
+      "type": "Place",
+      "place": {
+        "form": "area"
+      }
+    },
+    {
+      "id": "624ed821-33a8-5288-9dea-e51115628778",
+      "type": "RandomStep",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Where it bursts",
+      "seed": 3,
+      "pins": {
+        "step": {
+          "wire": {
+            "node": "d73397f1-6425-5b14-baf9-b5b299585fc4",
+            "result": "step"
+          }
+        },
+        "x": {
+          "assign": {
+            "percent": 0.0
+          }
+        },
+        "y": {
+          "assign": {
+            "percent": 0.0
+          }
+        }
+      }
+    },
+    {
+      "id": "1b4ec6f1-168f-53cc-b3a4-ce38961b1d30",
+      "type": "Curve",
+      "position": {
+        "x": 40.0,
+        "y": 200.0
+      },
+      "label": "Fast at first",
+      "pins": {
+        "bend": {
+          "assign": {
+            "percent": 0.25
+          }
+        },
+        "input": {
+          "wire": {
+            "node": "d73397f1-6425-5b14-baf9-b5b299585fc4",
+            "result": "phase"
+          }
+        }
+      }
+    },
+    {
+      "id": "304637d7-3545-5b44-9384-12deba5f9cbd",
+      "type": "Multiply",
+      "position": {
+        "x": 280.0,
+        "y": 200.0
+      },
+      "label": "Growing",
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "1b4ec6f1-168f-53cc-b3a4-ce38961b1d30",
+            "result": "out"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "bf3133ce-8367-527f-baec-4ce0a10eec68",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "373504fd-e2dc-5c4e-ba1a-9beedf589939",
+      "type": "Window",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "label": "Burst",
+      "pins": {
+        "center": {
+          "wire": {
+            "node": "624ed821-33a8-5288-9dea-e51115628778",
+            "result": "out"
+          }
+        },
+        "feather": {
+          "assign": {
+            "percent": 0.6
+          }
+        },
+        "pos": {
+          "wire": {
+            "node": "b5855dd1-42fd-5704-a11f-e8dd31f32c38",
+            "result": "x"
+          }
+        },
+        "width": {
+          "wire": {
+            "node": "304637d7-3545-5b44-9384-12deba5f9cbd",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "2247f63e-aae2-58d6-9f91-6c9094b80230",
+      "type": "Map",
+      "position": {
+        "x": 280.0,
+        "y": 380.0
+      },
+      "label": "Gone at Width",
+      "pins": {
+        "inMax": {
+          "assign": {
+            "percent": 0.0
+          }
+        },
+        "inMin": {
+          "wire": {
+            "node": "856fa441-6121-5068-9412-2ff4398b7ffc",
+            "result": "out"
+          }
+        },
+        "input": {
+          "wire": {
+            "node": "d73397f1-6425-5b14-baf9-b5b299585fc4",
+            "result": "phase"
+          }
+        },
+        "outMax": {
+          "assign": {
+            "percent": 1.0
+          }
+        },
+        "outMin": {
+          "assign": {
+            "percent": 0.0
+          }
+        }
+      }
+    },
+    {
+      "id": "4fa3f01a-a099-5eab-8bfb-ee411c6cfb8a",
+      "type": "RandomStep",
+      "position": {
+        "x": 280.0,
+        "y": 600.0
+      },
+      "label": "Roll per light",
+      "seed": 1,
+      "pins": {
+        "step": {
+          "wire": {
+            "node": "d73397f1-6425-5b14-baf9-b5b299585fc4",
+            "result": "step"
+          }
+        },
+        "x": {
+          "wire": {
+            "node": "b5855dd1-42fd-5704-a11f-e8dd31f32c38",
+            "result": "x"
+          }
+        },
+        "y": {
+          "wire": {
+            "node": "b5855dd1-42fd-5704-a11f-e8dd31f32c38",
+            "result": "y"
+          }
+        }
+      }
+    },
+    {
+      "id": "4976bc8f-8bf9-5402-889c-e6da8d89bade",
+      "type": "Map",
+      "position": {
+        "x": 520.0,
+        "y": 600.0
+      },
+      "label": "Uneven sparks",
+      "pins": {
+        "inMax": {
+          "assign": {
+            "percent": 1.0
+          }
+        },
+        "inMin": {
+          "assign": {
+            "percent": 0.0
+          }
+        },
+        "input": {
+          "wire": {
+            "node": "4fa3f01a-a099-5eab-8bfb-ee411c6cfb8a",
+            "result": "out"
+          }
+        },
+        "outMax": {
+          "assign": {
+            "percent": 1.0
+          }
+        },
+        "outMin": {
+          "assign": {
+            "percent": 0.4
+          }
+        }
+      }
+    },
+    {
+      "id": "2e4f6bb4-35c2-5f25-96c9-e21429a3f54a",
+      "type": "Multiply",
+      "position": {
+        "x": 760.0,
+        "y": 40.0
+      },
+      "label": "Dying away",
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "373504fd-e2dc-5c4e-ba1a-9beedf589939",
+            "result": "out"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "2247f63e-aae2-58d6-9f91-6c9094b80230",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "10f7ccd4-4100-5032-a399-9e11a531182d",
+      "type": "Multiply",
+      "position": {
+        "x": 1000.0,
+        "y": 40.0
+      },
+      "label": "With sparks",
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "2e4f6bb4-35c2-5f25-96c9-e21429a3f54a",
+            "result": "out"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "4976bc8f-8bf9-5402-889c-e6da8d89bade",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "level": {
+      "wire": {
+        "node": "10f7ccd4-4100-5032-a399-9e11a531182d",
+        "result": "out"
+      }
+    }
+  }
+}

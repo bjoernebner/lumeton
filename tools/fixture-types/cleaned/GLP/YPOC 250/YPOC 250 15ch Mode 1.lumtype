@@ -1,0 +1,291 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "GLP",
+  "parts": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "name": "Laser",
+      "offset": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "parts": []
+    }
+  ],
+  "defaults": [
+    128,
+    0,
+    128,
+    0,
+    0,
+    0,
+    0,
+    0,
+    247,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1,
+            "fine": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -265,
+        "toDeg": 265
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 3,
+            "fine": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -140,
+        "toDeg": 140
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 10
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 5
+      },
+      "settings": [
+        {
+          "name": "White",
+          "dmxFrom": 0,
+          "dmxTo": 1,
+          "color": {
+            "hue": 0,
+            "saturation": 0
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 8,
+          "dmxTo": 9,
+          "color": {
+            "hue": 0.6666666666666666,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Purple",
+          "dmxFrom": 12,
+          "dmxTo": 13,
+          "color": {
+            "hue": 0.8333333333333334,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Magenta",
+          "dmxFrom": 16,
+          "dmxTo": 17,
+          "color": {
+            "hue": 0.8333333333333334,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Pink",
+          "dmxFrom": 20,
+          "dmxTo": 21,
+          "color": {
+            "hue": 0.916010498687664,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Orange",
+          "dmxFrom": 24,
+          "dmxTo": 25,
+          "color": {
+            "hue": 0.08366013071895424,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Turquoise",
+          "dmxFrom": 36,
+          "dmxTo": 37,
+          "color": {
+            "hue": 0.4835164835164835,
+            "saturation": 0.7137254901960784
+          }
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 44,
+          "dmxTo": 45,
+          "color": {
+            "hue": 0,
+            "saturation": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "partId": "00000000-0000-0000-0000-000000000001",
+      "kind": "custom",
+      "name": "Laser",
+      "range": {
+        "ch": {
+          "coarse": 15
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Off",
+          "dmxFrom": 0,
+          "dmxTo": 15
+        },
+        {
+          "name": "Random flash",
+          "dmxFrom": 16,
+          "dmxTo": 31
+        },
+        {
+          "name": "Blinking",
+          "dmxFrom": 48,
+          "dmxTo": 127
+        },
+        {
+          "name": "Flashing",
+          "dmxFrom": 128,
+          "dmxTo": 239
+        },
+        {
+          "name": "On",
+          "dmxFrom": 240,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 6
+        },
+        "dmxFrom": 0,
+        "dmxTo": 55
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 7
+        },
+        {
+          "name": "Gobo 2",
+          "dmxFrom": 8,
+          "dmxTo": 15,
+          "image": "Gobo 2"
+        },
+        {
+          "name": "Gobo 3",
+          "dmxFrom": 16,
+          "dmxTo": 23,
+          "image": "Gobo 3"
+        },
+        {
+          "name": "Gobo 4",
+          "dmxFrom": 24,
+          "dmxTo": 31,
+          "image": "Gobo 4"
+        },
+        {
+          "name": "Gobo 5",
+          "dmxFrom": 32,
+          "dmxTo": 39,
+          "image": "Gobo 5"
+        },
+        {
+          "name": "Gobo 6",
+          "dmxFrom": 40,
+          "dmxTo": 47,
+          "image": "Gobo 6"
+        },
+        {
+          "name": "Gobo 7",
+          "dmxFrom": 48,
+          "dmxTo": 55,
+          "image": "Gobo 7"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 9
+        },
+        "dmxFrom": 48,
+        "dmxTo": 239
+      },
+      "settings": [
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 15,
+          "dark": true
+        },
+        {
+          "name": "Open (lamp ON)",
+          "dmxFrom": 240,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000008",
+      "kind": "focus",
+      "range": {
+        "ch": {
+          "coarse": 11
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    }
+  ]
+}

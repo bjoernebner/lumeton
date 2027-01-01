@@ -1,0 +1,111 @@
+.automation-shape-menu {
+  position: absolute;
+  top: 2px;
+  z-index: 5;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-2);
+  padding: var(--ui-space-1) var(--ui-space-2);
+}
+
+.automation-shape-menu button {
+  min-width: 22px;
+  padding: 0 var(--ui-space-3);
+  border-radius: var(--ui-radius-key);
+  color: var(--ui-ink-faint);
+  font-size: var(--ui-fs-label);
+}
+
+.automation-shape-menu .button-tiny {
+  height: 22px;
+}
+
+:where(.automation-shape-menu) .select-input-trigger {
+  border: 1px solid var(--ui-panel-deep);
+  background: var(--ui-panel-control);
+}
+
+.automation-shape-menu button:hover {
+  color: var(--ui-ink);
+}
+
+.automation-shape-menu .select-input {
+  min-width: 110px;
+}
+
+.automation-lane {
+  position: absolute;
+  top: 0;
+  z-index: 1;
+}
+
+.automation-lane.selected {
+  z-index: 2;
+}
+
+.automation-lane-hit {
+  display: block;
+  cursor: crosshair;
+}
+
+.automation-key-value-tip {
+  position: absolute;
+  z-index: 4;
+  transform: translate(-50%, -100%);
+  pointer-events: none;
+  padding: 1px 5px;
+  font-size: var(--ui-fs-figure-small);
+  line-height: var(--ui-lh-tight);
+  color: var(--ui-ink);
+  background: color-mix(in srgb, var(--ui-panel-deep) 92%, transparent);
+  border: 1px solid var(--ui-panel-deep);
+  border-radius: var(--ui-radius-key);
+  white-space: nowrap;
+}
+
+.automation-key-value-edit {
+  position: absolute;
+  z-index: 6;
+  transform: translate(-50%, -50%);
+}
+
+/* A list instead of a number field, for note values. */
+.automation-key-value-pick {
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-2);
+  padding: var(--ui-space-1) var(--ui-space-2);
+  background: var(--ui-panel);
+  border: 1px solid var(--ui-panel-deep);
+  border-radius: var(--ui-radius-key);
+  box-shadow: var(--ui-popover-shadow);
+}
+
+.automation-key-value-pick .select-input {
+  min-width: 88px;
+}
+
+.automation-key-value-edit .automation-key-value-input {
+  width: 52px;
+  padding: 0 var(--ui-space-2);
+  font-size: var(--ui-fs-figure-small);
+  text-align: center;
+  height: 20px;
+}
+
+/* The target for Ctrl+V. */
+.automation-paste-mark {
+  stroke: var(--ui-ink);
+  stroke-width: 1;
+  pointer-events: none;
+}
+
+/* The frame for selecting keys. */
+.automation-frame {
+  fill: color-mix(in srgb, var(--ui-ink) 8%, transparent);
+  stroke: var(--ui-ink);
+  stroke-width: 1;
+  stroke-dasharray: 3 2;
+  pointer-events: none;
+}

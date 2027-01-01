@@ -1,0 +1,155 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "American DJ",
+  "parts": [],
+  "defaults": [
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 1
+      },
+      "settings": [
+        {
+          "name": "Off",
+          "dmxFrom": 0,
+          "dmxTo": 15,
+          "dark": true
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 16,
+          "dmxTo": 31,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 32,
+          "dmxTo": 47,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 48,
+          "dmxTo": 63,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Amber",
+          "dmxFrom": 64,
+          "dmxTo": 79,
+          "color": {
+            "hue": 0.08366013,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red & Green (Light Yellow)",
+          "dmxFrom": 80,
+          "dmxTo": 95,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red & Blue (Deep Purple)",
+          "dmxFrom": 96,
+          "dmxTo": 111,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red & Amber (Dark Orange)",
+          "dmxFrom": 112,
+          "dmxTo": 127,
+          "color": {
+            "hue": 0.08366013,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green & Blue (Teal)",
+          "dmxFrom": 128,
+          "dmxTo": 143,
+          "color": {
+            "hue": 0.5,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green & Amber (Yellow Green)",
+          "dmxFrom": 144,
+          "dmxTo": 159,
+          "color": {
+            "hue": 0.22222222,
+            "saturation": 0.6
+          }
+        },
+        {
+          "name": "Red & Green & Blue (Purple-White)",
+          "dmxFrom": 176,
+          "dmxTo": 191,
+          "color": {
+            "hue": 0.7471264,
+            "saturation": 0.24576269
+          }
+        },
+        {
+          "name": "Red & Green & Amber (Orange - Yellow)",
+          "dmxFrom": 192,
+          "dmxTo": 207,
+          "color": {
+            "hue": 0.14331724,
+            "saturation": 0.87711865
+          }
+        },
+        {
+          "name": "Red & Blue & Amber (Purple)",
+          "dmxFrom": 208,
+          "dmxTo": 223,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red & Green & Blue & Amber (Off White)",
+          "dmxFrom": 240,
+          "dmxTo": 255,
+          "color": {
+            "hue": 0.7647059,
+            "saturation": 0.14107883
+          }
+        }
+      ]
+    }
+  ]
+}

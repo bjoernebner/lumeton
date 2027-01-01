@@ -1,0 +1,15 @@
+<!-- The app hides the overflow of the body, but Storybook has to scroll. -->
+<style>
+  html,
+  body {
+    overflow: auto !important;
+    height: auto !important;
+    background: var(--ui-panel) !important;
+  }
+  .docs-story {
+    background: var(--ui-panel);
+  }
+  #storybook-root {
+    height: auto !important;
+  }
+</style>

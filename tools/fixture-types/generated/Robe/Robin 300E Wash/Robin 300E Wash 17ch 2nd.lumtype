@@ -1,0 +1,310 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Robe",
+  "parts": [],
+  "defaults": [
+    127,
+    255,
+    127,
+    255,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    47,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1,
+            "fine": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -270.0,
+        "toDeg": 270.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 3,
+            "fine": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -130.0,
+        "toDeg": 130.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 17
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorMixer",
+      "colorSpace": "cmy",
+      "ranges": {
+        "cyan": {
+          "ch": {
+            "coarse": 8
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "magenta": {
+          "ch": {
+            "coarse": 9
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "yellow": {
+          "ch": {
+            "coarse": 10
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 7
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 0,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Deep red (99011881)",
+          "dmxFrom": 16,
+          "dmxTo": 16,
+          "color": {
+            "hue": 0.012152777,
+            "saturation": 0.8495575
+          }
+        },
+        {
+          "name": "Deep blue (99011882)",
+          "dmxFrom": 32,
+          "dmxTo": 32,
+          "color": {
+            "hue": 0.5887574,
+            "saturation": 0.9883041
+          }
+        },
+        {
+          "name": "Orange (99011884)",
+          "dmxFrom": 48,
+          "dmxTo": 48,
+          "color": {
+            "hue": 0.08239701,
+            "saturation": 0.6980392
+          }
+        },
+        {
+          "name": "Green (99011883)",
+          "dmxFrom": 64,
+          "dmxTo": 64,
+          "color": {
+            "hue": 0.41033137,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Light red (99011887)",
+          "dmxFrom": 80,
+          "dmxTo": 80,
+          "color": {
+            "hue": 0.013089004,
+            "saturation": 0.7490196
+          }
+        },
+        {
+          "name": "Amber (99011886)",
+          "dmxFrom": 96,
+          "dmxTo": 96,
+          "color": {
+            "hue": 0.112689406,
+            "saturation": 0.69019604
+          }
+        },
+        {
+          "name": "UV (99011885)",
+          "dmxFrom": 112,
+          "dmxTo": 112,
+          "color": {
+            "hue": 0.64285713,
+            "saturation": 0.74336284
+          }
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 128,
+          "dmxTo": 129,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Deep red (99011881)",
+          "dmxFrom": 130,
+          "dmxTo": 137,
+          "color": {
+            "hue": 0.012152777,
+            "saturation": 0.8495575
+          }
+        },
+        {
+          "name": "Deep blue (99011882)",
+          "dmxFrom": 138,
+          "dmxTo": 145,
+          "color": {
+            "hue": 0.5887574,
+            "saturation": 0.9883041
+          }
+        },
+        {
+          "name": "Orange (99011884)",
+          "dmxFrom": 146,
+          "dmxTo": 153,
+          "color": {
+            "hue": 0.08239701,
+            "saturation": 0.6980392
+          }
+        },
+        {
+          "name": "Green (99011883)",
+          "dmxFrom": 154,
+          "dmxTo": 163,
+          "color": {
+            "hue": 0.41033137,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Light red (99011887)",
+          "dmxFrom": 164,
+          "dmxTo": 171,
+          "color": {
+            "hue": 0.013089004,
+            "saturation": 0.7490196
+          }
+        },
+        {
+          "name": "Amber (99011886)",
+          "dmxFrom": 172,
+          "dmxTo": 181,
+          "color": {
+            "hue": 0.112689406,
+            "saturation": 0.69019604
+          }
+        },
+        {
+          "name": "UV (99011885)",
+          "dmxFrom": 182,
+          "dmxTo": 189,
+          "color": {
+            "hue": 0.64285713,
+            "saturation": 0.74336284
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "colorTemperature",
+      "range": {
+        "ch": {
+          "coarse": 11
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "zoom",
+      "range": {
+        "ch": {
+          "coarse": 14
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 16
+        },
+        "dmxFrom": 64,
+        "dmxTo": 95
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 64,
+          "dmxTo": 95
+        },
+        {
+          "name": "Closed (Lamp power = 180W)",
+          "dmxFrom": 0,
+          "dmxTo": 31,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 32,
+          "dmxTo": 63
+        },
+        {
+          "name": "Open (Lamp power = 180W)",
+          "dmxFrom": 96,
+          "dmxTo": 127
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 224,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

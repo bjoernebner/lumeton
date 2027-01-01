@@ -1,0 +1,236 @@
+{
+  "formatVersion": 1,
+  "description": "A swing that turns hard. Swing with a Triangle in place of the Sine.",
+  "type": "motion",
+  "nodes": [
+    {
+      "id": "52024d91-565a-5c0e-8dde-c108c5ca6833",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "ab8b1a00-add0-546e-bf07-9d36bace9268",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 2,
+                "denominator": 1
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "d1ee8723-7662-541c-ab5d-353c7339ffa2",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "bb36720c-2e34-5a85-a559-489f893de53a",
+            "name": "Size",
+            "default": {
+              "percent": 0.2
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "e2326ddd-157d-538b-82d2-d172cb994628",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "3368ded5-8dd1-51eb-bbd9-4b1c9e1e7605",
+            "name": "Spread",
+            "default": {
+              "percent": 0.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "00e29438-82b0-5930-bcb4-43bf11686e9c",
+      "type": "Control",
+      "control": {
+        "kind": "motion",
+        "parameters": [
+          {
+            "id": "699763c8-a8fd-560b-bb92-e76f04d9061b",
+            "name": "Pan",
+            "default": {
+              "percent": 0.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "aa68dbf0-8307-528b-8f3e-7fb8b339bbf0",
+      "type": "Control",
+      "control": {
+        "kind": "motion",
+        "parameters": [
+          {
+            "id": "ee152783-3d6b-5ee5-a43b-a6fc4341e0e1",
+            "name": "Tilt",
+            "default": {
+              "percent": 0.4
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "e5c04bae-2656-5344-a855-eafdf46cea94",
+      "type": "Place",
+      "place": {
+        "form": "line"
+      }
+    },
+    {
+      "id": "5a4594f0-016a-59a9-b151-b364de315a34",
+      "type": "Spread",
+      "position": {
+        "x": 40.0,
+        "y": 80.0
+      },
+      "label": "Phase per light",
+      "pins": {
+        "phase": {
+          "wire": {
+            "node": "52024d91-565a-5c0e-8dde-c108c5ca6833",
+            "result": "phase"
+          }
+        },
+        "position": {
+          "wire": {
+            "node": "e5c04bae-2656-5344-a855-eafdf46cea94",
+            "result": "x"
+          }
+        },
+        "spread": {
+          "wire": {
+            "node": "e2326ddd-157d-538b-82d2-d172cb994628",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "defc0db1-bc07-51ea-a23e-f3e96ed16bcf",
+      "type": "Triangle",
+      "position": {
+        "x": 280.0,
+        "y": 80.0
+      },
+      "pins": {
+        "phase": {
+          "wire": {
+            "node": "5a4594f0-016a-59a9-b151-b364de315a34",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "d4016895-e3b0-5aae-b19d-4ba97fc8f4b3",
+      "type": "Multiply",
+      "position": {
+        "x": 40.0,
+        "y": 260.0
+      },
+      "label": "Tilt half",
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "d1ee8723-7662-541c-ab5d-353c7339ffa2",
+            "result": "out"
+          }
+        },
+        "b": {
+          "assign": {
+            "percent": 0.5
+          }
+        }
+      }
+    },
+    {
+      "id": "294acb4e-ef0d-5142-ba8f-fc89aa3ef2a1",
+      "type": "Mix",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "label": "Around Pan",
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "00e29438-82b0-5930-bcb4-43bf11686e9c",
+            "result": "out"
+          }
+        },
+        "amount": {
+          "wire": {
+            "node": "d1ee8723-7662-541c-ab5d-353c7339ffa2",
+            "result": "out"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "defc0db1-bc07-51ea-a23e-f3e96ed16bcf",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "8237d71c-54f6-5822-8a57-86180c1f48cc",
+      "type": "Mix",
+      "position": {
+        "x": 520.0,
+        "y": 200.0
+      },
+      "label": "Around Tilt",
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "aa68dbf0-8307-528b-8f3e-7fb8b339bbf0",
+            "result": "out"
+          }
+        },
+        "amount": {
+          "wire": {
+            "node": "d4016895-e3b0-5aae-b19d-4ba97fc8f4b3",
+            "result": "out"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "defc0db1-bc07-51ea-a23e-f3e96ed16bcf",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "pan": {
+      "wire": {
+        "node": "294acb4e-ef0d-5142-ba8f-fc89aa3ef2a1",
+        "result": "out"
+      }
+    },
+    "tilt": {
+      "wire": {
+        "node": "8237d71c-54f6-5822-8a57-86180c1f48cc",
+        "result": "out"
+      }
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Eurolite",
+  "parts": [],
+  "defaults": [
+    128,
+    128,
+    0,
+    0,
+    15
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -90.0,
+        "toDeg": 90.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -45.0,
+        "toDeg": 45.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "onOff",
+      "ch": {
+        "coarse": 5
+      },
+      "settings": [
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 14,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 15,
+          "dmxTo": 15
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 251,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 5
+        },
+        "dmxFrom": 16,
+        "dmxTo": 250
+      },
+      "settings": []
+    }
+  ]
+}

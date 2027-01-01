@@ -1,0 +1,280 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Showtec",
+  "parts": [],
+  "defaults": [
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 1
+      },
+      "settings": [
+        {
+          "name": "Macro 1",
+          "dmxFrom": 0,
+          "dmxTo": 8,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Macro 2",
+          "dmxFrom": 9,
+          "dmxTo": 17,
+          "color": {
+            "hue": 0.03267974,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Macro 3",
+          "dmxFrom": 18,
+          "dmxTo": 26,
+          "color": {
+            "hue": 0.09803922,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Macro 4",
+          "dmxFrom": 27,
+          "dmxTo": 35,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Macro 5",
+          "dmxFrom": 36,
+          "dmxTo": 44,
+          "color": {
+            "hue": 0.20261438,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Macro 6",
+          "dmxFrom": 45,
+          "dmxTo": 53,
+          "color": {
+            "hue": 0.26797387,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Macro 7",
+          "dmxFrom": 54,
+          "dmxTo": 62,
+          "color": {
+            "hue": 0.30718955,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Macro 8",
+          "dmxFrom": 63,
+          "dmxTo": 71,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Macro 9",
+          "dmxFrom": 72,
+          "dmxTo": 80,
+          "color": {
+            "hue": 0.36601308,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Macro 10",
+          "dmxFrom": 81,
+          "dmxTo": 89,
+          "color": {
+            "hue": 0.43137255,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Macro 11",
+          "dmxFrom": 90,
+          "dmxTo": 98,
+          "color": {
+            "hue": 0.5,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Macro 12",
+          "dmxFrom": 99,
+          "dmxTo": 107,
+          "color": {
+            "hue": 0.5686274,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Macro 13",
+          "dmxFrom": 108,
+          "dmxTo": 116,
+          "color": {
+            "hue": 0.6339869,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Macro 14",
+          "dmxFrom": 117,
+          "dmxTo": 125,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Macro 15",
+          "dmxFrom": 126,
+          "dmxTo": 134,
+          "color": {
+            "hue": 0.69934636,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Macro 16",
+          "dmxFrom": 135,
+          "dmxTo": 143,
+          "color": {
+            "hue": 0.7647059,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Macro 17",
+          "dmxFrom": 144,
+          "dmxTo": 152,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Macro 18",
+          "dmxFrom": 153,
+          "dmxTo": 161,
+          "color": {
+            "hue": 0.96212125,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Macro 19",
+          "dmxFrom": 162,
+          "dmxTo": 170,
+          "color": {
+            "hue": 0.9166667,
+            "saturation": 0.6666667
+          }
+        },
+        {
+          "name": "Macro 20",
+          "dmxFrom": 171,
+          "dmxTo": 179,
+          "color": {
+            "hue": 0.5392157,
+            "saturation": 0.7727273
+          }
+        },
+        {
+          "name": "Macro 21",
+          "dmxFrom": 180,
+          "dmxTo": 188,
+          "color": {
+            "hue": 0.38235295,
+            "saturation": 0.7727273
+          }
+        },
+        {
+          "name": "Macro 22",
+          "dmxFrom": 189,
+          "dmxTo": 197,
+          "color": {
+            "hue": 0.21969695,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Macro 23",
+          "dmxFrom": 198,
+          "dmxTo": 206,
+          "color": {
+            "hue": 0.780303,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Macro 24",
+          "dmxFrom": 207,
+          "dmxTo": 215,
+          "color": {
+            "hue": 0.53030306,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Macro 25",
+          "dmxFrom": 216,
+          "dmxTo": 224,
+          "color": {
+            "hue": 0.37121212,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Macro 26",
+          "dmxFrom": 225,
+          "dmxTo": 233,
+          "color": {
+            "hue": 0.049019605,
+            "saturation": 0.7727273
+          }
+        },
+        {
+          "name": "Macro 27",
+          "dmxFrom": 234,
+          "dmxTo": 242,
+          "color": {
+            "hue": 0.1388889,
+            "saturation": 0.54545456
+          }
+        },
+        {
+          "name": "Macro 28",
+          "dmxFrom": 243,
+          "dmxTo": 251,
+          "color": {
+            "hue": 0.11111111,
+            "saturation": 0.3333333
+          }
+        },
+        {
+          "name": "Macro 29",
+          "dmxFrom": 252,
+          "dmxTo": 255,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        }
+      ]
+    }
+  ]
+}

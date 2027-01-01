@@ -1,0 +1,440 @@
+{
+  "formatVersion": 1,
+  "width": 5.0,
+  "depth": 4.0,
+  "height": 2.8,
+  "universes": [
+    1
+  ],
+  "fixtureTypes": [
+    {
+      "id": "96ceb6f7-ebf9-5f88-9eea-dee3187c7c41",
+      "manufacturer": "cameo",
+      "name": "Flat PAR Can Tri 7x 3W IR 6ch",
+      "parts": [],
+      "defaults": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "capabilities": [
+        {
+          "id": "c86e32f8-32ec-5b5b-8073-17357c499444",
+          "kind": "dim",
+          "range": {
+            "ch": {
+              "coarse": 1
+            },
+            "dmxFrom": 0,
+            "dmxTo": 255
+          },
+          "settings": []
+        },
+        {
+          "id": "63f72cec-caf1-572a-be6b-b0c2ea3eb8a1",
+          "kind": "colorMixer",
+          "colorSpace": "rgb",
+          "ranges": {
+            "red": {
+              "ch": {
+                "coarse": 3
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            },
+            "green": {
+              "ch": {
+                "coarse": 4
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            },
+            "blue": {
+              "ch": {
+                "coarse": 5
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            }
+          }
+        },
+        {
+          "id": "b209df7b-b647-5fe0-a122-944da0810418",
+          "kind": "strobe",
+          "range": {
+            "ch": {
+              "coarse": 2
+            },
+            "dmxFrom": 1,
+            "dmxTo": 255
+          },
+          "settings": [
+            {
+              "name": "Strobe",
+              "dmxFrom": 1,
+              "dmxTo": 255
+            },
+            {
+              "name": "Open",
+              "dmxFrom": 0,
+              "dmxTo": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "16277725-3f4a-5dd0-9174-4e10620e003a",
+      "number": 1,
+      "fixtureTypeId": "96ceb6f7-ebf9-5f88-9eea-dee3187c7c41",
+      "startAddress": {
+        "universe": 1,
+        "address": 1
+      },
+      "x": -2.35,
+      "y": -1.8,
+      "z": 2.4,
+      "rotationXDeg": 55.0,
+      "rotationYDeg": 0.0,
+      "rotationZDeg": -35.0,
+      "capabilityInstances": [
+        {
+          "id": "46cd913a-49d6-5df7-a269-ac16ef7953f8",
+          "capabilityId": "c86e32f8-32ec-5b5b-8073-17357c499444"
+        },
+        {
+          "id": "fa213cf5-c11c-5eb0-aff1-f00acfc7a10e",
+          "capabilityId": "63f72cec-caf1-572a-be6b-b0c2ea3eb8a1"
+        },
+        {
+          "id": "70cdf580-b2a8-56e5-88b4-bf20b36f25a6",
+          "capabilityId": "b209df7b-b647-5fe0-a122-944da0810418"
+        }
+      ]
+    },
+    {
+      "id": "2ad19986-cf79-5ac2-834f-c384ac7a023d",
+      "number": 2,
+      "fixtureTypeId": "96ceb6f7-ebf9-5f88-9eea-dee3187c7c41",
+      "startAddress": {
+        "universe": 1,
+        "address": 7
+      },
+      "x": -2.05,
+      "y": -1.8,
+      "z": 2.4,
+      "rotationXDeg": 55.0,
+      "rotationYDeg": 0.0,
+      "rotationZDeg": -35.0,
+      "capabilityInstances": [
+        {
+          "id": "bf8ed1d1-1869-522d-9c16-06905de15c34",
+          "capabilityId": "c86e32f8-32ec-5b5b-8073-17357c499444"
+        },
+        {
+          "id": "e6069014-06df-543b-89d9-1a6a3b440baa",
+          "capabilityId": "63f72cec-caf1-572a-be6b-b0c2ea3eb8a1"
+        },
+        {
+          "id": "7f207658-7a81-5c46-8e77-ae998db76840",
+          "capabilityId": "b209df7b-b647-5fe0-a122-944da0810418"
+        }
+      ]
+    },
+    {
+      "id": "1a235481-ee49-564e-bbba-d5e7e5d75d6b",
+      "number": 3,
+      "fixtureTypeId": "96ceb6f7-ebf9-5f88-9eea-dee3187c7c41",
+      "startAddress": {
+        "universe": 1,
+        "address": 13
+      },
+      "x": -1.75,
+      "y": -1.8,
+      "z": 2.4,
+      "rotationXDeg": 55.0,
+      "rotationYDeg": 0.0,
+      "rotationZDeg": -35.0,
+      "capabilityInstances": [
+        {
+          "id": "15dd4bc8-f519-52cc-a357-1b006e076556",
+          "capabilityId": "c86e32f8-32ec-5b5b-8073-17357c499444"
+        },
+        {
+          "id": "32c44f37-9c5c-5c64-90fe-a329cc59a5cc",
+          "capabilityId": "63f72cec-caf1-572a-be6b-b0c2ea3eb8a1"
+        },
+        {
+          "id": "2ac0356a-13a5-5ff7-b883-5ceacd3965e1",
+          "capabilityId": "b209df7b-b647-5fe0-a122-944da0810418"
+        }
+      ]
+    },
+    {
+      "id": "fde5f719-8c7c-593f-977b-ef54e432b5d8",
+      "number": 4,
+      "fixtureTypeId": "96ceb6f7-ebf9-5f88-9eea-dee3187c7c41",
+      "startAddress": {
+        "universe": 1,
+        "address": 19
+      },
+      "x": -1.45,
+      "y": -1.8,
+      "z": 2.4,
+      "rotationXDeg": 55.0,
+      "rotationYDeg": 0.0,
+      "rotationZDeg": -35.0,
+      "capabilityInstances": [
+        {
+          "id": "f2f71082-d40a-5a35-9f7d-31159db9bcea",
+          "capabilityId": "c86e32f8-32ec-5b5b-8073-17357c499444"
+        },
+        {
+          "id": "780f3bff-d6ef-5d7e-acb8-c99e869af612",
+          "capabilityId": "63f72cec-caf1-572a-be6b-b0c2ea3eb8a1"
+        },
+        {
+          "id": "a31208fe-5065-5e7a-8a48-e4739305c6b0",
+          "capabilityId": "b209df7b-b647-5fe0-a122-944da0810418"
+        }
+      ]
+    },
+    {
+      "id": "5a280898-fc0f-5c38-8130-87e7177d3d2d",
+      "number": 5,
+      "fixtureTypeId": "96ceb6f7-ebf9-5f88-9eea-dee3187c7c41",
+      "startAddress": {
+        "universe": 1,
+        "address": 25
+      },
+      "x": 1.45,
+      "y": -1.8,
+      "z": 2.4,
+      "rotationXDeg": 55.0,
+      "rotationYDeg": 0.0,
+      "rotationZDeg": 35.0,
+      "capabilityInstances": [
+        {
+          "id": "641b0dec-4ec6-5f28-8b4b-94e866252593",
+          "capabilityId": "c86e32f8-32ec-5b5b-8073-17357c499444"
+        },
+        {
+          "id": "304dedfb-d747-50b3-8c99-a699796fde87",
+          "capabilityId": "63f72cec-caf1-572a-be6b-b0c2ea3eb8a1"
+        },
+        {
+          "id": "20e153a3-042e-5bf4-9da8-c3ffeb9fbab7",
+          "capabilityId": "b209df7b-b647-5fe0-a122-944da0810418"
+        }
+      ]
+    },
+    {
+      "id": "a7cafcb3-fd06-5ee3-bc4d-61b00e3e8bad",
+      "number": 6,
+      "fixtureTypeId": "96ceb6f7-ebf9-5f88-9eea-dee3187c7c41",
+      "startAddress": {
+        "universe": 1,
+        "address": 31
+      },
+      "x": 1.75,
+      "y": -1.8,
+      "z": 2.4,
+      "rotationXDeg": 55.0,
+      "rotationYDeg": 0.0,
+      "rotationZDeg": 35.0,
+      "capabilityInstances": [
+        {
+          "id": "30db4e35-ac55-5560-b63c-b956c07992b1",
+          "capabilityId": "c86e32f8-32ec-5b5b-8073-17357c499444"
+        },
+        {
+          "id": "3a0a881c-91fb-54a6-9449-8c109c0f9b8c",
+          "capabilityId": "63f72cec-caf1-572a-be6b-b0c2ea3eb8a1"
+        },
+        {
+          "id": "32d99fe7-e2ec-5544-b836-bc3588c9231f",
+          "capabilityId": "b209df7b-b647-5fe0-a122-944da0810418"
+        }
+      ]
+    },
+    {
+      "id": "0c2f2988-ec99-56e3-8a85-ff706c993795",
+      "number": 7,
+      "fixtureTypeId": "96ceb6f7-ebf9-5f88-9eea-dee3187c7c41",
+      "startAddress": {
+        "universe": 1,
+        "address": 37
+      },
+      "x": 2.05,
+      "y": -1.8,
+      "z": 2.4,
+      "rotationXDeg": 55.0,
+      "rotationYDeg": 0.0,
+      "rotationZDeg": 35.0,
+      "capabilityInstances": [
+        {
+          "id": "63c92ea8-eaab-5476-b53c-ae8c83c2f85b",
+          "capabilityId": "c86e32f8-32ec-5b5b-8073-17357c499444"
+        },
+        {
+          "id": "bd1b09f4-1e3c-573e-9aa3-c95c416a6aa9",
+          "capabilityId": "63f72cec-caf1-572a-be6b-b0c2ea3eb8a1"
+        },
+        {
+          "id": "5680189f-fd44-58b2-a43f-3284accc3be2",
+          "capabilityId": "b209df7b-b647-5fe0-a122-944da0810418"
+        }
+      ]
+    },
+    {
+      "id": "794c5894-de71-5db0-992e-bfa5d6790254",
+      "number": 8,
+      "fixtureTypeId": "96ceb6f7-ebf9-5f88-9eea-dee3187c7c41",
+      "startAddress": {
+        "universe": 1,
+        "address": 43
+      },
+      "x": 2.35,
+      "y": -1.8,
+      "z": 2.4,
+      "rotationXDeg": 55.0,
+      "rotationYDeg": 0.0,
+      "rotationZDeg": 35.0,
+      "capabilityInstances": [
+        {
+          "id": "978ec246-70d9-5f48-b843-150d7d36c563",
+          "capabilityId": "c86e32f8-32ec-5b5b-8073-17357c499444"
+        },
+        {
+          "id": "0e5c894d-998d-5775-8d78-6a11f9a58f40",
+          "capabilityId": "63f72cec-caf1-572a-be6b-b0c2ea3eb8a1"
+        },
+        {
+          "id": "1be41c3d-2de4-5973-ab18-bb163e2ffe08",
+          "capabilityId": "b209df7b-b647-5fe0-a122-944da0810418"
+        }
+      ]
+    },
+    {
+      "id": "79bc802e-4806-524a-a14e-6009f0f4241a",
+      "number": 11,
+      "fixtureTypeId": "96ceb6f7-ebf9-5f88-9eea-dee3187c7c41",
+      "startAddress": {
+        "universe": 1,
+        "address": 49
+      },
+      "x": -1.8,
+      "y": 1.7,
+      "z": 0.15,
+      "rotationXDeg": -150.0,
+      "rotationYDeg": 0.0,
+      "rotationZDeg": 0.0,
+      "capabilityInstances": [
+        {
+          "id": "5a859f10-242c-54df-9717-853655496487",
+          "capabilityId": "c86e32f8-32ec-5b5b-8073-17357c499444"
+        },
+        {
+          "id": "acc8a897-af8a-5d72-9afa-f32c98afb7f9",
+          "capabilityId": "63f72cec-caf1-572a-be6b-b0c2ea3eb8a1"
+        },
+        {
+          "id": "514222f5-64cd-50c1-95b0-5628b35d536d",
+          "capabilityId": "b209df7b-b647-5fe0-a122-944da0810418"
+        }
+      ]
+    },
+    {
+      "id": "ea0911a4-8279-587e-a077-bbc6460f3276",
+      "number": 12,
+      "fixtureTypeId": "96ceb6f7-ebf9-5f88-9eea-dee3187c7c41",
+      "startAddress": {
+        "universe": 1,
+        "address": 55
+      },
+      "x": -0.6,
+      "y": 1.7,
+      "z": 0.15,
+      "rotationXDeg": -150.0,
+      "rotationYDeg": 0.0,
+      "rotationZDeg": 0.0,
+      "capabilityInstances": [
+        {
+          "id": "2087c35b-31f9-5836-b6c4-d643928c42c9",
+          "capabilityId": "c86e32f8-32ec-5b5b-8073-17357c499444"
+        },
+        {
+          "id": "8ca6fd64-82b4-5d02-983f-c8271f3f52b1",
+          "capabilityId": "63f72cec-caf1-572a-be6b-b0c2ea3eb8a1"
+        },
+        {
+          "id": "9aab5d80-cdf0-5fde-99ff-74ca9300182d",
+          "capabilityId": "b209df7b-b647-5fe0-a122-944da0810418"
+        }
+      ]
+    },
+    {
+      "id": "203f12ff-49a3-57c1-8c62-afb231b5bfde",
+      "number": 13,
+      "fixtureTypeId": "96ceb6f7-ebf9-5f88-9eea-dee3187c7c41",
+      "startAddress": {
+        "universe": 1,
+        "address": 61
+      },
+      "x": 0.6,
+      "y": 1.7,
+      "z": 0.15,
+      "rotationXDeg": -150.0,
+      "rotationYDeg": 0.0,
+      "rotationZDeg": 0.0,
+      "capabilityInstances": [
+        {
+          "id": "6e55b4c0-f8fe-5b4a-932f-eaaab1761409",
+          "capabilityId": "c86e32f8-32ec-5b5b-8073-17357c499444"
+        },
+        {
+          "id": "f62db77d-e6fc-5538-b979-9be111d0c2b6",
+          "capabilityId": "63f72cec-caf1-572a-be6b-b0c2ea3eb8a1"
+        },
+        {
+          "id": "a88c23d6-60b3-5c18-941c-00e81246127a",
+          "capabilityId": "b209df7b-b647-5fe0-a122-944da0810418"
+        }
+      ]
+    },
+    {
+      "id": "763fe51e-0a96-5173-ac5a-216ddf3fb7f1",
+      "number": 14,
+      "fixtureTypeId": "96ceb6f7-ebf9-5f88-9eea-dee3187c7c41",
+      "startAddress": {
+        "universe": 1,
+        "address": 67
+      },
+      "x": 1.8,
+      "y": 1.7,
+      "z": 0.15,
+      "rotationXDeg": -150.0,
+      "rotationYDeg": 0.0,
+      "rotationZDeg": 0.0,
+      "capabilityInstances": [
+        {
+          "id": "ec593b71-442e-5718-bfaa-13b5a6fc5604",
+          "capabilityId": "c86e32f8-32ec-5b5b-8073-17357c499444"
+        },
+        {
+          "id": "a71ff26a-7e70-5868-a4af-fc6b7c74844a",
+          "capabilityId": "63f72cec-caf1-572a-be6b-b0c2ea3eb8a1"
+        },
+        {
+          "id": "130ca053-a04a-5a70-ab17-f7d25e5bc5cc",
+          "capabilityId": "b209df7b-b647-5fe0-a122-944da0810418"
+        }
+      ]
+    }
+  ]
+}

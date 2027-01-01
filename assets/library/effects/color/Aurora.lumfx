@@ -1,0 +1,275 @@
+{
+  "formatVersion": 1,
+  "description": "Green, turquoise and violet in slow veils. Ocean with a Multiply that stretches the patches into tall veils.",
+  "type": "color",
+  "nodes": [
+    {
+      "id": "8b754b33-cfa7-5a8a-81e6-332c206cae38",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "327c23e2-f0ee-5f9c-a978-845e5a3c6817",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 16,
+                "denominator": 1
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "71e481e8-b088-53e6-b57e-42f6d88a1200",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "dfb95259-ff7f-5786-b90a-107ebac67a26",
+            "name": "Size",
+            "default": {
+              "percent": 0.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "dfa84618-b5f7-5215-9214-c5fd6196cf75",
+      "type": "Place",
+      "place": {
+        "form": "area"
+      }
+    },
+    {
+      "id": "02fa6021-88fa-5945-b299-66db0a63bd87",
+      "type": "Multiply",
+      "position": {
+        "x": 40.0,
+        "y": 180.0
+      },
+      "label": "Tall veils",
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "dfa84618-b5f7-5215-9214-c5fd6196cf75",
+            "result": "y"
+          }
+        },
+        "b": {
+          "assign": {
+            "percent": 0.35
+          }
+        }
+      }
+    },
+    {
+      "id": "e8dccfd4-798f-5db3-9075-1d031cfd510b",
+      "type": "PhaseShift",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Quarter turn on",
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "8b754b33-cfa7-5a8a-81e6-332c206cae38",
+            "result": "phase"
+          }
+        },
+        "shift": {
+          "assign": {
+            "percent": 0.25
+          }
+        }
+      }
+    },
+    {
+      "id": "c43d6fb3-13d7-5536-b8fb-27d5d81aedc6",
+      "type": "Sine",
+      "position": {
+        "x": 40.0,
+        "y": 320.0
+      },
+      "pins": {
+        "phase": {
+          "wire": {
+            "node": "8b754b33-cfa7-5a8a-81e6-332c206cae38",
+            "result": "phase"
+          }
+        }
+      }
+    },
+    {
+      "id": "c4accfcf-0826-5e11-ae7b-04e34081a43b",
+      "type": "Sine",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "pins": {
+        "phase": {
+          "wire": {
+            "node": "e8dccfd4-798f-5db3-9075-1d031cfd510b",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "59fdc327-80b1-5cae-afa7-cb534dd85280",
+      "type": "Mix",
+      "position": {
+        "x": 280.0,
+        "y": 180.0
+      },
+      "label": "Circle X",
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "dfa84618-b5f7-5215-9214-c5fd6196cf75",
+            "result": "x"
+          }
+        },
+        "amount": {
+          "assign": {
+            "percent": 0.7
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "c43d6fb3-13d7-5536-b8fb-27d5d81aedc6",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "8d1c5915-3eb5-5ed8-8bc5-f89d9b4420a1",
+      "type": "Mix",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "label": "Circle Y",
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "02fa6021-88fa-5945-b299-66db0a63bd87",
+            "result": "out"
+          }
+        },
+        "amount": {
+          "assign": {
+            "percent": 0.7
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "c4accfcf-0826-5e11-ae7b-04e34081a43b",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "e7f7bbc7-1faa-54ac-b495-20e02a5049bd",
+      "type": "Invert",
+      "position": {
+        "x": 40.0,
+        "y": 440.0
+      },
+      "label": "Bigger patches",
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "71e481e8-b088-53e6-b57e-42f6d88a1200",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "43cd8804-e7cc-5e33-bd3f-142257dd83b3",
+      "type": "PerlinNoise",
+      "position": {
+        "x": 760.0,
+        "y": 40.0
+      },
+      "seed": 0,
+      "pins": {
+        "grain": {
+          "wire": {
+            "node": "e7f7bbc7-1faa-54ac-b495-20e02a5049bd",
+            "result": "out"
+          }
+        },
+        "x": {
+          "wire": {
+            "node": "59fdc327-80b1-5cae-afa7-cb534dd85280",
+            "result": "out"
+          }
+        },
+        "y": {
+          "wire": {
+            "node": "8d1c5915-3eb5-5ed8-8bc5-f89d9b4420a1",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "60445211-476c-5b9e-a227-cd23e9146ba6",
+      "type": "Gradient",
+      "position": {
+        "x": 1000.0,
+        "y": 40.0
+      },
+      "label": "Green to violet",
+      "stops": [
+        {
+          "position": 0.25,
+          "hue": 0.3611111,
+          "saturation": 1.0
+        },
+        {
+          "position": 0.48,
+          "hue": 0.46666667,
+          "saturation": 1.0
+        },
+        {
+          "position": 0.75,
+          "hue": 0.7638889,
+          "saturation": 0.9
+        }
+      ],
+      "pins": {
+        "position": {
+          "wire": {
+            "node": "43cd8804-e7cc-5e33-bd3f-142257dd83b3",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "hue": {
+      "wire": {
+        "node": "60445211-476c-5b9e-a227-cd23e9146ba6",
+        "result": "hue"
+      }
+    },
+    "saturation": {
+      "wire": {
+        "node": "60445211-476c-5b9e-a227-cd23e9146ba6",
+        "result": "saturation"
+      }
+    }
+  }
+}

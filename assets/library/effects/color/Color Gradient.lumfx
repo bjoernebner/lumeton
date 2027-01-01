@@ -1,0 +1,62 @@
+{
+  "formatVersion": 1,
+  "description": "A fixed gradient along the line. The place is the position on the Gradient.",
+  "type": "color",
+  "nodes": [
+    {
+      "id": "b5b6ef3a-6e8f-5901-8746-4e444636c05a",
+      "type": "Place",
+      "place": {
+        "form": "line"
+      }
+    },
+    {
+      "id": "cc48d395-7f6f-5fec-8249-c15b4b01715c",
+      "type": "Gradient",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Cyan, blue, magenta",
+      "stops": [
+        {
+          "position": 0.0,
+          "hue": 0.5138889,
+          "saturation": 1.0
+        },
+        {
+          "position": 0.5,
+          "hue": 0.6666667,
+          "saturation": 1.0
+        },
+        {
+          "position": 1.0,
+          "hue": 0.8888889,
+          "saturation": 1.0
+        }
+      ],
+      "pins": {
+        "position": {
+          "wire": {
+            "node": "b5b6ef3a-6e8f-5901-8746-4e444636c05a",
+            "result": "x"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "hue": {
+      "wire": {
+        "node": "cc48d395-7f6f-5fec-8249-c15b4b01715c",
+        "result": "hue"
+      }
+    },
+    "saturation": {
+      "wire": {
+        "node": "cc48d395-7f6f-5fec-8249-c15b4b01715c",
+        "result": "saturation"
+      }
+    }
+  }
+}

@@ -1,0 +1,599 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Vari-Lite",
+  "parts": [],
+  "defaults": [
+    0,
+    127,
+    127,
+    127,
+    127,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    127,
+    255,
+    0,
+    0,
+    127,
+    255,
+    0,
+    0,
+    127,
+    255,
+    0,
+    0,
+    127,
+    255,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    128,
+    0,
+    127,
+    255,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 2,
+            "fine": 3
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -270.0,
+        "toDeg": 270.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 4,
+            "fine": 5
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -135.0,
+        "toDeg": 135.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorMixer",
+      "colorSpace": "cmy",
+      "ranges": {
+        "cyan": {
+          "ch": {
+            "coarse": 11
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "magenta": {
+          "ch": {
+            "coarse": 13
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "yellow": {
+          "ch": {
+            "coarse": 12
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "colorTemperature",
+      "range": {
+        "ch": {
+          "coarse": 14
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "focus",
+      "range": {
+        "ch": {
+          "coarse": 6,
+          "fine": 7
+        },
+        "dmxFrom": 0,
+        "dmxTo": 65535
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "zoom",
+      "range": {
+        "ch": {
+          "coarse": 8,
+          "fine": 9
+        },
+        "dmxFrom": 0,
+        "dmxTo": 65535
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 19
+        },
+        "dmxFrom": 0,
+        "dmxTo": 120
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 5
+        },
+        {
+          "name": "Gobo 1 (Alpha Waves) Index",
+          "dmxFrom": 6,
+          "dmxTo": 10,
+          "image": "Gobo 1 (Alpha Waves) Index"
+        },
+        {
+          "name": "Gobo 2 (Leafy Breakup) Index",
+          "dmxFrom": 11,
+          "dmxTo": 15,
+          "image": "Gobo 2 (Leafy Breakup) Index"
+        },
+        {
+          "name": "Gobo 3 (Neurons V2) Index",
+          "dmxFrom": 16,
+          "dmxTo": 20,
+          "image": "Gobo 3 (Neurons V2) Index"
+        },
+        {
+          "name": "Gobo 4 (Night Sky) Index",
+          "dmxFrom": 21,
+          "dmxTo": 25,
+          "image": "Gobo 4 (Night Sky) Index"
+        },
+        {
+          "name": "Gobo 5 (Bricked Out) Index",
+          "dmxFrom": 26,
+          "dmxTo": 30,
+          "image": "Gobo 5 (Bricked Out) Index"
+        },
+        {
+          "name": "Gobo 6 (On The Rocks) Index",
+          "dmxFrom": 31,
+          "dmxTo": 35,
+          "image": "Gobo 6 (On The Rocks) Index"
+        },
+        {
+          "name": "Gobo 7 (Droplets) Index",
+          "dmxFrom": 36,
+          "dmxTo": 40,
+          "image": "Gobo 7 (Droplets) Index"
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 41,
+          "dmxTo": 45,
+          "image": "Open"
+        },
+        {
+          "name": "Gobo 1 (Alpha Waves) Rotate",
+          "dmxFrom": 46,
+          "dmxTo": 50,
+          "image": "Gobo 1 (Alpha Waves) Rotate"
+        },
+        {
+          "name": "Gobo 2 (Leafy Breakup) Rotate",
+          "dmxFrom": 51,
+          "dmxTo": 55,
+          "image": "Gobo 2 (Leafy Breakup) Rotate"
+        },
+        {
+          "name": "Gobo 3 (Neurons V2) Rotate",
+          "dmxFrom": 56,
+          "dmxTo": 60,
+          "image": "Gobo 3 (Neurons V2) Rotate"
+        },
+        {
+          "name": "Gobo 4 (Night Sky) Rotate",
+          "dmxFrom": 61,
+          "dmxTo": 65,
+          "image": "Gobo 4 (Night Sky) Rotate"
+        },
+        {
+          "name": "Gobo 5 (Bricked Out) Rotate",
+          "dmxFrom": 66,
+          "dmxTo": 70,
+          "image": "Gobo 5 (Bricked Out) Rotate"
+        },
+        {
+          "name": "Gobo 6 (On The Rocks) Rotate",
+          "dmxFrom": 71,
+          "dmxTo": 75,
+          "image": "Gobo 6 (On The Rocks) Rotate"
+        },
+        {
+          "name": "Gobo 7 (Droplets) Rotate",
+          "dmxFrom": 76,
+          "dmxTo": 80,
+          "image": "Gobo 7 (Droplets) Rotate"
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 81,
+          "dmxTo": 85,
+          "image": "Open"
+        },
+        {
+          "name": "Gobo 1 (Alpha Waves) Rotate with Mega Stepping",
+          "dmxFrom": 86,
+          "dmxTo": 90,
+          "image": "Gobo 1 (Alpha Waves) Rotate with Mega Stepping"
+        },
+        {
+          "name": "Gobo 2 (Leafy Breakup) Rotate with Mega Stepping",
+          "dmxFrom": 91,
+          "dmxTo": 95,
+          "image": "Gobo 2 (Leafy Breakup) Rotate with Mega Stepping"
+        },
+        {
+          "name": "Gobo 3 (Neurons V2) Rotate with Mega Stepping",
+          "dmxFrom": 96,
+          "dmxTo": 100,
+          "image": "Gobo 3 (Neurons V2) Rotate with Mega Stepping"
+        },
+        {
+          "name": "Gobo 4 (Night Sky) Rotate with Mega Stepping",
+          "dmxFrom": 101,
+          "dmxTo": 105,
+          "image": "Gobo 4 (Night Sky) Rotate with Mega Stepping"
+        },
+        {
+          "name": "Gobo 5 (Bricked Out) Rotate with Mega Stepping",
+          "dmxFrom": 106,
+          "dmxTo": 110,
+          "image": "Gobo 5 (Bricked Out) Rotate with Mega Stepping"
+        },
+        {
+          "name": "Gobo 6 (On The Rocks) Rotate with Mega Stepping",
+          "dmxFrom": 111,
+          "dmxTo": 115,
+          "image": "Gobo 6 (On The Rocks) Rotate with Mega Stepping"
+        },
+        {
+          "name": "Gobo 7 (Droplets) Rotate with Mega Stepping",
+          "dmxFrom": 116,
+          "dmxTo": 120,
+          "image": "Gobo 7 (Droplets) Rotate with Mega Stepping"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000008",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 23
+        },
+        "dmxFrom": 0,
+        "dmxTo": 120
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 5
+        },
+        {
+          "name": "Gobo 1 (Circle of Eights) Index",
+          "dmxFrom": 6,
+          "dmxTo": 10,
+          "image": "Gobo 1 (Circle of Eights) Index"
+        },
+        {
+          "name": "Gobo 2 (Punch Card) Index",
+          "dmxFrom": 11,
+          "dmxTo": 15,
+          "image": "Gobo 2 (Punch Card) Index"
+        },
+        {
+          "name": "Gobo 3 (Vertical Bars) Index",
+          "dmxFrom": 16,
+          "dmxTo": 20,
+          "image": "Gobo 3 (Vertical Bars) Index"
+        },
+        {
+          "name": "Gobo 4 (Lattice) Index",
+          "dmxFrom": 21,
+          "dmxTo": 25,
+          "image": "Gobo 4 (Lattice) Index"
+        },
+        {
+          "name": "Gobo 5 (Wavy Triangle) Index",
+          "dmxFrom": 26,
+          "dmxTo": 30,
+          "image": "Gobo 5 (Wavy Triangle) Index"
+        },
+        {
+          "name": "Gobo 6 (Dot Buffet) Index",
+          "dmxFrom": 31,
+          "dmxTo": 35,
+          "image": "Gobo 6 (Dot Buffet) Index"
+        },
+        {
+          "name": "Gobo 7 (Quadcone Red) Index",
+          "dmxFrom": 36,
+          "dmxTo": 40,
+          "image": "Gobo 7 (Quadcone Red) Index"
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 41,
+          "dmxTo": 45,
+          "image": "Open"
+        },
+        {
+          "name": "Gobo 1 (Circle of Eights) Rotate",
+          "dmxFrom": 46,
+          "dmxTo": 50,
+          "image": "Gobo 1 (Circle of Eights) Rotate"
+        },
+        {
+          "name": "Gobo 2 (Punch Card) Rotate",
+          "dmxFrom": 51,
+          "dmxTo": 55,
+          "image": "Gobo 2 (Punch Card) Rotate"
+        },
+        {
+          "name": "Gobo 3 (Vertical Bars) Rotate",
+          "dmxFrom": 56,
+          "dmxTo": 60,
+          "image": "Gobo 3 (Vertical Bars) Rotate"
+        },
+        {
+          "name": "Gobo 4 (Lattice) Rotate",
+          "dmxFrom": 61,
+          "dmxTo": 65,
+          "image": "Gobo 4 (Lattice) Rotate"
+        },
+        {
+          "name": "Gobo 5 (Wavy Triangle) Rotate",
+          "dmxFrom": 66,
+          "dmxTo": 70,
+          "image": "Gobo 5 (Wavy Triangle) Rotate"
+        },
+        {
+          "name": "Gobo 6 (Dot Buffet) Rotate",
+          "dmxFrom": 71,
+          "dmxTo": 75,
+          "image": "Gobo 6 (Dot Buffet) Rotate"
+        },
+        {
+          "name": "Gobo 7 (Quadcone Red) Rotate",
+          "dmxFrom": 76,
+          "dmxTo": 80,
+          "image": "Gobo 7 (Quadcone Red) Rotate"
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 81,
+          "dmxTo": 85,
+          "image": "Open"
+        },
+        {
+          "name": "Gobo 1 (Circle of Eights) Rotate with Mega Stepping",
+          "dmxFrom": 86,
+          "dmxTo": 90,
+          "image": "Gobo 1 (Circle of Eights) Rotate with Mega Stepping"
+        },
+        {
+          "name": "Gobo 2 (Punch Card) Rotate with Mega Stepping",
+          "dmxFrom": 91,
+          "dmxTo": 95,
+          "image": "Gobo 2 (Punch Card) Rotate with Mega Stepping"
+        },
+        {
+          "name": "Gobo 3 (Vertical Bars) Rotate with Mega Stepping",
+          "dmxFrom": 96,
+          "dmxTo": 100,
+          "image": "Gobo 3 (Vertical Bars) Rotate with Mega Stepping"
+        },
+        {
+          "name": "Gobo 4 (Lattice) Rotate with Mega Stepping",
+          "dmxFrom": 101,
+          "dmxTo": 105,
+          "image": "Gobo 4 (Lattice) Rotate with Mega Stepping"
+        },
+        {
+          "name": "Gobo 5 (Wavy Triangle) Rotate with Mega Stepping",
+          "dmxFrom": 106,
+          "dmxTo": 110,
+          "image": "Gobo 5 (Wavy Triangle) Rotate with Mega Stepping"
+        },
+        {
+          "name": "Gobo 6 (Dot Buffet) Rotate with Mega Stepping",
+          "dmxFrom": 111,
+          "dmxTo": 115,
+          "image": "Gobo 6 (Dot Buffet) Rotate with Mega Stepping"
+        },
+        {
+          "name": "Gobo 7 (Quadcone Red) Rotate with Mega Stepping",
+          "dmxFrom": 116,
+          "dmxTo": 120,
+          "image": "Gobo 7 (Quadcone Red) Rotate with Mega Stepping"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000009",
+      "kind": "iris",
+      "range": {
+        "ch": {
+          "coarse": 35
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000a",
+      "kind": "iris",
+      "range": {
+        "ch": {
+          "coarse": 36
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000b",
+      "kind": "iris",
+      "range": {
+        "ch": {
+          "coarse": 37
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000c",
+      "kind": "iris",
+      "range": {
+        "ch": {
+          "coarse": 38
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000d",
+      "kind": "iris",
+      "range": {
+        "ch": {
+          "coarse": 39
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000e",
+      "kind": "iris",
+      "range": {
+        "ch": {
+          "coarse": 40
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000f",
+      "kind": "iris",
+      "range": {
+        "ch": {
+          "coarse": 41
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000010",
+      "kind": "iris",
+      "range": {
+        "ch": {
+          "coarse": 42
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000011",
+      "kind": "iris",
+      "range": {
+        "ch": {
+          "coarse": 43
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000012",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 50
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    }
+  ]
+}

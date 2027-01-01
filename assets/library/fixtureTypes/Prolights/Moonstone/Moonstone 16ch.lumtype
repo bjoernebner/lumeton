@@ -1,0 +1,652 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Prolights",
+  "parts": [],
+  "defaults": [
+    128,
+    0,
+    128,
+    0,
+    0,
+    47,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1,
+            "fine": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -315.0,
+        "toDeg": 315.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 3,
+            "fine": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -132.5,
+        "toDeg": 132.5
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 7
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 8
+      },
+      "settings": [
+        {
+          "name": "Position 2 (half open plus half red) - indexed",
+          "dmxFrom": 3,
+          "dmxTo": 5
+        },
+        {
+          "name": "Position 3 (red) - indexed",
+          "dmxFrom": 6,
+          "dmxTo": 8,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Position 4 (half red plus half blue) - indexed",
+          "dmxFrom": 9,
+          "dmxTo": 11
+        },
+        {
+          "name": "Position 5 (blue) - indexed",
+          "dmxFrom": 12,
+          "dmxTo": 14,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Position 6 (half blue plus half green) - indexed",
+          "dmxFrom": 15,
+          "dmxTo": 17
+        },
+        {
+          "name": "Position 7 (green) - indexed",
+          "dmxFrom": 18,
+          "dmxTo": 20,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Position 8 (half green plus half yellow) - indexed",
+          "dmxFrom": 21,
+          "dmxTo": 23
+        },
+        {
+          "name": "Position 10 (half yellow plus half pink) - indexed",
+          "dmxFrom": 27,
+          "dmxTo": 29
+        },
+        {
+          "name": "Position 11 (pink) - indexed",
+          "dmxFrom": 30,
+          "dmxTo": 32,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 0.3333333
+          }
+        },
+        {
+          "name": "Position 12 (half pink plus half sky blue) - indexed",
+          "dmxFrom": 33,
+          "dmxTo": 35
+        },
+        {
+          "name": "Position 13 (sky blue) - indexed",
+          "dmxFrom": 36,
+          "dmxTo": 38,
+          "color": {
+            "hue": 0.54833335,
+            "saturation": 0.4255319
+          }
+        },
+        {
+          "name": "Position 14 (half sky blue plus half orange) - indexed",
+          "dmxFrom": 39,
+          "dmxTo": 41
+        },
+        {
+          "name": "Position 15 (orange) - indexed",
+          "dmxFrom": 42,
+          "dmxTo": 44,
+          "color": {
+            "hue": 0.08366013,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Position 16 (half orange plus half magenta) - indexed",
+          "dmxFrom": 45,
+          "dmxTo": 47
+        },
+        {
+          "name": "Position 17 (magenta) - indexed",
+          "dmxFrom": 48,
+          "dmxTo": 50,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Position 18 (half magenta plus half open) - indexed",
+          "dmxFrom": 51,
+          "dmxTo": 53
+        },
+        {
+          "name": "Position 2 (half open plus half red) - indexed with backout",
+          "dmxFrom": 57,
+          "dmxTo": 59
+        },
+        {
+          "name": "Position 3 (red) - indexed with backout",
+          "dmxFrom": 60,
+          "dmxTo": 62,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Position 4 (half red plus half blue) - indexed with backout",
+          "dmxFrom": 63,
+          "dmxTo": 65
+        },
+        {
+          "name": "Position 5 (blue) - indexed with backout",
+          "dmxFrom": 66,
+          "dmxTo": 68,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Position 6 (half blue plus half green) - indexed with backout",
+          "dmxFrom": 69,
+          "dmxTo": 71
+        },
+        {
+          "name": "Position 7 (green) - indexed with backout",
+          "dmxFrom": 72,
+          "dmxTo": 74,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Position 8 (half green plus half yellow) - indexed with backout",
+          "dmxFrom": 75,
+          "dmxTo": 77
+        },
+        {
+          "name": "Position 9 (yellow) - indexed with backout",
+          "dmxFrom": 78,
+          "dmxTo": 80,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Position 10 (half yellow plus half pink) - indexed with backout",
+          "dmxFrom": 81,
+          "dmxTo": 83
+        },
+        {
+          "name": "Position 11 (pink) - indexed with backout",
+          "dmxFrom": 84,
+          "dmxTo": 86,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 0.3333333
+          }
+        },
+        {
+          "name": "Position 12 (half pink plus half sky blue) - indexed with backout",
+          "dmxFrom": 87,
+          "dmxTo": 89
+        },
+        {
+          "name": "Position 13 (sky blue) - indexed with backout",
+          "dmxFrom": 90,
+          "dmxTo": 92,
+          "color": {
+            "hue": 0.54833335,
+            "saturation": 0.4255319
+          }
+        },
+        {
+          "name": "Position 14 (half sky blue plus half orange) - indexed with backout",
+          "dmxFrom": 93,
+          "dmxTo": 95
+        },
+        {
+          "name": "Position 15 (orange) - indexed with backout",
+          "dmxFrom": 96,
+          "dmxTo": 98,
+          "color": {
+            "hue": 0.08366013,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Position 16 (half orange plus half magenta) - indexed with backout",
+          "dmxFrom": 99,
+          "dmxTo": 101
+        },
+        {
+          "name": "Position 17 (magenta) - indexed with backout",
+          "dmxFrom": 102,
+          "dmxTo": 104,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Position 18 (half magenta plus half open) - indexed with backout",
+          "dmxFrom": 105,
+          "dmxTo": 106
+        },
+        {
+          "name": "Position 2 (red) - indexed with bounce",
+          "dmxFrom": 120,
+          "dmxTo": 132,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Position 3 (blue) - indexed with bounce",
+          "dmxFrom": 133,
+          "dmxTo": 145,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Position 4 (green) - indexed with bounce",
+          "dmxFrom": 146,
+          "dmxTo": 158,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Position 5 (yellow) - indexed with bounce",
+          "dmxFrom": 159,
+          "dmxTo": 171,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Position 6 (pink) - indexed with bounce",
+          "dmxFrom": 172,
+          "dmxTo": 184,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 0.3333333
+          }
+        },
+        {
+          "name": "Position 7 (sky blue) - indexed with bounce",
+          "dmxFrom": 185,
+          "dmxTo": 197,
+          "color": {
+            "hue": 0.54833335,
+            "saturation": 0.4255319
+          }
+        },
+        {
+          "name": "Position 8 (orange) - indexed with bounce",
+          "dmxFrom": 198,
+          "dmxTo": 210,
+          "color": {
+            "hue": 0.08366013,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Position 9 (magenta) - indexed with bounce",
+          "dmxFrom": 211,
+          "dmxTo": 223,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 6
+        },
+        "dmxFrom": 64,
+        "dmxTo": 95
+      },
+      "settings": [
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 31,
+          "dark": true
+        },
+        {
+          "name": "No function (shutter open)",
+          "dmxFrom": 32,
+          "dmxTo": 63
+        },
+        {
+          "name": "No function (shutter open)",
+          "dmxFrom": 96,
+          "dmxTo": 127
+        },
+        {
+          "name": "No function (shutter open)",
+          "dmxFrom": 160,
+          "dmxTo": 191
+        },
+        {
+          "name": "No function (shutter open)",
+          "dmxFrom": 224,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 8
+        },
+        "dmxFrom": 0,
+        "dmxTo": 2
+      },
+      "settings": [
+        {
+          "name": "Position 1 (open) - indexed",
+          "dmxFrom": 0,
+          "dmxTo": 2
+        },
+        {
+          "name": "Position 1 (Open) - indexed with backout",
+          "dmxFrom": 54,
+          "dmxTo": 56
+        },
+        {
+          "name": "Position 1 (open) - indexed with bounce",
+          "dmxFrom": 107,
+          "dmxTo": 119
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 9
+        },
+        "dmxFrom": 0,
+        "dmxTo": 97
+      },
+      "settings": [
+        {
+          "name": "Position 1 (open) - indexed",
+          "dmxFrom": 0,
+          "dmxTo": 5
+        },
+        {
+          "name": "Position 2 - indexed",
+          "dmxFrom": 6,
+          "dmxTo": 11,
+          "image": "5e8b99c49930f579f394196b3284e2157618153c92dcd78b074cff9f6a500236"
+        },
+        {
+          "name": "Position 3 - indexed",
+          "dmxFrom": 12,
+          "dmxTo": 17,
+          "image": "ac2cd26acb533a2169211acc6fc57382901641cf7909b2e6c1096dd0e375514f"
+        },
+        {
+          "name": "Position 4 - indexed",
+          "dmxFrom": 18,
+          "dmxTo": 23,
+          "image": "ff8a5b61802f70354108abd276f5de201634f8b40c0c0c256e447771171d73d0"
+        },
+        {
+          "name": "Position 5 - indexed",
+          "dmxFrom": 24,
+          "dmxTo": 29,
+          "image": "9371bbc46bd4501f533da03366947b8d2b23e7bd3fb3634a9c3177e90175c0d2"
+        },
+        {
+          "name": "Position 6 - indexed",
+          "dmxFrom": 30,
+          "dmxTo": 35,
+          "image": "736ecf976dce033456627a6746c244bc2cb3ef68b1327004dc669385144d7080"
+        },
+        {
+          "name": "Position 7 - indexed",
+          "dmxFrom": 36,
+          "dmxTo": 41,
+          "image": "271bceb29cfa5693e46b58f5203f22b91cf26803adb828db121c4b09252a4572"
+        },
+        {
+          "name": "Position 8 - indexed",
+          "dmxFrom": 42,
+          "dmxTo": 47,
+          "image": "4c802600842ba76eaeedc1f2df3c60f0c13205064be37ccd39667c624114ca22"
+        },
+        {
+          "name": "Position 1 (open) - indexed with backout",
+          "dmxFrom": 48,
+          "dmxTo": 53
+        },
+        {
+          "name": "Position 2 - indexed with backout",
+          "dmxFrom": 54,
+          "dmxTo": 59,
+          "image": "5e8b99c49930f579f394196b3284e2157618153c92dcd78b074cff9f6a500236"
+        },
+        {
+          "name": "Position 3 - indexed with backout",
+          "dmxFrom": 60,
+          "dmxTo": 65,
+          "image": "ac2cd26acb533a2169211acc6fc57382901641cf7909b2e6c1096dd0e375514f"
+        },
+        {
+          "name": "Position 4 - indexed with backout",
+          "dmxFrom": 66,
+          "dmxTo": 71,
+          "image": "ff8a5b61802f70354108abd276f5de201634f8b40c0c0c256e447771171d73d0"
+        },
+        {
+          "name": "Position 5 - indexed with backout",
+          "dmxFrom": 72,
+          "dmxTo": 77,
+          "image": "9371bbc46bd4501f533da03366947b8d2b23e7bd3fb3634a9c3177e90175c0d2"
+        },
+        {
+          "name": "Position 6 - indexed with backout",
+          "dmxFrom": 78,
+          "dmxTo": 83,
+          "image": "736ecf976dce033456627a6746c244bc2cb3ef68b1327004dc669385144d7080"
+        },
+        {
+          "name": "Position 7 - indexed with backout",
+          "dmxFrom": 84,
+          "dmxTo": 89,
+          "image": "271bceb29cfa5693e46b58f5203f22b91cf26803adb828db121c4b09252a4572"
+        },
+        {
+          "name": "Position 8 - indexed with backout",
+          "dmxFrom": 90,
+          "dmxTo": 97,
+          "image": "4c802600842ba76eaeedc1f2df3c60f0c13205064be37ccd39667c624114ca22"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 11
+        },
+        "dmxFrom": 0,
+        "dmxTo": 97
+      },
+      "settings": [
+        {
+          "name": "Position 1 (open) - indexed",
+          "dmxFrom": 0,
+          "dmxTo": 5
+        },
+        {
+          "name": "Position 2 - indexed",
+          "dmxFrom": 6,
+          "dmxTo": 11,
+          "image": "642fc21ada7e22e7cd7bcef18b114340a64854ec6dbc56d9c056146f3cd7ed44"
+        },
+        {
+          "name": "Position 3 - indexed",
+          "dmxFrom": 12,
+          "dmxTo": 17,
+          "image": "df54b11926f26915505fddb86780f747bdf61791b5a5ee9556973a2637d53269"
+        },
+        {
+          "name": "Position 4 - indexed",
+          "dmxFrom": 18,
+          "dmxTo": 23,
+          "image": "b82cc48942c568e1f7bb8fc5e5bed920dc813978416e65713dd2a98b8b6ab0a1"
+        },
+        {
+          "name": "Position 5 - indexed",
+          "dmxFrom": 24,
+          "dmxTo": 29,
+          "image": "a41b84d3fa9b589461341fc372a415aa28d1213d9534669aea224e14cbfe1f13"
+        },
+        {
+          "name": "Position 6 - indexed",
+          "dmxFrom": 30,
+          "dmxTo": 35,
+          "image": "e3f8f2ed457bb4e8f5c463a4e25a14b87cdca174ea58303eabe5443a1c521546"
+        },
+        {
+          "name": "Position 7 - indexed",
+          "dmxFrom": 36,
+          "dmxTo": 41,
+          "image": "6d99821a982398705d676aa7a9968cf047e08a74b510830c4ab26c564a7f3922"
+        },
+        {
+          "name": "Position 8 - indexed",
+          "dmxFrom": 42,
+          "dmxTo": 47,
+          "image": "568bfe78e18de852b2fbf317b80657506ff580e0b9ba62458438660e958564fa"
+        },
+        {
+          "name": "Position 1 (open) - indexed with backout",
+          "dmxFrom": 48,
+          "dmxTo": 53
+        },
+        {
+          "name": "Position 2 - indexed with backout",
+          "dmxFrom": 54,
+          "dmxTo": 59,
+          "image": "642fc21ada7e22e7cd7bcef18b114340a64854ec6dbc56d9c056146f3cd7ed44"
+        },
+        {
+          "name": "Position 3 - indexed with backout",
+          "dmxFrom": 60,
+          "dmxTo": 65,
+          "image": "df54b11926f26915505fddb86780f747bdf61791b5a5ee9556973a2637d53269"
+        },
+        {
+          "name": "Position 4 - indexed with backout",
+          "dmxFrom": 66,
+          "dmxTo": 71,
+          "image": "b82cc48942c568e1f7bb8fc5e5bed920dc813978416e65713dd2a98b8b6ab0a1"
+        },
+        {
+          "name": "Position 5 - indexed with backout",
+          "dmxFrom": 72,
+          "dmxTo": 77,
+          "image": "a41b84d3fa9b589461341fc372a415aa28d1213d9534669aea224e14cbfe1f13"
+        },
+        {
+          "name": "Position 6 - indexed with backout",
+          "dmxFrom": 78,
+          "dmxTo": 83,
+          "image": "e3f8f2ed457bb4e8f5c463a4e25a14b87cdca174ea58303eabe5443a1c521546"
+        },
+        {
+          "name": "Position 7 - indexed with backout",
+          "dmxFrom": 84,
+          "dmxTo": 89,
+          "image": "6d99821a982398705d676aa7a9968cf047e08a74b510830c4ab26c564a7f3922"
+        },
+        {
+          "name": "Position 8 - indexed with backout",
+          "dmxFrom": 90,
+          "dmxTo": 97,
+          "image": "568bfe78e18de852b2fbf317b80657506ff580e0b9ba62458438660e958564fa"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Coemar",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    58,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1,
+          "fine": 9
+        },
+        "dmxFrom": 0,
+        "dmxTo": 65535
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "red": {
+          "ch": {
+            "coarse": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "green": {
+          "ch": {
+            "coarse": 3
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "blue": {
+          "ch": {
+            "coarse": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "amber": {
+          "ch": {
+            "coarse": 7
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "lime": {
+          "ch": {
+            "coarse": 6
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "white": {
+          "ch": {
+            "coarse": 5
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 8
+        },
+        "dmxFrom": 10,
+        "dmxTo": 57
+      },
+      "settings": [
+        {
+          "name": "No effect",
+          "dmxFrom": 0,
+          "dmxTo": 9,
+          "dark": true
+        },
+        {
+          "name": "Stop strobe",
+          "dmxFrom": 58,
+          "dmxTo": 59
+        },
+        {
+          "name": "Stop strobe",
+          "dmxFrom": 109,
+          "dmxTo": 110
+        },
+        {
+          "name": "Stop strobe",
+          "dmxFrom": 160,
+          "dmxTo": 161
+        },
+        {
+          "name": "Stop strobe",
+          "dmxFrom": 208,
+          "dmxTo": 209
+        }
+      ]
+    }
+  ]
+}

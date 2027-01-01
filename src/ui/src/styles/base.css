@@ -1,0 +1,119 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  overflow: hidden;
+  background: var(--ui-panel-deep);
+  color: var(--ui-ink);
+  color-scheme: dark;
+  font-family: var(--ui-font);
+  font-feature-settings: 'ss01', 'cv11';
+  letter-spacing: -0.005em;
+  -webkit-font-smoothing: antialiased;
+  /* Dragging must not select text. Text fields allow it again below. */
+  user-select: none;
+}
+
+button,
+input,
+textarea {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+ul,
+ol,
+dl,
+dd,
+p,
+h2,
+h3 {
+  margin: 0;
+  padding: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+/* Text fields show the focus in their own way. */
+input,
+textarea {
+  outline: none;
+  user-select: text;
+}
+
+/* `[data-focus-visible]` is for Storybook, because a scripted Tab does not trigger `:focus-visible`. */
+:is(button, [role='slider']):is(:focus-visible, [data-focus-visible]) {
+  outline: var(--ui-focus);
+  outline-offset: 2px;
+}
+
+/* Inside, where an outer outline would be cut off. */
+:is(
+  .transport-brand,
+  .workspace-tab,
+  .workspace-bar-dock,
+  .status-bar button,
+  .settings-nav-item,
+  .browser-row-main,
+  .browser-section-fold,
+  .tree-node-expand,
+  .list-row-main,
+  .button-field-key,
+  .button-tiny,
+  .track-fold,
+  .ghost-track,
+  .graph-rail-add-row,
+  .type-tree-create-key
+):is(:focus-visible, [data-focus-visible]) {
+  outline-offset: -2px;
+}
+
+::selection {
+  background: var(--ui-panel-control);
+}
+
+/* Only with `::-webkit-scrollbar`: setting `scrollbar-width` or `scrollbar-color` on an element makes
+   Chromium ignore these rules there and draw native arrows. */
+::-webkit-scrollbar {
+  width: var(--ui-scrollbar);
+  height: var(--ui-scrollbar);
+}
+
+::-webkit-scrollbar-button {
+  display: none;
+}
+
+/* Also for the scrollbars that the app draws itself. */
+::-webkit-scrollbar-thumb,
+.zoom-scrollbar-thumb,
+.arrangement-upright-thumb {
+  border: 1px solid transparent;
+  background: var(--ui-panel-control) padding-box;
+}
+
+::-webkit-scrollbar-thumb:hover,
+.zoom-scrollbar-thumb:hover,
+.arrangement-upright-thumb:hover {
+  background-color: var(--ui-print-line);
+}

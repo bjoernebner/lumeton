@@ -1,0 +1,112 @@
+.workspace-bar {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-3);
+  height: 30px;
+  min-width: 0;
+  padding: 0 var(--ui-space-3) 0 var(--ui-space-4);
+  background: var(--ui-panel);
+  border-bottom: 1px solid var(--ui-panel-deep);
+  white-space: nowrap;
+}
+
+.workspace-bar:has(> .fold-button:first-child) {
+  padding-left: 0;
+}
+
+.workspace-bar:has(> .workspace-bar-dock:last-child) {
+  padding-right: 0;
+}
+
+.workspace-bar > .fold-button {
+  width: 22px;
+}
+
+.workspace-bar-start {
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-4);
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.workspace-bar-end {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--ui-space-3);
+  flex: none;
+  min-width: 0;
+}
+
+.workspace-bar .segmented {
+  flex: none;
+  height: 20px;
+  padding: 1px;
+}
+
+.workspace-bar .segmented > .segmented-option {
+  flex: none;
+  padding: 0 5px;
+}
+
+.workspace-bar-title {
+  display: flex;
+  align-items: baseline;
+  gap: var(--ui-space-3);
+  min-width: 0;
+}
+
+.workspace-bar-kind {
+  flex: none;
+  color: var(--ui-ink-faint);
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+}
+
+.workspace-bar-symbol {
+  display: flex;
+  flex: none;
+  align-self: center;
+  color: var(--ui-ink-muted);
+}
+
+.workspace-bar-after {
+  display: flex;
+  flex: none;
+  align-items: baseline;
+  gap: var(--ui-space-3);
+}
+
+.workspace-bar-name-field {
+  flex: 1;
+  min-width: 0;
+}
+
+/* E.g. `library · read only`. */
+.workspace-bar-state {
+  flex: none;
+  color: var(--ui-ink-faint);
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+  white-space: nowrap;
+}
+
+.workspace-bar-name {
+  color: var(--ui-ink);
+  font-size: var(--ui-fs-body);
+  font-weight: var(--ui-fw-medium);
+}
+
+.workspace-bar-start > .select-input {
+  flex: none;
+  width: auto;
+}
+
+/* The link needs its own background on both sides and shortens itself. */
+.workspace-bar-name.is-link {
+  display: flex;
+  overflow: visible;
+}

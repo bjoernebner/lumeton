@@ -1,0 +1,142 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Eurolite",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "red": {
+          "ch": {
+            "coarse": 3
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "green": {
+          "ch": {
+            "coarse": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "blue": {
+          "ch": {
+            "coarse": 5
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "warmWhite": {
+          "ch": {
+            "coarse": 6
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorTemperature",
+      "range": {
+        "ch": {
+          "coarse": 10
+        },
+        "dmxFrom": 10,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "1800K",
+          "dmxFrom": 10,
+          "dmxTo": 39
+        },
+        {
+          "name": "2200K",
+          "dmxFrom": 40,
+          "dmxTo": 69
+        },
+        {
+          "name": "2700K",
+          "dmxFrom": 70,
+          "dmxTo": 99
+        },
+        {
+          "name": "3200K",
+          "dmxFrom": 100,
+          "dmxTo": 129
+        },
+        {
+          "name": "4300K",
+          "dmxFrom": 130,
+          "dmxTo": 159
+        },
+        {
+          "name": "5600K",
+          "dmxFrom": 160,
+          "dmxTo": 189
+        },
+        {
+          "name": "6500K",
+          "dmxFrom": 190,
+          "dmxTo": 219
+        },
+        {
+          "name": "8000K",
+          "dmxFrom": 220,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 10,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 10,
+          "dmxTo": 255
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 9
+        }
+      ]
+    }
+  ]
+}

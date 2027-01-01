@@ -1,0 +1,213 @@
+.select-input {
+  /* Can be overridden where it is used. */
+  --select-key-h: 26px;
+  /* `--ui-ink-muted`, because a data URI cannot use a variable. */
+  --select-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath fill='%23b3b4b6' d='M0 0l5 6 5-6z'/%3E%3C/svg%3E");
+  position: relative;
+  display: block;
+  width: 100%;
+  min-width: 0;
+}
+
+.select-input-trigger {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: var(--control-h);
+  padding: 0 22px 0 var(--ui-space-4);
+  border-radius: var(--ui-radius-key);
+  background-color: var(--ui-panel-deep);
+  background-image: var(--select-chevron);
+  background-repeat: no-repeat;
+  background-position: right 7px center;
+  background-size: 9px 5px;
+  color: var(--ui-ink);
+  font-size: var(--ui-fs-body);
+  text-align: left;
+}
+
+/* The name is a link, and only the `▾` opens the list. */
+.select-input-linked {
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-3);
+  width: 100%;
+  height: var(--control-h);
+  padding-left: var(--ui-space-4);
+  border-radius: var(--ui-radius-key);
+  background: var(--ui-panel-deep);
+  color: var(--ui-ink);
+  font-size: var(--ui-fs-body);
+}
+
+.select-input-chevron {
+  flex: none;
+  align-self: stretch;
+  width: 22px;
+  margin: 0 0 0 auto;
+  border-left: 1px solid var(--ui-print-line);
+  border-radius: 0 var(--ui-radius-key) var(--ui-radius-key) 0;
+  background: var(--select-chevron) no-repeat center / 9px 5px;
+}
+
+.select-input-chevron:hover {
+  background-color: var(--ui-well-hover);
+}
+
+.select-input.has-link.is-open .select-input-linked {
+  box-shadow: inset 0 -1px 0 var(--ui-ink);
+}
+
+.select-input-chevron:disabled {
+  cursor: default;
+}
+
+/* `form="key"`, for use outside of a form. */
+.select-input.is-key .select-input-trigger {
+  height: var(--select-key-h);
+  padding: 0 24px 0 var(--ui-space-5);
+  background-color: transparent;
+  box-shadow: inset 0 0 0 1px var(--ui-print-line);
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+}
+
+.select-input.is-key .select-input-trigger:hover {
+  background-color: transparent;
+  box-shadow: inset 0 0 0 1px var(--ui-ink-muted);
+}
+
+.select-input.is-key.is-open .select-input-trigger {
+  box-shadow: inset 0 0 0 1px var(--ui-ink);
+}
+
+/* All options share one cell, so the widest sets the width. */
+.select-input-steady {
+  display: inline-grid;
+  min-width: 0;
+}
+
+.select-input-steady > * {
+  grid-area: 1 / 1;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  white-space: nowrap;
+}
+
+.select-input-steady-copy {
+  height: 0;
+  overflow: hidden;
+  visibility: hidden;
+}
+
+.select-input-trigger:hover {
+  background-color: var(--ui-well-hover);
+}
+
+.select-input-trigger:focus,
+.select-input.is-open .select-input-trigger {
+  outline: none;
+  box-shadow: inset 0 -1px 0 var(--ui-ink);
+}
+
+.select-input.is-key .select-input-trigger:focus {
+  box-shadow: inset 0 0 0 1px var(--ui-print-line);
+}
+
+.select-input.is-key .select-input-trigger:focus-visible {
+  outline: var(--ui-focus);
+  outline-offset: 2px;
+}
+
+/* The value follows a curve. */
+.select-input.is-locked .select-input-trigger,
+.select-input.is-locked .select-input-trigger:hover,
+.select-input.is-locked .select-input-trigger:focus {
+  background-color: var(--ui-panel-deep);
+  background-image: none;
+  box-shadow: none;
+  cursor: default;
+}
+
+.select-input-trigger:disabled {
+  background-color: transparent;
+  box-shadow: inset 0 0 0 1px var(--ui-panel-control);
+  color: var(--ui-ink-faint);
+  cursor: default;
+}
+
+.select-input-trigger.is-empty {
+  font-weight: var(--ui-fw-medium);
+  color: var(--ui-ink-faint);
+}
+
+.select-input-menu {
+  position: fixed;
+  z-index: var(--ui-z-popover);
+  max-height: min(280px, calc(100vh - 16px));
+  overflow-x: hidden;
+  overflow-y: auto;
+  border: 1px solid var(--ui-print-line);
+  background: var(--ui-panel-raised);
+  color: var(--ui-ink);
+  box-shadow: 0 8px 20px color-mix(in srgb, var(--ui-panel-deep) 45%, transparent);
+}
+
+.select-input-option {
+  display: block;
+  width: 100%;
+  min-height: var(--control-h);
+  /* 7px plus the border, so the options line up with the text of the field. */
+  padding: 0 7px;
+  border-bottom: 1px solid var(--ui-panel-deep);
+  color: var(--ui-ink);
+  font-size: var(--ui-fs-body);
+  font-weight: var(--ui-fw-medium);
+  line-height: var(--control-h);
+  text-align: left;
+}
+
+.select-input-trigger .play-mode-glyph {
+  margin-right: var(--ui-space-3);
+}
+
+.select-input-option :is(.play-mode-glyph, .direction-glyph) {
+  display: inline-block;
+  margin-right: var(--ui-space-3);
+  vertical-align: middle;
+}
+
+/* As wide as a field key. */
+.select-input.is-cap {
+  flex: none;
+  width: auto;
+}
+
+.select-input-option:last-child {
+  border-bottom: 0;
+}
+
+.select-input-hint {
+  float: right;
+  margin-left: var(--ui-space-6);
+  color: var(--ui-ink-faint);
+  font-size: var(--ui-fs-figure-small);
+  font-weight: var(--ui-fw-regular);
+}
+
+.select-input-option.starts-part {
+  border-top: 1px solid var(--ui-print-line);
+}
+
+.select-input-option:hover,
+.select-input-option.is-selected {
+  background: var(--ui-panel-control);
+}
+
+/* Says why there are no more options. */
+.select-input-option.is-inactive {
+  color: var(--ui-ink-faint);
+  background: transparent;
+  cursor: default;
+}

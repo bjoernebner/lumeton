@@ -1,0 +1,147 @@
+/* The sizes must match organisms/mixer/layout.ts. */
+
+.mixer {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--ui-panel);
+}
+
+/* The hit area is wider than the visible line. */
+.mixer-edge {
+  position: relative;
+  z-index: 5;
+  flex: 0 0 1px;
+  background: var(--ui-print-line);
+  cursor: row-resize;
+  touch-action: none;
+}
+
+.mixer-edge::after {
+  content: '';
+  position: absolute;
+  inset: -3px 0;
+}
+
+.mixer-edge:hover,
+.mixer-edge.is-dragged,
+.mixer-edge:is(:focus-visible, [data-focus-visible]) {
+  background: var(--ui-ink);
+  outline: none;
+}
+
+.mixer-row {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: stretch;
+}
+
+.mixer-strips {
+  flex: none;
+  display: flex;
+  overflow: hidden;
+  /* For the frame of the controller bank. */
+  position: relative;
+}
+
+.mixer-master-column {
+  flex: none;
+  display: flex;
+}
+
+/* Takes up the fraction of a pixel that the view may leave. */
+.mixer-upright-rest {
+  flex: 1 0 var(--ui-scrollbar);
+}
+
+.mixer-strip {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border-right: 1px solid var(--ui-panel-deep);
+}
+
+.mixer-master {
+  --track-color: var(--ui-ink);
+  flex: 1;
+  border-right: 0;
+}
+
+/* The line of the heads continues behind the outline. */
+.mixer-ghost-strip {
+  flex: none;
+  display: flex;
+  background:
+    linear-gradient(var(--ui-panel-control), var(--ui-panel-control)) 0 0 / 100% 4px no-repeat,
+    linear-gradient(var(--ui-panel-deep), var(--ui-panel-deep)) 0 25px / 100% 1px no-repeat;
+}
+
+.mixer-empty-strip {
+  --track-color: var(--ui-panel-control);
+}
+
+.mixer-empty-strip:not(:last-child) {
+  border-right: 0;
+}
+
+.mixer-ghost-strip .ghost-track-label {
+  line-height: 26px;
+}
+
+.mixer-head {
+  position: relative;
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-3);
+  height: 26px;
+  padding: 4px var(--ui-space-4) 0;
+  border-bottom: 1px solid var(--ui-panel-deep);
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.mixer-strip.is-selected .mixer-head {
+  background: var(--ui-panel-control);
+}
+
+/* On a head in its own color the key needs an outline, and Ink Faint is too dark there. */
+.mixer-strip.is-selected .perform-stop:enabled:not(.is-waiting, :hover) {
+  border-color: var(--ui-print-line);
+}
+
+.mixer-strip.is-selected .perform-stop:disabled {
+  color: var(--ui-ink-muted);
+}
+
+.mixer-head-slab {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 4px;
+  background: var(--track-color);
+}
+
+.mixer-head-name {
+  font-size: var(--ui-fs-body);
+  font-weight: var(--ui-fw-medium);
+}
+
+/* The keys have the same position as in the full strip. */
+.mixer-compact {
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(62px, 68px) minmax(68px, 1fr);
+  grid-auto-rows: 30px;
+  align-content: end;
+  padding: 0 var(--ui-space-4) 7px var(--ui-space-2);
+}
+
+/* The wrapper has no box of its own. */
+.mixer-control {
+  display: contents;
+}

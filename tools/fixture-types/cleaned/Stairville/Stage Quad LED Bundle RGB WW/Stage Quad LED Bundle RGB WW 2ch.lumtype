@@ -1,0 +1,156 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Stairville",
+  "parts": [],
+  "defaults": [
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 2
+      },
+      "settings": [
+        {
+          "name": "Off",
+          "dmxFrom": 0,
+          "dmxTo": 16,
+          "dark": true
+        },
+        {
+          "name": "Basic colour cyan",
+          "dmxFrom": 17,
+          "dmxTo": 33,
+          "color": {
+            "hue": 0.5,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Basic colour pink",
+          "dmxFrom": 34,
+          "dmxTo": 50,
+          "color": {
+            "hue": 0.8333333333333334,
+            "saturation": 0.33333333333333337
+          }
+        },
+        {
+          "name": "Basic colour magenta",
+          "dmxFrom": 51,
+          "dmxTo": 67,
+          "color": {
+            "hue": 0.8333333333333334,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Basic colour orange",
+          "dmxFrom": 68,
+          "dmxTo": 84,
+          "color": {
+            "hue": 0.11111111111111116,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Basic colour cold white",
+          "dmxFrom": 85,
+          "dmxTo": 101,
+          "color": {
+            "hue": 0.4747474747474747,
+            "saturation": 0.12941176470588234
+          }
+        },
+        {
+          "name": "Basic colour pompadour",
+          "dmxFrom": 102,
+          "dmxTo": 118,
+          "color": {
+            "hue": 0.9669421487603306,
+            "saturation": 0.5817307692307692
+          }
+        },
+        {
+          "name": "Basic colour light green",
+          "dmxFrom": 119,
+          "dmxTo": 135,
+          "color": {
+            "hue": 0.27734375,
+            "saturation": 0.5019607843137255
+          }
+        },
+        {
+          "name": "Basic colour light blue",
+          "dmxFrom": 136,
+          "dmxTo": 152,
+          "color": {
+            "hue": 0.5555555555555556,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Basic colour yellow",
+          "dmxFrom": 153,
+          "dmxTo": 169,
+          "color": {
+            "hue": 0.16666666666666666,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Basic colour warm white",
+          "dmxFrom": 170,
+          "dmxTo": 186,
+          "color": {
+            "hue": 0.1494252873563219,
+            "saturation": 0.11372549019607847
+          }
+        },
+        {
+          "name": "Basic colour red",
+          "dmxFrom": 187,
+          "dmxTo": 203,
+          "color": {
+            "hue": 0,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Basic colour green",
+          "dmxFrom": 204,
+          "dmxTo": 220,
+          "color": {
+            "hue": 0.3333333333333333,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Basic colour blue",
+          "dmxFrom": 221,
+          "dmxTo": 237,
+          "color": {
+            "hue": 0.6666666666666666,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Basic colour amber",
+          "dmxFrom": 238,
+          "dmxTo": 254,
+          "color": {
+            "hue": 0.055555555555555504,
+            "saturation": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "virtualDimmer"
+    }
+  ]
+}

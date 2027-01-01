@@ -1,0 +1,220 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Vari-Lite",
+  "parts": [],
+  "defaults": [
+    0,
+    128,
+    0,
+    128,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 2,
+            "fine": 3
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -270.0,
+        "toDeg": 270.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 4,
+            "fine": 5
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -135.0,
+        "toDeg": 135.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 11
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 14,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Open/Blue",
+          "dmxFrom": 15,
+          "dmxTo": 30,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 0.49803922
+          }
+        },
+        {
+          "name": "Congo Blue",
+          "dmxFrom": 31,
+          "dmxTo": 47,
+          "color": {
+            "hue": 0.64115644,
+            "saturation": 0.77165353
+          }
+        },
+        {
+          "name": "Blue/Orange",
+          "dmxFrom": 48,
+          "dmxTo": 61,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 0.49803922
+          }
+        },
+        {
+          "name": "Orange",
+          "dmxFrom": 62,
+          "dmxTo": 76,
+          "color": {
+            "hue": 0.066534914,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Orange/Green",
+          "dmxFrom": 77,
+          "dmxTo": 92,
+          "color": {
+            "hue": 0.22222222,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Kelly Green",
+          "dmxFrom": 93,
+          "dmxTo": 108,
+          "color": {
+            "hue": 0.4010025,
+            "saturation": 0.9925373
+          }
+        },
+        {
+          "name": "Green/Fuchsia",
+          "dmxFrom": 109,
+          "dmxTo": 123,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Dark Fuchsia",
+          "dmxFrom": 124,
+          "dmxTo": 139,
+          "color": {
+            "hue": 0.86,
+            "saturation": 0.9933775
+          }
+        },
+        {
+          "name": "Fuchsia/Mag",
+          "dmxFrom": 140,
+          "dmxTo": 154
+        },
+        {
+          "name": "Magenta",
+          "dmxFrom": 155,
+          "dmxTo": 170,
+          "color": {
+            "hue": 0.9124294,
+            "saturation": 0.99159664
+          }
+        },
+        {
+          "name": "Magenta/Red",
+          "dmxFrom": 171,
+          "dmxTo": 185,
+          "color": {
+            "hue": 0.9163399,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Deep Red",
+          "dmxFrom": 186,
+          "dmxTo": 200,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red/Open",
+          "dmxFrom": 201,
+          "dmxTo": 216,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.49803922
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "colorTemperature",
+      "range": {
+        "ch": {
+          "coarse": 7
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 12
+        },
+        "dmxFrom": 13,
+        "dmxTo": 255
+      },
+      "settings": []
+    }
+  ]
+}

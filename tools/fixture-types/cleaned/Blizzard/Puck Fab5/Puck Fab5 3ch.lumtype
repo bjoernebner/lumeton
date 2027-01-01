@@ -1,0 +1,324 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Blizzard",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 3
+      },
+      "settings": [
+        {
+          "name": "Red",
+          "dmxFrom": 0,
+          "dmxTo": 4,
+          "color": {
+            "hue": 0,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 5,
+          "dmxTo": 8,
+          "color": {
+            "hue": 0.3333333333333333,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 9,
+          "dmxTo": 12,
+          "color": {
+            "hue": 0.6666666666666666,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Amber",
+          "dmxFrom": 13,
+          "dmxTo": 16,
+          "color": {
+            "hue": 0.08366013071895424,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "White",
+          "dmxFrom": 17,
+          "dmxTo": 20,
+          "color": {
+            "hue": 0,
+            "saturation": 0
+          }
+        },
+        {
+          "name": "Red+Green",
+          "dmxFrom": 21,
+          "dmxTo": 24,
+          "color": {
+            "hue": 0.16666666666666666,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Red+Blue",
+          "dmxFrom": 25,
+          "dmxTo": 28,
+          "color": {
+            "hue": 0.8333333333333334,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Red+Amber",
+          "dmxFrom": 29,
+          "dmxTo": 31,
+          "color": {
+            "hue": 0.06274509803921575,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Red+White",
+          "dmxFrom": 32,
+          "dmxTo": 35,
+          "color": {
+            "hue": 0,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Green+Blue",
+          "dmxFrom": 36,
+          "dmxTo": 39,
+          "color": {
+            "hue": 0.5,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Green+Amber",
+          "dmxFrom": 40,
+          "dmxTo": 43,
+          "color": {
+            "hue": 0.23790849673202616,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Green+White",
+          "dmxFrom": 44,
+          "dmxTo": 47,
+          "color": {
+            "hue": 0.3333333333333333,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Blue+Amber",
+          "dmxFrom": 48,
+          "dmxTo": 51,
+          "color": {
+            "hue": 0.8333333333333334,
+            "saturation": 0.25098039215686274
+          }
+        },
+        {
+          "name": "Blue+White",
+          "dmxFrom": 52,
+          "dmxTo": 55,
+          "color": {
+            "hue": 0.6666666666666666,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Amber+White",
+          "dmxFrom": 56,
+          "dmxTo": 59,
+          "color": {
+            "hue": 0.12467191601049876,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Blue+Amber+White",
+          "dmxFrom": 60,
+          "dmxTo": 62,
+          "color": {
+            "hue": 0.8333333333333334,
+            "saturation": 0.12549019607843137
+          }
+        },
+        {
+          "name": "Green+Amber+White",
+          "dmxFrom": 63,
+          "dmxTo": 66,
+          "color": {
+            "hue": 0.23765432098765435,
+            "saturation": 0.6352941176470588
+          }
+        },
+        {
+          "name": "Green+Blue+White",
+          "dmxFrom": 67,
+          "dmxTo": 70,
+          "color": {
+            "hue": 0.5,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Green+Blue+Amber",
+          "dmxFrom": 71,
+          "dmxTo": 74,
+          "color": {
+            "hue": 0.3333333333333333,
+            "saturation": 0.4274509803921569
+          }
+        },
+        {
+          "name": "Red+Amber+White",
+          "dmxFrom": 75,
+          "dmxTo": 78,
+          "color": {
+            "hue": 0.06274509803921575,
+            "saturation": 0.6666666666666667
+          }
+        },
+        {
+          "name": "Red+Blue+White",
+          "dmxFrom": 79,
+          "dmxTo": 82,
+          "color": {
+            "hue": 0.8333333333333334,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Red+Blue+Amber",
+          "dmxFrom": 83,
+          "dmxTo": 86,
+          "color": {
+            "hue": 0.9664570230607966,
+            "saturation": 0.6235294117647059
+          }
+        },
+        {
+          "name": "Red+Green+White",
+          "dmxFrom": 87,
+          "dmxTo": 90,
+          "color": {
+            "hue": 0.16666666666666666,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Red+Green+Amber",
+          "dmxFrom": 91,
+          "dmxTo": 93,
+          "color": {
+            "hue": 0.14575163398692817,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Red+Green+Blue",
+          "dmxFrom": 94,
+          "dmxTo": 97,
+          "color": {
+            "hue": 0,
+            "saturation": 0
+          }
+        },
+        {
+          "name": "Red+Green+Blue+Amber",
+          "dmxFrom": 98,
+          "dmxTo": 101,
+          "color": {
+            "hue": 0.09961685823754785,
+            "saturation": 0.3411764705882353
+          }
+        },
+        {
+          "name": "Red+Green+Blue+White",
+          "dmxFrom": 102,
+          "dmxTo": 105,
+          "color": {
+            "hue": 0,
+            "saturation": 0
+          }
+        },
+        {
+          "name": "Red+Green+Amber+White",
+          "dmxFrom": 106,
+          "dmxTo": 109,
+          "color": {
+            "hue": 0.16666666666666666,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Red+Blue+Amber+White",
+          "dmxFrom": 110,
+          "dmxTo": 113,
+          "color": {
+            "hue": 0.8333333333333334,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Green+Blue+Amber+White",
+          "dmxFrom": 114,
+          "dmxTo": 117,
+          "color": {
+            "hue": 0.16666666666666666,
+            "saturation": 0.24705882352941178
+          }
+        },
+        {
+          "name": "Red+Green+Blue+Amber+White",
+          "dmxFrom": 118,
+          "dmxTo": 120,
+          "color": {
+            "hue": 0,
+            "saturation": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 16,
+        "dmxTo": 255
+      },
+      "settings": []
+    }
+  ]
+}

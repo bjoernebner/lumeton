@@ -1,0 +1,310 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Flash Professional",
+  "parts": [],
+  "defaults": [
+    128,
+    0,
+    128,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    11,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1,
+            "fine": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -270.0,
+        "toDeg": 270.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 3,
+            "fine": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -135.0,
+        "toDeg": 135.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 18,
+          "fine": 19
+        },
+        "dmxFrom": 0,
+        "dmxTo": 65535
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 9
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 15,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 19,
+          "dmxTo": 21,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Orange",
+          "dmxFrom": 25,
+          "dmxTo": 27,
+          "color": {
+            "hue": 0.11111111,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 31,
+          "dmxTo": 33,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 37,
+          "dmxTo": 39,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 43,
+          "dmxTo": 45,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Magenta",
+          "dmxFrom": 49,
+          "dmxTo": 51,
+          "color": {
+            "hue": 0.8666666,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Turquoise",
+          "dmxFrom": 55,
+          "dmxTo": 57,
+          "color": {
+            "hue": 0.46666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Pink",
+          "dmxFrom": 61,
+          "dmxTo": 63,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 0.3333333
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 11
+        },
+        "dmxFrom": 0,
+        "dmxTo": 63
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 8
+        },
+        {
+          "name": "Bar",
+          "dmxFrom": 9,
+          "dmxTo": 17,
+          "image": "Bar"
+        },
+        {
+          "name": "Striped shutter",
+          "dmxFrom": 18,
+          "dmxTo": 26,
+          "image": "Striped shutter"
+        },
+        {
+          "name": "Life",
+          "dmxFrom": 27,
+          "dmxTo": 35,
+          "image": "Life"
+        },
+        {
+          "name": "Flower",
+          "dmxFrom": 36,
+          "dmxTo": 44,
+          "image": "Flower"
+        },
+        {
+          "name": "Arrows",
+          "dmxFrom": 45,
+          "dmxTo": 53,
+          "image": "Arrows"
+        },
+        {
+          "name": "Stars",
+          "dmxFrom": 54,
+          "dmxTo": 63,
+          "image": "Stars"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "goboRotation",
+      "range": {
+        "ch": {
+          "coarse": 12
+        },
+        "dmxFrom": 0,
+        "dmxTo": 127
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "prism",
+      "range": {
+        "ch": {
+          "coarse": 14
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 7
+        },
+        {
+          "name": "3-facet",
+          "dmxFrom": 8,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "kind": "focus",
+      "range": {
+        "ch": {
+          "coarse": 16
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000008",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 17
+        },
+        "dmxFrom": 16,
+        "dmxTo": 131
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 16,
+          "dmxTo": 131
+        },
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 7,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 8,
+          "dmxTo": 15
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 132,
+          "dmxTo": 139
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 182,
+          "dmxTo": 189
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 232,
+          "dmxTo": 239
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 248,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

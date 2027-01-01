@@ -1,0 +1,85 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Chauvet",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 2
+      },
+      "settings": [
+        {
+          "name": "Red",
+          "dmxFrom": 0,
+          "dmxTo": 36,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 37,
+          "dmxTo": 72,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 73,
+          "dmxTo": 108,
+          "color": {
+            "hue": 0.5555555,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red + Green",
+          "dmxFrom": 109,
+          "dmxTo": 144
+        },
+        {
+          "name": "Green + Blue",
+          "dmxFrom": 145,
+          "dmxTo": 180
+        },
+        {
+          "name": "Blue + Red",
+          "dmxFrom": 181,
+          "dmxTo": 216
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 5,
+        "dmxTo": 254
+      },
+      "settings": [
+        {
+          "name": "No function",
+          "dmxFrom": 0,
+          "dmxTo": 4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "formatVersion": 1,
+  "description": "One fixed color. The Color control feeds hue and saturation.",
+  "type": "color",
+  "nodes": [
+    {
+      "id": "ae294c7a-16a7-5902-ad1b-024dd11e6a83",
+      "type": "Control",
+      "control": {
+        "kind": "color",
+        "parameters": [
+          {
+            "id": "42f48394-56e0-586a-aa1d-14e7de9feef7",
+            "name": "Hue",
+            "default": {
+              "percent": 0.0
+            }
+          },
+          {
+            "id": "d835b4e6-2d5d-555a-b24c-49cb79e71406",
+            "name": "Sat",
+            "default": {
+              "percent": 1.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "ff56c25e-3fb9-5fad-b2b6-37312ab67cfd",
+      "type": "Place",
+      "place": {
+        "form": "point"
+      }
+    }
+  ],
+  "output": {
+    "hue": {
+      "wire": {
+        "node": "ae294c7a-16a7-5902-ad1b-024dd11e6a83",
+        "result": "hue"
+      }
+    },
+    "saturation": {
+      "wire": {
+        "node": "ae294c7a-16a7-5902-ad1b-024dd11e6a83",
+        "result": "saturation"
+      }
+    }
+  }
+}

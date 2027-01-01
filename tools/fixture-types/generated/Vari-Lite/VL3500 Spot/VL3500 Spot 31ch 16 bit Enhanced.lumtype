@@ -1,0 +1,282 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Vari-Lite",
+  "parts": [],
+  "defaults": [
+    0,
+    128,
+    0,
+    128,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 2,
+            "fine": 3
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -270.0,
+        "toDeg": 270.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 4,
+            "fine": 5
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -135.0,
+        "toDeg": 135.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorMixer",
+      "colorSpace": "cmy",
+      "ranges": {
+        "cyan": {
+          "ch": {
+            "coarse": 9
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "magenta": {
+          "ch": {
+            "coarse": 11
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "yellow": {
+          "ch": {
+            "coarse": 10
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "colorTemperature",
+      "range": {
+        "ch": {
+          "coarse": 8
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "zoom",
+      "range": {
+        "ch": {
+          "coarse": 7
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 13
+        },
+        "dmxFrom": 0,
+        "dmxTo": 209
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 7
+        },
+        {
+          "name": "Alpha Rays",
+          "dmxFrom": 8,
+          "dmxTo": 25,
+          "image": "656a63b4ae384f1cf8e24a8069cba8a62cedff40a0192beb4482725d98100888"
+        },
+        {
+          "name": "Night Sky",
+          "dmxFrom": 26,
+          "dmxTo": 44,
+          "image": "23189b70b0add99294f2821a1f95e9e60abd2eee9adab95c7e119f665cb6091f"
+        },
+        {
+          "name": "Tribal Break-up",
+          "dmxFrom": 45,
+          "dmxTo": 63,
+          "image": "a6f70384fd9bd315e32d90756a71155b8a08206aafc1558c65e56c21716080e0"
+        },
+        {
+          "name": "Color Gobo",
+          "dmxFrom": 64,
+          "dmxTo": 82,
+          "image": "a6335980135a985207525ee7567bf1ded17d09e2492b7d80c6793ebc00534d71"
+        },
+        {
+          "name": "Glacier Gag",
+          "dmxFrom": 83,
+          "dmxTo": 99,
+          "image": "9939f924d121e498af00efd24f3dcc3b4c2711b2047b52f045d41d114a0b0b57"
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 100,
+          "dmxTo": 116
+        },
+        {
+          "name": "Alpha Rays Rotating",
+          "dmxFrom": 117,
+          "dmxTo": 134,
+          "image": "656a63b4ae384f1cf8e24a8069cba8a62cedff40a0192beb4482725d98100888"
+        },
+        {
+          "name": "Night Sky Rotating",
+          "dmxFrom": 135,
+          "dmxTo": 153,
+          "image": "23189b70b0add99294f2821a1f95e9e60abd2eee9adab95c7e119f665cb6091f"
+        },
+        {
+          "name": "Tribal Break-up Rotating",
+          "dmxFrom": 154,
+          "dmxTo": 172,
+          "image": "a6f70384fd9bd315e32d90756a71155b8a08206aafc1558c65e56c21716080e0"
+        },
+        {
+          "name": "Color Gobo Rotating",
+          "dmxFrom": 173,
+          "dmxTo": 191,
+          "image": "a6335980135a985207525ee7567bf1ded17d09e2492b7d80c6793ebc00534d71"
+        },
+        {
+          "name": "Glacier Gag Rotating",
+          "dmxFrom": 192,
+          "dmxTo": 209,
+          "image": "9939f924d121e498af00efd24f3dcc3b4c2711b2047b52f045d41d114a0b0b57"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "kind": "goboRotation",
+      "range": {
+        "ch": {
+          "coarse": 14,
+          "fine": 15
+        },
+        "dmxFrom": 0,
+        "dmxTo": 65535
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000008",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 16
+        },
+        "dmxFrom": 0,
+        "dmxTo": 202
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 13
+        },
+        {
+          "name": "Palm Leaves",
+          "dmxFrom": 14,
+          "dmxTo": 43,
+          "image": "1a8bdfecffed060260e039dfad8ee0cc401d135b58347040ff6c15a75a424dfd"
+        },
+        {
+          "name": "Shock Break-up",
+          "dmxFrom": 44,
+          "dmxTo": 75,
+          "image": "3a52adc574630520f91165068999a143be1e79d49bc1faf2332e447540d02f81"
+        },
+        {
+          "name": "Triangle Break-up",
+          "dmxFrom": 76,
+          "dmxTo": 108,
+          "image": "60d357577431b967dc00429341c54c15bd881baf058ec034b948bbbfe1b36fbe"
+        },
+        {
+          "name": "Ice Blocks",
+          "dmxFrom": 109,
+          "dmxTo": 140,
+          "image": "69e5b33531044b1bcf30f88fb3249cf5766f23c7eed13379c0b50a6dd8c3de06"
+        },
+        {
+          "name": "Pebbles",
+          "dmxFrom": 141,
+          "dmxTo": 172,
+          "image": "23189b70b0add99294f2821a1f95e9e60abd2eee9adab95c7e119f665cb6091f"
+        },
+        {
+          "name": "Circle of Ovals",
+          "dmxFrom": 173,
+          "dmxTo": 202,
+          "image": "b31f683547affe551600bc7d6f43a6c1af7844de560fcf4bb2b207bfba450779"
+        }
+      ]
+    }
+  ]
+}

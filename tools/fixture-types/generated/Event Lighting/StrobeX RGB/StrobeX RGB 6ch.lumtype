@@ -1,0 +1,33 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Event Lighting",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 1,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "No Function",
+          "dmxFrom": 0,
+          "dmxTo": 0
+        }
+      ]
+    }
+  ]
+}

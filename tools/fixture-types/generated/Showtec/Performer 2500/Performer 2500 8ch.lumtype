@@ -1,0 +1,144 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Showtec",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1,
+          "fine": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 65535
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "white": {
+          "ch": {
+            "coarse": 5,
+            "fine": 6
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "warmWhite": {
+          "ch": {
+            "coarse": 3,
+            "fine": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorTemperature",
+      "range": {
+        "ch": {
+          "coarse": 7
+        },
+        "dmxFrom": 11,
+        "dmxTo": 235
+      },
+      "settings": [
+        {
+          "name": "2700K",
+          "dmxFrom": 11,
+          "dmxTo": 35
+        },
+        {
+          "name": "3000K",
+          "dmxFrom": 36,
+          "dmxTo": 60
+        },
+        {
+          "name": "3200K",
+          "dmxFrom": 61,
+          "dmxTo": 85
+        },
+        {
+          "name": "3400K",
+          "dmxFrom": 86,
+          "dmxTo": 110
+        },
+        {
+          "name": "3600K",
+          "dmxFrom": 111,
+          "dmxTo": 135
+        },
+        {
+          "name": "3800K",
+          "dmxFrom": 136,
+          "dmxTo": 160
+        },
+        {
+          "name": "4000K",
+          "dmxFrom": 161,
+          "dmxTo": 185
+        },
+        {
+          "name": "4200K",
+          "dmxFrom": 186,
+          "dmxTo": 210
+        },
+        {
+          "name": "4500K",
+          "dmxFrom": 211,
+          "dmxTo": 235
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 8
+        },
+        "dmxFrom": 10,
+        "dmxTo": 99
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 10,
+          "dmxTo": 99
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 9
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 100,
+          "dmxTo": 109
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 180,
+          "dmxTo": 189
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "formatVersion": 1,
+  "description": "Straight up and down, the peak on the beat. A Triangle over the phase per light.",
+  "type": "dim",
+  "nodes": [
+    {
+      "id": "8de2634c-9868-5504-bb9d-3fe6ce65c186",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "709d511c-d128-5db8-8c03-216d7ec10eca",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 1,
+                "denominator": 4
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "8327488b-7d45-50ae-9534-aa8c2f368ddb",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "1e3cf322-4f6c-5f38-bfe7-8a075af53435",
+            "name": "Size",
+            "default": {
+              "percent": 1.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "2112c9e5-49de-5371-b787-7065335ee251",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "74d7e529-edb0-594d-8af7-e6832584f5e4",
+            "name": "Spread",
+            "default": {
+              "percent": 0.25
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "32b52998-5346-577a-b67b-cea6890e196e",
+      "type": "Place",
+      "place": {
+        "form": "line"
+      }
+    },
+    {
+      "id": "e27e87d8-4436-5e52-b2f3-efd4aa8b1d44",
+      "type": "PhaseShift",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Peak on the beat",
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "8de2634c-9868-5504-bb9d-3fe6ce65c186",
+            "result": "phase"
+          }
+        },
+        "shift": {
+          "assign": {
+            "percent": 0.5
+          }
+        }
+      }
+    },
+    {
+      "id": "8c8bd2ea-42eb-5d65-af90-492665dcc42b",
+      "type": "Spread",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "label": "Phase per light",
+      "pins": {
+        "phase": {
+          "wire": {
+            "node": "e27e87d8-4436-5e52-b2f3-efd4aa8b1d44",
+            "result": "out"
+          }
+        },
+        "position": {
+          "wire": {
+            "node": "32b52998-5346-577a-b67b-cea6890e196e",
+            "result": "x"
+          }
+        },
+        "spread": {
+          "wire": {
+            "node": "2112c9e5-49de-5371-b787-7065335ee251",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "2cb4d697-5508-53c7-a0b8-65fe05ccd34f",
+      "type": "Triangle",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "pins": {
+        "phase": {
+          "wire": {
+            "node": "8c8bd2ea-42eb-5d65-af90-492665dcc42b",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "bb9bb57a-85ec-5960-90ec-27cd32c7ac43",
+      "type": "Mix",
+      "position": {
+        "x": 760.0,
+        "y": 40.0
+      },
+      "label": "Dip by Size",
+      "pins": {
+        "a": {
+          "assign": {
+            "percent": 1.0
+          }
+        },
+        "amount": {
+          "wire": {
+            "node": "8327488b-7d45-50ae-9534-aa8c2f368ddb",
+            "result": "out"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "2cb4d697-5508-53c7-a0b8-65fe05ccd34f",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "level": {
+      "wire": {
+        "node": "bb9bb57a-85ec-5960-90ec-27cd32c7ac43",
+        "result": "out"
+      }
+    }
+  }
+}

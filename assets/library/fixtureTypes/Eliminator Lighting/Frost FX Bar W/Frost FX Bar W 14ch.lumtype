@@ -1,0 +1,449 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Eliminator Lighting",
+  "parts": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "name": "White",
+      "offset": {
+        "x": 0.0,
+        "y": -0.0175,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "parts": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "name": "Background Color",
+      "offset": {
+        "x": 0.0,
+        "y": 0.0175,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "parts": []
+    }
+  ],
+  "defaults": [
+    255,
+    0,
+    0,
+    0,
+    47,
+    0,
+    47,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "partId": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 6
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "partId": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 8
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "partId": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 4
+      },
+      "settings": [
+        {
+          "name": "R04 Medium Amber",
+          "dmxFrom": 8,
+          "dmxTo": 15,
+          "color": {
+            "hue": 0.03960396,
+            "saturation": 0.39763778
+          }
+        },
+        {
+          "name": "R09 Pale Amber Gold",
+          "dmxFrom": 16,
+          "dmxTo": 23,
+          "color": {
+            "hue": 0.077586204,
+            "saturation": 0.4566929
+          }
+        },
+        {
+          "name": "R316 Gallo Gold",
+          "dmxFrom": 24,
+          "dmxTo": 31,
+          "color": {
+            "hue": 0.0715812,
+            "saturation": 0.61417323
+          }
+        },
+        {
+          "name": "R21 Golden Amber",
+          "dmxFrom": 32,
+          "dmxTo": 39,
+          "color": {
+            "hue": 0.07939632,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "R26 Light Red",
+          "dmxFrom": 40,
+          "dmxTo": 47,
+          "color": {
+            "hue": 0.016098484,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "R27 Medium Red",
+          "dmxFrom": 48,
+          "dmxTo": 55,
+          "color": {
+            "hue": 0.9809028,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "R36 Medium Pink",
+          "dmxFrom": 56,
+          "dmxTo": 63,
+          "color": {
+            "hue": 0.94385964,
+            "saturation": 0.4059829
+          }
+        },
+        {
+          "name": "R339 Broadway Pink",
+          "dmxFrom": 64,
+          "dmxTo": 71,
+          "color": {
+            "hue": 0.9299848,
+            "saturation": 0.9776786
+          }
+        },
+        {
+          "name": "R344 Follies Pink",
+          "dmxFrom": 72,
+          "dmxTo": 79,
+          "color": {
+            "hue": 0.8367347,
+            "saturation": 0.56
+          }
+        },
+        {
+          "name": "R52 Light Lavender",
+          "dmxFrom": 80,
+          "dmxTo": 87,
+          "color": {
+            "hue": 0.64375,
+            "saturation": 0.40201005
+          }
+        },
+        {
+          "name": "R54 Special Lavender",
+          "dmxFrom": 88,
+          "dmxTo": 95,
+          "color": {
+            "hue": 0.6230769,
+            "saturation": 0.30660376
+          }
+        },
+        {
+          "name": "R57 Lavender",
+          "dmxFrom": 96,
+          "dmxTo": 103,
+          "color": {
+            "hue": 0.75569355,
+            "saturation": 0.9877301
+          }
+        },
+        {
+          "name": "R59 Indigo",
+          "dmxFrom": 104,
+          "dmxTo": 111,
+          "color": {
+            "hue": 0.59302324,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "R361 Hemsley Blue",
+          "dmxFrom": 112,
+          "dmxTo": 119,
+          "color": {
+            "hue": 0.55288464,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "R362 Tipton Blue",
+          "dmxFrom": 120,
+          "dmxTo": 127,
+          "color": {
+            "hue": 0.56475586,
+            "saturation": 0.75119615
+          }
+        },
+        {
+          "name": "R64 Light Steel Blue",
+          "dmxFrom": 128,
+          "dmxTo": 135,
+          "color": {
+            "hue": 0.55583334,
+            "saturation": 0.99502486
+          }
+        },
+        {
+          "name": "R67 Light Sky Blue",
+          "dmxFrom": 136,
+          "dmxTo": 143,
+          "color": {
+            "hue": 0.552673,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "R68 Sky Blue",
+          "dmxFrom": 144,
+          "dmxTo": 151,
+          "color": {
+            "hue": 0.5616319,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "R69 Brilliant Blue",
+          "dmxFrom": 152,
+          "dmxTo": 159,
+          "color": {
+            "hue": 0.5498188,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "R76 Light Green Blue",
+          "dmxFrom": 160,
+          "dmxTo": 167,
+          "color": {
+            "hue": 0.5463768,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "R79 Bright Blue",
+          "dmxFrom": 168,
+          "dmxTo": 175,
+          "color": {
+            "hue": 0.5692771,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "R80 Primary Blue",
+          "dmxFrom": 176,
+          "dmxTo": 183,
+          "color": {
+            "hue": 0.5672691,
+            "saturation": 0.994012
+          }
+        },
+        {
+          "name": "R382 Congo Blue",
+          "dmxFrom": 184,
+          "dmxTo": 191,
+          "color": {
+            "hue": 0.62674654,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "R87 Pale Yellow Green",
+          "dmxFrom": 192,
+          "dmxTo": 199,
+          "color": {
+            "hue": 0.2117117,
+            "saturation": 0.16894977
+          }
+        },
+        {
+          "name": "R89 Moss Green",
+          "dmxFrom": 200,
+          "dmxTo": 207,
+          "color": {
+            "hue": 0.3915989,
+            "saturation": 0.74545455
+          }
+        },
+        {
+          "name": "R91 Primary Green",
+          "dmxFrom": 208,
+          "dmxTo": 215,
+          "color": {
+            "hue": 0.46014494,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "L200 Double CTB",
+          "dmxFrom": 216,
+          "dmxTo": 223,
+          "color": {
+            "hue": 0.58956385,
+            "saturation": 0.963964
+          }
+        },
+        {
+          "name": "Full Red",
+          "dmxFrom": 224,
+          "dmxTo": 231,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Full Green",
+          "dmxFrom": 232,
+          "dmxTo": 239,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Full Blue",
+          "dmxFrom": 240,
+          "dmxTo": 247,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "White",
+          "dmxFrom": 248,
+          "dmxTo": 255,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "partId": "00000000-0000-0000-0000-000000000001",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 5
+        },
+        "dmxFrom": 64,
+        "dmxTo": 95
+      },
+      "settings": [
+        {
+          "name": "ShutterClose",
+          "dmxFrom": 0,
+          "dmxTo": 31,
+          "dark": true
+        },
+        {
+          "name": "ShutterOpen",
+          "dmxFrom": 32,
+          "dmxTo": 63
+        },
+        {
+          "name": "ShutterOpen",
+          "dmxFrom": 96,
+          "dmxTo": 127
+        },
+        {
+          "name": "ShutterOpen",
+          "dmxFrom": 160,
+          "dmxTo": 191
+        },
+        {
+          "name": "ShutterOpen",
+          "dmxFrom": 224,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "partId": "00000000-0000-0000-0000-000000000002",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 7
+        },
+        "dmxFrom": 64,
+        "dmxTo": 95
+      },
+      "settings": [
+        {
+          "name": "ShutterClose",
+          "dmxFrom": 0,
+          "dmxTo": 31,
+          "dark": true
+        },
+        {
+          "name": "ShutterOpen",
+          "dmxFrom": 32,
+          "dmxTo": 63
+        },
+        {
+          "name": "ShutterOpen",
+          "dmxFrom": 96,
+          "dmxTo": 127
+        },
+        {
+          "name": "ShutterOpen",
+          "dmxFrom": 160,
+          "dmxTo": 191
+        },
+        {
+          "name": "ShutterOpen",
+          "dmxFrom": 224,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

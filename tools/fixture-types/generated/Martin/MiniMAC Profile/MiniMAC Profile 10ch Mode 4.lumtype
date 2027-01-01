@@ -1,0 +1,109 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Martin",
+  "parts": [],
+  "defaults": [
+    29,
+    0,
+    0,
+    0,
+    128,
+    0,
+    128,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 5,
+            "fine": 6
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -270.0,
+        "toDeg": 270.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 7,
+            "fine": 8
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -135.0,
+        "toDeg": 135.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "onOff",
+      "ch": {
+        "coarse": 1
+      },
+      "settings": [
+        {
+          "name": "Shutter closed",
+          "dmxFrom": 0,
+          "dmxTo": 19,
+          "dark": true
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 20,
+          "dmxTo": 38
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 39,
+          "dmxTo": 49
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 113,
+          "dmxTo": 127
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 158,
+          "dmxTo": 167
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 188,
+          "dmxTo": 207
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 218,
+          "dmxTo": 227
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 238,
+          "dmxTo": 247
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 112,
+        "dmxTo": 50
+      },
+      "settings": []
+    }
+  ]
+}

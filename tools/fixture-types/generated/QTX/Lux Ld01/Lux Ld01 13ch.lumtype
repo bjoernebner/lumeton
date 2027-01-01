@@ -1,0 +1,191 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "QTX",
+  "parts": [],
+  "defaults": [
+    128,
+    0,
+    128,
+    0,
+    0,
+    255,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1,
+            "fine": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -270.0,
+        "toDeg": 270.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 3,
+            "fine": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -135.0,
+        "toDeg": 135.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 6
+        },
+        "dmxFrom": 134,
+        "dmxTo": 8
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "red": {
+          "ch": {
+            "coarse": 7
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "green": {
+          "ch": {
+            "coarse": 8
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "blue": {
+          "ch": {
+            "coarse": 9
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 6
+        },
+        "dmxFrom": 135,
+        "dmxTo": 239
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 135,
+          "dmxTo": 239
+        },
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 7,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 240,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 13
+        },
+        "dmxFrom": 0,
+        "dmxTo": 79
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 7
+        },
+        {
+          "name": "Flower",
+          "dmxFrom": 8,
+          "dmxTo": 15,
+          "image": "Flower"
+        },
+        {
+          "name": "Light Swirl",
+          "dmxFrom": 16,
+          "dmxTo": 23,
+          "image": "Light Swirl"
+        },
+        {
+          "name": "Triangle Circle",
+          "dmxFrom": 24,
+          "dmxTo": 31,
+          "image": "Triangle Circle"
+        },
+        {
+          "name": "Small Hearts",
+          "dmxFrom": 32,
+          "dmxTo": 39,
+          "image": "Small Hearts"
+        },
+        {
+          "name": "Small lights",
+          "dmxFrom": 40,
+          "dmxTo": 47,
+          "image": "Small lights"
+        },
+        {
+          "name": "Star like",
+          "dmxFrom": 48,
+          "dmxTo": 55,
+          "image": "Star like"
+        },
+        {
+          "name": "Big swirl",
+          "dmxFrom": 56,
+          "dmxTo": 63,
+          "image": "Big swirl"
+        },
+        {
+          "name": "Lines in quads",
+          "dmxFrom": 64,
+          "dmxTo": 71,
+          "image": "Lines in quads"
+        },
+        {
+          "name": "Flowers",
+          "dmxFrom": 72,
+          "dmxTo": 79,
+          "image": "Flowers"
+        }
+      ]
+    }
+  ]
+}

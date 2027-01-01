@@ -1,0 +1,1619 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Mac Mah",
+  "parts": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "name": "Moving L",
+      "offset": {
+        "x": -0.4813,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "parts": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "name": "Moving R",
+      "offset": {
+        "x": -0.3438,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "parts": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "name": "PAR L",
+      "offset": {
+        "x": -0.2063,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "parts": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "name": "PAR R",
+      "offset": {
+        "x": -0.0688,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "parts": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "name": "Derby L",
+      "offset": {
+        "x": 0.0688,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "parts": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "name": "Derby R",
+      "offset": {
+        "x": 0.2063,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "parts": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "name": "Laser",
+      "offset": {
+        "x": 0.3438,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "parts": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000008",
+      "name": "Led Bar",
+      "offset": {
+        "x": 0.4813,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "parts": []
+    }
+  ],
+  "defaults": [
+    0,
+    0,
+    0,
+    128,
+    128,
+    0,
+    0,
+    0,
+    128,
+    128,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000009",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000a",
+      "kind": "custom",
+      "name": "Rotation",
+      "range": {
+        "ch": {
+          "coarse": 19
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Stop",
+          "dmxFrom": 0,
+          "dmxTo": 9
+        },
+        {
+          "name": "Rotation",
+          "dmxFrom": 10,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000b",
+      "partId": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -270.0,
+        "toDeg": 270.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 5
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -90.0,
+        "toDeg": 90.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000c",
+      "partId": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000d",
+      "partId": "00000000-0000-0000-0000-000000000001",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 6
+      },
+      "settings": [
+        {
+          "name": "White",
+          "dmxFrom": 0,
+          "dmxTo": 9,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 10,
+          "dmxTo": 19,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Amber",
+          "dmxFrom": 20,
+          "dmxTo": 29,
+          "color": {
+            "hue": 0.055555556,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 30,
+          "dmxTo": 39,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 40,
+          "dmxTo": 49,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 50,
+          "dmxTo": 59,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Cyan",
+          "dmxFrom": 60,
+          "dmxTo": 69,
+          "color": {
+            "hue": 0.5,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Violet",
+          "dmxFrom": 70,
+          "dmxTo": 79,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 0.4537815
+          }
+        },
+        {
+          "name": "White + Red",
+          "dmxFrom": 80,
+          "dmxTo": 89
+        },
+        {
+          "name": "Red + Amber",
+          "dmxFrom": 90,
+          "dmxTo": 99
+        },
+        {
+          "name": "Amber + yellow",
+          "dmxFrom": 100,
+          "dmxTo": 109
+        },
+        {
+          "name": "Yellow + green",
+          "dmxFrom": 110,
+          "dmxTo": 119
+        },
+        {
+          "name": "Green + Blue",
+          "dmxFrom": 120,
+          "dmxTo": 129
+        },
+        {
+          "name": "Blue + Azure",
+          "dmxFrom": 130,
+          "dmxTo": 139
+        },
+        {
+          "name": "Azure + violet",
+          "dmxFrom": 140,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000e",
+      "partId": "00000000-0000-0000-0000-000000000002",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 9
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -270.0,
+        "toDeg": 270.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 10
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -90.0,
+        "toDeg": 90.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000f",
+      "partId": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 8
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000010",
+      "partId": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 11
+      },
+      "settings": [
+        {
+          "name": "White",
+          "dmxFrom": 0,
+          "dmxTo": 9,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 10,
+          "dmxTo": 19,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Amber",
+          "dmxFrom": 20,
+          "dmxTo": 29,
+          "color": {
+            "hue": 0.055555556,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 30,
+          "dmxTo": 39,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 40,
+          "dmxTo": 49,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 50,
+          "dmxTo": 59,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Cyan",
+          "dmxFrom": 60,
+          "dmxTo": 69,
+          "color": {
+            "hue": 0.5,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Violet",
+          "dmxFrom": 70,
+          "dmxTo": 79,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 0.4537815
+          }
+        },
+        {
+          "name": "White + Red",
+          "dmxFrom": 80,
+          "dmxTo": 89
+        },
+        {
+          "name": "Red + Amber",
+          "dmxFrom": 90,
+          "dmxTo": 99
+        },
+        {
+          "name": "Amber + yellow",
+          "dmxFrom": 100,
+          "dmxTo": 109
+        },
+        {
+          "name": "Yellow + green",
+          "dmxFrom": 110,
+          "dmxTo": 119
+        },
+        {
+          "name": "Green + Blue",
+          "dmxFrom": 120,
+          "dmxTo": 129
+        },
+        {
+          "name": "Blue + Azure",
+          "dmxFrom": 130,
+          "dmxTo": 139
+        },
+        {
+          "name": "Azure + violet",
+          "dmxFrom": 140,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000011",
+      "partId": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 14
+      },
+      "settings": [
+        {
+          "name": "No function",
+          "dmxFrom": 0,
+          "dmxTo": 9,
+          "dark": true
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 10,
+          "dmxTo": 19,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 20,
+          "dmxTo": 29,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 30,
+          "dmxTo": 39,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "UV",
+          "dmxFrom": 40,
+          "dmxTo": 49,
+          "color": {
+            "hue": 0.75,
+            "saturation": 0.6666667
+          }
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 50,
+          "dmxTo": 59,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Magenta",
+          "dmxFrom": 60,
+          "dmxTo": 69,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Cyan",
+          "dmxFrom": 70,
+          "dmxTo": 79,
+          "color": {
+            "hue": 0.5,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Dark orange",
+          "dmxFrom": 80,
+          "dmxTo": 89,
+          "color": {
+            "hue": 0.09150327,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Yellow green",
+          "dmxFrom": 90,
+          "dmxTo": 99,
+          "color": {
+            "hue": 0.22150537,
+            "saturation": 0.75609756
+          }
+        },
+        {
+          "name": "Salmon",
+          "dmxFrom": 100,
+          "dmxTo": 109,
+          "color": {
+            "hue": 0.017156864,
+            "saturation": 0.544
+          }
+        },
+        {
+          "name": "Turquoise",
+          "dmxFrom": 110,
+          "dmxTo": 119,
+          "color": {
+            "hue": 0.48333332,
+            "saturation": 0.71428573
+          }
+        },
+        {
+          "name": "Light green",
+          "dmxFrom": 120,
+          "dmxTo": 129,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 0.394958
+          }
+        },
+        {
+          "name": "Orange",
+          "dmxFrom": 130,
+          "dmxTo": 139,
+          "color": {
+            "hue": 0.10784314,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Straw",
+          "dmxFrom": 140,
+          "dmxTo": 149,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 0.5019608
+          }
+        },
+        {
+          "name": "Lavender",
+          "dmxFrom": 150,
+          "dmxTo": 159,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 0.08
+          }
+        },
+        {
+          "name": "Light blue",
+          "dmxFrom": 160,
+          "dmxTo": 169,
+          "color": {
+            "hue": 0.5409357,
+            "saturation": 0.24782608
+          }
+        },
+        {
+          "name": "Dark blue",
+          "dmxFrom": 170,
+          "dmxTo": 179,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Rose",
+          "dmxFrom": 180,
+          "dmxTo": 189,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 0.6666667
+          }
+        },
+        {
+          "name": "Full",
+          "dmxFrom": 190,
+          "dmxTo": 255,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000012",
+      "partId": "00000000-0000-0000-0000-000000000003",
+      "kind": "virtualDimmer"
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000013",
+      "partId": "00000000-0000-0000-0000-000000000004",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 15
+      },
+      "settings": [
+        {
+          "name": "No function",
+          "dmxFrom": 0,
+          "dmxTo": 9,
+          "dark": true
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 10,
+          "dmxTo": 19,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 20,
+          "dmxTo": 29,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 30,
+          "dmxTo": 39,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "UV",
+          "dmxFrom": 40,
+          "dmxTo": 49,
+          "color": {
+            "hue": 0.75,
+            "saturation": 0.6666667
+          }
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 50,
+          "dmxTo": 59,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Magenta",
+          "dmxFrom": 60,
+          "dmxTo": 69,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Cyan",
+          "dmxFrom": 70,
+          "dmxTo": 79,
+          "color": {
+            "hue": 0.5,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Dark orange",
+          "dmxFrom": 80,
+          "dmxTo": 89,
+          "color": {
+            "hue": 0.09150327,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Yellow green",
+          "dmxFrom": 90,
+          "dmxTo": 99,
+          "color": {
+            "hue": 0.22150537,
+            "saturation": 0.75609756
+          }
+        },
+        {
+          "name": "Salmon",
+          "dmxFrom": 100,
+          "dmxTo": 109,
+          "color": {
+            "hue": 0.017156864,
+            "saturation": 0.544
+          }
+        },
+        {
+          "name": "Turquoise",
+          "dmxFrom": 110,
+          "dmxTo": 119,
+          "color": {
+            "hue": 0.48333332,
+            "saturation": 0.71428573
+          }
+        },
+        {
+          "name": "Light green",
+          "dmxFrom": 120,
+          "dmxTo": 129,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 0.394958
+          }
+        },
+        {
+          "name": "Orange",
+          "dmxFrom": 130,
+          "dmxTo": 139,
+          "color": {
+            "hue": 0.10784314,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Straw",
+          "dmxFrom": 140,
+          "dmxTo": 149,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 0.5019608
+          }
+        },
+        {
+          "name": "Lavender",
+          "dmxFrom": 150,
+          "dmxTo": 159,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 0.08
+          }
+        },
+        {
+          "name": "Light blue",
+          "dmxFrom": 160,
+          "dmxTo": 169,
+          "color": {
+            "hue": 0.5409357,
+            "saturation": 0.24782608
+          }
+        },
+        {
+          "name": "Dark blue",
+          "dmxFrom": 170,
+          "dmxTo": 179,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Rose",
+          "dmxFrom": 180,
+          "dmxTo": 189,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 0.6666667
+          }
+        },
+        {
+          "name": "Full",
+          "dmxFrom": 190,
+          "dmxTo": 255,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000014",
+      "partId": "00000000-0000-0000-0000-000000000004",
+      "kind": "virtualDimmer"
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000015",
+      "partId": "00000000-0000-0000-0000-000000000005",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 17
+      },
+      "settings": [
+        {
+          "name": "No function",
+          "dmxFrom": 0,
+          "dmxTo": 9,
+          "dark": true
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 10,
+          "dmxTo": 19,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 20,
+          "dmxTo": 29,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 30,
+          "dmxTo": 39,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "White",
+          "dmxFrom": 40,
+          "dmxTo": 49,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Amber",
+          "dmxFrom": 50,
+          "dmxTo": 59,
+          "color": {
+            "hue": 0.1248366,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Rose",
+          "dmxFrom": 60,
+          "dmxTo": 69,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 0.49803922
+          }
+        },
+        {
+          "name": "Red + Green + Pink",
+          "dmxFrom": 70,
+          "dmxTo": 79,
+          "color": {
+            "hue": 0.10062893,
+            "saturation": 0.62352943
+          }
+        },
+        {
+          "name": "Red + Blue + Pink",
+          "dmxFrom": 80,
+          "dmxTo": 89,
+          "color": {
+            "hue": 0.8603839,
+            "saturation": 0.7490196
+          }
+        },
+        {
+          "name": "Red + White + Pink",
+          "dmxFrom": 90,
+          "dmxTo": 99,
+          "color": {
+            "hue": 0.97244096,
+            "saturation": 0.49803922
+          }
+        },
+        {
+          "name": "Red + Amber + Pink",
+          "dmxFrom": 100,
+          "dmxTo": 109,
+          "color": {
+            "hue": 0.036649216,
+            "saturation": 0.7490196
+          }
+        },
+        {
+          "name": "Green + Blue + Pink",
+          "dmxFrom": 110,
+          "dmxTo": 119,
+          "color": {
+            "hue": 0.5560606,
+            "saturation": 0.43137255
+          }
+        },
+        {
+          "name": "Green + White + Pink",
+          "dmxFrom": 120,
+          "dmxTo": 129,
+          "color": {
+            "hue": 0.27850878,
+            "saturation": 0.29803923
+          }
+        },
+        {
+          "name": "Green + Amber + Pink",
+          "dmxFrom": 130,
+          "dmxTo": 139,
+          "color": {
+            "hue": 0.19411765,
+            "saturation": 0.6666667
+          }
+        },
+        {
+          "name": "Blue + White + Pink",
+          "dmxFrom": 140,
+          "dmxTo": 149,
+          "color": {
+            "hue": 0.73275864,
+            "saturation": 0.45490196
+          }
+        },
+        {
+          "name": "Blue + Amber + Pink",
+          "dmxFrom": 150,
+          "dmxTo": 159,
+          "color": {
+            "hue": 0.8877193,
+            "saturation": 0.37254903
+          }
+        },
+        {
+          "name": "White + Amber + Pink",
+          "dmxFrom": 160,
+          "dmxTo": 169,
+          "color": {
+            "hue": 0.06603774,
+            "saturation": 0.41568628
+          }
+        },
+        {
+          "name": "Red + Green + Blue",
+          "dmxFrom": 170,
+          "dmxTo": 179,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Red + Blue + White",
+          "dmxFrom": 180,
+          "dmxTo": 189,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 0.49803922
+          }
+        },
+        {
+          "name": "Red + White + Amber",
+          "dmxFrom": 190,
+          "dmxTo": 199,
+          "color": {
+            "hue": 0.0627451,
+            "saturation": 0.6666667
+          }
+        },
+        {
+          "name": "Red + Green + Amber",
+          "dmxFrom": 200,
+          "dmxTo": 209,
+          "color": {
+            "hue": 0.14575164,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red + Blue + Amber",
+          "dmxFrom": 210,
+          "dmxTo": 219,
+          "color": {
+            "hue": 0.966457,
+            "saturation": 0.62352943
+          }
+        },
+        {
+          "name": "Green +Blue + White",
+          "dmxFrom": 220,
+          "dmxTo": 229,
+          "color": {
+            "hue": 0.5,
+            "saturation": 0.49803922
+          }
+        },
+        {
+          "name": "Green + White + Amber",
+          "dmxFrom": 230,
+          "dmxTo": 239,
+          "color": {
+            "hue": 0.23765433,
+            "saturation": 0.63529414
+          }
+        },
+        {
+          "name": "Green + Blue + Amber",
+          "dmxFrom": 240,
+          "dmxTo": 249,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 0.42745098
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000016",
+      "partId": "00000000-0000-0000-0000-000000000005",
+      "kind": "virtualDimmer"
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000017",
+      "partId": "00000000-0000-0000-0000-000000000006",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 18
+      },
+      "settings": [
+        {
+          "name": "No function",
+          "dmxFrom": 0,
+          "dmxTo": 9,
+          "dark": true
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 10,
+          "dmxTo": 19,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 20,
+          "dmxTo": 29,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 30,
+          "dmxTo": 39,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "White",
+          "dmxFrom": 40,
+          "dmxTo": 49,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Amber",
+          "dmxFrom": 50,
+          "dmxTo": 59,
+          "color": {
+            "hue": 0.1248366,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Rose",
+          "dmxFrom": 60,
+          "dmxTo": 69,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 0.49803922
+          }
+        },
+        {
+          "name": "Red + Green + Pink",
+          "dmxFrom": 70,
+          "dmxTo": 79,
+          "color": {
+            "hue": 0.10062893,
+            "saturation": 0.62352943
+          }
+        },
+        {
+          "name": "Red + Blue + Pink",
+          "dmxFrom": 80,
+          "dmxTo": 89,
+          "color": {
+            "hue": 0.8603839,
+            "saturation": 0.7490196
+          }
+        },
+        {
+          "name": "Red + White + Pink",
+          "dmxFrom": 90,
+          "dmxTo": 99,
+          "color": {
+            "hue": 0.97244096,
+            "saturation": 0.49803922
+          }
+        },
+        {
+          "name": "Red + Amber + Pink",
+          "dmxFrom": 100,
+          "dmxTo": 109,
+          "color": {
+            "hue": 0.036649216,
+            "saturation": 0.7490196
+          }
+        },
+        {
+          "name": "Green + Blue + Pink",
+          "dmxFrom": 110,
+          "dmxTo": 119,
+          "color": {
+            "hue": 0.5560606,
+            "saturation": 0.43137255
+          }
+        },
+        {
+          "name": "Green + White + Pink",
+          "dmxFrom": 120,
+          "dmxTo": 129,
+          "color": {
+            "hue": 0.27850878,
+            "saturation": 0.29803923
+          }
+        },
+        {
+          "name": "Green + Amber + Pink",
+          "dmxFrom": 130,
+          "dmxTo": 139,
+          "color": {
+            "hue": 0.19411765,
+            "saturation": 0.6666667
+          }
+        },
+        {
+          "name": "Blue + White + Pink",
+          "dmxFrom": 140,
+          "dmxTo": 149,
+          "color": {
+            "hue": 0.73275864,
+            "saturation": 0.45490196
+          }
+        },
+        {
+          "name": "Blue + Amber + Pink",
+          "dmxFrom": 150,
+          "dmxTo": 159,
+          "color": {
+            "hue": 0.8877193,
+            "saturation": 0.37254903
+          }
+        },
+        {
+          "name": "White + Amber + Pink",
+          "dmxFrom": 160,
+          "dmxTo": 169,
+          "color": {
+            "hue": 0.06603774,
+            "saturation": 0.41568628
+          }
+        },
+        {
+          "name": "Red + Green + Blue",
+          "dmxFrom": 170,
+          "dmxTo": 179,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Red + Blue + White",
+          "dmxFrom": 180,
+          "dmxTo": 189,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 0.49803922
+          }
+        },
+        {
+          "name": "Red + White + Amber",
+          "dmxFrom": 190,
+          "dmxTo": 199,
+          "color": {
+            "hue": 0.0627451,
+            "saturation": 0.6666667
+          }
+        },
+        {
+          "name": "Red + Green + Amber",
+          "dmxFrom": 200,
+          "dmxTo": 209,
+          "color": {
+            "hue": 0.14575164,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red + Blue + Amber",
+          "dmxFrom": 210,
+          "dmxTo": 219,
+          "color": {
+            "hue": 0.966457,
+            "saturation": 0.62352943
+          }
+        },
+        {
+          "name": "Green +Blue + White",
+          "dmxFrom": 220,
+          "dmxTo": 229,
+          "color": {
+            "hue": 0.5,
+            "saturation": 0.49803922
+          }
+        },
+        {
+          "name": "Green + White + Amber",
+          "dmxFrom": 230,
+          "dmxTo": 239,
+          "color": {
+            "hue": 0.23765433,
+            "saturation": 0.63529414
+          }
+        },
+        {
+          "name": "Green + Blue + Amber",
+          "dmxFrom": 240,
+          "dmxTo": 249,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 0.42745098
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000018",
+      "partId": "00000000-0000-0000-0000-000000000006",
+      "kind": "virtualDimmer"
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000019",
+      "partId": "00000000-0000-0000-0000-000000000007",
+      "kind": "custom",
+      "name": "Laser",
+      "range": {
+        "ch": {
+          "coarse": 20
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Off",
+          "dmxFrom": 0,
+          "dmxTo": 9
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 10,
+          "dmxTo": 59
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 60,
+          "dmxTo": 109
+        },
+        {
+          "name": "Red + Green",
+          "dmxFrom": 110,
+          "dmxTo": 159
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000001a",
+      "partId": "00000000-0000-0000-0000-000000000007",
+      "kind": "custom",
+      "name": "Rotation",
+      "range": {
+        "ch": {
+          "coarse": 21
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Stop",
+          "dmxFrom": 0,
+          "dmxTo": 9
+        },
+        {
+          "name": "Clockwise",
+          "dmxFrom": 10,
+          "dmxTo": 129
+        },
+        {
+          "name": "Counterclockwise",
+          "dmxFrom": 130,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000001b",
+      "partId": "00000000-0000-0000-0000-000000000008",
+      "kind": "onOff",
+      "ch": {
+        "coarse": 23
+      },
+      "settings": [
+        {
+          "name": "No function",
+          "dmxFrom": 0,
+          "dmxTo": 9,
+          "dark": true
+        },
+        {
+          "name": "Bar-4 white LED ON",
+          "dmxFrom": 10,
+          "dmxTo": 19
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000001c",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000001d",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 7
+        },
+        "dmxFrom": 0,
+        "dmxTo": 79
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 9
+        },
+        {
+          "name": "GOBO 1",
+          "dmxFrom": 10,
+          "dmxTo": 19,
+          "image": "GOBO 1"
+        },
+        {
+          "name": "GOBO 2",
+          "dmxFrom": 20,
+          "dmxTo": 29,
+          "image": "GOBO 2"
+        },
+        {
+          "name": "GOBO 3",
+          "dmxFrom": 30,
+          "dmxTo": 39,
+          "image": "GOBO 3"
+        },
+        {
+          "name": "GOBO 4",
+          "dmxFrom": 40,
+          "dmxTo": 49,
+          "image": "GOBO 4"
+        },
+        {
+          "name": "GOBO 5",
+          "dmxFrom": 50,
+          "dmxTo": 59,
+          "image": "GOBO 5"
+        },
+        {
+          "name": "GOBO 6",
+          "dmxFrom": 60,
+          "dmxTo": 69,
+          "image": "GOBO 6"
+        },
+        {
+          "name": "GOBO 7",
+          "dmxFrom": 70,
+          "dmxTo": 79,
+          "image": "GOBO 7"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000001e",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 12
+        },
+        "dmxFrom": 0,
+        "dmxTo": 79
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 9
+        },
+        {
+          "name": "GOBO 1",
+          "dmxFrom": 10,
+          "dmxTo": 19,
+          "image": "GOBO 1"
+        },
+        {
+          "name": "GOBO 2",
+          "dmxFrom": 20,
+          "dmxTo": 29,
+          "image": "GOBO 2"
+        },
+        {
+          "name": "GOBO 3",
+          "dmxFrom": 30,
+          "dmxTo": 39,
+          "image": "GOBO 3"
+        },
+        {
+          "name": "GOBO 4",
+          "dmxFrom": 40,
+          "dmxTo": 49,
+          "image": "GOBO 4"
+        },
+        {
+          "name": "GOBO 5",
+          "dmxFrom": 50,
+          "dmxTo": 59,
+          "image": "GOBO 5"
+        },
+        {
+          "name": "GOBO 6",
+          "dmxFrom": 60,
+          "dmxTo": 69,
+          "image": "GOBO 6"
+        },
+        {
+          "name": "GOBO 7",
+          "dmxFrom": 70,
+          "dmxTo": 79,
+          "image": "GOBO 7"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000001f",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 13
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000020",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 16
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000021",
+      "partId": "00000000-0000-0000-0000-000000000008",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 22
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    }
+  ]
+}

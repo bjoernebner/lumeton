@@ -1,0 +1,497 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Martin",
+  "parts": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "name": "Head 1",
+      "offset": {
+        "x": 0.0,
+        "y": -0.1318,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "parts": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "name": "Head 2",
+      "offset": {
+        "x": 0.0,
+        "y": 0.1318,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "parts": []
+    }
+  ],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    128,
+    0,
+    128,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 12,
+            "fine": 13
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -315.0,
+        "toDeg": 315.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 14,
+            "fine": 15
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -150.0,
+        "toDeg": 150.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 6
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 10
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 17
+      },
+      "settings": [
+        {
+          "name": "Open (white)",
+          "dmxFrom": 0,
+          "dmxTo": 9,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "LEE 790 - Moroccan pink",
+          "dmxFrom": 10,
+          "dmxTo": 14,
+          "color": {
+            "hue": 0.033195022,
+            "saturation": 0.94509804
+          }
+        },
+        {
+          "name": "LEE 157 - Pink",
+          "dmxFrom": 15,
+          "dmxTo": 19,
+          "color": {
+            "hue": 0.01564626,
+            "saturation": 0.9607843
+          }
+        },
+        {
+          "name": "LEE 332 - Special rose pink",
+          "dmxFrom": 20,
+          "dmxTo": 24,
+          "color": {
+            "hue": 0.9927821,
+            "saturation": 0.99607843
+          }
+        },
+        {
+          "name": "LEE 328 - Follies pink",
+          "dmxFrom": 25,
+          "dmxTo": 29,
+          "color": {
+            "hue": 0.9917355,
+            "saturation": 0.9490196
+          }
+        },
+        {
+          "name": "LEE 345 - Fuchsia pink",
+          "dmxFrom": 30,
+          "dmxTo": 34,
+          "color": {
+            "hue": 0.98644334,
+            "saturation": 0.81960785
+          }
+        },
+        {
+          "name": "LEE 194 - Surprise pink",
+          "dmxFrom": 35,
+          "dmxTo": 39,
+          "color": {
+            "hue": 0.011586451,
+            "saturation": 0.73333335
+          }
+        },
+        {
+          "name": "LEE 181 - Congo blue",
+          "dmxFrom": 40,
+          "dmxTo": 44,
+          "color": {
+            "hue": 0.7259552,
+            "saturation": 0.99215686
+          }
+        },
+        {
+          "name": "LEE 071 - Tokyo blue",
+          "dmxFrom": 45,
+          "dmxTo": 49,
+          "color": {
+            "hue": 0.6862745,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "LEE 120 - Deep blue",
+          "dmxFrom": 50,
+          "dmxTo": 54,
+          "color": {
+            "hue": 0.6617232,
+            "saturation": 0.9254902
+          }
+        },
+        {
+          "name": "LEE 079 - Just blue",
+          "dmxFrom": 55,
+          "dmxTo": 59,
+          "color": {
+            "hue": 0.6205357,
+            "saturation": 0.8784314
+          }
+        },
+        {
+          "name": "LEE 132 - Medium blue",
+          "dmxFrom": 60,
+          "dmxTo": 64,
+          "color": {
+            "hue": 0.56723887,
+            "saturation": 0.9137255
+          }
+        },
+        {
+          "name": "LEE 200 - Double ct blue",
+          "dmxFrom": 65,
+          "dmxTo": 69,
+          "color": {
+            "hue": 0.9589041,
+            "saturation": 0.2862745
+          }
+        },
+        {
+          "name": "LEE 161 - Slate blue",
+          "dmxFrom": 70,
+          "dmxTo": 74,
+          "color": {
+            "hue": 0.08796296,
+            "saturation": 0.28235292
+          }
+        },
+        {
+          "name": "LEE 201 - Full ct blue",
+          "dmxFrom": 75,
+          "dmxTo": 79,
+          "color": {
+            "hue": 0.055555563,
+            "saturation": 0.7058823
+          }
+        },
+        {
+          "name": "LEE 202 - Half ct blue",
+          "dmxFrom": 80,
+          "dmxTo": 84,
+          "color": {
+            "hue": 0.057936504,
+            "saturation": 0.8235294
+          }
+        },
+        {
+          "name": "LEE 117 - Steel blue",
+          "dmxFrom": 85,
+          "dmxTo": 89,
+          "color": {
+            "hue": 0.09013606,
+            "saturation": 0.76862746
+          }
+        },
+        {
+          "name": "LEE 353 - Lighter blue",
+          "dmxFrom": 90,
+          "dmxTo": 94,
+          "color": {
+            "hue": 0.21843433,
+            "saturation": 0.517647
+          }
+        },
+        {
+          "name": "LEE 118 - Light blue",
+          "dmxFrom": 95,
+          "dmxTo": 99,
+          "color": {
+            "hue": 0.43646407,
+            "saturation": 0.70980394
+          }
+        },
+        {
+          "name": "LEE 116 - Medium blue green",
+          "dmxFrom": 100,
+          "dmxTo": 104,
+          "color": {
+            "hue": 0.40653595,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "LEE 124 - Dark green",
+          "dmxFrom": 105,
+          "dmxTo": 109,
+          "color": {
+            "hue": 0.29583332,
+            "saturation": 0.9411765
+          }
+        },
+        {
+          "name": "LEE 139 - Primary green",
+          "dmxFrom": 110,
+          "dmxTo": 114,
+          "color": {
+            "hue": 0.29542485,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "LEE 089 - Moss green",
+          "dmxFrom": 115,
+          "dmxTo": 119,
+          "color": {
+            "hue": 0.2051282,
+            "saturation": 0.96862745
+          }
+        },
+        {
+          "name": "LEE 122 - Fern green",
+          "dmxFrom": 120,
+          "dmxTo": 124,
+          "color": {
+            "hue": 0.16941015,
+            "saturation": 0.9529412
+          }
+        },
+        {
+          "name": "LEE 738 - JAS green",
+          "dmxFrom": 125,
+          "dmxTo": 129,
+          "color": {
+            "hue": 0.14901961,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "LEE 088 - Lime green",
+          "dmxFrom": 130,
+          "dmxTo": 134,
+          "color": {
+            "hue": 0.089285724,
+            "saturation": 0.9882353
+          }
+        },
+        {
+          "name": "LEE 100 - Spring yellow",
+          "dmxFrom": 135,
+          "dmxTo": 139,
+          "color": {
+            "hue": 0.066013075,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "LEE 104 - Deep amber",
+          "dmxFrom": 140,
+          "dmxTo": 144,
+          "color": {
+            "hue": 0.045751635,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "LEE 179 - Chrome orange",
+          "dmxFrom": 145,
+          "dmxTo": 149,
+          "color": {
+            "hue": 0.03660131,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "LEE 105 - Orange",
+          "dmxFrom": 150,
+          "dmxTo": 154,
+          "color": {
+            "hue": 0.02745098,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "LEE 021 - Gold amber",
+          "dmxFrom": 155,
+          "dmxTo": 159,
+          "color": {
+            "hue": 0.020261439,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "LEE 778 - Millennium gold",
+          "dmxFrom": 160,
+          "dmxTo": 164,
+          "color": {
+            "hue": 0.01633987,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "LEE 135 - Deep golden amber",
+          "dmxFrom": 165,
+          "dmxTo": 169,
+          "color": {
+            "hue": 0.011111111,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "LEE 164 - Flame red",
+          "dmxFrom": 170,
+          "dmxTo": 174,
+          "color": {
+            "hue": 0.0059055123,
+            "saturation": 0.99607843
+          }
+        },
+        {
+          "name": "Open (white)",
+          "dmxFrom": 175,
+          "dmxTo": 179,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Open (white)",
+          "dmxFrom": 230,
+          "dmxTo": 234,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Open (white)",
+          "dmxFrom": 250,
+          "dmxTo": 255,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000008",
+      "partId": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 20
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000009",
+      "partId": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 24
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    }
+  ]
+}

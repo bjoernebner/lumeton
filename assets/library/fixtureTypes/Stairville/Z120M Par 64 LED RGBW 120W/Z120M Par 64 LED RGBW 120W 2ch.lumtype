@@ -1,0 +1,165 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Stairville",
+  "parts": [],
+  "defaults": [
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 1
+      },
+      "settings": [
+        {
+          "name": "No function",
+          "dmxFrom": 0,
+          "dmxTo": 5,
+          "dark": true
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 6,
+          "dmxTo": 17,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Amber",
+          "dmxFrom": 18,
+          "dmxTo": 29,
+          "color": {
+            "hue": 0.08300654,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Warm Yellow",
+          "dmxFrom": 30,
+          "dmxTo": 41,
+          "color": {
+            "hue": 0.13594772,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 42,
+          "dmxTo": 53,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 0.5019608
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 54,
+          "dmxTo": 65,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Cyan",
+          "dmxFrom": 66,
+          "dmxTo": 77,
+          "color": {
+            "hue": 0.5,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Cobalt Blue",
+          "dmxFrom": 78,
+          "dmxTo": 89,
+          "color": {
+            "hue": 0.56078434,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 90,
+          "dmxTo": 101,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Lilac",
+          "dmxFrom": 102,
+          "dmxTo": 113,
+          "color": {
+            "hue": 0.76666665,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Purple",
+          "dmxFrom": 114,
+          "dmxTo": 125,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Crimson Red",
+          "dmxFrom": 126,
+          "dmxTo": 137,
+          "color": {
+            "hue": 0.97782874,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Pink",
+          "dmxFrom": 138,
+          "dmxTo": 149,
+          "color": {
+            "hue": 0.90288717,
+            "saturation": 0.49803922
+          }
+        },
+        {
+          "name": "Warm White",
+          "dmxFrom": 150,
+          "dmxTo": 161,
+          "color": {
+            "hue": 0.12307692,
+            "saturation": 0.25490198
+          }
+        },
+        {
+          "name": "White",
+          "dmxFrom": 162,
+          "dmxTo": 173,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Cold White",
+          "dmxFrom": 174,
+          "dmxTo": 185,
+          "color": {
+            "hue": 0.5072464,
+            "saturation": 0.18039216
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "virtualDimmer"
+    }
+  ]
+}

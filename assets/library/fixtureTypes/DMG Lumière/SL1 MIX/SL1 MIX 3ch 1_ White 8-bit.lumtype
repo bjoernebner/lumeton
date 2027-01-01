@@ -1,0 +1,57 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "DMG Lumière",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorTemperature",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "1700K",
+          "dmxFrom": 0,
+          "dmxTo": 11
+        },
+        {
+          "name": "1750K",
+          "dmxFrom": 12,
+          "dmxTo": 12
+        },
+        {
+          "name": "9950K",
+          "dmxFrom": 243,
+          "dmxTo": 243
+        },
+        {
+          "name": "10000K",
+          "dmxFrom": 244,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

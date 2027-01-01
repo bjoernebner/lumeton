@@ -1,0 +1,49 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Chauvet DJ",
+  "parts": [],
+  "defaults": [
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "haze",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "20%",
+          "dmxFrom": 39,
+          "dmxTo": 69
+        },
+        {
+          "name": "40%",
+          "dmxFrom": 70,
+          "dmxTo": 101
+        },
+        {
+          "name": "60%",
+          "dmxFrom": 102,
+          "dmxTo": 132
+        },
+        {
+          "name": "80%",
+          "dmxFrom": 133,
+          "dmxTo": 187
+        },
+        {
+          "name": "100%",
+          "dmxFrom": 188,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

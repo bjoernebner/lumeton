@@ -1,0 +1,65 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "American DJ",
+  "parts": [],
+  "defaults": [
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "onOff",
+      "ch": {
+        "coarse": 1
+      },
+      "settings": [
+        {
+          "name": "Lamp Off",
+          "dmxFrom": 0,
+          "dmxTo": 127,
+          "dark": true
+        },
+        {
+          "name": "Lamp On",
+          "dmxFrom": 128,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "custom",
+      "name": "Rotation",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Stop",
+          "dmxFrom": 0,
+          "dmxTo": 0
+        },
+        {
+          "name": "Clockwise",
+          "dmxFrom": 1,
+          "dmxTo": 127
+        },
+        {
+          "name": "Stop",
+          "dmxFrom": 128,
+          "dmxTo": 128
+        },
+        {
+          "name": "Counterclockwise",
+          "dmxFrom": 129,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

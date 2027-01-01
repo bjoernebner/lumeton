@@ -1,0 +1,186 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Chauvet",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 1
+      },
+      "settings": [
+        {
+          "name": "Blackout",
+          "dmxFrom": 0,
+          "dmxTo": 5,
+          "dark": true
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 6,
+          "dmxTo": 13,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 14,
+          "dmxTo": 22,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 23,
+          "dmxTo": 31,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "White",
+          "dmxFrom": 32,
+          "dmxTo": 40,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Red + Green",
+          "dmxFrom": 113,
+          "dmxTo": 121,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red + Blue",
+          "dmxFrom": 122,
+          "dmxTo": 130,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red + White",
+          "dmxFrom": 131,
+          "dmxTo": 139,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.49803922
+          }
+        },
+        {
+          "name": "Green + Blue",
+          "dmxFrom": 140,
+          "dmxTo": 148,
+          "color": {
+            "hue": 0.5,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green + White",
+          "dmxFrom": 149,
+          "dmxTo": 157,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 0.49803922
+          }
+        },
+        {
+          "name": "Blue + White",
+          "dmxFrom": 158,
+          "dmxTo": 166,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 0.49803922
+          }
+        },
+        {
+          "name": "Red + Green + Blue",
+          "dmxFrom": 167,
+          "dmxTo": 175,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Red + Green + White",
+          "dmxFrom": 176,
+          "dmxTo": 184,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 0.49803922
+          }
+        },
+        {
+          "name": "Green + Blue + White",
+          "dmxFrom": 185,
+          "dmxTo": 193,
+          "color": {
+            "hue": 0.5,
+            "saturation": 0.49803922
+          }
+        },
+        {
+          "name": "Red + Green + Blue + White",
+          "dmxFrom": 203,
+          "dmxTo": 211,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "virtualDimmer"
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "custom",
+      "name": "Rotation",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Stop",
+          "dmxFrom": 0,
+          "dmxTo": 0
+        },
+        {
+          "name": "Rotate left",
+          "dmxFrom": 1,
+          "dmxTo": 127
+        },
+        {
+          "name": "Rotate right",
+          "dmxFrom": 129,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

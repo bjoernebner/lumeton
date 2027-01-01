@@ -1,0 +1,149 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Martin",
+  "parts": [],
+  "defaults": [
+    102,
+    0,
+    92,
+    0,
+    13
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "onOff",
+      "ch": {
+        "coarse": 1
+      },
+      "settings": [
+        {
+          "name": "Lamp off",
+          "dmxFrom": 0,
+          "dmxTo": 11,
+          "dark": true
+        },
+        {
+          "name": "Lamp on",
+          "dmxFrom": 12,
+          "dmxTo": 193
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "custom",
+      "name": "Rotation",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Clockwise",
+          "dmxFrom": 0,
+          "dmxTo": 91
+        },
+        {
+          "name": "Stop",
+          "dmxFrom": 92,
+          "dmxTo": 98
+        },
+        {
+          "name": "Counterclockwise",
+          "dmxFrom": 99,
+          "dmxTo": 189
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "custom",
+      "name": "Color",
+      "range": {
+        "ch": {
+          "coarse": 5
+        },
+        "dmxFrom": 6,
+        "dmxTo": 196
+      },
+      "settings": [
+        {
+          "name": "Position 1",
+          "dmxFrom": 6,
+          "dmxTo": 20
+        },
+        {
+          "name": "Position 2",
+          "dmxFrom": 21,
+          "dmxTo": 36
+        },
+        {
+          "name": "Position 3",
+          "dmxFrom": 37,
+          "dmxTo": 52
+        },
+        {
+          "name": "Position 4",
+          "dmxFrom": 53,
+          "dmxTo": 68
+        },
+        {
+          "name": "Position 5",
+          "dmxFrom": 69,
+          "dmxTo": 84
+        },
+        {
+          "name": "Position 6",
+          "dmxFrom": 85,
+          "dmxTo": 100
+        },
+        {
+          "name": "Position 7",
+          "dmxFrom": 101,
+          "dmxTo": 116
+        },
+        {
+          "name": "Position 8",
+          "dmxFrom": 117,
+          "dmxTo": 132
+        },
+        {
+          "name": "Position 9",
+          "dmxFrom": 133,
+          "dmxTo": 148
+        },
+        {
+          "name": "Position 10",
+          "dmxFrom": 149,
+          "dmxTo": 164
+        },
+        {
+          "name": "Position 11",
+          "dmxFrom": 165,
+          "dmxTo": 180
+        },
+        {
+          "name": "Position 12",
+          "dmxFrom": 181,
+          "dmxTo": 196
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 194,
+        "dmxTo": 255
+      },
+      "settings": []
+    }
+  ]
+}

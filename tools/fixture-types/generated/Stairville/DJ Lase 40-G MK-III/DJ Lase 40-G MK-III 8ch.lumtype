@@ -1,0 +1,222 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Stairville",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Circle",
+          "dmxFrom": 0,
+          "dmxTo": 7,
+          "image": "Circle"
+        },
+        {
+          "name": "Dotted Circle",
+          "dmxFrom": 8,
+          "dmxTo": 15,
+          "image": "Dotted Circle"
+        },
+        {
+          "name": "Triangle",
+          "dmxFrom": 16,
+          "dmxTo": 23,
+          "image": "Triangle"
+        },
+        {
+          "name": "Square",
+          "dmxFrom": 24,
+          "dmxTo": 31,
+          "image": "Square"
+        },
+        {
+          "name": "Broken Square",
+          "dmxFrom": 32,
+          "dmxTo": 39,
+          "image": "Broken Square"
+        },
+        {
+          "name": "Square in Square",
+          "dmxFrom": 40,
+          "dmxTo": 47,
+          "image": "Square in Square"
+        },
+        {
+          "name": "Hollow Cross",
+          "dmxFrom": 48,
+          "dmxTo": 55,
+          "image": "Hollow Cross"
+        },
+        {
+          "name": "Star",
+          "dmxFrom": 56,
+          "dmxTo": 63,
+          "image": "Star"
+        },
+        {
+          "name": "Inverse L",
+          "dmxFrom": 64,
+          "dmxTo": 71,
+          "image": "Inverse L"
+        },
+        {
+          "name": "Bowtie",
+          "dmxFrom": 72,
+          "dmxTo": 79,
+          "image": "Bowtie"
+        },
+        {
+          "name": "Spiral",
+          "dmxFrom": 80,
+          "dmxTo": 87,
+          "image": "Spiral"
+        },
+        {
+          "name": "Mirrored C",
+          "dmxFrom": 88,
+          "dmxTo": 95,
+          "image": "Mirrored C"
+        },
+        {
+          "name": "Fishing Rod",
+          "dmxFrom": 96,
+          "dmxTo": 103,
+          "image": "Fishing Rod"
+        },
+        {
+          "name": "1/8 Circle",
+          "dmxFrom": 104,
+          "dmxTo": 111,
+          "image": "1/8 Circle"
+        },
+        {
+          "name": "Sunglasses",
+          "dmxFrom": 112,
+          "dmxTo": 119,
+          "image": "Sunglasses"
+        },
+        {
+          "name": "Waves",
+          "dmxFrom": 120,
+          "dmxTo": 127,
+          "image": "Waves"
+        },
+        {
+          "name": "V",
+          "dmxFrom": 128,
+          "dmxTo": 135,
+          "image": "V"
+        },
+        {
+          "name": "M",
+          "dmxFrom": 136,
+          "dmxTo": 143,
+          "image": "M"
+        },
+        {
+          "name": "Radiator",
+          "dmxFrom": 144,
+          "dmxTo": 151,
+          "image": "Radiator"
+        },
+        {
+          "name": "Line",
+          "dmxFrom": 152,
+          "dmxTo": 159,
+          "image": "Line"
+        },
+        {
+          "name": "Broken Line",
+          "dmxFrom": 160,
+          "dmxTo": 167,
+          "image": "Broken Line"
+        },
+        {
+          "name": "Broad Line",
+          "dmxFrom": 168,
+          "dmxTo": 175,
+          "image": "Broad Line"
+        },
+        {
+          "name": "Parallel Lines",
+          "dmxFrom": 176,
+          "dmxTo": 183,
+          "image": "Parallel Lines"
+        },
+        {
+          "name": "Cross",
+          "dmxFrom": 184,
+          "dmxTo": 191,
+          "image": "Cross"
+        },
+        {
+          "name": "Offset Lines",
+          "dmxFrom": 192,
+          "dmxTo": 199,
+          "image": "Offset Lines"
+        },
+        {
+          "name": "Broken Rhomb",
+          "dmxFrom": 200,
+          "dmxTo": 207,
+          "image": "Broken Rhomb"
+        },
+        {
+          "name": "2 Edge Boxes",
+          "dmxFrom": 208,
+          "dmxTo": 215,
+          "image": "2 Edge Boxes"
+        },
+        {
+          "name": "4 Edge Boxes",
+          "dmxFrom": 216,
+          "dmxTo": 223,
+          "image": "4 Edge Boxes"
+        },
+        {
+          "name": "Small Circle",
+          "dmxFrom": 224,
+          "dmxTo": 231,
+          "image": "Small Circle"
+        },
+        {
+          "name": "Dotted Line",
+          "dmxFrom": 232,
+          "dmxTo": 239,
+          "image": "Dotted Line"
+        },
+        {
+          "name": "Dotted Half Circle",
+          "dmxFrom": 240,
+          "dmxTo": 247,
+          "image": "Dotted Half Circle"
+        },
+        {
+          "name": "Fog",
+          "dmxFrom": 248,
+          "dmxTo": 255,
+          "image": "Fog"
+        }
+      ]
+    }
+  ]
+}

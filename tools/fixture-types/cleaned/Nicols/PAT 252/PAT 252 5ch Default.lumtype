@@ -1,0 +1,200 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Nicols",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    128,
+    128
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -90,
+        "toDeg": 90
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 5
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -30,
+        "toDeg": 30
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "onOff",
+      "ch": {
+        "coarse": 2
+      },
+      "settings": [
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 7,
+          "dark": true
+        },
+        {
+          "name": "Wheel slot",
+          "dmxFrom": 8,
+          "dmxTo": 15
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 3
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 11,
+          "color": {
+            "hue": 0,
+            "saturation": 0
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 12,
+          "dmxTo": 22,
+          "color": {
+            "hue": 0.30952382,
+            "saturation": 0.6086956
+          }
+        },
+        {
+          "name": "Orange 306",
+          "dmxFrom": 23,
+          "dmxTo": 33,
+          "color": {
+            "hue": 0.051215276,
+            "saturation": 0.78688526
+          }
+        },
+        {
+          "name": "Light blue",
+          "dmxFrom": 34,
+          "dmxTo": 44,
+          "color": {
+            "hue": 0.51777774,
+            "saturation": 0.3348214
+          }
+        },
+        {
+          "name": "Y52-Yellow",
+          "dmxFrom": 45,
+          "dmxTo": 55,
+          "color": {
+            "hue": 0.16969697,
+            "saturation": 0.47008547
+          }
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 56,
+          "dmxTo": 66,
+          "color": {
+            "hue": 0.005154639,
+            "saturation": 0.8117155
+          }
+        },
+        {
+          "name": "Purple",
+          "dmxFrom": 67,
+          "dmxTo": 77,
+          "color": {
+            "hue": 0.7550201,
+            "saturation": 0.53896105
+          }
+        },
+        {
+          "name": "Pink",
+          "dmxFrom": 78,
+          "dmxTo": 88,
+          "color": {
+            "hue": 0.92322093,
+            "saturation": 0.3708333
+          }
+        },
+        {
+          "name": "Light green",
+          "dmxFrom": 89,
+          "dmxTo": 99,
+          "color": {
+            "hue": 0.4100529,
+            "saturation": 0.6885246
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 100,
+          "dmxTo": 110,
+          "color": {
+            "hue": 0.5932401,
+            "saturation": 0.8562874
+          }
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 111,
+          "dmxTo": 121,
+          "color": {
+            "hue": 0.16774888,
+            "saturation": 0.6666666
+          }
+        },
+        {
+          "name": "Magenta",
+          "dmxFrom": 122,
+          "dmxTo": 128,
+          "color": {
+            "hue": 0.8530702,
+            "saturation": 0.45783132
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 17,
+        "dmxTo": 92
+      },
+      "settings": [
+        {
+          "name": "Strobe (Gobo)",
+          "dmxFrom": 17,
+          "dmxTo": 92
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 16
+        }
+      ]
+    }
+  ]
+}

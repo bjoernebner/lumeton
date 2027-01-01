@@ -1,0 +1,145 @@
+{
+  "formatVersion": 1,
+  "description": "A bright head with a long tail. Spread measures how far the head is past each light, Map and Curve shape the tail.",
+  "type": "dim",
+  "nodes": [
+    {
+      "id": "36fc30f8-aa5f-52d3-b100-8e799af60072",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "f961303f-4522-5ee1-ae46-12f6c3f2acc2",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 1,
+                "denominator": 1
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "f3bc7132-b74a-560f-ade5-f1c57fd4516c",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "be7b7c11-b4b9-5947-ad40-2c85d16531c3",
+            "name": "Width",
+            "default": {
+              "percent": 0.6
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "264682da-4687-5fad-bbcd-be9eb6b20233",
+      "type": "Place",
+      "place": {
+        "form": "line"
+      }
+    },
+    {
+      "id": "9af99ed8-a307-5992-8e59-ca560d1a44da",
+      "type": "Spread",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Behind the head",
+      "pins": {
+        "phase": {
+          "wire": {
+            "node": "36fc30f8-aa5f-52d3-b100-8e799af60072",
+            "result": "phase"
+          }
+        },
+        "position": {
+          "wire": {
+            "node": "264682da-4687-5fad-bbcd-be9eb6b20233",
+            "result": "x"
+          }
+        },
+        "spread": {
+          "assign": {
+            "percent": 1.0
+          }
+        }
+      }
+    },
+    {
+      "id": "b9e5c43e-e82c-549e-9d4b-9112a0a0198d",
+      "type": "Map",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "label": "Tail of Width",
+      "pins": {
+        "inMax": {
+          "assign": {
+            "percent": 0.0
+          }
+        },
+        "inMin": {
+          "wire": {
+            "node": "f3bc7132-b74a-560f-ade5-f1c57fd4516c",
+            "result": "out"
+          }
+        },
+        "input": {
+          "wire": {
+            "node": "9af99ed8-a307-5992-8e59-ca560d1a44da",
+            "result": "out"
+          }
+        },
+        "outMax": {
+          "assign": {
+            "percent": 1.0
+          }
+        },
+        "outMin": {
+          "assign": {
+            "percent": 0.0
+          }
+        }
+      }
+    },
+    {
+      "id": "a0fbe970-267f-55b0-b8d0-6e3abe81fb8a",
+      "type": "Curve",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "label": "Faint tail",
+      "pins": {
+        "bend": {
+          "assign": {
+            "percent": 0.75
+          }
+        },
+        "input": {
+          "wire": {
+            "node": "b9e5c43e-e82c-549e-9d4b-9112a0a0198d",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "level": {
+      "wire": {
+        "node": "a0fbe970-267f-55b0-b8d0-6e3abe81fb8a",
+        "result": "out"
+      }
+    }
+  }
+}

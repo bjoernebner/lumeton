@@ -1,0 +1,544 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Martin",
+  "parts": [],
+  "defaults": [
+    34,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    128,
+    0,
+    128,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 11,
+            "fine": 12
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -315.0,
+        "toDeg": 315.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 13,
+            "fine": 14
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -150.0,
+        "toDeg": 150.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 3
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 0,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Open/Blue",
+          "dmxFrom": 1,
+          "dmxTo": 15
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 16,
+          "dmxTo": 16,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue/Green",
+          "dmxFrom": 17,
+          "dmxTo": 31
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 32,
+          "dmxTo": 32,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green/Orange",
+          "dmxFrom": 33,
+          "dmxTo": 47
+        },
+        {
+          "name": "Orange",
+          "dmxFrom": 48,
+          "dmxTo": 48,
+          "color": {
+            "hue": 0.104575165,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Orange/Yellow",
+          "dmxFrom": 49,
+          "dmxTo": 63
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 64,
+          "dmxTo": 64,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Yellow/Pink",
+          "dmxFrom": 65,
+          "dmxTo": 79
+        },
+        {
+          "name": "Pink",
+          "dmxFrom": 80,
+          "dmxTo": 80,
+          "color": {
+            "hue": 0.9708995,
+            "saturation": 0.24705881
+          }
+        },
+        {
+          "name": "Pink/Magenta",
+          "dmxFrom": 81,
+          "dmxTo": 95
+        },
+        {
+          "name": "Magenta",
+          "dmxFrom": 96,
+          "dmxTo": 96,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Mag/Congo",
+          "dmxFrom": 97,
+          "dmxTo": 111
+        },
+        {
+          "name": "Congo",
+          "dmxFrom": 112,
+          "dmxTo": 112,
+          "color": {
+            "hue": 0.74366474,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Congo/Red",
+          "dmxFrom": 113,
+          "dmxTo": 127
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 128,
+          "dmxTo": 128,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red/Open",
+          "dmxFrom": 129,
+          "dmxTo": 143
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 144,
+          "dmxTo": 144,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 145,
+          "dmxTo": 148,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Congo Blue",
+          "dmxFrom": 149,
+          "dmxTo": 152,
+          "color": {
+            "hue": 0.74366474,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Magenta",
+          "dmxFrom": 153,
+          "dmxTo": 156,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Pink",
+          "dmxFrom": 157,
+          "dmxTo": 160,
+          "color": {
+            "hue": 0.9708995,
+            "saturation": 0.24705881
+          }
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 161,
+          "dmxTo": 164,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Orange",
+          "dmxFrom": 165,
+          "dmxTo": 168,
+          "color": {
+            "hue": 0.104575165,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 169,
+          "dmxTo": 172,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 173,
+          "dmxTo": 176,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 177,
+          "dmxTo": 180,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 64,
+        "dmxTo": 50
+      },
+      "settings": [
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 19,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 20,
+          "dmxTo": 49
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 65,
+          "dmxTo": 69
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 85,
+          "dmxTo": 89
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 105,
+          "dmxTo": 109
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 125,
+          "dmxTo": 129
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 145,
+          "dmxTo": 149
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 165,
+          "dmxTo": 169
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 185,
+          "dmxTo": 189
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 205,
+          "dmxTo": 209
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 225,
+          "dmxTo": 229
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 245,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 0,
+        "dmxTo": 187
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 3
+        },
+        {
+          "name": "Jessica Rose",
+          "dmxFrom": 4,
+          "dmxTo": 7,
+          "image": "5f7cf286bf184f445f22c97671970bbceb80ed08ed6499bdcd373f3b0a7b7909"
+        },
+        {
+          "name": "Cathedral Spikes",
+          "dmxFrom": 8,
+          "dmxTo": 11,
+          "image": "4b375c5e5694591763836fce6dce51a3ac0f67e0d7255b29d696b274a4616e18"
+        },
+        {
+          "name": "Galaxy Breakup",
+          "dmxFrom": 12,
+          "dmxTo": 15,
+          "image": "d6b00cf17dea0c6a3ba2a99830114af277f5ddc8947228882f034378d356ac2d"
+        },
+        {
+          "name": "Fabrick",
+          "dmxFrom": 16,
+          "dmxTo": 19,
+          "image": "2c1dff8ac44bdd9369962e11c68287bd1297bf961c186270900390ffa16f6864"
+        },
+        {
+          "name": "Dipple",
+          "dmxFrom": 20,
+          "dmxTo": 23,
+          "image": "3120798c290c3523dccb00962d81680d2cb721fd85188b0881a3af110453330c"
+        },
+        {
+          "name": "Blue Ripple",
+          "dmxFrom": 24,
+          "dmxTo": 27,
+          "image": "d793822293d7d5d657d0938fdde340f7d29d6ea00cbff31221592341930041c3"
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 28,
+          "dmxTo": 31
+        },
+        {
+          "name": "Jessica Rose",
+          "dmxFrom": 32,
+          "dmxTo": 35,
+          "image": "5f7cf286bf184f445f22c97671970bbceb80ed08ed6499bdcd373f3b0a7b7909"
+        },
+        {
+          "name": "Cathedral Spikes",
+          "dmxFrom": 36,
+          "dmxTo": 39,
+          "image": "4b375c5e5694591763836fce6dce51a3ac0f67e0d7255b29d696b274a4616e18"
+        },
+        {
+          "name": "Galaxy Breakup",
+          "dmxFrom": 40,
+          "dmxTo": 43,
+          "image": "d6b00cf17dea0c6a3ba2a99830114af277f5ddc8947228882f034378d356ac2d"
+        },
+        {
+          "name": "Fabrick",
+          "dmxFrom": 44,
+          "dmxTo": 47,
+          "image": "2c1dff8ac44bdd9369962e11c68287bd1297bf961c186270900390ffa16f6864"
+        },
+        {
+          "name": "Dipple",
+          "dmxFrom": 48,
+          "dmxTo": 51,
+          "image": "3120798c290c3523dccb00962d81680d2cb721fd85188b0881a3af110453330c"
+        },
+        {
+          "name": "Blue Ripple",
+          "dmxFrom": 52,
+          "dmxTo": 55,
+          "image": "d793822293d7d5d657d0938fdde340f7d29d6ea00cbff31221592341930041c3"
+        },
+        {
+          "name": "Rose Shk",
+          "dmxFrom": 56,
+          "dmxTo": 66,
+          "image": "5f7cf286bf184f445f22c97671970bbceb80ed08ed6499bdcd373f3b0a7b7909"
+        },
+        {
+          "name": "Cathedral Shk",
+          "dmxFrom": 67,
+          "dmxTo": 77,
+          "image": "4b375c5e5694591763836fce6dce51a3ac0f67e0d7255b29d696b274a4616e18"
+        },
+        {
+          "name": "Galaxy Shk",
+          "dmxFrom": 78,
+          "dmxTo": 88,
+          "image": "d6b00cf17dea0c6a3ba2a99830114af277f5ddc8947228882f034378d356ac2d"
+        },
+        {
+          "name": "Fabrick Shk",
+          "dmxFrom": 89,
+          "dmxTo": 99,
+          "image": "2c1dff8ac44bdd9369962e11c68287bd1297bf961c186270900390ffa16f6864"
+        },
+        {
+          "name": "Dipple Shk",
+          "dmxFrom": 100,
+          "dmxTo": 110,
+          "image": "3120798c290c3523dccb00962d81680d2cb721fd85188b0881a3af110453330c"
+        },
+        {
+          "name": "Ripple Shk",
+          "dmxFrom": 111,
+          "dmxTo": 121,
+          "image": "d793822293d7d5d657d0938fdde340f7d29d6ea00cbff31221592341930041c3"
+        },
+        {
+          "name": "Rose Shk",
+          "dmxFrom": 122,
+          "dmxTo": 132,
+          "image": "5f7cf286bf184f445f22c97671970bbceb80ed08ed6499bdcd373f3b0a7b7909"
+        },
+        {
+          "name": "Cathedral Shk",
+          "dmxFrom": 133,
+          "dmxTo": 143,
+          "image": "4b375c5e5694591763836fce6dce51a3ac0f67e0d7255b29d696b274a4616e18"
+        },
+        {
+          "name": "Galaxy Shk",
+          "dmxFrom": 144,
+          "dmxTo": 154,
+          "image": "d6b00cf17dea0c6a3ba2a99830114af277f5ddc8947228882f034378d356ac2d"
+        },
+        {
+          "name": "Fabrick Shk",
+          "dmxFrom": 155,
+          "dmxTo": 165,
+          "image": "2c1dff8ac44bdd9369962e11c68287bd1297bf961c186270900390ffa16f6864"
+        },
+        {
+          "name": "Dipple Shk",
+          "dmxFrom": 166,
+          "dmxTo": 176,
+          "image": "3120798c290c3523dccb00962d81680d2cb721fd85188b0881a3af110453330c"
+        },
+        {
+          "name": "Ripple Shk",
+          "dmxFrom": 177,
+          "dmxTo": 187,
+          "image": "d793822293d7d5d657d0938fdde340f7d29d6ea00cbff31221592341930041c3"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "focus",
+      "range": {
+        "ch": {
+          "coarse": 8
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    }
+  ]
+}

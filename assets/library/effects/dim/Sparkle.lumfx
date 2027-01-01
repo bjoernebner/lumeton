@@ -1,0 +1,149 @@
+{
+  "formatVersion": 1,
+  "description": "Random lights flash and fade. Random Step rolls per light, Less Than picks those under Width, the inverted phase fades them.",
+  "type": "dim",
+  "nodes": [
+    {
+      "id": "64abd7b7-4ca5-5daf-8a54-66f4772a749d",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "7fecd38e-998c-593b-8fda-04d784d45d2e",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 1,
+                "denominator": 8
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "4c714d71-72fc-5107-997c-fb8d56cd84d3",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "8fd0b2fb-c034-5f23-acf3-565ef1b713de",
+            "name": "Width",
+            "default": {
+              "percent": 0.25
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "975be704-3913-5638-bd49-40e7a0fca231",
+      "type": "Place",
+      "place": {
+        "form": "area"
+      }
+    },
+    {
+      "id": "80454360-91c9-5308-940c-5a9bcff1656a",
+      "type": "RandomStep",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Roll per light",
+      "seed": 0,
+      "pins": {
+        "step": {
+          "wire": {
+            "node": "64abd7b7-4ca5-5daf-8a54-66f4772a749d",
+            "result": "step"
+          }
+        },
+        "x": {
+          "wire": {
+            "node": "975be704-3913-5638-bd49-40e7a0fca231",
+            "result": "x"
+          }
+        },
+        "y": {
+          "wire": {
+            "node": "975be704-3913-5638-bd49-40e7a0fca231",
+            "result": "y"
+          }
+        }
+      }
+    },
+    {
+      "id": "8f215e92-4f84-5c36-8502-dfa8c3608f62",
+      "type": "LessThan",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "label": "Spark under Width",
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "80454360-91c9-5308-940c-5a9bcff1656a",
+            "result": "out"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "4c714d71-72fc-5107-997c-fb8d56cd84d3",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "631a50e9-d219-5a6d-baab-4a21e18ae060",
+      "type": "Invert",
+      "position": {
+        "x": 40.0,
+        "y": 240.0
+      },
+      "label": "Fade to next roll",
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "64abd7b7-4ca5-5daf-8a54-66f4772a749d",
+            "result": "phase"
+          }
+        }
+      }
+    },
+    {
+      "id": "c022dfa4-0a65-5d86-97d1-e785af4362cf",
+      "type": "Multiply",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "8f215e92-4f84-5c36-8502-dfa8c3608f62",
+            "result": "out"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "631a50e9-d219-5a6d-baab-4a21e18ae060",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "level": {
+      "wire": {
+        "node": "c022dfa4-0a65-5d86-97d1-e785af4362cf",
+        "result": "out"
+      }
+    }
+  }
+}

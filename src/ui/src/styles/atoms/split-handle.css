@@ -1,0 +1,45 @@
+/* The hit area is wider than the visible line. */
+
+.split-handle {
+  position: relative;
+  z-index: 5;
+  flex: 0 0 1px;
+  height: 1px;
+  min-height: 1px;
+  background: var(--ui-panel-deep);
+  cursor: row-resize;
+}
+
+.split-handle::after {
+  content: '';
+  position: absolute;
+  inset: -3px 0;
+}
+
+.split-handle:hover,
+.split-handle:active {
+  background: var(--ui-print-line);
+}
+
+.split-handle:focus {
+  outline: none;
+}
+
+.split-handle:is(:focus-visible, [data-focus-visible]) {
+  background: var(--ui-ink);
+}
+
+/* Between two panes side by side. */
+.split-handle.is-upright {
+  flex: 0 0 1px;
+  width: 1px;
+  min-width: 1px;
+  height: auto;
+  min-height: 0;
+  align-self: stretch;
+  cursor: col-resize;
+}
+
+.split-handle.is-upright::after {
+  inset: 0 -3px;
+}

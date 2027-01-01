@@ -1,0 +1,217 @@
+{
+  "formatVersion": 1,
+  "description": "One half A, the other B, and the border sways. Greater Than compares the place with a border that a Sine moves.",
+  "type": "color",
+  "nodes": [
+    {
+      "id": "e84bf01d-981e-5a33-8478-6ae4cd04a8f0",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "7492b122-9d0a-5db9-89e1-15ce04978620",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 2,
+                "denominator": 1
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "d929163a-4dcc-52df-ab5d-3281247aea3c",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "577a238b-4f6b-5464-96f2-7b8a6541543b",
+            "name": "Size",
+            "default": {
+              "percent": 0.4
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "ae625803-52b6-5f74-bdfc-03b95c3e8d7c",
+      "type": "Control",
+      "control": {
+        "kind": "color",
+        "parameters": [
+          {
+            "id": "5cf12b13-125a-5f3c-810e-ef626c19d0c8",
+            "name": "A",
+            "default": {
+              "percent": 0.06944445
+            }
+          },
+          {
+            "id": "d97504a0-ee54-5efc-9daf-84a4c2907ebd",
+            "name": "A Sat",
+            "default": {
+              "percent": 1.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "fece0102-f1ea-5d14-9feb-33500f9b8e87",
+      "type": "Control",
+      "control": {
+        "kind": "color",
+        "parameters": [
+          {
+            "id": "977e8604-f1d5-581c-ba78-e5e252c0133d",
+            "name": "B",
+            "default": {
+              "percent": 0.6388889
+            }
+          },
+          {
+            "id": "9e96279c-9623-5df1-bdb9-2fe52b7f9200",
+            "name": "B Sat",
+            "default": {
+              "percent": 1.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "f562e493-2d49-5b9c-93ed-12fee60396dc",
+      "type": "Place",
+      "place": {
+        "form": "line"
+      }
+    },
+    {
+      "id": "6262bb10-fa3c-5567-8c67-91c1fc2597fc",
+      "type": "Sine",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "pins": {
+        "phase": {
+          "wire": {
+            "node": "e84bf01d-981e-5a33-8478-6ae4cd04a8f0",
+            "result": "phase"
+          }
+        }
+      }
+    },
+    {
+      "id": "842b6cad-5447-5c2f-b8ce-1b0a46e9891b",
+      "type": "Mix",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "label": "Border sways",
+      "pins": {
+        "a": {
+          "assign": {
+            "percent": 0.5
+          }
+        },
+        "amount": {
+          "wire": {
+            "node": "d929163a-4dcc-52df-ab5d-3281247aea3c",
+            "result": "out"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "6262bb10-fa3c-5567-8c67-91c1fc2597fc",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "a861c02e-8e10-5393-9e83-513ed3364806",
+      "type": "GreaterThan",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "label": "B past the border",
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "f562e493-2d49-5b9c-93ed-12fee60396dc",
+            "result": "x"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "842b6cad-5447-5c2f-b8ce-1b0a46e9891b",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "b832d803-8f7a-5dd4-b37a-b5382bee4103",
+      "type": "ColorMix",
+      "position": {
+        "x": 760.0,
+        "y": 40.0
+      },
+      "label": "A to B",
+      "pins": {
+        "aHue": {
+          "wire": {
+            "node": "ae625803-52b6-5f74-bdfc-03b95c3e8d7c",
+            "result": "hue"
+          }
+        },
+        "aSaturation": {
+          "wire": {
+            "node": "ae625803-52b6-5f74-bdfc-03b95c3e8d7c",
+            "result": "saturation"
+          }
+        },
+        "amount": {
+          "wire": {
+            "node": "a861c02e-8e10-5393-9e83-513ed3364806",
+            "result": "out"
+          }
+        },
+        "bHue": {
+          "wire": {
+            "node": "fece0102-f1ea-5d14-9feb-33500f9b8e87",
+            "result": "hue"
+          }
+        },
+        "bSaturation": {
+          "wire": {
+            "node": "fece0102-f1ea-5d14-9feb-33500f9b8e87",
+            "result": "saturation"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "hue": {
+      "wire": {
+        "node": "b832d803-8f7a-5dd4-b37a-b5382bee4103",
+        "result": "hue"
+      }
+    },
+    "saturation": {
+      "wire": {
+        "node": "b832d803-8f7a-5dd4-b37a-b5382bee4103",
+        "result": "saturation"
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+.preview-corner {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--ui-panel-deep);
+}
+
+.effect-preview,
+.corner-stage {
+  flex: none;
+  aspect-ratio: 1;
+  margin: var(--ui-space-4);
+  overflow: hidden;
+  border-radius: var(--ui-radius-key);
+  background: var(--ui-panel-deep);
+}
+
+.effect-preview > canvas {
+  display: block;
+}
+
+.corner-stage > .stage3d {
+  height: 100%;
+}

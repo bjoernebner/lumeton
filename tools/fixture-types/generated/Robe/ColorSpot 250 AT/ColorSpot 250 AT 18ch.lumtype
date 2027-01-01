@@ -1,0 +1,512 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Robe",
+  "parts": [],
+  "defaults": [
+    128,
+    0,
+    128,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    255,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1,
+            "fine": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -265.0,
+        "toDeg": 265.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 3,
+            "fine": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -140.0,
+        "toDeg": 140.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 17,
+          "fine": 18
+        },
+        "dmxFrom": 0,
+        "dmxTo": 65535
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 7
+      },
+      "settings": [
+        {
+          "name": "Open/white",
+          "dmxFrom": 0,
+          "dmxTo": 0,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "White/Dark green",
+          "dmxFrom": 1,
+          "dmxTo": 10
+        },
+        {
+          "name": "Dark green",
+          "dmxFrom": 11,
+          "dmxTo": 11,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Dark green/Red",
+          "dmxFrom": 12,
+          "dmxTo": 22
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 23,
+          "dmxTo": 23,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red/Light azure",
+          "dmxFrom": 24,
+          "dmxTo": 33
+        },
+        {
+          "name": "Light azure",
+          "dmxFrom": 34,
+          "dmxTo": 34,
+          "color": {
+            "hue": 0.5,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Light azure/Magenta",
+          "dmxFrom": 35,
+          "dmxTo": 45
+        },
+        {
+          "name": "Magenta",
+          "dmxFrom": 46,
+          "dmxTo": 46,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Magenta/UV",
+          "dmxFrom": 47,
+          "dmxTo": 57
+        },
+        {
+          "name": "UV filter",
+          "dmxFrom": 58,
+          "dmxTo": 58,
+          "color": {
+            "hue": 0.75,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "UV/Yellow",
+          "dmxFrom": 59,
+          "dmxTo": 69
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 70,
+          "dmxTo": 70,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Yellow/Green",
+          "dmxFrom": 71,
+          "dmxTo": 80
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 81,
+          "dmxTo": 81,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green/Pink",
+          "dmxFrom": 82,
+          "dmxTo": 92
+        },
+        {
+          "name": "Pink",
+          "dmxFrom": 93,
+          "dmxTo": 93,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 0.16470587
+          }
+        },
+        {
+          "name": "Pink/Blue",
+          "dmxFrom": 94,
+          "dmxTo": 104
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 105,
+          "dmxTo": 105,
+          "color": {
+            "hue": 0.58300656,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue/Deep red",
+          "dmxFrom": 106,
+          "dmxTo": 116
+        },
+        {
+          "name": "Deep red",
+          "dmxFrom": 117,
+          "dmxTo": 117,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Deep red/White",
+          "dmxFrom": 118,
+          "dmxTo": 127
+        },
+        {
+          "name": "White",
+          "dmxFrom": 128,
+          "dmxTo": 129,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Dark green",
+          "dmxFrom": 130,
+          "dmxTo": 135,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 136,
+          "dmxTo": 141,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Light azure",
+          "dmxFrom": 142,
+          "dmxTo": 147,
+          "color": {
+            "hue": 0.5,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Magenta",
+          "dmxFrom": 148,
+          "dmxTo": 153,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "UV filter",
+          "dmxFrom": 154,
+          "dmxTo": 159,
+          "color": {
+            "hue": 0.75,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 160,
+          "dmxTo": 165,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 166,
+          "dmxTo": 171,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Pink",
+          "dmxFrom": 172,
+          "dmxTo": 177,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 0.16470587
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 178,
+          "dmxTo": 183,
+          "color": {
+            "hue": 0.58300656,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Deep red",
+          "dmxFrom": 184,
+          "dmxTo": 189,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 9
+        },
+        "dmxFrom": 0,
+        "dmxTo": 59
+      },
+      "settings": [
+        {
+          "name": "Open/hole",
+          "dmxFrom": 0,
+          "dmxTo": 3
+        },
+        {
+          "name": "Gobo 1",
+          "dmxFrom": 4,
+          "dmxTo": 7,
+          "image": "714639221c48a90f6413234ed1097ff2e9defa400e21063616d4133b447e9ab6"
+        },
+        {
+          "name": "Gobo 2",
+          "dmxFrom": 8,
+          "dmxTo": 11,
+          "image": "611de93b444201fbc0cecbe74e95e135113307077a3f1bab16b434fe3ad7773d"
+        },
+        {
+          "name": "Gobo 3",
+          "dmxFrom": 12,
+          "dmxTo": 15,
+          "image": "654305cd41c49a09000d874f9b90e7026b35334fe5f058afac5f8b43021e729e"
+        },
+        {
+          "name": "Gobo 4",
+          "dmxFrom": 16,
+          "dmxTo": 19,
+          "image": "23928620f249f49a1a6462bb3641e172edec4896180385c55cfd0b79970dd7c0"
+        },
+        {
+          "name": "Gobo 5",
+          "dmxFrom": 20,
+          "dmxTo": 23,
+          "image": "a41b84d3fa9b589461341fc372a415aa28d1213d9534669aea224e14cbfe1f13"
+        },
+        {
+          "name": "Gobo 6",
+          "dmxFrom": 24,
+          "dmxTo": 27,
+          "image": "3f6c83d03554c97656b29cf46e76bd785be01309c3238d97497d3df7974585e8"
+        },
+        {
+          "name": "Gobo 7",
+          "dmxFrom": 28,
+          "dmxTo": 31,
+          "image": "2578df56305a1a60784ec77bc7c113750761abb2b609fc24eacf792d9ecd988e"
+        },
+        {
+          "name": "Gobo rotation 1",
+          "dmxFrom": 32,
+          "dmxTo": 35,
+          "image": "714639221c48a90f6413234ed1097ff2e9defa400e21063616d4133b447e9ab6"
+        },
+        {
+          "name": "Gobo rotation 2",
+          "dmxFrom": 36,
+          "dmxTo": 39,
+          "image": "611de93b444201fbc0cecbe74e95e135113307077a3f1bab16b434fe3ad7773d"
+        },
+        {
+          "name": "Gobo rotation 3",
+          "dmxFrom": 40,
+          "dmxTo": 43,
+          "image": "654305cd41c49a09000d874f9b90e7026b35334fe5f058afac5f8b43021e729e"
+        },
+        {
+          "name": "Gobo rotation 4",
+          "dmxFrom": 44,
+          "dmxTo": 47,
+          "image": "23928620f249f49a1a6462bb3641e172edec4896180385c55cfd0b79970dd7c0"
+        },
+        {
+          "name": "Gobo rotation 5",
+          "dmxFrom": 48,
+          "dmxTo": 51,
+          "image": "a41b84d3fa9b589461341fc372a415aa28d1213d9534669aea224e14cbfe1f13"
+        },
+        {
+          "name": "Gobo rotation 6",
+          "dmxFrom": 52,
+          "dmxTo": 55,
+          "image": "3f6c83d03554c97656b29cf46e76bd785be01309c3238d97497d3df7974585e8"
+        },
+        {
+          "name": "Gobo rotation 7",
+          "dmxFrom": 56,
+          "dmxTo": 59,
+          "image": "2578df56305a1a60784ec77bc7c113750761abb2b609fc24eacf792d9ecd988e"
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 200,
+          "dmxTo": 201
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "prism",
+      "range": {
+        "ch": {
+          "coarse": 12
+        },
+        "dmxFrom": 0,
+        "dmxTo": 159
+      },
+      "settings": [
+        {
+          "name": "Open position",
+          "dmxFrom": 0,
+          "dmxTo": 19
+        },
+        {
+          "name": "3-facet rotation prism",
+          "dmxFrom": 20,
+          "dmxTo": 159
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "focus",
+      "range": {
+        "ch": {
+          "coarse": 14,
+          "fine": 15
+        },
+        "dmxFrom": 65535,
+        "dmxTo": 0
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 16
+        },
+        "dmxFrom": 64,
+        "dmxTo": 95
+      },
+      "settings": [
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 31,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 32,
+          "dmxTo": 63
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 96,
+          "dmxTo": 127
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 160,
+          "dmxTo": 191
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 224,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "GLP",
+  "parts": [],
+  "defaults": [
+    128,
+    128,
+    128,
+    128,
+    0,
+    0,
+    225,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    225,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1,
+            "fine": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -270.0,
+        "toDeg": 270.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 3,
+            "fine": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -120.0,
+        "toDeg": 120.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 5,
+          "fine": 6
+        },
+        "dmxFrom": 0,
+        "dmxTo": 65535
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 26
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 27
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 7
+        },
+        "dmxFrom": 100,
+        "dmxTo": 129
+      },
+      "settings": [
+        {
+          "name": "closed",
+          "dmxFrom": 0,
+          "dmxTo": 4,
+          "dark": true
+        },
+        {
+          "name": "Strobe sync all pixels slow → fast",
+          "dmxFrom": 200,
+          "dmxTo": 250
+        },
+        {
+          "name": "open",
+          "dmxFrom": 251,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "zoom",
+      "range": {
+        "ch": {
+          "coarse": 8
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 28
+        },
+        "dmxFrom": 160,
+        "dmxTo": 199
+      },
+      "settings": [
+        {
+          "name": "closed",
+          "dmxFrom": 0,
+          "dmxTo": 4,
+          "dark": true
+        },
+        {
+          "name": "Strobe sync all pixels slow → fast",
+          "dmxFrom": 200,
+          "dmxTo": 250
+        },
+        {
+          "name": "open",
+          "dmxFrom": 251,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+.clip-face {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+/* An inline clip-path cuts the fades into it. */
+.clip-face-field {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--ui-radius-clip);
+  background: color-mix(in srgb, var(--clip-color) 90%, var(--ui-panel-ground));
+}
+
+/* A muted clip is drawn as an outline, so its name stays readable. */
+.clip-face.silent .clip-face-field {
+  background: transparent;
+  box-shadow: inset 0 0 0 1.5px var(--clip-color);
+}
+
+.clip-face-lines {
+  position: absolute;
+  inset: 0;
+  overflow: visible;
+}
+
+.clip-face-slope {
+  stroke: rgb(0 0 0 / 44%);
+  stroke-width: 1.5;
+}
+
+.clip-face.silent .clip-face-slope {
+  stroke: var(--clip-color);
+}
+
+.clip-face-name {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  padding: 0 var(--ui-space-3);
+  /* Not `hidden`, which would create a scroll container and break the sticky name. */
+  overflow: clip;
+  font-size: var(--ui-fs-body);
+  font-weight: var(--ui-fw-medium);
+  color: var(--ui-clip-ink);
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.clip-face-name-pin {
+  position: sticky;
+  left: 6px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  min-width: 0;
+  /* Above all clips. Every sticky name gets a layer, and anything drawn between two names would need another
+     one. */
+  z-index: 1;
+}
+
+.clip-face.silent .clip-face-name {
+  color: var(--clip-color);
+}
+
+/* A perform clip plays on the track instead. */
+.clip-face.overridden .clip-face-name {
+  color: var(--ui-ink);
+}
+
+.clip-face.overridden.silent .clip-face-name {
+  color: var(--ui-ink-muted);
+}
+
+.clip-fade-grip {
+  position: absolute;
+  top: 0;
+  width: 8px;
+  height: 8px;
+  border: 1px solid var(--ui-ink);
+  background: var(--ui-panel-deep);
+  cursor: ew-resize;
+  touch-action: none;
+}

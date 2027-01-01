@@ -1,0 +1,63 @@
+.fixture-list-address {
+  min-width: 48px;
+  font-family: var(--ui-font-mono);
+  font-size: var(--ui-fs-figure-small);
+  color: var(--ui-ink-muted);
+}
+
+/* Whether the open group holds the capability or could take it. */
+.capability-fill {
+  display: inline-flex;
+}
+
+.capability-fill.is-held {
+  color: var(--group-color);
+}
+
+.capability-fill.is-fitting {
+  color: var(--ui-ink);
+}
+
+/* As high as the column, so a drop works below the last row too. */
+.fixture-list-drop {
+  display: flex;
+  flex-direction: column;
+}
+
+.fixture-list-head {
+  flex: none;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-1);
+  padding: 0 calc(var(--ui-space-3) + var(--ui-scrollbar)) 0 var(--ui-space-4);
+  border-bottom: 1px solid var(--ui-panel-deep);
+  color: var(--ui-ink-faint);
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+}
+
+.fixture-list-head .fixture-list-fold-all:disabled {
+  color: var(--ui-ink-faint);
+  cursor: default;
+}
+
+/* Must line up with `browser-row` and `browser-row-main`. */
+.fixture-list-head-columns {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-3);
+  padding: 0 calc(var(--ui-space-4) + var(--ui-space-2)) 0 var(--ui-space-4);
+}
+
+/* As wide as `.fixture-list-address`. */
+.fixture-list-head-address {
+  flex: none;
+  min-width: 48px;
+}
+
+.fixture-list-head-number {
+  margin-left: auto;
+}

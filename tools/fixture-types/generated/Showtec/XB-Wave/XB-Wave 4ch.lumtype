@@ -1,0 +1,207 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Showtec",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 1
+      },
+      "settings": [
+        {
+          "name": "Blackout",
+          "dmxFrom": 0,
+          "dmxTo": 19,
+          "dark": true
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 20,
+          "dmxTo": 39,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 40,
+          "dmxTo": 59,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 60,
+          "dmxTo": 79,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green+Blue",
+          "dmxFrom": 80,
+          "dmxTo": 99
+        },
+        {
+          "name": "Red+Blue",
+          "dmxFrom": 100,
+          "dmxTo": 119
+        },
+        {
+          "name": "Red+Green",
+          "dmxFrom": 120,
+          "dmxTo": 139
+        },
+        {
+          "name": "Red+Green+Blue",
+          "dmxFrom": 140,
+          "dmxTo": 159,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "3 Color Chase + Rotation",
+          "dmxFrom": 160,
+          "dmxTo": 179,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "7 Color Chase + Rotation",
+          "dmxFrom": 180,
+          "dmxTo": 255,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "virtualDimmer"
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 2
+      },
+      "settings": [
+        {
+          "name": "Blackout",
+          "dmxFrom": 0,
+          "dmxTo": 4,
+          "dark": true
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 5,
+          "dmxTo": 28,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 29,
+          "dmxTo": 56,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 57,
+          "dmxTo": 84,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green+Blue",
+          "dmxFrom": 85,
+          "dmxTo": 112
+        },
+        {
+          "name": "Red+Blue",
+          "dmxFrom": 113,
+          "dmxTo": 140
+        },
+        {
+          "name": "Red+Green",
+          "dmxFrom": 141,
+          "dmxTo": 168
+        },
+        {
+          "name": "Red+Green+Blue",
+          "dmxFrom": 169,
+          "dmxTo": 197,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "3 Color Chase + Rotation",
+          "dmxFrom": 198,
+          "dmxTo": 224,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "7 Color Chase + Rotation",
+          "dmxFrom": 225,
+          "dmxTo": 255,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "virtualDimmer"
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 5,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Static",
+          "dmxFrom": 0,
+          "dmxTo": 4
+        }
+      ]
+    }
+  ]
+}

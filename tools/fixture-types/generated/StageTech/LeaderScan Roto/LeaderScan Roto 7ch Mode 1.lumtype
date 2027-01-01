@@ -1,0 +1,306 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "StageTech",
+  "parts": [],
+  "defaults": [
+    30,
+    0,
+    0,
+    0,
+    128,
+    128,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 5
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -90.0,
+        "toDeg": 90.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 6
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -35.0,
+        "toDeg": 35.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "onOff",
+      "ch": {
+        "coarse": 1
+      },
+      "settings": [
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 20,
+          "dark": true
+        },
+        {
+          "name": "Opened",
+          "dmxFrom": 21,
+          "dmxTo": 40
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 3
+      },
+      "settings": [
+        {
+          "name": "White",
+          "dmxFrom": 0,
+          "dmxTo": 11,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "White / Mauve",
+          "dmxFrom": 12,
+          "dmxTo": 22
+        },
+        {
+          "name": "Mauve",
+          "dmxFrom": 23,
+          "dmxTo": 33,
+          "color": {
+            "hue": 0.7837607,
+            "saturation": 0.7647059
+          }
+        },
+        {
+          "name": "Mauve / Dark Cyan",
+          "dmxFrom": 34,
+          "dmxTo": 44
+        },
+        {
+          "name": "Dark Cyan",
+          "dmxFrom": 45,
+          "dmxTo": 55,
+          "color": {
+            "hue": 0.64492756,
+            "saturation": 0.9019608
+          }
+        },
+        {
+          "name": "Dark Cyan / Green",
+          "dmxFrom": 56,
+          "dmxTo": 66
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 67,
+          "dmxTo": 77,
+          "color": {
+            "hue": 0.43055555,
+            "saturation": 0.90697676
+          }
+        },
+        {
+          "name": "Green / Amber",
+          "dmxFrom": 78,
+          "dmxTo": 88
+        },
+        {
+          "name": "Amber",
+          "dmxFrom": 89,
+          "dmxTo": 99,
+          "color": {
+            "hue": 0.13333334,
+            "saturation": 0.9607843
+          }
+        },
+        {
+          "name": "Amber / UV Blue",
+          "dmxFrom": 100,
+          "dmxTo": 110
+        },
+        {
+          "name": "UV Blue",
+          "dmxFrom": 111,
+          "dmxTo": 121,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "UV Blue / Red",
+          "dmxFrom": 122,
+          "dmxTo": 133
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 134,
+          "dmxTo": 144,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red / Yellow",
+          "dmxFrom": 145,
+          "dmxTo": 155
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 156,
+          "dmxTo": 166,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Yellow / Cyan",
+          "dmxFrom": 167,
+          "dmxTo": 177
+        },
+        {
+          "name": "Cyan",
+          "dmxFrom": 178,
+          "dmxTo": 188,
+          "color": {
+            "hue": 0.57242584,
+            "saturation": 0.7490196
+          }
+        },
+        {
+          "name": "Cyan / Pink",
+          "dmxFrom": 189,
+          "dmxTo": 199
+        },
+        {
+          "name": "Pink",
+          "dmxFrom": 200,
+          "dmxTo": 210,
+          "color": {
+            "hue": 0.86321837,
+            "saturation": 0.6415929
+          }
+        },
+        {
+          "name": "Pink / Light green",
+          "dmxFrom": 211,
+          "dmxTo": 221
+        },
+        {
+          "name": "Light green",
+          "dmxFrom": 222,
+          "dmxTo": 232,
+          "color": {
+            "hue": 0.22222221,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Light green / Orange",
+          "dmxFrom": 233,
+          "dmxTo": 243
+        },
+        {
+          "name": "Orange",
+          "dmxFrom": 244,
+          "dmxTo": 250,
+          "color": {
+            "hue": 0.10784314,
+            "saturation": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 41,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 31
+        },
+        {
+          "name": "Triangle",
+          "dmxFrom": 32,
+          "dmxTo": 63,
+          "image": "6b91162b0c3157d0c240f47e112311c84d607e46c27d1014d77ffed06522b083"
+        },
+        {
+          "name": "Holes",
+          "dmxFrom": 64,
+          "dmxTo": 95,
+          "image": "2d92f54e884934e4ed63a7390cd03dc64f96fc3c31768b4da8073e40b7d98332"
+        },
+        {
+          "name": "Phone",
+          "dmxFrom": 96,
+          "dmxTo": 127,
+          "image": "90d6f10092a1b9a81594696bd25fac7e1bb71bb83fe94e5fe3b5aef1f8cc0fa6"
+        },
+        {
+          "name": "Clouds",
+          "dmxFrom": 128,
+          "dmxTo": 159,
+          "image": "8d098b21494e2420fbf4a535b1b268a6bde4c65d4cdc75e7b0b2eaf6bff1da23"
+        },
+        {
+          "name": "Turbine",
+          "dmxFrom": 160,
+          "dmxTo": 191,
+          "image": "5362050a8dfb0d96d9884901b329f3f716804ff41dd36f6a5ee1e18858483975"
+        },
+        {
+          "name": "Sun",
+          "dmxFrom": 192,
+          "dmxTo": 223,
+          "image": "154a3d340e2575e383453e0687c9872b0c7561564487ffefcc73a2cc4649ec7e"
+        },
+        {
+          "name": "Bar",
+          "dmxFrom": 224,
+          "dmxTo": 255,
+          "image": "c07776f4fc75c44265c2e9d696da65ad5f975b0ce161b91c15319f5091374734"
+        }
+      ]
+    }
+  ]
+}

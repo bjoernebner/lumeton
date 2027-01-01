@@ -1,0 +1,1761 @@
+{
+  "formatVersion": 1,
+  "width": 8.0,
+  "depth": 5.0,
+  "height": 3.0,
+  "universes": [
+    1
+  ],
+  "fixtureTypes": [
+    {
+      "id": "35586b93-39cb-5c9d-b3a6-aaedb8d3fd89",
+      "manufacturer": "Chauvet DJ",
+      "name": "Intimidator Spot 260 14ch",
+      "parts": [],
+      "defaults": [
+        128,
+        0,
+        128,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      "capabilities": [
+        {
+          "id": "2e702133-4686-5fb8-a985-4f8b37f7b494",
+          "kind": "motion",
+          "pan": {
+            "range": {
+              "ch": {
+                "coarse": 1,
+                "fine": 2
+              },
+              "dmxFrom": 0,
+              "dmxTo": 65535
+            },
+            "fromDeg": -270.0,
+            "toDeg": 270.0
+          },
+          "tilt": {
+            "range": {
+              "ch": {
+                "coarse": 3,
+                "fine": 4
+              },
+              "dmxFrom": 0,
+              "dmxTo": 65535
+            },
+            "fromDeg": -135.0,
+            "toDeg": 135.0
+          }
+        },
+        {
+          "id": "d8a8a028-98ec-5f3f-83a2-c2051de880a6",
+          "kind": "dim",
+          "range": {
+            "ch": {
+              "coarse": 11
+            },
+            "dmxFrom": 0,
+            "dmxTo": 255
+          },
+          "settings": []
+        },
+        {
+          "id": "05e35d6d-e596-5bf7-a66c-1bd00525a634",
+          "kind": "colorWheel",
+          "ch": {
+            "coarse": 6
+          },
+          "settings": [
+            {
+              "name": "Open",
+              "dmxFrom": 0,
+              "dmxTo": 6,
+              "color": {
+                "hue": 0.0,
+                "saturation": 0.0
+              }
+            },
+            {
+              "name": "Orange",
+              "dmxFrom": 7,
+              "dmxTo": 13,
+              "color": {
+                "hue": 0.08163266,
+                "saturation": 0.96837944
+              }
+            },
+            {
+              "name": "Lime Green",
+              "dmxFrom": 14,
+              "dmxTo": 20,
+              "color": {
+                "hue": 0.22222222,
+                "saturation": 0.6
+              }
+            },
+            {
+              "name": "Cyan",
+              "dmxFrom": 21,
+              "dmxTo": 27,
+              "color": {
+                "hue": 0.5,
+                "saturation": 0.8745098
+              }
+            },
+            {
+              "name": "Red",
+              "dmxFrom": 28,
+              "dmxTo": 34,
+              "color": {
+                "hue": 0.0,
+                "saturation": 1.0
+              }
+            },
+            {
+              "name": "Green",
+              "dmxFrom": 35,
+              "dmxTo": 41,
+              "color": {
+                "hue": 0.31526104,
+                "saturation": 0.9764706
+              }
+            },
+            {
+              "name": "Magenta",
+              "dmxFrom": 42,
+              "dmxTo": 48,
+              "color": {
+                "hue": 0.83135706,
+                "saturation": 0.99215686
+              }
+            },
+            {
+              "name": "Yellow",
+              "dmxFrom": 49,
+              "dmxTo": 55,
+              "color": {
+                "hue": 0.16666667,
+                "saturation": 0.9607843
+              }
+            },
+            {
+              "name": "Dark Blue",
+              "dmxFrom": 56,
+              "dmxTo": 62,
+              "color": {
+                "hue": 0.6666667,
+                "saturation": 1.0
+              }
+            },
+            {
+              "name": "Open",
+              "dmxFrom": 63,
+              "dmxTo": 64,
+              "color": {
+                "hue": 0.0,
+                "saturation": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "id": "60fab95b-cc91-5beb-bf41-65da39550ff5",
+          "kind": "gobo",
+          "range": {
+            "ch": {
+              "coarse": 7
+            },
+            "dmxFrom": 0,
+            "dmxTo": 63
+          },
+          "settings": [
+            {
+              "name": "Open",
+              "dmxFrom": 0,
+              "dmxTo": 7
+            },
+            {
+              "name": "Gobo 2",
+              "dmxFrom": 8,
+              "dmxTo": 15,
+              "image": "Gobo 2"
+            },
+            {
+              "name": "Gobo 3",
+              "dmxFrom": 16,
+              "dmxTo": 23,
+              "image": "Gobo 3"
+            },
+            {
+              "name": "Gobo 4",
+              "dmxFrom": 24,
+              "dmxTo": 31,
+              "image": "Gobo 4"
+            },
+            {
+              "name": "Gobo 5",
+              "dmxFrom": 32,
+              "dmxTo": 39,
+              "image": "Gobo 5"
+            },
+            {
+              "name": "Gobo 6",
+              "dmxFrom": 40,
+              "dmxTo": 47,
+              "image": "Gobo 6"
+            },
+            {
+              "name": "Gobo 7",
+              "dmxFrom": 48,
+              "dmxTo": 55,
+              "image": "Gobo 7"
+            },
+            {
+              "name": "Gobo 8",
+              "dmxFrom": 56,
+              "dmxTo": 63,
+              "image": "Gobo 8"
+            },
+            {
+              "name": "Open",
+              "dmxFrom": 120,
+              "dmxTo": 127
+            }
+          ]
+        },
+        {
+          "id": "17e47075-3161-51ec-b3fc-d22691c187a7",
+          "kind": "goboRotation",
+          "range": {
+            "ch": {
+              "coarse": 8
+            },
+            "dmxFrom": 8,
+            "dmxTo": 119
+          },
+          "settings": []
+        },
+        {
+          "id": "ae38d263-af57-5b91-a2e2-e9ba579c55c5",
+          "kind": "prism",
+          "range": {
+            "ch": {
+              "coarse": 9
+            },
+            "dmxFrom": 0,
+            "dmxTo": 255
+          },
+          "settings": [
+            {
+              "name": "Open",
+              "dmxFrom": 0,
+              "dmxTo": 15
+            },
+            {
+              "name": "3-facet",
+              "dmxFrom": 16,
+              "dmxTo": 255
+            }
+          ]
+        },
+        {
+          "id": "f3c80022-a3eb-56fe-bff7-68769c1a2ba9",
+          "kind": "zoom",
+          "range": {
+            "ch": {
+              "coarse": 10
+            },
+            "dmxFrom": 255,
+            "dmxTo": 0
+          },
+          "settings": []
+        },
+        {
+          "id": "f46cc369-4ab8-5ed4-a526-971d64801ff8",
+          "kind": "strobe",
+          "range": {
+            "ch": {
+              "coarse": 12
+            },
+            "dmxFrom": 8,
+            "dmxTo": 76
+          },
+          "settings": [
+            {
+              "name": "Strobe",
+              "dmxFrom": 8,
+              "dmxTo": 76
+            },
+            {
+              "name": "Closed",
+              "dmxFrom": 0,
+              "dmxTo": 3,
+              "dark": true
+            },
+            {
+              "name": "Open",
+              "dmxFrom": 4,
+              "dmxTo": 7
+            },
+            {
+              "name": "Open",
+              "dmxFrom": 216,
+              "dmxTo": 255
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "15ef7acc-0bca-5a1c-8db6-8873b49541dc",
+      "manufacturer": "Showtec",
+      "name": "Pixel Bar 12 MKII 36ch RGB Individual",
+      "parts": [
+        {
+          "id": "8fb9803e-1bf3-5a65-bf15-75eaaf6608e9",
+          "name": "Pixel 1",
+          "offset": {
+            "x": 0.4904,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "parts": []
+        },
+        {
+          "id": "5a7e20a5-81b1-5222-8460-1432a82cdcd1",
+          "name": "Pixel 2",
+          "offset": {
+            "x": 0.4013,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "parts": []
+        },
+        {
+          "id": "30d98528-37df-5270-90c0-e7af5d9c5ac2",
+          "name": "Pixel 3",
+          "offset": {
+            "x": 0.3121,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "parts": []
+        },
+        {
+          "id": "ad338d95-fd85-5c1e-b693-a6960833c694",
+          "name": "Pixel 4",
+          "offset": {
+            "x": 0.2229,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "parts": []
+        },
+        {
+          "id": "ce2c30f3-e625-5d89-8e0f-1cf2334aa983",
+          "name": "Pixel 5",
+          "offset": {
+            "x": 0.1338,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "parts": []
+        },
+        {
+          "id": "cb181fbe-33ad-5aa3-9753-c6be61450820",
+          "name": "Pixel 6",
+          "offset": {
+            "x": 0.0446,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "parts": []
+        },
+        {
+          "id": "4d139781-54a9-5667-a2a8-a68718f39d7c",
+          "name": "Pixel 7",
+          "offset": {
+            "x": -0.0446,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "parts": []
+        },
+        {
+          "id": "5d898a79-090e-5a5c-9547-cdb67c486b3f",
+          "name": "Pixel 8",
+          "offset": {
+            "x": -0.1338,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "parts": []
+        },
+        {
+          "id": "78bf1d1c-5d2c-50cd-bb4a-8d250b212337",
+          "name": "Pixel 9",
+          "offset": {
+            "x": -0.2229,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "parts": []
+        },
+        {
+          "id": "069e353f-1d1c-52dc-a285-63dfe445c66b",
+          "name": "Pixel 10",
+          "offset": {
+            "x": -0.3121,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "parts": []
+        },
+        {
+          "id": "c6eb2f3c-3811-5522-9584-59fea41b3ed9",
+          "name": "Pixel 11",
+          "offset": {
+            "x": -0.4013,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "parts": []
+        },
+        {
+          "id": "d3e6ab67-8a39-59fe-9ab5-08de1e174048",
+          "name": "Pixel 12",
+          "offset": {
+            "x": -0.4904,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "parts": []
+        }
+      ],
+      "defaults": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "capabilities": [
+        {
+          "id": "ede058d0-ff3c-5f7d-85e5-df281d307b72",
+          "partId": "8fb9803e-1bf3-5a65-bf15-75eaaf6608e9",
+          "kind": "colorMixer",
+          "colorSpace": "rgb",
+          "ranges": {
+            "red": {
+              "ch": {
+                "coarse": 1
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            },
+            "green": {
+              "ch": {
+                "coarse": 2
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            },
+            "blue": {
+              "ch": {
+                "coarse": 3
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            }
+          }
+        },
+        {
+          "id": "549eab99-f786-5377-b411-56560750ab0a",
+          "partId": "8fb9803e-1bf3-5a65-bf15-75eaaf6608e9",
+          "kind": "virtualDimmer"
+        },
+        {
+          "id": "c4ee2745-fde4-50b7-9482-6fa9696bbcc9",
+          "partId": "5a7e20a5-81b1-5222-8460-1432a82cdcd1",
+          "kind": "colorMixer",
+          "colorSpace": "rgb",
+          "ranges": {
+            "red": {
+              "ch": {
+                "coarse": 4
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            },
+            "green": {
+              "ch": {
+                "coarse": 5
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            },
+            "blue": {
+              "ch": {
+                "coarse": 6
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            }
+          }
+        },
+        {
+          "id": "408a4ba9-b219-5624-8aad-f5b249f2a46f",
+          "partId": "5a7e20a5-81b1-5222-8460-1432a82cdcd1",
+          "kind": "virtualDimmer"
+        },
+        {
+          "id": "596b22df-b5db-5547-b743-7d92a317e426",
+          "partId": "30d98528-37df-5270-90c0-e7af5d9c5ac2",
+          "kind": "colorMixer",
+          "colorSpace": "rgb",
+          "ranges": {
+            "red": {
+              "ch": {
+                "coarse": 7
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            },
+            "green": {
+              "ch": {
+                "coarse": 8
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            },
+            "blue": {
+              "ch": {
+                "coarse": 9
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            }
+          }
+        },
+        {
+          "id": "e1c6d5f7-c51a-5094-9685-8a9a68d6f466",
+          "partId": "30d98528-37df-5270-90c0-e7af5d9c5ac2",
+          "kind": "virtualDimmer"
+        },
+        {
+          "id": "2a040fe1-fe50-5b11-a450-e182e06f4111",
+          "partId": "ad338d95-fd85-5c1e-b693-a6960833c694",
+          "kind": "colorMixer",
+          "colorSpace": "rgb",
+          "ranges": {
+            "red": {
+              "ch": {
+                "coarse": 10
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            },
+            "green": {
+              "ch": {
+                "coarse": 11
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            },
+            "blue": {
+              "ch": {
+                "coarse": 12
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            }
+          }
+        },
+        {
+          "id": "71090cd2-0672-5e16-8244-58e773918a8a",
+          "partId": "ad338d95-fd85-5c1e-b693-a6960833c694",
+          "kind": "virtualDimmer"
+        },
+        {
+          "id": "85ddeed9-d922-52b5-aa37-5eddb92c06e9",
+          "partId": "ce2c30f3-e625-5d89-8e0f-1cf2334aa983",
+          "kind": "colorMixer",
+          "colorSpace": "rgb",
+          "ranges": {
+            "red": {
+              "ch": {
+                "coarse": 13
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            },
+            "green": {
+              "ch": {
+                "coarse": 14
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            },
+            "blue": {
+              "ch": {
+                "coarse": 15
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            }
+          }
+        },
+        {
+          "id": "304e401c-2f77-583b-b614-aba1d238a66b",
+          "partId": "ce2c30f3-e625-5d89-8e0f-1cf2334aa983",
+          "kind": "virtualDimmer"
+        },
+        {
+          "id": "ed2afc94-292a-5025-baf5-52fce3fcca2a",
+          "partId": "cb181fbe-33ad-5aa3-9753-c6be61450820",
+          "kind": "colorMixer",
+          "colorSpace": "rgb",
+          "ranges": {
+            "red": {
+              "ch": {
+                "coarse": 16
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            },
+            "green": {
+              "ch": {
+                "coarse": 17
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            },
+            "blue": {
+              "ch": {
+                "coarse": 18
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            }
+          }
+        },
+        {
+          "id": "f799ec83-3f1f-58c1-8625-ddec4c56f8cb",
+          "partId": "cb181fbe-33ad-5aa3-9753-c6be61450820",
+          "kind": "virtualDimmer"
+        },
+        {
+          "id": "4a45b981-2e40-574f-b215-7803414da284",
+          "partId": "4d139781-54a9-5667-a2a8-a68718f39d7c",
+          "kind": "colorMixer",
+          "colorSpace": "rgb",
+          "ranges": {
+            "red": {
+              "ch": {
+                "coarse": 19
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            },
+            "green": {
+              "ch": {
+                "coarse": 20
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            },
+            "blue": {
+              "ch": {
+                "coarse": 21
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            }
+          }
+        },
+        {
+          "id": "c1b60e52-4542-5654-abe8-02b9081419b8",
+          "partId": "4d139781-54a9-5667-a2a8-a68718f39d7c",
+          "kind": "virtualDimmer"
+        },
+        {
+          "id": "aec07299-393e-57b1-9ccf-a06d667fb136",
+          "partId": "5d898a79-090e-5a5c-9547-cdb67c486b3f",
+          "kind": "colorMixer",
+          "colorSpace": "rgb",
+          "ranges": {
+            "red": {
+              "ch": {
+                "coarse": 22
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            },
+            "green": {
+              "ch": {
+                "coarse": 23
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            },
+            "blue": {
+              "ch": {
+                "coarse": 24
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            }
+          }
+        },
+        {
+          "id": "f22372cd-aac7-5123-8ac1-263f2a985496",
+          "partId": "5d898a79-090e-5a5c-9547-cdb67c486b3f",
+          "kind": "virtualDimmer"
+        },
+        {
+          "id": "68924ca1-f1e4-5a2a-82c4-1d0a1f54127b",
+          "partId": "78bf1d1c-5d2c-50cd-bb4a-8d250b212337",
+          "kind": "colorMixer",
+          "colorSpace": "rgb",
+          "ranges": {
+            "red": {
+              "ch": {
+                "coarse": 25
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            },
+            "green": {
+              "ch": {
+                "coarse": 26
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            },
+            "blue": {
+              "ch": {
+                "coarse": 27
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            }
+          }
+        },
+        {
+          "id": "ecd213a9-b0d0-5406-908c-e24d1f7f827f",
+          "partId": "78bf1d1c-5d2c-50cd-bb4a-8d250b212337",
+          "kind": "virtualDimmer"
+        },
+        {
+          "id": "809eb9c0-e730-52e5-897f-655572562b1e",
+          "partId": "069e353f-1d1c-52dc-a285-63dfe445c66b",
+          "kind": "colorMixer",
+          "colorSpace": "rgb",
+          "ranges": {
+            "red": {
+              "ch": {
+                "coarse": 28
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            },
+            "green": {
+              "ch": {
+                "coarse": 29
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            },
+            "blue": {
+              "ch": {
+                "coarse": 30
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            }
+          }
+        },
+        {
+          "id": "1ee1f482-2dbf-5acd-8271-8bc5c179bfec",
+          "partId": "069e353f-1d1c-52dc-a285-63dfe445c66b",
+          "kind": "virtualDimmer"
+        },
+        {
+          "id": "0f8f4892-255d-543b-afdd-0936dfa25be1",
+          "partId": "c6eb2f3c-3811-5522-9584-59fea41b3ed9",
+          "kind": "colorMixer",
+          "colorSpace": "rgb",
+          "ranges": {
+            "red": {
+              "ch": {
+                "coarse": 31
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            },
+            "green": {
+              "ch": {
+                "coarse": 32
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            },
+            "blue": {
+              "ch": {
+                "coarse": 33
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            }
+          }
+        },
+        {
+          "id": "7af331be-632d-5843-95e7-41a0d3a5127d",
+          "partId": "c6eb2f3c-3811-5522-9584-59fea41b3ed9",
+          "kind": "virtualDimmer"
+        },
+        {
+          "id": "b3734f29-a46b-558c-a1c5-d3b93bc74dbb",
+          "partId": "d3e6ab67-8a39-59fe-9ab5-08de1e174048",
+          "kind": "colorMixer",
+          "colorSpace": "rgb",
+          "ranges": {
+            "red": {
+              "ch": {
+                "coarse": 34
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            },
+            "green": {
+              "ch": {
+                "coarse": 35
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            },
+            "blue": {
+              "ch": {
+                "coarse": 36
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            }
+          }
+        },
+        {
+          "id": "bc06377d-8982-511c-9b19-ed3d484f0518",
+          "partId": "d3e6ab67-8a39-59fe-9ab5-08de1e174048",
+          "kind": "virtualDimmer"
+        }
+      ]
+    },
+    {
+      "id": "79a67b32-1913-5db6-aa05-41771531bea1",
+      "manufacturer": "cameo",
+      "name": "Thunder Wash 600 RGBW 7ch 2",
+      "parts": [],
+      "defaults": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "capabilities": [
+        {
+          "id": "289c4dc0-75bd-5d1a-a205-ef5bb443ecb9",
+          "kind": "dim",
+          "range": {
+            "ch": {
+              "coarse": 1
+            },
+            "dmxFrom": 0,
+            "dmxTo": 255
+          },
+          "settings": []
+        },
+        {
+          "id": "a73e3627-d29c-5686-8f65-018fa9926eee",
+          "kind": "colorMixer",
+          "colorSpace": "rgb",
+          "ranges": {
+            "red": {
+              "ch": {
+                "coarse": 4
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            },
+            "green": {
+              "ch": {
+                "coarse": 5
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            },
+            "blue": {
+              "ch": {
+                "coarse": 6
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            },
+            "white": {
+              "ch": {
+                "coarse": 7
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            }
+          }
+        },
+        {
+          "id": "c98315ac-0f37-5473-8f37-46ff3d351531",
+          "kind": "strobe",
+          "range": {
+            "ch": {
+              "coarse": 2
+            },
+            "dmxFrom": 11,
+            "dmxTo": 250
+          },
+          "settings": [
+            {
+              "name": "Strobe",
+              "dmxFrom": 11,
+              "dmxTo": 250
+            },
+            {
+              "name": "Open",
+              "dmxFrom": 0,
+              "dmxTo": 5
+            },
+            {
+              "name": "Closed",
+              "dmxFrom": 6,
+              "dmxTo": 10,
+              "dark": true
+            },
+            {
+              "name": "Open",
+              "dmxFrom": 251,
+              "dmxTo": 255
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "e9d09ac1-610a-51f6-ae2b-80d2bd44ee0f",
+      "number": 1,
+      "fixtureTypeId": "35586b93-39cb-5c9d-b3a6-aaedb8d3fd89",
+      "startAddress": {
+        "universe": 1,
+        "address": 1
+      },
+      "x": -3.5,
+      "y": -2.2,
+      "z": 2.3,
+      "rotationXDeg": 180.0,
+      "rotationYDeg": 0.0,
+      "rotationZDeg": 0.0,
+      "capabilityInstances": [
+        {
+          "id": "83d4a3a8-f82f-554d-8420-ee34bb653845",
+          "capabilityId": "2e702133-4686-5fb8-a985-4f8b37f7b494"
+        },
+        {
+          "id": "cb8c3d66-c303-553a-9e23-10f1c48c2c03",
+          "capabilityId": "d8a8a028-98ec-5f3f-83a2-c2051de880a6"
+        },
+        {
+          "id": "887f3e40-940f-564f-a292-02622926f20e",
+          "capabilityId": "05e35d6d-e596-5bf7-a66c-1bd00525a634"
+        },
+        {
+          "id": "fe3b5fea-460d-552b-9df5-20930259cd5a",
+          "capabilityId": "60fab95b-cc91-5beb-bf41-65da39550ff5"
+        },
+        {
+          "id": "c594f78e-e0bc-56a5-a270-b0ea254e1801",
+          "capabilityId": "17e47075-3161-51ec-b3fc-d22691c187a7"
+        },
+        {
+          "id": "cb1e6111-8d75-53e9-9868-9d65cbd7a2d1",
+          "capabilityId": "ae38d263-af57-5b91-a2e2-e9ba579c55c5"
+        },
+        {
+          "id": "4228c2fa-c00e-57fa-8886-95e4b5a711f9",
+          "capabilityId": "f3c80022-a3eb-56fe-bff7-68769c1a2ba9"
+        },
+        {
+          "id": "5336518b-2ff7-5f0d-8473-e0bea0831b3e",
+          "capabilityId": "f46cc369-4ab8-5ed4-a526-971d64801ff8"
+        }
+      ]
+    },
+    {
+      "id": "b2397b8f-84d2-5993-ad4c-029c4730b51e",
+      "number": 2,
+      "fixtureTypeId": "35586b93-39cb-5c9d-b3a6-aaedb8d3fd89",
+      "startAddress": {
+        "universe": 1,
+        "address": 15
+      },
+      "x": 3.5,
+      "y": -2.2,
+      "z": 2.3,
+      "rotationXDeg": 180.0,
+      "rotationYDeg": 0.0,
+      "rotationZDeg": 0.0,
+      "capabilityInstances": [
+        {
+          "id": "dabed48c-18ef-520a-b830-89bd77c9c84c",
+          "capabilityId": "2e702133-4686-5fb8-a985-4f8b37f7b494"
+        },
+        {
+          "id": "90d90314-d4a9-5cc2-a017-a8554b7558c9",
+          "capabilityId": "d8a8a028-98ec-5f3f-83a2-c2051de880a6"
+        },
+        {
+          "id": "dcaef3c6-1c61-52a2-a804-fa2b8bb224fe",
+          "capabilityId": "05e35d6d-e596-5bf7-a66c-1bd00525a634"
+        },
+        {
+          "id": "f09fbf99-1c50-58b6-ad92-1abafc485e3f",
+          "capabilityId": "60fab95b-cc91-5beb-bf41-65da39550ff5"
+        },
+        {
+          "id": "c93e24d2-45d7-5af9-94b4-34384711ebf7",
+          "capabilityId": "17e47075-3161-51ec-b3fc-d22691c187a7"
+        },
+        {
+          "id": "c99bb0af-8a62-5234-a144-759233812d64",
+          "capabilityId": "ae38d263-af57-5b91-a2e2-e9ba579c55c5"
+        },
+        {
+          "id": "8b6810f0-1983-5e49-9636-47a497e8243d",
+          "capabilityId": "f3c80022-a3eb-56fe-bff7-68769c1a2ba9"
+        },
+        {
+          "id": "ef9f80e2-0fcd-514d-9a98-6918728fb26f",
+          "capabilityId": "f46cc369-4ab8-5ed4-a526-971d64801ff8"
+        }
+      ]
+    },
+    {
+      "id": "f5e9c954-86c2-549f-8219-9630e6e50350",
+      "number": 3,
+      "fixtureTypeId": "35586b93-39cb-5c9d-b3a6-aaedb8d3fd89",
+      "startAddress": {
+        "universe": 1,
+        "address": 29
+      },
+      "x": -3.5,
+      "y": 2.2,
+      "z": 2.3,
+      "rotationXDeg": 180.0,
+      "rotationYDeg": 0.0,
+      "rotationZDeg": 0.0,
+      "capabilityInstances": [
+        {
+          "id": "64e53781-184b-510f-a003-da59e683c830",
+          "capabilityId": "2e702133-4686-5fb8-a985-4f8b37f7b494"
+        },
+        {
+          "id": "eee60d0e-f1d2-5e16-be17-f80d2618b6bd",
+          "capabilityId": "d8a8a028-98ec-5f3f-83a2-c2051de880a6"
+        },
+        {
+          "id": "cd66adf0-61d2-5b75-ad7d-f9da83554ac0",
+          "capabilityId": "05e35d6d-e596-5bf7-a66c-1bd00525a634"
+        },
+        {
+          "id": "0d2d6c85-ff42-58de-aef4-9b5f02c49c47",
+          "capabilityId": "60fab95b-cc91-5beb-bf41-65da39550ff5"
+        },
+        {
+          "id": "11940fc6-9168-5530-950e-1e3c95ae0312",
+          "capabilityId": "17e47075-3161-51ec-b3fc-d22691c187a7"
+        },
+        {
+          "id": "eface138-0ec8-5ddf-9627-2b0dfe2c84f2",
+          "capabilityId": "ae38d263-af57-5b91-a2e2-e9ba579c55c5"
+        },
+        {
+          "id": "fff8cc7d-f490-513b-b7f4-a30f8fddf779",
+          "capabilityId": "f3c80022-a3eb-56fe-bff7-68769c1a2ba9"
+        },
+        {
+          "id": "fec86022-4936-57fb-ac85-5273260f2564",
+          "capabilityId": "f46cc369-4ab8-5ed4-a526-971d64801ff8"
+        }
+      ]
+    },
+    {
+      "id": "b7b68b99-28e5-5ef2-8ff6-206f02e6386a",
+      "number": 4,
+      "fixtureTypeId": "35586b93-39cb-5c9d-b3a6-aaedb8d3fd89",
+      "startAddress": {
+        "universe": 1,
+        "address": 43
+      },
+      "x": 3.5,
+      "y": 2.2,
+      "z": 2.3,
+      "rotationXDeg": 180.0,
+      "rotationYDeg": 0.0,
+      "rotationZDeg": 0.0,
+      "capabilityInstances": [
+        {
+          "id": "8f1651c0-0649-5e0d-97b5-1ba92e416f39",
+          "capabilityId": "2e702133-4686-5fb8-a985-4f8b37f7b494"
+        },
+        {
+          "id": "08ad2a0d-2fde-5fde-a42e-6ee630d47072",
+          "capabilityId": "d8a8a028-98ec-5f3f-83a2-c2051de880a6"
+        },
+        {
+          "id": "0957d1ab-3967-568b-bf1b-b66ad6a55b27",
+          "capabilityId": "05e35d6d-e596-5bf7-a66c-1bd00525a634"
+        },
+        {
+          "id": "073aa850-237f-5801-94da-4f4722bc301f",
+          "capabilityId": "60fab95b-cc91-5beb-bf41-65da39550ff5"
+        },
+        {
+          "id": "87703b7d-006b-536b-8619-2538aebc1906",
+          "capabilityId": "17e47075-3161-51ec-b3fc-d22691c187a7"
+        },
+        {
+          "id": "7e150e08-729c-5b44-a24b-ab825c16733d",
+          "capabilityId": "ae38d263-af57-5b91-a2e2-e9ba579c55c5"
+        },
+        {
+          "id": "ef3522a2-5c71-5b4f-8181-b9fe57678885",
+          "capabilityId": "f3c80022-a3eb-56fe-bff7-68769c1a2ba9"
+        },
+        {
+          "id": "fc5c4a70-693a-59c7-94cc-074783bfe5f1",
+          "capabilityId": "f46cc369-4ab8-5ed4-a526-971d64801ff8"
+        }
+      ]
+    },
+    {
+      "id": "de0323d9-704a-5c80-a475-b709fbf4c59e",
+      "number": 11,
+      "fixtureTypeId": "15ef7acc-0bca-5a1c-8db6-8873b49541dc",
+      "startAddress": {
+        "universe": 1,
+        "address": 57
+      },
+      "x": -3.5,
+      "y": -2.35,
+      "z": 1.2,
+      "rotationXDeg": -90.0,
+      "rotationYDeg": 90.0,
+      "rotationZDeg": 0.0,
+      "capabilityInstances": [
+        {
+          "id": "b7ee46e7-1c92-53bd-b3e5-5de03f9ad34f",
+          "capabilityId": "ede058d0-ff3c-5f7d-85e5-df281d307b72"
+        },
+        {
+          "id": "4d99b98b-8919-5bfd-8bf0-36aeac9c1f8b",
+          "capabilityId": "549eab99-f786-5377-b411-56560750ab0a"
+        },
+        {
+          "id": "5fc67e22-de94-50c2-8526-89d9c6f72e25",
+          "capabilityId": "c4ee2745-fde4-50b7-9482-6fa9696bbcc9"
+        },
+        {
+          "id": "ce7f45f7-25d3-5180-85c1-f46ce32d6850",
+          "capabilityId": "408a4ba9-b219-5624-8aad-f5b249f2a46f"
+        },
+        {
+          "id": "735c6f3a-5d92-5388-a1d6-1fb2248d8416",
+          "capabilityId": "596b22df-b5db-5547-b743-7d92a317e426"
+        },
+        {
+          "id": "b75f57e2-7c8d-5bb1-8691-5d700e1adf61",
+          "capabilityId": "e1c6d5f7-c51a-5094-9685-8a9a68d6f466"
+        },
+        {
+          "id": "2ededb86-848b-596e-af40-4acd7d6a57d3",
+          "capabilityId": "2a040fe1-fe50-5b11-a450-e182e06f4111"
+        },
+        {
+          "id": "2b7c0599-9270-54ac-a51f-6d8e8a9c0e07",
+          "capabilityId": "71090cd2-0672-5e16-8244-58e773918a8a"
+        },
+        {
+          "id": "88b91581-173a-5cf9-8d05-cedcbae90235",
+          "capabilityId": "85ddeed9-d922-52b5-aa37-5eddb92c06e9"
+        },
+        {
+          "id": "f268c4fd-f51b-5eeb-b4fd-3c7cfde34ebc",
+          "capabilityId": "304e401c-2f77-583b-b614-aba1d238a66b"
+        },
+        {
+          "id": "0000786c-ee6c-5c5c-9109-da5b72d2f53b",
+          "capabilityId": "ed2afc94-292a-5025-baf5-52fce3fcca2a"
+        },
+        {
+          "id": "e271dee5-2c7a-5ad8-81d7-0a8c4c9438b1",
+          "capabilityId": "f799ec83-3f1f-58c1-8625-ddec4c56f8cb"
+        },
+        {
+          "id": "984fbb98-18f0-5e12-b235-979981c66da8",
+          "capabilityId": "4a45b981-2e40-574f-b215-7803414da284"
+        },
+        {
+          "id": "7b32cf0e-7fd2-5cb6-bbdf-18530d82d319",
+          "capabilityId": "c1b60e52-4542-5654-abe8-02b9081419b8"
+        },
+        {
+          "id": "dec9bc73-e795-5349-908e-bcaad3cb64e7",
+          "capabilityId": "aec07299-393e-57b1-9ccf-a06d667fb136"
+        },
+        {
+          "id": "68ae07e1-71d9-5703-b1c0-f729ee0ec6a8",
+          "capabilityId": "f22372cd-aac7-5123-8ac1-263f2a985496"
+        },
+        {
+          "id": "4693d444-fadc-5002-a83e-e1c270d899bc",
+          "capabilityId": "68924ca1-f1e4-5a2a-82c4-1d0a1f54127b"
+        },
+        {
+          "id": "efbe27ae-4bc2-5911-a0c6-fb412a832f05",
+          "capabilityId": "ecd213a9-b0d0-5406-908c-e24d1f7f827f"
+        },
+        {
+          "id": "1becd747-6441-5e54-ae23-c782a9298d07",
+          "capabilityId": "809eb9c0-e730-52e5-897f-655572562b1e"
+        },
+        {
+          "id": "04998679-053c-5440-a684-38d51032afd7",
+          "capabilityId": "1ee1f482-2dbf-5acd-8271-8bc5c179bfec"
+        },
+        {
+          "id": "cdc7eb36-a7be-58f6-a1b8-db18075b19fe",
+          "capabilityId": "0f8f4892-255d-543b-afdd-0936dfa25be1"
+        },
+        {
+          "id": "539ca627-39bf-5071-8761-a41ffcf3437f",
+          "capabilityId": "7af331be-632d-5843-95e7-41a0d3a5127d"
+        },
+        {
+          "id": "a48b06bc-d455-533a-a582-713105767ba4",
+          "capabilityId": "b3734f29-a46b-558c-a1c5-d3b93bc74dbb"
+        },
+        {
+          "id": "121eb1ac-fda5-5ee1-af8a-a440f8d09141",
+          "capabilityId": "bc06377d-8982-511c-9b19-ed3d484f0518"
+        }
+      ]
+    },
+    {
+      "id": "a77e7f3c-c898-505d-a59f-19d16d36d913",
+      "number": 12,
+      "fixtureTypeId": "15ef7acc-0bca-5a1c-8db6-8873b49541dc",
+      "startAddress": {
+        "universe": 1,
+        "address": 93
+      },
+      "x": 3.5,
+      "y": -2.35,
+      "z": 1.2,
+      "rotationXDeg": -90.0,
+      "rotationYDeg": 90.0,
+      "rotationZDeg": 0.0,
+      "capabilityInstances": [
+        {
+          "id": "9dd53b5b-649a-5e5f-bdfd-23f02944b6fb",
+          "capabilityId": "ede058d0-ff3c-5f7d-85e5-df281d307b72"
+        },
+        {
+          "id": "2d591d96-593f-5929-b702-fb145c8f7382",
+          "capabilityId": "549eab99-f786-5377-b411-56560750ab0a"
+        },
+        {
+          "id": "e900e70b-f7c2-5194-9c0d-1224e2732fce",
+          "capabilityId": "c4ee2745-fde4-50b7-9482-6fa9696bbcc9"
+        },
+        {
+          "id": "5ea0d9da-45bf-58f6-86ef-a302a00b9e6a",
+          "capabilityId": "408a4ba9-b219-5624-8aad-f5b249f2a46f"
+        },
+        {
+          "id": "3adb50a8-262a-59ec-b42f-b8aa6f1e8899",
+          "capabilityId": "596b22df-b5db-5547-b743-7d92a317e426"
+        },
+        {
+          "id": "fabeae2c-c6a7-58bc-9efc-5f10e0373c4f",
+          "capabilityId": "e1c6d5f7-c51a-5094-9685-8a9a68d6f466"
+        },
+        {
+          "id": "bfde5c1c-6af9-5f32-bdbe-26e75802db55",
+          "capabilityId": "2a040fe1-fe50-5b11-a450-e182e06f4111"
+        },
+        {
+          "id": "54aca374-bad3-5451-ba3a-15710ac53647",
+          "capabilityId": "71090cd2-0672-5e16-8244-58e773918a8a"
+        },
+        {
+          "id": "7cfb5d96-6ae1-586d-91dd-e57782bf44d5",
+          "capabilityId": "85ddeed9-d922-52b5-aa37-5eddb92c06e9"
+        },
+        {
+          "id": "5592ba00-ac98-51ec-897e-a1861e07cc16",
+          "capabilityId": "304e401c-2f77-583b-b614-aba1d238a66b"
+        },
+        {
+          "id": "a96b2347-68bb-5da4-b24e-bed882bdbe5b",
+          "capabilityId": "ed2afc94-292a-5025-baf5-52fce3fcca2a"
+        },
+        {
+          "id": "fb00c6cb-7440-517c-a103-c1c10e37dfdc",
+          "capabilityId": "f799ec83-3f1f-58c1-8625-ddec4c56f8cb"
+        },
+        {
+          "id": "71c72479-2c37-5219-aa11-01fad95871ea",
+          "capabilityId": "4a45b981-2e40-574f-b215-7803414da284"
+        },
+        {
+          "id": "2db39ed2-1984-56d7-8983-daeb46834758",
+          "capabilityId": "c1b60e52-4542-5654-abe8-02b9081419b8"
+        },
+        {
+          "id": "b083baa1-5ff6-56ba-8fdd-355891f77ab7",
+          "capabilityId": "aec07299-393e-57b1-9ccf-a06d667fb136"
+        },
+        {
+          "id": "5a396534-7667-5117-9aa0-051b6913c469",
+          "capabilityId": "f22372cd-aac7-5123-8ac1-263f2a985496"
+        },
+        {
+          "id": "ec0ffb38-d949-52a1-a24f-16399cba3130",
+          "capabilityId": "68924ca1-f1e4-5a2a-82c4-1d0a1f54127b"
+        },
+        {
+          "id": "4dce72c4-e310-5dce-935c-183e79e8bf38",
+          "capabilityId": "ecd213a9-b0d0-5406-908c-e24d1f7f827f"
+        },
+        {
+          "id": "a1374320-b449-5556-b953-7c4ace12e4f6",
+          "capabilityId": "809eb9c0-e730-52e5-897f-655572562b1e"
+        },
+        {
+          "id": "1442f4c0-ab45-5ede-b0ae-e4f89312429e",
+          "capabilityId": "1ee1f482-2dbf-5acd-8271-8bc5c179bfec"
+        },
+        {
+          "id": "dbe802cf-d33b-5ff5-8f6d-e9fa9d7d5dd5",
+          "capabilityId": "0f8f4892-255d-543b-afdd-0936dfa25be1"
+        },
+        {
+          "id": "3995e096-8b62-5456-be3a-63183b50563b",
+          "capabilityId": "7af331be-632d-5843-95e7-41a0d3a5127d"
+        },
+        {
+          "id": "5ed260a9-e4c9-5b0c-8e59-2ef6dc510f7d",
+          "capabilityId": "b3734f29-a46b-558c-a1c5-d3b93bc74dbb"
+        },
+        {
+          "id": "04ae47fb-b288-58d4-af89-76e210c69b9d",
+          "capabilityId": "bc06377d-8982-511c-9b19-ed3d484f0518"
+        }
+      ]
+    },
+    {
+      "id": "840ee04a-67f7-504e-9a61-a266630c3831",
+      "number": 13,
+      "fixtureTypeId": "15ef7acc-0bca-5a1c-8db6-8873b49541dc",
+      "startAddress": {
+        "universe": 1,
+        "address": 129
+      },
+      "x": -3.5,
+      "y": 2.05,
+      "z": 1.2,
+      "rotationXDeg": -90.0,
+      "rotationYDeg": 90.0,
+      "rotationZDeg": 0.0,
+      "capabilityInstances": [
+        {
+          "id": "dcf6e52c-ffc0-500f-98af-d9e434ec23ba",
+          "capabilityId": "ede058d0-ff3c-5f7d-85e5-df281d307b72"
+        },
+        {
+          "id": "01978f6e-b16d-5869-b2e2-8de6743c1ef0",
+          "capabilityId": "549eab99-f786-5377-b411-56560750ab0a"
+        },
+        {
+          "id": "f9a0af93-a28d-5bf4-aa0d-0c65d59fdf78",
+          "capabilityId": "c4ee2745-fde4-50b7-9482-6fa9696bbcc9"
+        },
+        {
+          "id": "14376db6-e9ab-562b-83a1-4c8bd0f7b6e6",
+          "capabilityId": "408a4ba9-b219-5624-8aad-f5b249f2a46f"
+        },
+        {
+          "id": "097c38e3-427b-58d3-a34e-d6eb1e955867",
+          "capabilityId": "596b22df-b5db-5547-b743-7d92a317e426"
+        },
+        {
+          "id": "7ddce854-af4b-5647-909b-8746ce5cf9d3",
+          "capabilityId": "e1c6d5f7-c51a-5094-9685-8a9a68d6f466"
+        },
+        {
+          "id": "2c47e5a9-5a39-5713-af96-6e8ae3b23ba5",
+          "capabilityId": "2a040fe1-fe50-5b11-a450-e182e06f4111"
+        },
+        {
+          "id": "b4888bd8-fb6d-518e-a86c-50dec5fd9046",
+          "capabilityId": "71090cd2-0672-5e16-8244-58e773918a8a"
+        },
+        {
+          "id": "b5560912-3279-5746-959b-d85d835e9b85",
+          "capabilityId": "85ddeed9-d922-52b5-aa37-5eddb92c06e9"
+        },
+        {
+          "id": "3cd93cec-1de6-5743-a4b0-21327585744e",
+          "capabilityId": "304e401c-2f77-583b-b614-aba1d238a66b"
+        },
+        {
+          "id": "a7003ed6-788d-5928-b3f6-3b66fb357b15",
+          "capabilityId": "ed2afc94-292a-5025-baf5-52fce3fcca2a"
+        },
+        {
+          "id": "1b859e1f-10ab-5e37-8eb6-08f3f1baaedc",
+          "capabilityId": "f799ec83-3f1f-58c1-8625-ddec4c56f8cb"
+        },
+        {
+          "id": "d7fba25c-c422-5360-aad8-6e8009f4c02f",
+          "capabilityId": "4a45b981-2e40-574f-b215-7803414da284"
+        },
+        {
+          "id": "89c4d1f3-2816-533c-aeac-de4356210c71",
+          "capabilityId": "c1b60e52-4542-5654-abe8-02b9081419b8"
+        },
+        {
+          "id": "5b42c5b4-fdde-5021-af9e-b711badcb58d",
+          "capabilityId": "aec07299-393e-57b1-9ccf-a06d667fb136"
+        },
+        {
+          "id": "3d830de1-33f0-54a6-affd-7a6174832b55",
+          "capabilityId": "f22372cd-aac7-5123-8ac1-263f2a985496"
+        },
+        {
+          "id": "c29cdc39-fd7e-56b8-a194-a0a4ed0bf93a",
+          "capabilityId": "68924ca1-f1e4-5a2a-82c4-1d0a1f54127b"
+        },
+        {
+          "id": "a5283729-81f3-5507-947a-c4995f9e5cc8",
+          "capabilityId": "ecd213a9-b0d0-5406-908c-e24d1f7f827f"
+        },
+        {
+          "id": "bc13a4e7-32b3-5ada-97b8-6d7db55cd347",
+          "capabilityId": "809eb9c0-e730-52e5-897f-655572562b1e"
+        },
+        {
+          "id": "51c0219f-6cb4-5ff9-a7f6-fb73c4960079",
+          "capabilityId": "1ee1f482-2dbf-5acd-8271-8bc5c179bfec"
+        },
+        {
+          "id": "3390629f-563d-5fa2-9421-40cfb6ca4d91",
+          "capabilityId": "0f8f4892-255d-543b-afdd-0936dfa25be1"
+        },
+        {
+          "id": "74fc6547-2406-529b-93a1-80b491d7d19f",
+          "capabilityId": "7af331be-632d-5843-95e7-41a0d3a5127d"
+        },
+        {
+          "id": "10a7dcc4-dde5-5ac8-a24e-94f536e50c8e",
+          "capabilityId": "b3734f29-a46b-558c-a1c5-d3b93bc74dbb"
+        },
+        {
+          "id": "9a50aea8-cdd3-55cf-a480-e358a5ab07f2",
+          "capabilityId": "bc06377d-8982-511c-9b19-ed3d484f0518"
+        }
+      ]
+    },
+    {
+      "id": "cad08984-c791-514e-8a30-d39676315ca1",
+      "number": 14,
+      "fixtureTypeId": "15ef7acc-0bca-5a1c-8db6-8873b49541dc",
+      "startAddress": {
+        "universe": 1,
+        "address": 165
+      },
+      "x": 3.5,
+      "y": 2.05,
+      "z": 1.2,
+      "rotationXDeg": -90.0,
+      "rotationYDeg": 90.0,
+      "rotationZDeg": 0.0,
+      "capabilityInstances": [
+        {
+          "id": "78f4d111-1415-5909-8f30-505aec6a8032",
+          "capabilityId": "ede058d0-ff3c-5f7d-85e5-df281d307b72"
+        },
+        {
+          "id": "3604a7c6-611a-510b-b3f6-fc8a74dc3217",
+          "capabilityId": "549eab99-f786-5377-b411-56560750ab0a"
+        },
+        {
+          "id": "f9680e98-d517-5462-8a5e-19953c655654",
+          "capabilityId": "c4ee2745-fde4-50b7-9482-6fa9696bbcc9"
+        },
+        {
+          "id": "5f9d887e-3f4c-53c9-b26d-acd774963cbe",
+          "capabilityId": "408a4ba9-b219-5624-8aad-f5b249f2a46f"
+        },
+        {
+          "id": "b8c814f4-db9c-5ed3-b1a3-b99dfde918b4",
+          "capabilityId": "596b22df-b5db-5547-b743-7d92a317e426"
+        },
+        {
+          "id": "30254031-3fa9-50f7-a657-9a1fb129b28d",
+          "capabilityId": "e1c6d5f7-c51a-5094-9685-8a9a68d6f466"
+        },
+        {
+          "id": "f4b509d5-eb55-5cbe-a29f-93716e669f4e",
+          "capabilityId": "2a040fe1-fe50-5b11-a450-e182e06f4111"
+        },
+        {
+          "id": "3e5dc4a2-46be-5508-bd0b-5bf9c848f8cc",
+          "capabilityId": "71090cd2-0672-5e16-8244-58e773918a8a"
+        },
+        {
+          "id": "a21e0f7b-a7b8-5c26-a0a9-2ea429c87f4e",
+          "capabilityId": "85ddeed9-d922-52b5-aa37-5eddb92c06e9"
+        },
+        {
+          "id": "ac1b3cf6-0a86-5e6e-820f-b4f09ffe3604",
+          "capabilityId": "304e401c-2f77-583b-b614-aba1d238a66b"
+        },
+        {
+          "id": "ef05485a-21e3-5586-b813-6038f696bc4f",
+          "capabilityId": "ed2afc94-292a-5025-baf5-52fce3fcca2a"
+        },
+        {
+          "id": "27ae6f99-5470-5675-b667-ea3f6de3447f",
+          "capabilityId": "f799ec83-3f1f-58c1-8625-ddec4c56f8cb"
+        },
+        {
+          "id": "f45639af-e9b2-57d6-93c6-ee260b377d42",
+          "capabilityId": "4a45b981-2e40-574f-b215-7803414da284"
+        },
+        {
+          "id": "d5c1558e-06df-5e16-a6e9-50f70d3e8326",
+          "capabilityId": "c1b60e52-4542-5654-abe8-02b9081419b8"
+        },
+        {
+          "id": "45c46f7a-8b4f-54ac-96ac-c69be754c1eb",
+          "capabilityId": "aec07299-393e-57b1-9ccf-a06d667fb136"
+        },
+        {
+          "id": "b3473e8d-a751-5fcb-8118-53a634f2f904",
+          "capabilityId": "f22372cd-aac7-5123-8ac1-263f2a985496"
+        },
+        {
+          "id": "a07db80b-f3f4-5f82-b59a-043f7fa9a7c6",
+          "capabilityId": "68924ca1-f1e4-5a2a-82c4-1d0a1f54127b"
+        },
+        {
+          "id": "8ad19a7c-558e-5091-9169-0bc960e7e2b5",
+          "capabilityId": "ecd213a9-b0d0-5406-908c-e24d1f7f827f"
+        },
+        {
+          "id": "c7b39d7b-20bb-545a-8f59-22a7c62773bb",
+          "capabilityId": "809eb9c0-e730-52e5-897f-655572562b1e"
+        },
+        {
+          "id": "ff6d6725-48d1-53ba-97c0-fb0674229ba9",
+          "capabilityId": "1ee1f482-2dbf-5acd-8271-8bc5c179bfec"
+        },
+        {
+          "id": "30e07273-9441-52fc-9823-60803e333582",
+          "capabilityId": "0f8f4892-255d-543b-afdd-0936dfa25be1"
+        },
+        {
+          "id": "6af91fb0-a059-53a6-a204-f1aaf98f4c4c",
+          "capabilityId": "7af331be-632d-5843-95e7-41a0d3a5127d"
+        },
+        {
+          "id": "ccb3dba6-9fcf-544e-8198-a128e9ac2302",
+          "capabilityId": "b3734f29-a46b-558c-a1c5-d3b93bc74dbb"
+        },
+        {
+          "id": "3e76146a-d7bb-5cf4-8b6d-e0b29e4a7312",
+          "capabilityId": "bc06377d-8982-511c-9b19-ed3d484f0518"
+        }
+      ]
+    },
+    {
+      "id": "5f911f1e-9fc9-534d-aab2-95ebc01f3f6b",
+      "number": 21,
+      "fixtureTypeId": "79a67b32-1913-5db6-aa05-41771531bea1",
+      "startAddress": {
+        "universe": 1,
+        "address": 201
+      },
+      "x": -1.8,
+      "y": 2.2,
+      "z": 1.0,
+      "rotationXDeg": -90.0,
+      "rotationYDeg": 0.0,
+      "rotationZDeg": 0.0,
+      "capabilityInstances": [
+        {
+          "id": "f1142241-8d4a-51b0-a8bc-6cfdb8f74e59",
+          "capabilityId": "289c4dc0-75bd-5d1a-a205-ef5bb443ecb9"
+        },
+        {
+          "id": "fcb473aa-49dd-5444-aa7d-5f948f1144a4",
+          "capabilityId": "a73e3627-d29c-5686-8f65-018fa9926eee"
+        },
+        {
+          "id": "ca9e5545-75ef-5f91-8dec-94f77a66efd6",
+          "capabilityId": "c98315ac-0f37-5473-8f37-46ff3d351531"
+        }
+      ]
+    },
+    {
+      "id": "da063228-f300-5aec-95e2-5cc78ade1e72",
+      "number": 22,
+      "fixtureTypeId": "79a67b32-1913-5db6-aa05-41771531bea1",
+      "startAddress": {
+        "universe": 1,
+        "address": 208
+      },
+      "x": 1.8,
+      "y": 2.2,
+      "z": 1.0,
+      "rotationXDeg": -90.0,
+      "rotationYDeg": 0.0,
+      "rotationZDeg": 0.0,
+      "capabilityInstances": [
+        {
+          "id": "c69c41b6-97eb-5d7f-a4be-58ee1ce004cd",
+          "capabilityId": "289c4dc0-75bd-5d1a-a205-ef5bb443ecb9"
+        },
+        {
+          "id": "af3867b2-18b8-528a-aff7-56e3eda6155f",
+          "capabilityId": "a73e3627-d29c-5686-8f65-018fa9926eee"
+        },
+        {
+          "id": "8e9322fe-099a-5f85-bd87-5d43941317ed",
+          "capabilityId": "c98315ac-0f37-5473-8f37-46ff3d351531"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Martin",
+  "parts": [],
+  "defaults": [
+    34,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    128,
+    128,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 10
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -135.0,
+        "toDeg": 135.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 11
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -132.5,
+        "toDeg": 132.5
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorMixer",
+      "colorSpace": "cmy",
+      "ranges": {
+        "cyan": {
+          "ch": {
+            "coarse": 3
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "magenta": {
+          "ch": {
+            "coarse": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "yellow": {
+          "ch": {
+            "coarse": 5
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 112,
+        "dmxTo": 50
+      },
+      "settings": [
+        {
+          "name": "Shutter closed",
+          "dmxFrom": 0,
+          "dmxTo": 19,
+          "dark": true
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 20,
+          "dmxTo": 49
+        },
+        {
+          "name": "Shutter closed",
+          "dmxFrom": 113,
+          "dmxTo": 115,
+          "dark": true
+        },
+        {
+          "name": "Shutter open (Reduced lamp power w/electronic ballast)",
+          "dmxFrom": 116,
+          "dmxTo": 122
+        },
+        {
+          "name": "Shutter closed",
+          "dmxFrom": 123,
+          "dmxTo": 127,
+          "dark": true
+        },
+        {
+          "name": "Shutter closed",
+          "dmxFrom": 188,
+          "dmxTo": 207,
+          "dark": true
+        },
+        {
+          "name": "Shutter closed",
+          "dmxFrom": 218,
+          "dmxTo": 227,
+          "dark": true
+        },
+        {
+          "name": "Shutter closed",
+          "dmxFrom": 238,
+          "dmxTo": 247,
+          "dark": true
+        }
+      ]
+    }
+  ]
+}

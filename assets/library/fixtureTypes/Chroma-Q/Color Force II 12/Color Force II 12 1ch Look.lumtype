@@ -1,0 +1,173 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Chroma-Q",
+  "parts": [],
+  "defaults": [
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 1
+      },
+      "settings": [
+        {
+          "name": "No function",
+          "dmxFrom": 0,
+          "dmxTo": 0,
+          "dark": true
+        },
+        {
+          "name": "Look 1 (default Red)",
+          "dmxFrom": 1,
+          "dmxTo": 8,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Look 2 (default Pink)",
+          "dmxFrom": 9,
+          "dmxTo": 16,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Look 3 (default Orange)",
+          "dmxFrom": 17,
+          "dmxTo": 25,
+          "color": {
+            "hue": 0.08888889,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Look 4 (default Light Orange)",
+          "dmxFrom": 26,
+          "dmxTo": 33,
+          "color": {
+            "hue": 0.12222222,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Look 5 (default Yellow)",
+          "dmxFrom": 34,
+          "dmxTo": 42,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Look 6 (default Light Yellow)",
+          "dmxFrom": 43,
+          "dmxTo": 51,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 0.46666667
+          }
+        },
+        {
+          "name": "Look 7 (default Green)",
+          "dmxFrom": 52,
+          "dmxTo": 59,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Look 8 (default Light Green)",
+          "dmxFrom": 60,
+          "dmxTo": 67,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 0.33333334
+          }
+        },
+        {
+          "name": "Look 9 (default Cyan)",
+          "dmxFrom": 68,
+          "dmxTo": 75,
+          "color": {
+            "hue": 0.5,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Look 10 (default Light Cyan)",
+          "dmxFrom": 76,
+          "dmxTo": 84,
+          "color": {
+            "hue": 0.5,
+            "saturation": 0.33333334
+          }
+        },
+        {
+          "name": "Look 11 (default Blue)",
+          "dmxFrom": 85,
+          "dmxTo": 92,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Look 12 (default Light Blue)",
+          "dmxFrom": 93,
+          "dmxTo": 100,
+          "color": {
+            "hue": 0.61904764,
+            "saturation": 0.46666667
+          }
+        },
+        {
+          "name": "Look 13 (default 2800K White)",
+          "dmxFrom": 101,
+          "dmxTo": 109,
+          "color": {
+            "hue": 0.078125,
+            "saturation": 0.627451
+          }
+        },
+        {
+          "name": "Look 14 (default 3200K White)",
+          "dmxFrom": 110,
+          "dmxTo": 117,
+          "color": {
+            "hue": 0.077020206,
+            "saturation": 0.5176471
+          }
+        },
+        {
+          "name": "Look 15 (default 4000K White)",
+          "dmxFrom": 118,
+          "dmxTo": 125,
+          "color": {
+            "hue": 0.074906364,
+            "saturation": 0.34901962
+          }
+        },
+        {
+          "name": "Look 16 (default 5600K White)",
+          "dmxFrom": 126,
+          "dmxTo": 133,
+          "color": {
+            "hue": 0.07777778,
+            "saturation": 0.11764706
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "virtualDimmer"
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "American DJ",
+  "parts": [],
+  "defaults": [
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 1
+      },
+      "settings": [
+        {
+          "name": "Bastard Amber",
+          "dmxFrom": 1,
+          "dmxTo": 7
+        },
+        {
+          "name": "Medium Amber",
+          "dmxFrom": 8,
+          "dmxTo": 15
+        },
+        {
+          "name": "Pale Amber Gold",
+          "dmxFrom": 16,
+          "dmxTo": 23
+        },
+        {
+          "name": "Gallo Gold",
+          "dmxFrom": 24,
+          "dmxTo": 31
+        },
+        {
+          "name": "Golden Amber",
+          "dmxFrom": 32,
+          "dmxTo": 39
+        },
+        {
+          "name": "Light Red",
+          "dmxFrom": 40,
+          "dmxTo": 47
+        },
+        {
+          "name": "Medium Red",
+          "dmxFrom": 48,
+          "dmxTo": 55
+        },
+        {
+          "name": "Medium Pink",
+          "dmxFrom": 56,
+          "dmxTo": 63
+        },
+        {
+          "name": "Broadway Pink",
+          "dmxFrom": 64,
+          "dmxTo": 71
+        },
+        {
+          "name": "Follies Pink",
+          "dmxFrom": 72,
+          "dmxTo": 79
+        },
+        {
+          "name": "Light Lavender",
+          "dmxFrom": 80,
+          "dmxTo": 87
+        },
+        {
+          "name": "Special Lavender",
+          "dmxFrom": 88,
+          "dmxTo": 95
+        },
+        {
+          "name": "Lavender",
+          "dmxFrom": 96,
+          "dmxTo": 103
+        },
+        {
+          "name": "Indigo",
+          "dmxFrom": 104,
+          "dmxTo": 111
+        },
+        {
+          "name": "Hemsley Blue",
+          "dmxFrom": 112,
+          "dmxTo": 119
+        },
+        {
+          "name": "Tipton Blue",
+          "dmxFrom": 120,
+          "dmxTo": 127
+        },
+        {
+          "name": "Light Steel Blue",
+          "dmxFrom": 128,
+          "dmxTo": 135
+        },
+        {
+          "name": "Light Sky Blue",
+          "dmxFrom": 136,
+          "dmxTo": 143
+        },
+        {
+          "name": "Sky Blue",
+          "dmxFrom": 144,
+          "dmxTo": 151
+        },
+        {
+          "name": "Brilliant Blue",
+          "dmxFrom": 152,
+          "dmxTo": 159
+        },
+        {
+          "name": "Light Green Blue",
+          "dmxFrom": 160,
+          "dmxTo": 167
+        },
+        {
+          "name": "Bright Blue",
+          "dmxFrom": 168,
+          "dmxTo": 175
+        },
+        {
+          "name": "Primary Blue",
+          "dmxFrom": 176,
+          "dmxTo": 183
+        },
+        {
+          "name": "Congo Blue",
+          "dmxFrom": 184,
+          "dmxTo": 191
+        },
+        {
+          "name": "Pale Yellow Green",
+          "dmxFrom": 192,
+          "dmxTo": 199
+        },
+        {
+          "name": "Moss Green",
+          "dmxFrom": 200,
+          "dmxTo": 207
+        },
+        {
+          "name": "Primary Green",
+          "dmxFrom": 208,
+          "dmxTo": 215
+        },
+        {
+          "name": "Double CTB",
+          "dmxFrom": 216,
+          "dmxTo": 223
+        },
+        {
+          "name": "Full CTB",
+          "dmxFrom": 224,
+          "dmxTo": 231
+        },
+        {
+          "name": "Half CTB",
+          "dmxFrom": 232,
+          "dmxTo": 239
+        },
+        {
+          "name": "Dark Blue",
+          "dmxFrom": 240,
+          "dmxTo": 247
+        },
+        {
+          "name": "White",
+          "dmxFrom": 248,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

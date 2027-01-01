@@ -1,0 +1,141 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Eurolite",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 16
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "custom",
+      "name": "UV",
+      "range": {
+        "ch": {
+          "coarse": 18
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 15
+        },
+        "dmxFrom": 0,
+        "dmxTo": 127
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 15
+        },
+        {
+          "name": "Gobo 1",
+          "dmxFrom": 16,
+          "dmxTo": 31,
+          "image": "8bc0187528f43fe8d994c1c5c03ab89b0853847b8c7f1b6892f2cfe0acce70ce"
+        },
+        {
+          "name": "Gobo 2",
+          "dmxFrom": 32,
+          "dmxTo": 47,
+          "image": "62f2bc6bd3f27754c7161aba0601d7aec49d89449c202a378d7b7b4106617192"
+        },
+        {
+          "name": "Gobo 3",
+          "dmxFrom": 48,
+          "dmxTo": 63,
+          "image": "a9475a23d2e8a9f3c80483f510a77c51debb8229ec32e4b699155ca66136f04f"
+        },
+        {
+          "name": "Gobo 4",
+          "dmxFrom": 64,
+          "dmxTo": 79,
+          "image": "c9a0735ca69547de3c1088c5f066e9649116b497b312770644b48a01b2fcd480"
+        },
+        {
+          "name": "Gobo 5",
+          "dmxFrom": 80,
+          "dmxTo": 95,
+          "image": "500f162faf32a6677cda5b180c1e1ab1197cef5f96b380c30b1b441ee422ac7c"
+        },
+        {
+          "name": "Gobo 6",
+          "dmxFrom": 96,
+          "dmxTo": 111,
+          "image": "d7b6c016a8c9b4a78661f8a7fcc046306f0040dbdcabef2cec81d7d897c9c17e"
+        },
+        {
+          "name": "Gobo 7",
+          "dmxFrom": 112,
+          "dmxTo": 127,
+          "image": "18ef6e1dc824c630056424aadca59fd4a1ed92ebfba3092555e7a2df3ac4ecc0"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 17
+        },
+        "dmxFrom": 8,
+        "dmxTo": 76
+      },
+      "settings": [
+        {
+          "name": "On",
+          "dmxFrom": 0,
+          "dmxTo": 3
+        },
+        {
+          "name": "Off",
+          "dmxFrom": 4,
+          "dmxTo": 7,
+          "dark": true
+        },
+        {
+          "name": "On",
+          "dmxFrom": 216,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

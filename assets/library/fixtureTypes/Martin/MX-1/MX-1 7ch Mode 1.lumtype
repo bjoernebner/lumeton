@@ -1,0 +1,175 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Martin",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    128,
+    128,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -115.0,
+        "toDeg": 115.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 5
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -38.5,
+        "toDeg": 38.5
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 154
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "custom",
+      "name": "Color",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 0,
+        "dmxTo": 227
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 11
+        },
+        {
+          "name": "Position 2",
+          "dmxFrom": 12,
+          "dmxTo": 23
+        },
+        {
+          "name": "Position 3",
+          "dmxFrom": 24,
+          "dmxTo": 35
+        },
+        {
+          "name": "Position 4",
+          "dmxFrom": 36,
+          "dmxTo": 47
+        },
+        {
+          "name": "Position 5",
+          "dmxFrom": 48,
+          "dmxTo": 59
+        },
+        {
+          "name": "Position 6",
+          "dmxFrom": 60,
+          "dmxTo": 71
+        },
+        {
+          "name": "Position 7",
+          "dmxFrom": 72,
+          "dmxTo": 83
+        },
+        {
+          "name": "Position 8",
+          "dmxFrom": 84,
+          "dmxTo": 95
+        },
+        {
+          "name": "Position 9",
+          "dmxFrom": 96,
+          "dmxTo": 107
+        },
+        {
+          "name": "Position 10",
+          "dmxFrom": 108,
+          "dmxTo": 119
+        },
+        {
+          "name": "Position 11",
+          "dmxFrom": 120,
+          "dmxTo": 131
+        },
+        {
+          "name": "Position 12",
+          "dmxFrom": 132,
+          "dmxTo": 143
+        },
+        {
+          "name": "Position 13",
+          "dmxFrom": 144,
+          "dmxTo": 155
+        },
+        {
+          "name": "Position 14",
+          "dmxFrom": 156,
+          "dmxTo": 167
+        },
+        {
+          "name": "Position 15",
+          "dmxFrom": 168,
+          "dmxTo": 179
+        },
+        {
+          "name": "Position 16",
+          "dmxFrom": 180,
+          "dmxTo": 191
+        },
+        {
+          "name": "Position 17",
+          "dmxFrom": 192,
+          "dmxTo": 203
+        },
+        {
+          "name": "Position 18",
+          "dmxFrom": 204,
+          "dmxTo": 215
+        },
+        {
+          "name": "Position 19",
+          "dmxFrom": 216,
+          "dmxTo": 227
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 229,
+        "dmxTo": 170
+      },
+      "settings": []
+    }
+  ]
+}

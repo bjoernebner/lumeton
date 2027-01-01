@@ -1,0 +1,93 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Chauvet DJ",
+  "parts": [],
+  "defaults": [
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "custom",
+      "name": "Fan",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Stop",
+          "dmxFrom": 0,
+          "dmxTo": 5
+        },
+        {
+          "name": "20%",
+          "dmxFrom": 6,
+          "dmxTo": 75
+        },
+        {
+          "name": "40%",
+          "dmxFrom": 76,
+          "dmxTo": 125
+        },
+        {
+          "name": "60%",
+          "dmxFrom": 126,
+          "dmxTo": 165
+        },
+        {
+          "name": "80%",
+          "dmxFrom": 166,
+          "dmxTo": 185
+        },
+        {
+          "name": "100%",
+          "dmxFrom": 186,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "haze",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "20%",
+          "dmxFrom": 39,
+          "dmxTo": 69
+        },
+        {
+          "name": "40%",
+          "dmxFrom": 70,
+          "dmxTo": 101
+        },
+        {
+          "name": "60%",
+          "dmxFrom": 102,
+          "dmxTo": 132
+        },
+        {
+          "name": "80%",
+          "dmxFrom": 133,
+          "dmxTo": 187
+        },
+        {
+          "name": "100%",
+          "dmxFrom": 188,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

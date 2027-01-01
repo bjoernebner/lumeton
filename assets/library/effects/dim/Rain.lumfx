@@ -1,0 +1,186 @@
+{
+  "formatVersion": 1,
+  "description": "Drops fall, each column in its own time. For a matrix. Random shifts the phase per column, Phase Shift measures how far a row is above the drop.",
+  "type": "dim",
+  "nodes": [
+    {
+      "id": "c11f4e6c-a473-526f-a500-222c5eb9a56f",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "d16b4624-7e60-5ad9-8c2e-b51f0bb346e1",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 1,
+                "denominator": 1
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "e97e1c5a-5185-563c-a430-19dd703373ab",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "d60a7b79-cfa1-5470-8b2b-5a75a465acf0",
+            "name": "Width",
+            "default": {
+              "percent": 0.4
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "84f68905-078a-5c9f-b3a6-68b355a08df0",
+      "type": "Place",
+      "place": {
+        "form": "area"
+      }
+    },
+    {
+      "id": "62fc5bec-7d2c-599a-8ab1-e47ea8061fea",
+      "type": "Random",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Own time",
+      "seed": 174,
+      "pins": {
+        "x": {
+          "wire": {
+            "node": "84f68905-078a-5c9f-b3a6-68b355a08df0",
+            "result": "x"
+          }
+        },
+        "y": {
+          "assign": {
+            "percent": 0.0
+          }
+        }
+      }
+    },
+    {
+      "id": "f4714a8d-aa7b-5735-be31-24228dc9d0a9",
+      "type": "PhaseShift",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "label": "The drop",
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "c11f4e6c-a473-526f-a500-222c5eb9a56f",
+            "result": "phase"
+          }
+        },
+        "shift": {
+          "wire": {
+            "node": "62fc5bec-7d2c-599a-8ab1-e47ea8061fea",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "28e888e1-a3c7-5fd0-9506-0102a3f2a3d6",
+      "type": "PhaseShift",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "label": "Above the drop",
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "f4714a8d-aa7b-5735-be31-24228dc9d0a9",
+            "result": "out"
+          }
+        },
+        "shift": {
+          "wire": {
+            "node": "84f68905-078a-5c9f-b3a6-68b355a08df0",
+            "result": "y"
+          }
+        }
+      }
+    },
+    {
+      "id": "1f8e2525-0b99-57f0-a1bd-34356e122f93",
+      "type": "Map",
+      "position": {
+        "x": 760.0,
+        "y": 40.0
+      },
+      "label": "Tail of Width",
+      "pins": {
+        "inMax": {
+          "assign": {
+            "percent": 0.0
+          }
+        },
+        "inMin": {
+          "wire": {
+            "node": "e97e1c5a-5185-563c-a430-19dd703373ab",
+            "result": "out"
+          }
+        },
+        "input": {
+          "wire": {
+            "node": "28e888e1-a3c7-5fd0-9506-0102a3f2a3d6",
+            "result": "out"
+          }
+        },
+        "outMax": {
+          "assign": {
+            "percent": 1.0
+          }
+        },
+        "outMin": {
+          "assign": {
+            "percent": 0.0
+          }
+        }
+      }
+    },
+    {
+      "id": "62fdea1d-88bd-5b12-b309-62f9d774d97a",
+      "type": "Curve",
+      "position": {
+        "x": 1000.0,
+        "y": 40.0
+      },
+      "label": "Faint tail",
+      "pins": {
+        "bend": {
+          "assign": {
+            "percent": 0.7
+          }
+        },
+        "input": {
+          "wire": {
+            "node": "1f8e2525-0b99-57f0-a1bd-34356e122f93",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "level": {
+      "wire": {
+        "node": "62fdea1d-88bd-5b12-b309-62f9d774d97a",
+        "result": "out"
+      }
+    }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["react", "typescript", "oxc"],
+  "rules": {
+    "react/rules-of-hooks": "error",
+    "react/only-export-components": [
+      "warn",
+      {
+        "allowConstantExport": true
+      }
+    ]
+  },
+  "overrides": [
+    {
+      "files": ["src/atoms/**"],
+      "rules": {
+        "no-restricted-imports": [
+          "error",
+          {
+            "patterns": [
+              {
+                "group": [
+                  "**/state/**",
+                  "**/protocol/**",
+                  "!**/protocol/wireTypes",
+                  "**/keyboard/**",
+                  "**/molecules/**",
+                  "**/organisms/**",
+                  "**/templates/**",
+                  "**/pages/**",
+                  "**/app/**"
+                ],
+                "message": "Atoms take props only: pure helpers (lib/), the shared hooks (hooks/), static data (show/catalog/, theme/ palette) and types; no state, no keyboard service, no higher layer."
+              },
+              {
+                "group": ["**/show/**", "!**/show/catalog/**"],
+                "allowTypeImports": true,
+                "message": "Atoms import only types from show/ (import type), not its logic; the catalog's static data in show/catalog/ is allowed."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "files": ["src/molecules/**"],
+      "rules": {
+        "no-restricted-imports": [
+          "error",
+          {
+            "patterns": [
+              {
+                "group": [
+                  "**/state/**",
+                  "**/protocol/**",
+                  "!**/protocol/wireTypes",
+                  "**/organisms/**",
+                  "**/templates/**",
+                  "**/pages/**",
+                  "**/app/**"
+                ],
+                "message": "Molecules take props only; no store, engine connection or higher layer. The generated wire types are allowed."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "files": ["src/organisms/**"],
+      "rules": {
+        "no-restricted-imports": [
+          "error",
+          {
+            "patterns": [
+              {
+                "group": ["**/templates/**", "**/pages/**", "**/app/**"],
+                "message": "Organisms do not import templates, pages or the app shell."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "files": ["src/hooks/**"],
+      "rules": {
+        "no-restricted-imports": [
+          "error",
+          {
+            "patterns": [
+              {
+                "group": [
+                  "**/state/**",
+                  "**/protocol/**",
+                  "!**/protocol/wireTypes",
+                  "**/organisms/**",
+                  "**/molecules/**",
+                  "**/atoms/**",
+                  "**/templates/**",
+                  "**/pages/**",
+                  "**/app/**"
+                ],
+                "message": "hooks/ holds UI behavior shared by components; no store, engine connection or components."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "files": ["src/lib/**"],
+      "rules": {
+        "no-restricted-imports": [
+          "error",
+          {
+            "paths": [{ "name": "react", "message": "lib/ holds pure helpers without React." }],
+            "patterns": [
+              {
+                "group": [
+                  "**/state/**",
+                  "**/protocol/**",
+                  "!**/protocol/wireTypes",
+                  "**/organisms/**",
+                  "**/molecules/**",
+                  "**/atoms/**",
+                  "**/templates/**",
+                  "**/pages/**",
+                  "**/app/**",
+                  "**/theme/**"
+                ],
+                "message": "lib/ holds pure helpers; it imports nothing above it except the generated wire types."
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "ignorePatterns": ["dist"]
+}

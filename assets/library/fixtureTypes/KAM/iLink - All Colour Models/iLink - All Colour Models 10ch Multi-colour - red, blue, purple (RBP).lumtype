@@ -1,0 +1,58 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "KAM",
+  "parts": [],
+  "defaults": [
+    248,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "custom",
+      "name": "Laser",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Off",
+          "dmxFrom": 0,
+          "dmxTo": 24
+        },
+        {
+          "name": "Original",
+          "dmxFrom": 25,
+          "dmxTo": 49
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 50,
+          "dmxTo": 74
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 75,
+          "dmxTo": 99
+        },
+        {
+          "name": "Purple",
+          "dmxFrom": 100,
+          "dmxTo": 124
+        }
+      ]
+    }
+  ]
+}

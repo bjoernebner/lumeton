@@ -1,0 +1,147 @@
+{
+  "formatVersion": 1,
+  "description": "Jumps to full on the beat, then ramps down. Invert turns the phase per light into a falling ramp.",
+  "type": "dim",
+  "nodes": [
+    {
+      "id": "6f083a4b-fa31-5572-9ece-e15eb3c6d745",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "94330098-7bd4-5277-b612-683d04cdc7e6",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 1,
+                "denominator": 2
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "2a9d65b6-a0b1-58e5-8601-bcdd1cb887f4",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "d8f796ea-979d-5e54-b90d-7766ae7c8d1f",
+            "name": "Size",
+            "default": {
+              "percent": 1.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "4ea940ef-25b9-56d3-b2e8-64534c55cccf",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "190ea1aa-c5f8-5b61-bf7f-16703dacdf2d",
+            "name": "Spread",
+            "default": {
+              "percent": 0.25
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "05e44425-4a5c-5e46-9f0e-462ea6ac5c4a",
+      "type": "Place",
+      "place": {
+        "form": "line"
+      }
+    },
+    {
+      "id": "ce6402fd-9e1d-57c4-997a-d053cf429523",
+      "type": "Spread",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Phase per light",
+      "pins": {
+        "phase": {
+          "wire": {
+            "node": "6f083a4b-fa31-5572-9ece-e15eb3c6d745",
+            "result": "phase"
+          }
+        },
+        "position": {
+          "wire": {
+            "node": "05e44425-4a5c-5e46-9f0e-462ea6ac5c4a",
+            "result": "x"
+          }
+        },
+        "spread": {
+          "wire": {
+            "node": "4ea940ef-25b9-56d3-b2e8-64534c55cccf",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "0fdfa0bd-afd0-58f1-98a1-ce4d86e370ab",
+      "type": "Invert",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "label": "Fall from full",
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "ce6402fd-9e1d-57c4-997a-d053cf429523",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "f7b1c854-8d2e-506c-9016-e8b0181008f3",
+      "type": "Mix",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "label": "Dip by Size",
+      "pins": {
+        "a": {
+          "assign": {
+            "percent": 1.0
+          }
+        },
+        "amount": {
+          "wire": {
+            "node": "2a9d65b6-a0b1-58e5-8601-bcdd1cb887f4",
+            "result": "out"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "0fdfa0bd-afd0-58f1-98a1-ce4d86e370ab",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "level": {
+      "wire": {
+        "node": "f7b1c854-8d2e-506c-9016-e8b0181008f3",
+        "result": "out"
+      }
+    }
+  }
+}

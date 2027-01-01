@@ -1,0 +1,88 @@
+/* The cap is centered at 24px, in line with the knobs above. */
+.channel-fader {
+  --fader-color: var(--ui-ink);
+}
+
+.channel-fader-body {
+  position: relative;
+  width: 48px;
+  height: 174px;
+}
+
+.channel-fader .percent-slider {
+  position: absolute;
+  left: 11px;
+  top: 0;
+  bottom: 0;
+}
+
+.channel-fader .percent-slider::before {
+  box-shadow: none;
+}
+
+.channel-fader .percent-slider-fill {
+  background: var(--fader-color);
+}
+
+.channel-fader .percent-slider-thumb {
+  background: var(--fader-color);
+  transition: background var(--ui-snap);
+}
+
+.channel-fader .percent-slider:is(:hover, .is-held) .percent-slider-thumb {
+  background: color-mix(in srgb, var(--fader-color) 72%, white);
+}
+
+.channel-fader .percent-slider-thumb::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 6px;
+  height: 2px;
+  background: var(--ui-clip-ink);
+}
+
+.channel-fader .percent-slider:is(:focus-visible, [data-focus-visible]) .percent-slider-thumb {
+  outline: var(--ui-focus);
+  outline-offset: 2px;
+}
+
+/* As high as the travel of the cap, so the marks match its center. */
+.channel-fader-scale {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+/* On both sides of the slot. */
+.channel-fader-mark {
+  --mark-w: 4px;
+  position: absolute;
+  left: calc(8px - var(--mark-w));
+  right: calc(8px - var(--mark-w));
+  height: 0;
+  bottom: calc(var(--mark-t) * (100% - 14px) + 7px);
+}
+
+.channel-fader-mark.is-long {
+  --mark-w: 8px;
+}
+
+.channel-fader-mark::before,
+.channel-fader-mark::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  width: var(--mark-w);
+  /* A border and not a background, because it is always drawn one pixel high. */
+  border-top: 1px solid var(--ui-print-line);
+}
+
+.channel-fader-mark::before {
+  left: 0;
+}
+
+.channel-fader-mark::after {
+  right: 0;
+}

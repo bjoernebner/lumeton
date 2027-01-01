@@ -1,0 +1,47 @@
+/* In the color of the track while a clip plays, outlined while the stop waits for the beat. Aligned with the
+   pads above. */
+.perform-stop {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ui-space-1);
+  height: 19px;
+  margin-left: calc(-1 * var(--ui-space-2));
+  padding: 0 var(--ui-space-3) 0 0;
+  border: 1px solid var(--ui-panel-control);
+  border-radius: var(--ui-radius-key);
+  background: var(--ui-panel-control);
+  color: var(--ui-ink);
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+  white-space: nowrap;
+}
+
+.perform-stop:enabled:hover {
+  border-color: var(--ui-ink-muted);
+}
+
+.perform-stop.is-waiting,
+.perform-stop.is-waiting:hover {
+  border-color: var(--ui-ink);
+  background: transparent;
+  color: var(--ui-ink);
+}
+
+.perform-stop:disabled {
+  border-color: transparent;
+  background: transparent;
+  color: var(--ui-ink-faint);
+  cursor: default;
+}
+
+.perform-stop-glyph {
+  width: 14px;
+  height: 14px;
+  fill: var(--track-color);
+}
+
+.perform-stop:is(.is-waiting, :disabled) .perform-stop-glyph {
+  fill: currentColor;
+}

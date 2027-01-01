@@ -1,0 +1,36 @@
+.paging-scrollbar {
+  flex: none;
+  box-sizing: content-box;
+}
+
+.paging-scrollbar.is-upright {
+  width: var(--ui-scrollbar);
+  overflow-x: hidden;
+  overflow-y: auto;
+  scroll-snap-type: y mandatory;
+}
+
+.paging-scrollbar.is-across {
+  height: var(--ui-scrollbar);
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+}
+
+.paging-scrollbar-places {
+  display: flex;
+}
+
+.paging-scrollbar.is-upright .paging-scrollbar-places {
+  flex-direction: column;
+  width: 1px;
+}
+
+.paging-scrollbar.is-across .paging-scrollbar-places {
+  height: 1px;
+}
+
+.paging-scrollbar-place {
+  flex: none;
+  scroll-snap-align: start;
+}

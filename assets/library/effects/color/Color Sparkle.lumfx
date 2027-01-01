@@ -1,0 +1,242 @@
+{
+  "formatVersion": 1,
+  "description": "Sparks of B on A. Random Step and Less Than pick the sparks, the inverted phase fades them back to A.",
+  "type": "color",
+  "nodes": [
+    {
+      "id": "810e7713-92c5-5881-bff0-be6daa6ce35a",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "510d62d3-6543-56a3-bf61-02e8dfb63dee",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 1,
+                "denominator": 8
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "3c105070-92e0-5dc3-9c04-e647e78747b7",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "80ea64b3-cb8b-5c28-b073-7e738eeee6ff",
+            "name": "Width",
+            "default": {
+              "percent": 0.25
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "fb697e58-f8bf-5b00-8263-8b9286d1f743",
+      "type": "Control",
+      "control": {
+        "kind": "color",
+        "parameters": [
+          {
+            "id": "c47e0290-f73a-5f5e-9369-8ff5d46c3fd2",
+            "name": "A",
+            "default": {
+              "percent": 0.6666667
+            }
+          },
+          {
+            "id": "e02b2b03-526b-5ba5-85f6-7eb7436e3db8",
+            "name": "A Sat",
+            "default": {
+              "percent": 1.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "18026c5e-8636-50ff-8120-c964fe4c5c85",
+      "type": "Control",
+      "control": {
+        "kind": "color",
+        "parameters": [
+          {
+            "id": "5639385f-1899-5ac1-af37-13d3eb9d3ecf",
+            "name": "B",
+            "default": {
+              "percent": 0.6666667
+            }
+          },
+          {
+            "id": "b482a5ef-2644-5b3c-a7a4-44bfb9975f0d",
+            "name": "B Sat",
+            "default": {
+              "percent": 0.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "2a096bfe-da35-543d-a8fe-5dc3d3195597",
+      "type": "Place",
+      "place": {
+        "form": "area"
+      }
+    },
+    {
+      "id": "fb89b107-aad4-58a6-9b02-5eac8b4bf852",
+      "type": "RandomStep",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Roll per light",
+      "seed": 0,
+      "pins": {
+        "step": {
+          "wire": {
+            "node": "810e7713-92c5-5881-bff0-be6daa6ce35a",
+            "result": "step"
+          }
+        },
+        "x": {
+          "wire": {
+            "node": "2a096bfe-da35-543d-a8fe-5dc3d3195597",
+            "result": "x"
+          }
+        },
+        "y": {
+          "wire": {
+            "node": "2a096bfe-da35-543d-a8fe-5dc3d3195597",
+            "result": "y"
+          }
+        }
+      }
+    },
+    {
+      "id": "d1b74339-5830-559d-bb00-f5e546da7737",
+      "type": "LessThan",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "label": "Spark under Width",
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "fb89b107-aad4-58a6-9b02-5eac8b4bf852",
+            "result": "out"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "3c105070-92e0-5dc3-9c04-e647e78747b7",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "4efd35c4-2677-5043-b6a0-2a32e8ebfc7b",
+      "type": "Invert",
+      "position": {
+        "x": 40.0,
+        "y": 240.0
+      },
+      "label": "Back to A",
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "810e7713-92c5-5881-bff0-be6daa6ce35a",
+            "result": "phase"
+          }
+        }
+      }
+    },
+    {
+      "id": "23d222b2-7e69-56f4-98c7-24ece7151448",
+      "type": "Multiply",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "d1b74339-5830-559d-bb00-f5e546da7737",
+            "result": "out"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "4efd35c4-2677-5043-b6a0-2a32e8ebfc7b",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "7cf5f7a9-dd8a-5660-82fb-e9a4cfc77e14",
+      "type": "ColorMix",
+      "position": {
+        "x": 760.0,
+        "y": 40.0
+      },
+      "label": "A to B",
+      "pins": {
+        "aHue": {
+          "wire": {
+            "node": "fb697e58-f8bf-5b00-8263-8b9286d1f743",
+            "result": "hue"
+          }
+        },
+        "aSaturation": {
+          "wire": {
+            "node": "fb697e58-f8bf-5b00-8263-8b9286d1f743",
+            "result": "saturation"
+          }
+        },
+        "amount": {
+          "wire": {
+            "node": "23d222b2-7e69-56f4-98c7-24ece7151448",
+            "result": "out"
+          }
+        },
+        "bHue": {
+          "wire": {
+            "node": "18026c5e-8636-50ff-8120-c964fe4c5c85",
+            "result": "hue"
+          }
+        },
+        "bSaturation": {
+          "wire": {
+            "node": "18026c5e-8636-50ff-8120-c964fe4c5c85",
+            "result": "saturation"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "hue": {
+      "wire": {
+        "node": "7cf5f7a9-dd8a-5660-82fb-e9a4cfc77e14",
+        "result": "hue"
+      }
+    },
+    "saturation": {
+      "wire": {
+        "node": "7cf5f7a9-dd8a-5660-82fb-e9a4cfc77e14",
+        "result": "saturation"
+      }
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "cameo",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "custom",
+      "name": "Laser",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Off",
+          "dmxFrom": 0,
+          "dmxTo": 63
+        },
+        {
+          "name": "On",
+          "dmxFrom": 192,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "custom",
+      "name": "Color",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Original",
+          "dmxFrom": 0,
+          "dmxTo": 63
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 64,
+          "dmxTo": 127
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 128,
+          "dmxTo": 191
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 192,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

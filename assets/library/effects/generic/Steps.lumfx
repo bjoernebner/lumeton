@@ -1,0 +1,189 @@
+{
+  "formatVersion": 1,
+  "description": "The value climbs four stairs per cycle. Quantize holds the phase, Map lifts the last stair to the top.",
+  "type": "generic",
+  "nodes": [
+    {
+      "id": "3723eaa1-9427-543f-ac9c-c298a41721d7",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "3285b07f-6107-59b5-857d-ef439bc36434",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 1,
+                "denominator": 1
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "0029456a-925f-5d49-ae87-959be4fb8ccf",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "b181f29e-f259-51e5-a7a0-3e83dabab9eb",
+            "name": "Size",
+            "default": {
+              "percent": 1.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "2c607f4d-d1bc-56f3-bc3c-007db6f18518",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "0228b9a6-301c-58e5-bff3-eabf7f0cb7c9",
+            "name": "Spread",
+            "default": {
+              "percent": 0.25
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "fbd500ab-6852-52d5-9a7c-48de15b51c83",
+      "type": "Place",
+      "place": {
+        "form": "line"
+      }
+    },
+    {
+      "id": "1b812fd7-c93a-5c09-b18d-bf98feb16af4",
+      "type": "Spread",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Phase per light",
+      "pins": {
+        "phase": {
+          "wire": {
+            "node": "3723eaa1-9427-543f-ac9c-c298a41721d7",
+            "result": "phase"
+          }
+        },
+        "position": {
+          "wire": {
+            "node": "fbd500ab-6852-52d5-9a7c-48de15b51c83",
+            "result": "x"
+          }
+        },
+        "spread": {
+          "wire": {
+            "node": "2c607f4d-d1bc-56f3-bc3c-007db6f18518",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "1860df5d-f97d-5bc0-ba9e-d164bdf583e2",
+      "type": "Quantize",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "label": "Four stairs",
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "1b812fd7-c93a-5c09-b18d-bf98feb16af4",
+            "result": "out"
+          }
+        },
+        "steps": {
+          "assign": {
+            "step": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "f85f7994-9979-5ace-bc57-eb708586f83b",
+      "type": "Map",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "label": "Up to the top",
+      "pins": {
+        "inMax": {
+          "assign": {
+            "percent": 0.75
+          }
+        },
+        "inMin": {
+          "assign": {
+            "percent": 0.0
+          }
+        },
+        "input": {
+          "wire": {
+            "node": "1860df5d-f97d-5bc0-ba9e-d164bdf583e2",
+            "result": "out"
+          }
+        },
+        "outMax": {
+          "assign": {
+            "percent": 1.0
+          }
+        },
+        "outMin": {
+          "assign": {
+            "percent": 0.0
+          }
+        }
+      }
+    },
+    {
+      "id": "77919ff5-0b83-580f-b95c-44c795c0c5dc",
+      "type": "Mix",
+      "position": {
+        "x": 760.0,
+        "y": 40.0
+      },
+      "label": "Dip by Size",
+      "pins": {
+        "a": {
+          "assign": {
+            "percent": 1.0
+          }
+        },
+        "amount": {
+          "wire": {
+            "node": "0029456a-925f-5d49-ae87-959be4fb8ccf",
+            "result": "out"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "f85f7994-9979-5ace-bc57-eb708586f83b",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "level": {
+      "wire": {
+        "node": "77919ff5-0b83-580f-b95c-44c795c0c5dc",
+        "result": "out"
+      }
+    }
+  }
+}

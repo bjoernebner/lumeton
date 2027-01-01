@@ -1,0 +1,30 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Briteq",
+  "parts": [],
+  "defaults": [
+    251
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "onOff",
+      "ch": {
+        "coarse": 1
+      },
+      "settings": [
+        {
+          "name": "Blackout",
+          "dmxFrom": 0,
+          "dmxTo": 5,
+          "dark": true
+        },
+        {
+          "name": "Blinder Effect",
+          "dmxFrom": 248,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

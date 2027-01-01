@@ -1,0 +1,185 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "BeamZ",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 1
+      },
+      "settings": [
+        {
+          "name": "No function",
+          "dmxFrom": 0,
+          "dmxTo": 9,
+          "dark": true
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 10,
+          "dmxTo": 29,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 30,
+          "dmxTo": 49,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 50,
+          "dmxTo": 69,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Amber",
+          "dmxFrom": 70,
+          "dmxTo": 89,
+          "color": {
+            "hue": 0.11111111,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red + Green",
+          "dmxFrom": 90,
+          "dmxTo": 109,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red + Blue",
+          "dmxFrom": 110,
+          "dmxTo": 129,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red + Amber",
+          "dmxFrom": 130,
+          "dmxTo": 149,
+          "color": {
+            "hue": 0.0627451,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green + Blue",
+          "dmxFrom": 150,
+          "dmxTo": 169,
+          "color": {
+            "hue": 0.5,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green + Amber",
+          "dmxFrom": 170,
+          "dmxTo": 189,
+          "color": {
+            "hue": 0.2379085,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue + Amber",
+          "dmxFrom": 190,
+          "dmxTo": 209,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 0.2509804
+          }
+        },
+        {
+          "name": "Red + Green + Blue",
+          "dmxFrom": 210,
+          "dmxTo": 219,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Red + Green + Amber",
+          "dmxFrom": 220,
+          "dmxTo": 229,
+          "color": {
+            "hue": 0.14575164,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red + Blue + Amber",
+          "dmxFrom": 230,
+          "dmxTo": 239,
+          "color": {
+            "hue": 0.966457,
+            "saturation": 0.62352943
+          }
+        },
+        {
+          "name": "Green + Blue + Amber",
+          "dmxFrom": 240,
+          "dmxTo": 249,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 0.42745098
+          }
+        },
+        {
+          "name": "Red + Green + Blue + Amber",
+          "dmxFrom": 250,
+          "dmxTo": 255,
+          "color": {
+            "hue": 0.12467191,
+            "saturation": 0.49803922
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "virtualDimmer"
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 10,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "No function",
+          "dmxFrom": 0,
+          "dmxTo": 9
+        }
+      ]
+    }
+  ]
+}

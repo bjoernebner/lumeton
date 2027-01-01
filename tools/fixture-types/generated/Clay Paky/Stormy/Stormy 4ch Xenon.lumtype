@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Clay Paky",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 6,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Light off",
+          "dmxFrom": 0,
+          "dmxTo": 5,
+          "dark": true
+        }
+      ]
+    }
+  ]
+}

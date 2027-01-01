@@ -1,0 +1,213 @@
+.settings {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  background: var(--ui-panel);
+}
+
+.settings-nav {
+  display: flex;
+  flex-direction: column;
+  padding: var(--ui-space-6) 0;
+  background: var(--ui-panel);
+  border-right: 1px solid var(--ui-panel-deep);
+}
+
+.settings-title {
+  padding: var(--ui-space-1) var(--ui-space-7) var(--ui-space-6);
+  font-size: var(--ui-fs-title);
+  font-weight: var(--ui-fw-bold);
+}
+
+.settings-nav-item {
+  height: 30px;
+  padding: 0 var(--ui-space-7);
+  color: var(--ui-ink-muted);
+  font-size: var(--ui-fs-body);
+  text-align: left;
+}
+
+.settings-nav-item:hover {
+  color: var(--ui-ink);
+  background: var(--ui-panel-raised);
+}
+
+.settings-nav-item.is-active {
+  color: var(--ui-ink);
+  background: var(--ui-panel-control);
+}
+
+.settings-nav-heading {
+  display: flex;
+  align-items: center;
+  height: 30px;
+  margin-top: var(--ui-space-6);
+  padding: 0 var(--ui-space-7);
+  color: var(--ui-ink-faint);
+  font-size: var(--ui-fs-label);
+}
+
+.settings-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  padding: var(--ui-space-7) 28px var(--ui-space-7) 28px;
+  overflow: auto;
+}
+
+.settings-page > * {
+  max-width: 860px;
+}
+
+/* The control column of `midi` fits the longest name of a factory controller profile. */
+.settings-line,
+.midi-controller-group,
+.midi-controller-row {
+  display: grid;
+  grid-template-columns: 264px 296px minmax(0, 1fr);
+  column-gap: var(--ui-space-7);
+}
+
+/* Identifier, type, universe, state. The fields end where those of `midi` end. */
+.settings-line.is-dmx,
+.dmx-output-row {
+  display: grid;
+  grid-template-columns: 140px 268px 136px minmax(0, 1fr);
+  column-gap: var(--ui-space-7);
+}
+
+/* The word stands over the first two columns, so the field is as wide as the universe. */
+.settings-line.is-dmx .settings-line-label {
+  grid-column: span 2;
+}
+
+.settings-page-head {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: var(--ui-space-4);
+  min-height: 32px;
+  padding-left: var(--ui-space-3);
+}
+
+.settings-page-title {
+  flex: 1;
+  font-size: var(--ui-fs-title);
+  font-weight: var(--ui-fw-bold);
+}
+
+.settings-page-keys {
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-4);
+}
+
+.settings-page-keys .search-field {
+  width: 200px;
+}
+
+.settings-line-label {
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-3);
+  font-weight: var(--ui-fw-medium);
+}
+
+.settings-line.is-inactive .settings-line-label {
+  color: var(--ui-ink-faint);
+}
+
+.settings-page-keys .segmented {
+  width: 160px;
+}
+
+.dmx-output-list {
+  flex: none;
+}
+
+.dmx-output-name {
+  font-weight: var(--ui-fw-medium);
+}
+
+.dmx-output-name-cell {
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-3);
+  min-width: 0;
+  /* In line with the text in the field of a type that can be chosen. */
+  padding-left: var(--ui-space-4);
+}
+
+.dmx-output-identifier {
+  color: var(--ui-ink-faint);
+  font-size: var(--ui-fs-label);
+}
+
+/* The device is not connected. */
+:is(.dmx-output-row, .midi-controller-row).is-away :is(.dmx-output-name, .midi-controller-name) {
+  color: var(--ui-ink-faint);
+}
+
+/* It asks for the system password. */
+.usb-access-key {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ui-space-3);
+  height: var(--control-h);
+  padding: 0 var(--ui-space-5) 0 var(--ui-space-4);
+  border: 1px solid var(--ui-status-bad);
+  border-radius: var(--ui-radius-key);
+  color: var(--ui-status-bad);
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+}
+
+.usb-access-key:hover {
+  background: color-mix(in srgb, var(--ui-status-bad) 18%, var(--ui-panel));
+}
+
+/* In a browser with remote access the prompt would open on the other computer. */
+.usb-access-key:disabled {
+  border-color: var(--ui-print-line);
+  background: transparent;
+  color: var(--ui-ink-faint);
+  cursor: default;
+}
+
+.usb-access-mark {
+  width: 14px;
+  height: 14px;
+}
+
+.midi-controller-list {
+  flex: none;
+}
+
+.midi-controller-name {
+  font-weight: var(--ui-fw-medium);
+}
+
+.midi-controller-state {
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-3);
+  color: var(--ui-accent-amber);
+  font-size: var(--ui-fs-label);
+}
+
+.library-folder-line {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: var(--ui-space-4);
+  min-height: 32px;
+  min-width: 0;
+  padding-left: var(--ui-space-3);
+}
+
+.library-folder-path {
+  color: var(--ui-ink-faint);
+  font-size: var(--ui-fs-label);
+}

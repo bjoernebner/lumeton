@@ -1,0 +1,60 @@
+.fx-chain {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.fx-chain.is-drop {
+  box-shadow: inset 0 0 0 2px var(--ui-ink);
+}
+
+.fx-chain-scroll {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  padding: var(--ui-space-4) var(--ui-space-4) 0;
+  overflow: hidden auto;
+  scrollbar-gutter: stable;
+}
+
+/* Has the same scrollbar gutter as the chain above, so the cards line up. */
+.fx-chain-pinned {
+  position: relative;
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  padding: var(--ui-space-4) var(--ui-space-4) var(--ui-space-6);
+  border-top: 1px solid var(--ui-print-line);
+  overflow: hidden;
+  scrollbar-gutter: stable;
+}
+
+/* The line between two cards. */
+.fx-chain-wire {
+  flex: none;
+  align-self: center;
+  width: 1px;
+  height: 12px;
+  background: var(--ui-print-line);
+}
+
+.fx-chain-wire.is-tail {
+  flex: 1 0 12px;
+}
+
+.fx-chain-wire.is-into {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  height: var(--ui-space-4);
+  transform: translateX(-50%);
+}
+
+.fx-chain-card-cell {
+  position: relative;
+  display: flex;
+  flex: none;
+}

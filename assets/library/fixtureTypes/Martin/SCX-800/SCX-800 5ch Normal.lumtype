@@ -1,0 +1,86 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Martin",
+  "parts": [],
+  "defaults": [
+    28,
+    0,
+    0,
+    128,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -86.0,
+        "toDeg": 86.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "onOff",
+      "ch": {
+        "coarse": 1
+      },
+      "settings": [
+        {
+          "name": "Shutter closed",
+          "dmxFrom": 0,
+          "dmxTo": 18,
+          "dark": true
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 19,
+          "dmxTo": 38
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 96,
+          "dmxTo": 103
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 152,
+          "dmxTo": 159
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 200,
+          "dmxTo": 207
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 220,
+          "dmxTo": 239
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 248,
+          "dmxTo": 251
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 39,
+        "dmxTo": 95
+      },
+      "settings": []
+    }
+  ]
+}

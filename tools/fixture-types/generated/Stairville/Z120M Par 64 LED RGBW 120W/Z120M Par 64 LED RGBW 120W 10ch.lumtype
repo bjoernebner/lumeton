@@ -1,0 +1,178 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Stairville",
+  "parts": [],
+  "defaults": [
+    0,
+    23,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "red": {
+          "ch": {
+            "coarse": 3
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "green": {
+          "ch": {
+            "coarse": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "blue": {
+          "ch": {
+            "coarse": 5
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "white": {
+          "ch": {
+            "coarse": 6
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorTemperature",
+      "range": {
+        "ch": {
+          "coarse": 8
+        },
+        "dmxFrom": 36,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "2800K",
+          "dmxFrom": 36,
+          "dmxTo": 55
+        },
+        {
+          "name": "3000K",
+          "dmxFrom": 56,
+          "dmxTo": 75
+        },
+        {
+          "name": "3200K",
+          "dmxFrom": 76,
+          "dmxTo": 95
+        },
+        {
+          "name": "3500K",
+          "dmxFrom": 96,
+          "dmxTo": 115
+        },
+        {
+          "name": "4000K",
+          "dmxFrom": 116,
+          "dmxTo": 135
+        },
+        {
+          "name": "4500K",
+          "dmxFrom": 136,
+          "dmxTo": 155
+        },
+        {
+          "name": "5000K",
+          "dmxFrom": 156,
+          "dmxTo": 175
+        },
+        {
+          "name": "5500K",
+          "dmxFrom": 176,
+          "dmxTo": 195
+        },
+        {
+          "name": "6000K",
+          "dmxFrom": 196,
+          "dmxTo": 215
+        },
+        {
+          "name": "6500K",
+          "dmxFrom": 216,
+          "dmxTo": 235
+        },
+        {
+          "name": "7200K",
+          "dmxFrom": 236,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 106,
+        "dmxTo": 165
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 106,
+          "dmxTo": 165
+        },
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 15,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 16,
+          "dmxTo": 30
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 91,
+          "dmxTo": 105
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 166,
+          "dmxTo": 180
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 241,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

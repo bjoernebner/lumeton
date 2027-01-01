@@ -1,0 +1,214 @@
+/* The rail does not zoom with the graph. */
+
+.graph-rail {
+  position: relative;
+  flex-shrink: 0;
+  width: var(--ui-graph-rail-w);
+  z-index: 2;
+  overflow-x: hidden;
+  overflow-y: auto;
+  padding: var(--ui-space-5) var(--ui-space-4) var(--ui-space-5) var(--ui-space-5);
+  border-right: 1px solid var(--ui-panel-deep);
+  background: var(--ui-panel);
+  scrollbar-width: none;
+}
+
+.graph-rail-add {
+  display: flex;
+}
+
+.graph-rail-add-row {
+  display: flex;
+  align-items: center;
+  height: 24px;
+  padding: 0 var(--ui-space-4);
+  border-radius: var(--ui-radius-key);
+  font-weight: var(--ui-fw-medium);
+}
+
+.graph-rail-add-row[aria-expanded='true'] {
+  border-color: var(--ui-ink);
+  color: var(--ui-ink);
+}
+
+.graph-rail-add-row:disabled {
+  border-color: var(--ui-panel-deep);
+  color: var(--ui-ink-faint);
+  cursor: default;
+}
+
+.graph-rail-stack {
+  position: relative;
+  margin-top: var(--ui-space-4);
+}
+
+.graph-place {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--ui-space-2);
+  padding: var(--ui-space-3) var(--ui-space-4);
+  border: 1px solid transparent;
+  border-radius: var(--ui-radius-key);
+  background: var(--ui-panel-control);
+}
+
+.graph-place .segmented {
+  height: 20px;
+  padding: 1px;
+}
+
+.graph-place .segmented-option {
+  padding: 0;
+}
+
+/* For a library effect. */
+.graph-place-form {
+  display: flex;
+  align-items: center;
+  height: 20px;
+  padding: 0 var(--ui-space-2);
+  color: var(--ui-ink);
+  font-size: var(--ui-fs-body);
+}
+
+.graph-place-pair {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ui-space-2);
+}
+
+.graph-place-pair + .graph-place-pair {
+  margin-top: var(--ui-space-3);
+}
+
+.graph-rail-result {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  height: 20px;
+}
+
+.graph-rail-result-name {
+  color: var(--ui-ink-muted);
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+}
+
+.graph-place .pin-glyph:not(.plugged) .pin-glyph-ring {
+  fill: var(--ui-panel-control);
+}
+
+.graph-control {
+  position: absolute;
+  left: 0;
+  right: 0;
+  padding: var(--ui-space-3) var(--ui-space-4);
+  border: 1px solid transparent;
+  border-radius: var(--ui-radius-key);
+  background: var(--ui-panel-control);
+  cursor: ns-resize;
+}
+
+.graph-control.dragging {
+  z-index: 1;
+  cursor: grabbing;
+}
+
+/* The Control reaches no output. */
+.graph-control.dead {
+  background: transparent;
+  border-color: var(--ui-print-line);
+}
+
+.graph-control-head {
+  display: flex;
+  gap: var(--ui-space-3);
+  color: var(--ui-ink);
+  font-size: var(--ui-fs-body);
+  font-weight: var(--ui-fw-medium);
+  white-space: nowrap;
+}
+
+.graph-control-head .knob-glyph,
+.graph-control-head .cycle-glyph {
+  height: 18px;
+  color: var(--ui-ink-muted);
+}
+
+.graph-control-names {
+  flex: 1;
+  min-width: 0;
+}
+
+.graph-control-name {
+  display: flex;
+  align-items: center;
+  height: 18px;
+}
+
+.graph-control-rows {
+  display: grid;
+  grid-template-columns: minmax(64px, max-content) minmax(0, 1fr);
+  column-gap: var(--ui-space-3);
+  margin-top: var(--ui-space-1);
+}
+
+/* In the middle of the results that the value makes. */
+.graph-control-value {
+  display: flex;
+  grid-column: 1;
+  align-self: center;
+}
+
+.graph-control-value .number-field--small {
+  width: 64px;
+  max-width: none;
+}
+
+/* As wide as `Warm 100 %`, so nothing moves with the value. */
+.graph-control-value.is-temperature .number-field--small {
+  width: 92px;
+}
+
+.graph-control-output {
+  position: relative;
+  display: flex;
+  grid-column: 2;
+  align-items: center;
+  justify-content: flex-end;
+  min-width: 0;
+  height: 20px;
+  color: var(--ui-ink-muted);
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+  white-space: nowrap;
+}
+
+.graph-control-word {
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* On the edge of the rail, where the wires start. */
+.graph-rail-socket {
+  position: absolute;
+  top: 3px;
+  right: -17px;
+  width: 14px;
+  height: 14px;
+  cursor: crosshair;
+}
+
+.graph-rail-socket .graph-pin-socket {
+  left: 50%;
+}
+
+.graph-control .pin-glyph:not(.plugged) .pin-glyph-ring {
+  fill: var(--ui-panel-control);
+}
+
+.graph-control.dead .graph-rail-socket .pin-glyph:not(.plugged) .pin-glyph-ring {
+  fill: var(--ui-panel);
+}

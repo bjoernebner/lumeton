@@ -1,0 +1,265 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "High End Systems",
+  "parts": [],
+  "defaults": [
+    128,
+    0,
+    128,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    242,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1,
+            "fine": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -270.0,
+        "toDeg": 270.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 3,
+            "fine": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -122.5,
+        "toDeg": 122.5
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 33
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "indigo": {
+          "ch": {
+            "coarse": 37
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 10
+        },
+        "dmxFrom": 0,
+        "dmxTo": 24
+      },
+      "settings": [
+        {
+          "name": "White (open)",
+          "dmxFrom": 0,
+          "dmxTo": 24
+        },
+        {
+          "name": "White (open)",
+          "dmxFrom": 225,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 12
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 15
+        },
+        {
+          "name": "1 - dense foliage",
+          "dmxFrom": 16,
+          "dmxTo": 47,
+          "image": "b68b7bf09cdc39bf7b8b3aa9e7e7712f9f6a6ec462455d4f26541a4abb5097ca"
+        },
+        {
+          "name": "2 - fracture",
+          "dmxFrom": 48,
+          "dmxTo": 79,
+          "image": "75db4272ee8267f7570060e1d496502ece07efdb5edc3e8c4bf1f43285001153"
+        },
+        {
+          "name": "3 - psy spin, red",
+          "dmxFrom": 80,
+          "dmxTo": 111,
+          "image": "97817f26357e2641aecdbe07ffbb7a165863bdf093cc7219bee7f27bd0a672ec"
+        },
+        {
+          "name": "4 - skull or hollywood stars",
+          "dmxFrom": 112,
+          "dmxTo": 143,
+          "image": "09474bb2bdeb48880db65e66ce12b98a242bd613566d1965b50d4bb2f75fa56d"
+        },
+        {
+          "name": "5 - lava",
+          "dmxFrom": 144,
+          "dmxTo": 175,
+          "image": "bb90b8866330971b14cc3688c1045b4f82a6c9670b338c387ffb12c53d68d40c"
+        },
+        {
+          "name": "6 - triangle",
+          "dmxFrom": 176,
+          "dmxTo": 207,
+          "image": "c638ea7b3563ced2451bfd03f148f4ce1b725fde05a31b01e07c0d75771a229f"
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 208,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 17
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 15
+        },
+        {
+          "name": "1 - red chicklet",
+          "dmxFrom": 16,
+          "dmxTo": 47,
+          "image": "31a32f9e30ebcd121be14e48a15dcd98299124f54e690a5682844bdd45ee64ea"
+        },
+        {
+          "name": "2 - animated litho",
+          "dmxFrom": 48,
+          "dmxTo": 79,
+          "image": "649eafa3e5e11a68088b3191b0a9612e4f33c289b5adf3eda90e568531a6fe9e"
+        },
+        {
+          "name": "3 - fusion fire, clear",
+          "dmxFrom": 80,
+          "dmxTo": 111,
+          "image": "f85af4a94f0a1e2dca08c8d1e5693b40823b135370ede3d741e08a775ef18cd0"
+        },
+        {
+          "name": "4 - valiant",
+          "dmxFrom": 112,
+          "dmxTo": 143,
+          "image": "20f55eeebb4372195e2ec7fd42158196bf17c4deeb4b77d023ab9375b3e86625"
+        },
+        {
+          "name": "5 - Gatlin gun, indigo",
+          "dmxFrom": 144,
+          "dmxTo": 175,
+          "image": "5c68f9309f5a40dc9e115b78b97c2851996b2f507701a638dd3850204616635e"
+        },
+        {
+          "name": "6 - multidot",
+          "dmxFrom": 176,
+          "dmxTo": 207,
+          "image": "5f44dd0debd9914ff8d8feaf9bee84861cecf4d30e3b68a4eb8286d439e3dcdd"
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 208,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 32
+        },
+        "dmxFrom": 24,
+        "dmxTo": 229
+      },
+      "settings": [
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 23,
+          "dark": true
+        },
+        {
+          "name": "open",
+          "dmxFrom": 230,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

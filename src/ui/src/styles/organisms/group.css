@@ -1,0 +1,170 @@
+.group-pane {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.group-pane.is-drop {
+  box-shadow: inset 0 0 0 2px var(--ui-ink);
+}
+
+.group-pane.refuses-drop {
+  cursor: not-allowed;
+}
+
+.group-pane-body {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.group-pane-body > :not(.empty-state) {
+  flex: none;
+}
+
+.color-swatch.group-color-bar {
+  width: 4px;
+  height: 14px;
+  border-radius: 1px;
+}
+
+.color-swatch.group-color-option {
+  margin-right: var(--ui-space-4);
+}
+
+.group-pane-body > .group-cells {
+  padding: var(--ui-space-4);
+}
+
+/* A row never wraps, so a wide grid scrolls. */
+.group-grid {
+  width: max-content;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: var(--ui-space-4) var(--ui-space-5) var(--ui-space-4) var(--ui-space-4);
+}
+
+.group-row {
+  display: flex;
+}
+
+/* Stays visible while the grid scrolls. */
+.group-row-number {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  flex: 0 0 calc(20px + var(--ui-space-4));
+  margin-left: calc(-1 * var(--ui-space-4));
+  padding: var(--ui-space-2) 0 0 var(--ui-space-4);
+  background: var(--ui-panel);
+  color: var(--ui-ink-faint);
+  font-family: var(--ui-font-mono);
+  font-size: var(--ui-fs-figure-small);
+}
+
+.group-column-number {
+  flex: none;
+  width: 62px;
+  color: var(--ui-ink-faint);
+  font-family: var(--ui-font-mono);
+  font-size: var(--ui-fs-figure-small);
+  text-align: center;
+}
+
+.group-cells {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+}
+
+.group-row > .group-cells {
+  flex-wrap: nowrap;
+}
+
+.group-cell {
+  flex: none;
+  width: 62px;
+  height: 36px;
+  padding: 3px 5px;
+  overflow: hidden;
+  border-radius: var(--ui-radius-clip);
+  background: color-mix(in srgb, var(--group-color) 22%, var(--ui-panel-deep));
+  color: var(--ui-ink);
+  font-size: var(--ui-fs-figure-small);
+  line-height: var(--ui-lh-normal);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  cursor: grab;
+}
+
+.group-cell b {
+  display: block;
+  font-family: var(--ui-font-mono);
+  font-weight: var(--ui-fw-medium);
+}
+
+.group-cell.is-empty {
+  background: var(--ui-panel-deep);
+  cursor: default;
+}
+
+/* Left out on this stage. */
+.group-cell.is-left-out {
+  background: transparent;
+  color: var(--ui-ink-faint);
+  text-decoration: line-through;
+}
+
+/* A zone may hold capabilities of any kind, so its tiles have no color. */
+.group-cell.is-any-kind {
+  background: var(--ui-panel-control);
+}
+
+/* Wide enough for `Color`, `Motion` and `Strobe`. */
+.group-cell.is-in-zone {
+  width: 96px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.group-cell-label {
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-2);
+  min-width: 0;
+}
+
+.group-cell:is(.is-selected, .is-drop) {
+  outline: 2px solid var(--ui-ink);
+  outline-offset: -2px;
+}
+
+.group-cell.is-drop {
+  outline-style: dashed;
+}
+
+body.is-carrying-lamps,
+body.is-carrying-lamps * {
+  cursor: grabbing !important;
+}
+
+.carried-word {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: var(--ui-z-popover);
+  padding: 3px var(--ui-space-4);
+  border-radius: var(--ui-radius-clip);
+  background: var(--ui-ink);
+  color: var(--ui-clip-ink);
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+  white-space: nowrap;
+  pointer-events: none;
+}

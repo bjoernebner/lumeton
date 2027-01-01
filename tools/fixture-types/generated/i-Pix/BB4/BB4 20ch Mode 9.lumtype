@@ -1,0 +1,569 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "i-Pix",
+  "parts": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "name": "Head 1",
+      "offset": {
+        "x": -0.225,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "parts": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "name": "Head 2",
+      "offset": {
+        "x": -0.075,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "parts": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "name": "Head 3",
+      "offset": {
+        "x": 0.075,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "parts": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "name": "Head 4",
+      "offset": {
+        "x": 0.225,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "parts": []
+    }
+  ],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "partId": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "partId": "00000000-0000-0000-0000-000000000001",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "red": {
+          "ch": {
+            "coarse": 3
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "green": {
+          "ch": {
+            "coarse": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "blue": {
+          "ch": {
+            "coarse": 5
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "partId": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 6
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000008",
+      "partId": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "red": {
+          "ch": {
+            "coarse": 8
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "green": {
+          "ch": {
+            "coarse": 9
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "blue": {
+          "ch": {
+            "coarse": 10
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000009",
+      "partId": "00000000-0000-0000-0000-000000000003",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 11
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000a",
+      "partId": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "red": {
+          "ch": {
+            "coarse": 13
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "green": {
+          "ch": {
+            "coarse": 14
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "blue": {
+          "ch": {
+            "coarse": 15
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000b",
+      "partId": "00000000-0000-0000-0000-000000000004",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 16
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000c",
+      "partId": "00000000-0000-0000-0000-000000000004",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "red": {
+          "ch": {
+            "coarse": 18
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "green": {
+          "ch": {
+            "coarse": 19
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "blue": {
+          "ch": {
+            "coarse": 20
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000d",
+      "partId": "00000000-0000-0000-0000-000000000001",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 21,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Strobe 2.7Hz",
+          "dmxFrom": 21,
+          "dmxTo": 50
+        },
+        {
+          "name": "Strobe 4.8Hz",
+          "dmxFrom": 51,
+          "dmxTo": 60
+        },
+        {
+          "name": "Strobe 6.4Hz",
+          "dmxFrom": 61,
+          "dmxTo": 80
+        },
+        {
+          "name": "Strobe 7Hz",
+          "dmxFrom": 81,
+          "dmxTo": 100
+        },
+        {
+          "name": "Strobe 7.7Hz",
+          "dmxFrom": 101,
+          "dmxTo": 120
+        },
+        {
+          "name": "Strobe 9.6Hz",
+          "dmxFrom": 121,
+          "dmxTo": 140
+        },
+        {
+          "name": "Strobe 10.6Hz",
+          "dmxFrom": 141,
+          "dmxTo": 160
+        },
+        {
+          "name": "Strobe 14.7Hz",
+          "dmxFrom": 161,
+          "dmxTo": 180
+        },
+        {
+          "name": "Strobe 20.8Hz",
+          "dmxFrom": 181,
+          "dmxTo": 200
+        },
+        {
+          "name": "Strobe 23.8Hz",
+          "dmxFrom": 201,
+          "dmxTo": 220
+        },
+        {
+          "name": "Strobe 26.3Hz",
+          "dmxFrom": 221,
+          "dmxTo": 240
+        },
+        {
+          "name": "Strobe 33Hz",
+          "dmxFrom": 241,
+          "dmxTo": 255
+        },
+        {
+          "name": "No strobe",
+          "dmxFrom": 0,
+          "dmxTo": 20
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000e",
+      "partId": "00000000-0000-0000-0000-000000000002",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 7
+        },
+        "dmxFrom": 21,
+        "dmxTo": 240
+      },
+      "settings": [
+        {
+          "name": "Strobe 2.7Hz",
+          "dmxFrom": 21,
+          "dmxTo": 50
+        },
+        {
+          "name": "Strobe 4.8Hz",
+          "dmxFrom": 51,
+          "dmxTo": 60
+        },
+        {
+          "name": "Strobe 6.4Hz",
+          "dmxFrom": 61,
+          "dmxTo": 80
+        },
+        {
+          "name": "Strobe 7Hz",
+          "dmxFrom": 81,
+          "dmxTo": 100
+        },
+        {
+          "name": "Strobe 7.7Hz",
+          "dmxFrom": 101,
+          "dmxTo": 120
+        },
+        {
+          "name": "Strobe 9.6Hz",
+          "dmxFrom": 121,
+          "dmxTo": 140
+        },
+        {
+          "name": "Strobe 10.6Hz",
+          "dmxFrom": 141,
+          "dmxTo": 160
+        },
+        {
+          "name": "Strobe 14.7Hz",
+          "dmxFrom": 161,
+          "dmxTo": 180
+        },
+        {
+          "name": "Strobe 20.8Hz",
+          "dmxFrom": 181,
+          "dmxTo": 200
+        },
+        {
+          "name": "Strobe 23.8Hz",
+          "dmxFrom": 201,
+          "dmxTo": 220
+        },
+        {
+          "name": "Strobe 26.3Hz",
+          "dmxFrom": 221,
+          "dmxTo": 240
+        },
+        {
+          "name": "No strobe",
+          "dmxFrom": 0,
+          "dmxTo": 20
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000f",
+      "partId": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 12
+        },
+        "dmxFrom": 21,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Strobe 2.7Hz",
+          "dmxFrom": 21,
+          "dmxTo": 50
+        },
+        {
+          "name": "Strobe 4.8Hz",
+          "dmxFrom": 51,
+          "dmxTo": 60
+        },
+        {
+          "name": "Strobe 6.4Hz",
+          "dmxFrom": 61,
+          "dmxTo": 80
+        },
+        {
+          "name": "Strobe 7Hz",
+          "dmxFrom": 81,
+          "dmxTo": 100
+        },
+        {
+          "name": "Strobe 7.7Hz",
+          "dmxFrom": 101,
+          "dmxTo": 120
+        },
+        {
+          "name": "Strobe 9.6Hz",
+          "dmxFrom": 121,
+          "dmxTo": 140
+        },
+        {
+          "name": "Strobe 10.6Hz",
+          "dmxFrom": 141,
+          "dmxTo": 160
+        },
+        {
+          "name": "Strobe 14.7Hz",
+          "dmxFrom": 161,
+          "dmxTo": 180
+        },
+        {
+          "name": "Strobe 20.8Hz",
+          "dmxFrom": 181,
+          "dmxTo": 200
+        },
+        {
+          "name": "Strobe 23.8Hz",
+          "dmxFrom": 201,
+          "dmxTo": 220
+        },
+        {
+          "name": "Strobe 26.3Hz",
+          "dmxFrom": 221,
+          "dmxTo": 240
+        },
+        {
+          "name": "Strobe 33Hz",
+          "dmxFrom": 241,
+          "dmxTo": 255
+        },
+        {
+          "name": "No strobe",
+          "dmxFrom": 0,
+          "dmxTo": 20
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000010",
+      "partId": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 17
+        },
+        "dmxFrom": 21,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Strobe 2.7Hz",
+          "dmxFrom": 21,
+          "dmxTo": 50
+        },
+        {
+          "name": "Strobe 4.8Hz",
+          "dmxFrom": 51,
+          "dmxTo": 60
+        },
+        {
+          "name": "Strobe 6.4Hz",
+          "dmxFrom": 61,
+          "dmxTo": 80
+        },
+        {
+          "name": "Strobe 7Hz",
+          "dmxFrom": 81,
+          "dmxTo": 100
+        },
+        {
+          "name": "Strobe 7.7Hz",
+          "dmxFrom": 101,
+          "dmxTo": 120
+        },
+        {
+          "name": "Strobe 9.6Hz",
+          "dmxFrom": 121,
+          "dmxTo": 140
+        },
+        {
+          "name": "Strobe 10.6Hz",
+          "dmxFrom": 141,
+          "dmxTo": 160
+        },
+        {
+          "name": "Strobe 14.7Hz",
+          "dmxFrom": 161,
+          "dmxTo": 180
+        },
+        {
+          "name": "Strobe 20.8Hz",
+          "dmxFrom": 181,
+          "dmxTo": 200
+        },
+        {
+          "name": "Strobe 23.8Hz",
+          "dmxFrom": 201,
+          "dmxTo": 220
+        },
+        {
+          "name": "Strobe 26.3Hz",
+          "dmxFrom": 221,
+          "dmxTo": 240
+        },
+        {
+          "name": "Strobe 33Hz",
+          "dmxFrom": 241,
+          "dmxTo": 255
+        },
+        {
+          "name": "No strobe",
+          "dmxFrom": 0,
+          "dmxTo": 20
+        }
+      ]
+    }
+  ]
+}

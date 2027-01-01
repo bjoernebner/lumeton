@@ -1,0 +1,177 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "cameo",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 3
+      },
+      "settings": [
+        {
+          "name": "Blackout",
+          "dmxFrom": 0,
+          "dmxTo": 4,
+          "dark": true
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 5,
+          "dmxTo": 10,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 11,
+          "dmxTo": 15,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "White",
+          "dmxFrom": 21,
+          "dmxTo": 25,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 26,
+          "dmxTo": 30,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Cyan",
+          "dmxFrom": 31,
+          "dmxTo": 35,
+          "color": {
+            "hue": 0.5,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Magenta",
+          "dmxFrom": 36,
+          "dmxTo": 40,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Pink",
+          "dmxFrom": 41,
+          "dmxTo": 45,
+          "color": {
+            "hue": 0.9708995,
+            "saturation": 0.24705881
+          }
+        },
+        {
+          "name": "Bright Green",
+          "dmxFrom": 46,
+          "dmxTo": 50,
+          "color": {
+            "hue": 0.3694158,
+            "saturation": 0.40416664
+          }
+        },
+        {
+          "name": "Lavender",
+          "dmxFrom": 51,
+          "dmxTo": 55,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 0.08
+          }
+        },
+        {
+          "name": "Pale Pink",
+          "dmxFrom": 56,
+          "dmxTo": 60,
+          "color": {
+            "hue": 0.85483867,
+            "saturation": 0.36470586
+          }
+        },
+        {
+          "name": "Amber",
+          "dmxFrom": 61,
+          "dmxTo": 65,
+          "color": {
+            "hue": 0.05892256,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Bright Magenta",
+          "dmxFrom": 66,
+          "dmxTo": 70,
+          "color": {
+            "hue": 0.8699346,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Pale Cyan",
+          "dmxFrom": 71,
+          "dmxTo": 75,
+          "color": {
+            "hue": 0.49305555,
+            "saturation": 0.4705882
+          }
+        },
+        {
+          "name": "Warm White",
+          "dmxFrom": 76,
+          "dmxTo": 80,
+          "color": {
+            "hue": 0.11111111,
+            "saturation": 0.16470587
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    }
+  ]
+}

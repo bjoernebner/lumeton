@@ -1,0 +1,138 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Equinox",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    4,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 2,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 5
+      },
+      "settings": [
+        {
+          "name": "Red",
+          "dmxFrom": 1,
+          "dmxTo": 1,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 2,
+          "dmxTo": 2,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 3,
+          "dmxTo": 3,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "White",
+          "dmxFrom": 4,
+          "dmxTo": 4,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Red + Green",
+          "dmxFrom": 5,
+          "dmxTo": 5,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red + Blue",
+          "dmxFrom": 6,
+          "dmxTo": 6,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red + White",
+          "dmxFrom": 7,
+          "dmxTo": 7,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.49803922
+          }
+        },
+        {
+          "name": "Green + Blue",
+          "dmxFrom": 8,
+          "dmxTo": 8,
+          "color": {
+            "hue": 0.5,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green + White",
+          "dmxFrom": 9,
+          "dmxTo": 9,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 0.49803922
+          }
+        },
+        {
+          "name": "Blue + White",
+          "dmxFrom": 10,
+          "dmxTo": 10,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 0.49803922
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    }
+  ]
+}

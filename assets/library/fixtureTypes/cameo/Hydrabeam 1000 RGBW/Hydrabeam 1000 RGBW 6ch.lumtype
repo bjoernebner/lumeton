@@ -1,0 +1,152 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "cameo",
+  "parts": [],
+  "defaults": [
+    128,
+    128,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -270.0,
+        "toDeg": 270.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -135.0,
+        "toDeg": 135.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 6
+      },
+      "settings": [
+        {
+          "name": "blackout",
+          "dmxFrom": 0,
+          "dmxTo": 30,
+          "dark": true
+        },
+        {
+          "name": "R (Red)",
+          "dmxFrom": 31,
+          "dmxTo": 45,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "G (Green)",
+          "dmxFrom": 46,
+          "dmxTo": 60,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "B (Blue)",
+          "dmxFrom": 61,
+          "dmxTo": 75,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "W (White)",
+          "dmxFrom": 76,
+          "dmxTo": 90,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "RG",
+          "dmxFrom": 91,
+          "dmxTo": 105
+        },
+        {
+          "name": "RB",
+          "dmxFrom": 106,
+          "dmxTo": 120
+        },
+        {
+          "name": "RW",
+          "dmxFrom": 121,
+          "dmxTo": 135
+        },
+        {
+          "name": "GB",
+          "dmxFrom": 136,
+          "dmxTo": 150
+        },
+        {
+          "name": "GW",
+          "dmxFrom": 151,
+          "dmxTo": 165
+        },
+        {
+          "name": "BW",
+          "dmxFrom": 166,
+          "dmxTo": 180
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 5
+        },
+        "dmxFrom": 11,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "no function",
+          "dmxFrom": 0,
+          "dmxTo": 10
+        }
+      ]
+    }
+  ]
+}

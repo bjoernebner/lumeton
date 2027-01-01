@@ -1,0 +1,33 @@
+/* Keeps the line breaks of the text. */
+.tooltip {
+  position: fixed;
+  z-index: var(--ui-z-popover);
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-3);
+  padding: var(--ui-space-2) var(--ui-space-3);
+  border: 1px solid var(--ui-print-line);
+  border-radius: var(--ui-radius-key);
+  background: var(--ui-panel-raised);
+  color: var(--ui-ink);
+  font-family: var(--ui-font);
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-regular);
+  line-height: var(--ui-lh-tight);
+  white-space: pre;
+  pointer-events: none;
+}
+
+.tooltip-key {
+  display: inline-grid;
+  place-items: center;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 var(--ui-space-2);
+  border: 1px solid var(--ui-print-line);
+  border-radius: var(--ui-radius-key);
+  color: var(--ui-ink-muted);
+  font-family: var(--ui-font-mono);
+  font-size: var(--ui-fs-figure-small);
+  line-height: var(--ui-lh-none);
+}

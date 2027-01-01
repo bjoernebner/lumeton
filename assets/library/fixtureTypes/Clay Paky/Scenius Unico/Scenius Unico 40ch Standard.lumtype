@@ -1,0 +1,261 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Clay Paky",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    105,
+    0,
+    0,
+    255,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    128,
+    0,
+    128,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 32,
+            "fine": 33
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -270.0,
+        "toDeg": 270.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 34,
+            "fine": 35
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -135.0,
+        "toDeg": 135.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 7,
+          "fine": 8
+        },
+        "dmxFrom": 0,
+        "dmxTo": 65535
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorMixer",
+      "colorSpace": "cmy",
+      "ranges": {
+        "cyan": {
+          "ch": {
+            "coarse": 1
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "magenta": {
+          "ch": {
+            "coarse": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "yellow": {
+          "ch": {
+            "coarse": 3
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "colorTemperature",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 6
+        },
+        "dmxFrom": 4,
+        "dmxTo": 103
+      },
+      "settings": [
+        {
+          "name": "Light Off",
+          "dmxFrom": 0,
+          "dmxTo": 3,
+          "dark": true
+        },
+        {
+          "name": "Light On",
+          "dmxFrom": 104,
+          "dmxTo": 107
+        },
+        {
+          "name": "Light On",
+          "dmxFrom": 208,
+          "dmxTo": 212
+        },
+        {
+          "name": "Light On",
+          "dmxFrom": 252,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 12
+        },
+        "dmxFrom": 19,
+        "dmxTo": 129
+      },
+      "settings": [
+        {
+          "name": "Gobo 1 (small dots)",
+          "dmxFrom": 19,
+          "dmxTo": 37,
+          "image": "d6b00cf17dea0c6a3ba2a99830114af277f5ddc8947228882f034378d356ac2d"
+        },
+        {
+          "name": "Gobo 2 (Plumens)",
+          "dmxFrom": 38,
+          "dmxTo": 55,
+          "image": "7f30ad1db0d81c1b616f60853ad8ff41cead68431e3244a42b0cc84feba3d5e0"
+        },
+        {
+          "name": "Gobo 3 (Multiple moons)",
+          "dmxFrom": 56,
+          "dmxTo": 74,
+          "image": "f334bb15fd65c8c45923f782db1e1f7fc355cf2856e57d4a1c73f1290b24d904"
+        },
+        {
+          "name": "Gobo 4 (Half circle)",
+          "dmxFrom": 75,
+          "dmxTo": 92,
+          "image": "73639a3467a5cd69cf047efc32d3f04be3522426d499411c9e820f4f43eae8b2"
+        },
+        {
+          "name": "Gobo 5 (Oak tree)",
+          "dmxFrom": 93,
+          "dmxTo": 111,
+          "image": "dd356ec55e85cacffba7213bd71d6670772cce4992853f1df02dc0a6e8f41073"
+        },
+        {
+          "name": "Gobo 6 (Dappled leaves)",
+          "dmxFrom": 112,
+          "dmxTo": 129,
+          "image": "fb0c0f44d9fbbab153b768cbd0a643066bcf30becf21e5527dd9451a7780e418"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "kind": "prism",
+      "range": {
+        "ch": {
+          "coarse": 15
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Prism out",
+          "dmxFrom": 0,
+          "dmxTo": 127
+        },
+        {
+          "name": "4-Facet prism into the light beam",
+          "dmxFrom": 128,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000008",
+      "kind": "focus",
+      "range": {
+        "ch": {
+          "coarse": 27,
+          "fine": 28
+        },
+        "dmxFrom": 65535,
+        "dmxTo": 0
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000009",
+      "kind": "zoom",
+      "range": {
+        "ch": {
+          "coarse": 29
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    }
+  ]
+}

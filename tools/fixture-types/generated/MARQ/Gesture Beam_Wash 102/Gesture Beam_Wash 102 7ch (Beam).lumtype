@@ -1,0 +1,47 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "MARQ",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    5,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "onOff",
+      "ch": {
+        "coarse": 3
+      },
+      "settings": [
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 3,
+          "dark": true
+        },
+        {
+          "name": "open",
+          "dmxFrom": 4,
+          "dmxTo": 7
+        },
+        {
+          "name": "Strobe, slow (008) to fast (076)",
+          "dmxFrom": 8,
+          "dmxTo": 76,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 216,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

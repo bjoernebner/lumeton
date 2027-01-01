@@ -1,0 +1,245 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Contest",
+  "parts": [],
+  "defaults": [
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 1
+      },
+      "settings": [
+        {
+          "name": "LED off",
+          "dmxFrom": 0,
+          "dmxTo": 7,
+          "dark": true
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 8,
+          "dmxTo": 15,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Orange",
+          "dmxFrom": 16,
+          "dmxTo": 23,
+          "color": {
+            "hue": 0.026143791,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 24,
+          "dmxTo": 30,
+          "color": {
+            "hue": 0.15490197,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 31,
+          "dmxTo": 38,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Cyan",
+          "dmxFrom": 39,
+          "dmxTo": 45,
+          "color": {
+            "hue": 0.5,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 46,
+          "dmxTo": 53,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Pink",
+          "dmxFrom": 54,
+          "dmxTo": 60,
+          "color": {
+            "hue": 0.74444443,
+            "saturation": 0.63829786
+          }
+        },
+        {
+          "name": "Magenta",
+          "dmxFrom": 61,
+          "dmxTo": 68,
+          "color": {
+            "hue": 0.9777778,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Cold white",
+          "dmxFrom": 69,
+          "dmxTo": 75,
+          "color": {
+            "hue": 0.4017094,
+            "saturation": 0.1631799
+          }
+        },
+        {
+          "name": "Warm white",
+          "dmxFrom": 76,
+          "dmxTo": 83,
+          "color": {
+            "hue": 0.09090909,
+            "saturation": 0.21568626
+          }
+        },
+        {
+          "name": "White at full power",
+          "dmxFrom": 84,
+          "dmxTo": 90,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Pastel pink",
+          "dmxFrom": 91,
+          "dmxTo": 98,
+          "color": {
+            "hue": 0.969697,
+            "saturation": 0.21568626
+          }
+        },
+        {
+          "name": "Pastel apricot",
+          "dmxFrom": 99,
+          "dmxTo": 105,
+          "color": {
+            "hue": 0.1060606,
+            "saturation": 0.21568626
+          }
+        },
+        {
+          "name": "Very pastel ochre",
+          "dmxFrom": 106,
+          "dmxTo": 113,
+          "color": {
+            "hue": 0.116487466,
+            "saturation": 0.95384616
+          }
+        },
+        {
+          "name": "Pastel Green / Yellow",
+          "dmxFrom": 114,
+          "dmxTo": 120,
+          "color": {
+            "hue": 0.23464052,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Pastel Pearl / Green",
+          "dmxFrom": 121,
+          "dmxTo": 128,
+          "color": {
+            "hue": 0.22391303,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Pastel Pearl / Grey",
+          "dmxFrom": 129,
+          "dmxTo": 135,
+          "color": {
+            "hue": 0.082304515,
+            "saturation": 0.53642386
+          }
+        },
+        {
+          "name": "Pastel Perl",
+          "dmxFrom": 136,
+          "dmxTo": 143,
+          "color": {
+            "hue": 0.90123457,
+            "saturation": 0.5294118
+          }
+        },
+        {
+          "name": "Pastel Perl / Blue",
+          "dmxFrom": 144,
+          "dmxTo": 150,
+          "color": {
+            "hue": 0.52777773,
+            "saturation": 0.54545456
+          }
+        },
+        {
+          "name": "Pastel Veronese Green",
+          "dmxFrom": 151,
+          "dmxTo": 158,
+          "color": {
+            "hue": 0.32323232,
+            "saturation": 0.64705884
+          }
+        },
+        {
+          "name": "Very pastel Lagoon",
+          "dmxFrom": 159,
+          "dmxTo": 165,
+          "color": {
+            "hue": 0.36190477,
+            "saturation": 0.6862745
+          }
+        },
+        {
+          "name": "Pastel sky blue",
+          "dmxFrom": 166,
+          "dmxTo": 173,
+          "color": {
+            "hue": 0.5262055,
+            "saturation": 0.62352943
+          }
+        },
+        {
+          "name": "Sky blue",
+          "dmxFrom": 174,
+          "dmxTo": 180,
+          "color": {
+            "hue": 0.5157233,
+            "saturation": 0.62352943
+          }
+        },
+        {
+          "name": "Pastel blue",
+          "dmxFrom": 181,
+          "dmxTo": 188,
+          "color": {
+            "hue": 0.5,
+            "saturation": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "virtualDimmer"
+    }
+  ]
+}

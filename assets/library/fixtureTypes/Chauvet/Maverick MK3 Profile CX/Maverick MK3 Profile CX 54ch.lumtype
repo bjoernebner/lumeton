@@ -1,0 +1,341 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Chauvet",
+  "parts": [],
+  "defaults": [
+    128,
+    0,
+    128,
+    0,
+    0,
+    0,
+    0,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1,
+            "fine": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -270.0,
+        "toDeg": 270.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 3,
+            "fine": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -135.0,
+        "toDeg": 135.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 6,
+          "fine": 7
+        },
+        "dmxFrom": 0,
+        "dmxTo": 65535
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorMixer",
+      "colorSpace": "cmy",
+      "ranges": {
+        "cyan": {
+          "ch": {
+            "coarse": 10
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "magenta": {
+          "ch": {
+            "coarse": 11
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "yellow": {
+          "ch": {
+            "coarse": 12
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "colorTemperature",
+      "range": {
+        "ch": {
+          "coarse": 13
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 8
+        },
+        "dmxFrom": 8,
+        "dmxTo": 76
+      },
+      "settings": [
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 3,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 4,
+          "dmxTo": 7
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 216,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 15
+        },
+        "dmxFrom": 0,
+        "dmxTo": 63
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 7
+        },
+        {
+          "name": "Gobo 1 (Sail Boats)",
+          "dmxFrom": 8,
+          "dmxTo": 15,
+          "image": "124461bdb07a488232169eb067716b128b49aec52f95d011420fec9706348535"
+        },
+        {
+          "name": "Gobo 2 (Radial Dot)",
+          "dmxFrom": 16,
+          "dmxTo": 23,
+          "image": "dff4f3c7f3faf9676342c31b55537a9e5b96a4587cd721585a3226ee8fa22f3f"
+        },
+        {
+          "name": "Gobo 3 (Mower Blade)",
+          "dmxFrom": 24,
+          "dmxTo": 31,
+          "image": "9028f5f1c5116d4fa23338aa80498c7374823576d403379fd454cfc6366de5cb"
+        },
+        {
+          "name": "Gobo 4 (Bolts)",
+          "dmxFrom": 32,
+          "dmxTo": 39,
+          "image": "2c90bbb2e634418b040efc160d525c31ccb87f29c06dad52c93a2f0223dbae30"
+        },
+        {
+          "name": "Gobo 5 (Shower Glass)",
+          "dmxFrom": 40,
+          "dmxTo": 47,
+          "image": "Gobo 5 (Shower Glass)"
+        },
+        {
+          "name": "Gobo 6 (Ballistic Clouds)",
+          "dmxFrom": 48,
+          "dmxTo": 55,
+          "image": "fd9863fdc83d1273cc62b71a7c9eb919ea07c6f4586c1c785a69eaf8accf91b3"
+        },
+        {
+          "name": "Gobo 7 (Four Eyes)",
+          "dmxFrom": 56,
+          "dmxTo": 63,
+          "image": "2f184c4b3c4718db4b5e98575ffbfd2126c1ff0c54ebc4dd1352baa1785d5096"
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 120,
+          "dmxTo": 127
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 18
+        },
+        "dmxFrom": 0,
+        "dmxTo": 63
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 5
+        },
+        {
+          "name": "Gobo 1 (Beam)",
+          "dmxFrom": 6,
+          "dmxTo": 11,
+          "image": "c999568e9deca480b31ec27081502ccd414e4df4210b039076ab4a9a4378fa06"
+        },
+        {
+          "name": "Gobo 2 (Bars)",
+          "dmxFrom": 12,
+          "dmxTo": 17,
+          "image": "f3185f6505b53519cc659d488361b266760bfc851d096e3ee3b5a6ac0045dde4"
+        },
+        {
+          "name": "Gobo 3 (Circles)",
+          "dmxFrom": 18,
+          "dmxTo": 23,
+          "image": "2d09bb632328d553fbcc889c6ee1dad6d07fbad88373bfd6cad70c199f5b2ecb"
+        },
+        {
+          "name": "Gobo 4 (Breakup)",
+          "dmxFrom": 24,
+          "dmxTo": 29,
+          "image": "9ca1393db9af0ea3b30e72814d101f38dc97becc82db6a16d8e8c96600d05873"
+        },
+        {
+          "name": "Gobo 5 (Dots)",
+          "dmxFrom": 30,
+          "dmxTo": 35,
+          "image": "aac164e751158278690b7a10f523ee82aec59506cdf5bdfe56382610c4949755"
+        },
+        {
+          "name": "Gobo 6 (Circuits)",
+          "dmxFrom": 36,
+          "dmxTo": 41,
+          "image": "bb6e362f9f1f9a28684aed90c3e9924fd78bc1ebb4a9df85feaea23a4c05f3c6"
+        },
+        {
+          "name": "Gobo 7 (Triangles)",
+          "dmxFrom": 42,
+          "dmxTo": 47,
+          "image": "dde7caee670ded7ef078bdf8b9286a07569569f8d1601e81137e488bd189b206"
+        },
+        {
+          "name": "Gobo 8 (Forest)",
+          "dmxFrom": 48,
+          "dmxTo": 53,
+          "image": "04c1e89c496e8eb069639912e51c7c02b44c6ada42c971b5a784d7766cb03a64"
+        },
+        {
+          "name": "Gobo 9 (Rainbows)",
+          "dmxFrom": 54,
+          "dmxTo": 63,
+          "image": "4f2f9e10c8c327047d1a39fb6e352c962ff9c3647f0c8c6fb42890341c6528ec"
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 118,
+          "dmxTo": 127
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000008",
+      "kind": "focus",
+      "range": {
+        "ch": {
+          "coarse": 39,
+          "fine": 40
+        },
+        "dmxFrom": 0,
+        "dmxTo": 65535
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000009",
+      "kind": "zoom",
+      "range": {
+        "ch": {
+          "coarse": 42,
+          "fine": 43
+        },
+        "dmxFrom": 0,
+        "dmxTo": 65535
+      },
+      "settings": []
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Stairville",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "red": {
+          "ch": {
+            "coarse": 3
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "green": {
+          "ch": {
+            "coarse": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "blue": {
+          "ch": {
+            "coarse": 5
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "virtualDimmer"
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 121,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Color Shutter",
+          "dmxFrom": 121,
+          "dmxTo": 160,
+          "image": "2375a63d607a0181ab07d0cfef9f1b36cbc05ded287b961f64a72fde4434b601"
+        },
+        {
+          "name": "Color Change",
+          "dmxFrom": 161,
+          "dmxTo": 200,
+          "image": "5adde0132aff57d9588a795b0556366dbbc040f34087725b4b76ca06323fda66"
+        },
+        {
+          "name": "Color Flow",
+          "dmxFrom": 201,
+          "dmxTo": 240,
+          "image": "eb18a3c2e4d63f692b6681b49cf732e58dacfb941f6dc890faf18e83b71ad801"
+        },
+        {
+          "name": "Dream Flow",
+          "dmxFrom": 241,
+          "dmxTo": 255,
+          "image": "793b390000acbd384c63a14adc33ba7ed117576ca8fb1599916da4afe5a20179"
+        }
+      ]
+    }
+  ]
+}

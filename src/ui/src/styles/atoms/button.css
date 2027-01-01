@@ -1,0 +1,151 @@
+.button-icon {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--ui-print-line);
+  border-radius: var(--ui-radius-key);
+  color: var(--ui-ink);
+  transition:
+    color var(--ui-snap),
+    background var(--ui-snap),
+    border-color var(--ui-snap);
+}
+
+.button-icon:hover {
+  border-color: var(--ui-ink-muted);
+}
+
+.button-icon.is-on {
+  color: var(--ui-clip-ink);
+  background: var(--ui-ink);
+  border-color: var(--ui-ink);
+}
+
+.button-tiny {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  padding-bottom: 1px;
+  border-radius: var(--ui-radius-key);
+  color: var(--ui-ink-faint);
+  font-size: var(--ui-fs-body);
+  line-height: 0;
+  transition: color var(--ui-snap);
+}
+
+.button-tiny.is-on {
+  color: var(--ui-ink);
+}
+
+.button-tiny:disabled {
+  color: var(--ui-print-line);
+  cursor: default;
+}
+
+.button-text {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: var(--control-h);
+  padding: 0 var(--ui-space-4);
+  border: 1px solid var(--ui-print-line);
+  border-radius: var(--ui-radius-key);
+  color: var(--ui-ink);
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+  line-height: var(--ui-lh-none);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.button-text:hover {
+  border-color: var(--ui-ink-muted);
+}
+
+.button-text:disabled {
+  border-color: var(--ui-print-line);
+  color: var(--ui-ink-faint);
+  cursor: default;
+}
+
+.button-text.is-on,
+.button-text[aria-pressed='true'] {
+  border-color: var(--ui-ink);
+}
+
+/* At the right end of the field it acts on. */
+.button-field-key {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 20px;
+  height: var(--control-h);
+  border-radius: 0 var(--ui-radius-key) var(--ui-radius-key) 0;
+  background: var(--ui-panel-deep);
+  color: var(--ui-ink-faint);
+  font-size: var(--ui-fs-body);
+  line-height: var(--ui-lh-none);
+}
+
+.button-field-key:hover {
+  color: var(--ui-ink);
+}
+
+.button-field-key.is-on {
+  background: var(--ui-panel-control);
+  color: var(--ui-ink);
+}
+
+.button-field-key:disabled {
+  color: var(--ui-print-line);
+  cursor: default;
+}
+
+/* A word instead of a symbol, e.g. `flip` or `find`. */
+.button-field-key.field-word-key {
+  width: auto;
+  padding: 0 var(--ui-space-3);
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+}
+
+.zoom-reset {
+  flex-shrink: 0;
+  height: 22px;
+  padding: 0 var(--ui-space-3);
+  border-radius: var(--ui-radius-key);
+  color: var(--ui-ink-muted);
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+}
+
+.zoom-reset:hover {
+  color: var(--ui-ink);
+  background: var(--ui-panel-raised);
+}
+
+/* A key that stays pressed. */
+.printed-key {
+  flex: 0 0 auto;
+  height: var(--control-h);
+  padding: 0 var(--ui-space-5);
+  border: 1px solid var(--ui-print-line);
+  border-radius: var(--ui-radius-key);
+  color: var(--ui-ink);
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+}
+
+.printed-key:hover:not(:disabled) {
+  border-color: var(--ui-ink-muted);
+}
+
+.printed-key[aria-pressed='true'] {
+  border-color: var(--ui-ink);
+  background: var(--ui-ink);
+  color: var(--ui-clip-ink);
+}

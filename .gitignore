@@ -1,0 +1,24 @@
+# Build
+target/
+src/build/
+dist/
+storybook-static/
+node_modules/
+
+# A failed snapshot test leaves the new snapshot here
+*.snap.new
+
+# Editors and systems
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+
+# Logs and local scratch
+*.log
+tmp/

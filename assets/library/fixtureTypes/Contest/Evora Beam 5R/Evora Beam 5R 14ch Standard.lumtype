@@ -1,0 +1,269 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Contest",
+  "parts": [],
+  "defaults": [
+    128,
+    0,
+    128,
+    0,
+    0,
+    47,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1,
+            "fine": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -270.0,
+        "toDeg": 270.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 3,
+            "fine": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -135.0,
+        "toDeg": 135.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 7
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "custom",
+      "name": "Color",
+      "range": {
+        "ch": {
+          "coarse": 8
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 10
+        },
+        {
+          "name": "Color 1",
+          "dmxFrom": 11,
+          "dmxTo": 21
+        },
+        {
+          "name": "Color 2",
+          "dmxFrom": 22,
+          "dmxTo": 32
+        },
+        {
+          "name": "Color 3",
+          "dmxFrom": 33,
+          "dmxTo": 43
+        },
+        {
+          "name": "Color 4",
+          "dmxFrom": 44,
+          "dmxTo": 54
+        },
+        {
+          "name": "Color 5",
+          "dmxFrom": 55,
+          "dmxTo": 65
+        },
+        {
+          "name": "Color 6",
+          "dmxFrom": 66,
+          "dmxTo": 76
+        },
+        {
+          "name": "Color 7",
+          "dmxFrom": 77,
+          "dmxTo": 87
+        },
+        {
+          "name": "Color 8",
+          "dmxFrom": 88,
+          "dmxTo": 98
+        },
+        {
+          "name": "Color 9",
+          "dmxFrom": 99,
+          "dmxTo": 109
+        },
+        {
+          "name": "Color 10",
+          "dmxFrom": 110,
+          "dmxTo": 120
+        },
+        {
+          "name": "Color 11",
+          "dmxFrom": 121,
+          "dmxTo": 127
+        },
+        {
+          "name": "Forwards rainbow effect from fast to slow",
+          "dmxFrom": 128,
+          "dmxTo": 189
+        },
+        {
+          "name": "No rotation",
+          "dmxFrom": 190,
+          "dmxTo": 193
+        },
+        {
+          "name": "Backwards rainbow effect from slow to fast",
+          "dmxFrom": 194,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 6
+        },
+        "dmxFrom": 64,
+        "dmxTo": 95
+      },
+      "settings": [
+        {
+          "name": "Shutter closed",
+          "dmxFrom": 0,
+          "dmxTo": 31,
+          "dark": true
+        },
+        {
+          "name": "No function (shutter open)",
+          "dmxFrom": 32,
+          "dmxTo": 63
+        },
+        {
+          "name": "No function (shutter open)",
+          "dmxFrom": 96,
+          "dmxTo": 127
+        },
+        {
+          "name": "No function (shutter open)",
+          "dmxFrom": 160,
+          "dmxTo": 191
+        },
+        {
+          "name": "No function (shutter open)",
+          "dmxFrom": 224,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 9
+        },
+        "dmxFrom": 0,
+        "dmxTo": 89
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 9
+        },
+        {
+          "name": "Gobo 1",
+          "dmxFrom": 10,
+          "dmxTo": 19,
+          "image": "Gobo 1"
+        },
+        {
+          "name": "Gobo 2",
+          "dmxFrom": 20,
+          "dmxTo": 29,
+          "image": "Gobo 2"
+        },
+        {
+          "name": "Gobo 3",
+          "dmxFrom": 30,
+          "dmxTo": 39,
+          "image": "Gobo 3"
+        },
+        {
+          "name": "Gobo 4",
+          "dmxFrom": 40,
+          "dmxTo": 49,
+          "image": "Gobo 4"
+        },
+        {
+          "name": "Gobo 5",
+          "dmxFrom": 50,
+          "dmxTo": 59,
+          "image": "Gobo 5"
+        },
+        {
+          "name": "Gobo 6",
+          "dmxFrom": 60,
+          "dmxTo": 69,
+          "image": "Gobo 6"
+        },
+        {
+          "name": "Gobo 7",
+          "dmxFrom": 70,
+          "dmxTo": 79,
+          "image": "Gobo 7"
+        },
+        {
+          "name": "Gobo 8",
+          "dmxFrom": 80,
+          "dmxTo": 89,
+          "image": "Gobo 8"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "focus",
+      "range": {
+        "ch": {
+          "coarse": 12
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    }
+  ]
+}

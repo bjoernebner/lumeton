@@ -1,0 +1,486 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Robert Juliat",
+  "parts": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "name": "Head 1",
+      "offset": {
+        "x": -0.3769,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "parts": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "name": "Head 2",
+      "offset": {
+        "x": -0.1256,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "parts": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "name": "Head 3",
+      "offset": {
+        "x": 0.1256,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "parts": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "name": "Head 4",
+      "offset": {
+        "x": 0.3769,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "parts": []
+    }
+  ],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "partId": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1,
+          "fine": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 65535
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "partId": "00000000-0000-0000-0000-000000000001",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "red": {
+          "ch": {
+            "coarse": 3,
+            "fine": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "green": {
+          "ch": {
+            "coarse": 5,
+            "fine": 6
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "blue": {
+          "ch": {
+            "coarse": 7,
+            "fine": 8
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "cyan": {
+          "ch": {
+            "coarse": 11,
+            "fine": 12
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "yellow": {
+          "ch": {
+            "coarse": 17,
+            "fine": 18
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "amber": {
+          "ch": {
+            "coarse": 13,
+            "fine": 14
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "indigo": {
+          "ch": {
+            "coarse": 9,
+            "fine": 10
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "white": {
+          "ch": {
+            "coarse": 15,
+            "fine": 16
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "partId": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 19,
+          "fine": 20
+        },
+        "dmxFrom": 0,
+        "dmxTo": 65535
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000008",
+      "partId": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "red": {
+          "ch": {
+            "coarse": 21,
+            "fine": 22
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "green": {
+          "ch": {
+            "coarse": 23,
+            "fine": 24
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "blue": {
+          "ch": {
+            "coarse": 25,
+            "fine": 26
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "cyan": {
+          "ch": {
+            "coarse": 29,
+            "fine": 30
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "yellow": {
+          "ch": {
+            "coarse": 35,
+            "fine": 36
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "amber": {
+          "ch": {
+            "coarse": 31,
+            "fine": 32
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "indigo": {
+          "ch": {
+            "coarse": 27,
+            "fine": 28
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "white": {
+          "ch": {
+            "coarse": 33,
+            "fine": 34
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000009",
+      "partId": "00000000-0000-0000-0000-000000000003",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 37,
+          "fine": 38
+        },
+        "dmxFrom": 0,
+        "dmxTo": 65535
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000a",
+      "partId": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "red": {
+          "ch": {
+            "coarse": 39,
+            "fine": 40
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "green": {
+          "ch": {
+            "coarse": 41,
+            "fine": 42
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "blue": {
+          "ch": {
+            "coarse": 43,
+            "fine": 44
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "cyan": {
+          "ch": {
+            "coarse": 47,
+            "fine": 48
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "yellow": {
+          "ch": {
+            "coarse": 53,
+            "fine": 54
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "amber": {
+          "ch": {
+            "coarse": 49,
+            "fine": 50
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "indigo": {
+          "ch": {
+            "coarse": 45,
+            "fine": 46
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "white": {
+          "ch": {
+            "coarse": 51,
+            "fine": 52
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000b",
+      "partId": "00000000-0000-0000-0000-000000000004",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 55,
+          "fine": 56
+        },
+        "dmxFrom": 0,
+        "dmxTo": 65535
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000c",
+      "partId": "00000000-0000-0000-0000-000000000004",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "red": {
+          "ch": {
+            "coarse": 57,
+            "fine": 58
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "green": {
+          "ch": {
+            "coarse": 59,
+            "fine": 60
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "blue": {
+          "ch": {
+            "coarse": 61,
+            "fine": 62
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "cyan": {
+          "ch": {
+            "coarse": 65,
+            "fine": 66
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "yellow": {
+          "ch": {
+            "coarse": 71,
+            "fine": 72
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "amber": {
+          "ch": {
+            "coarse": 67,
+            "fine": 68
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "indigo": {
+          "ch": {
+            "coarse": 63,
+            "fine": 64
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "white": {
+          "ch": {
+            "coarse": 69,
+            "fine": 70
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        }
+      }
+    }
+  ]
+}

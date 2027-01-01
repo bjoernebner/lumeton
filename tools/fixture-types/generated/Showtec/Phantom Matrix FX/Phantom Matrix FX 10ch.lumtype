@@ -1,0 +1,381 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Showtec",
+  "parts": [],
+  "defaults": [
+    128,
+    128,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -270.0,
+        "toDeg": 270.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -135.0,
+        "toDeg": 135.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 5
+      },
+      "settings": [
+        {
+          "name": "Color 1 (R=255)",
+          "dmxFrom": 8,
+          "dmxTo": 13,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Color 2 (R=255 W=100)",
+          "dmxFrom": 14,
+          "dmxTo": 20,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.7176471
+          }
+        },
+        {
+          "name": "Color 3 (R=255 W=200)",
+          "dmxFrom": 21,
+          "dmxTo": 27,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.56078434
+          }
+        },
+        {
+          "name": "Color 4 (R=255 G=50)",
+          "dmxFrom": 28,
+          "dmxTo": 34,
+          "color": {
+            "hue": 0.03267974,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Color 5 (R=255 G=150)",
+          "dmxFrom": 35,
+          "dmxTo": 41,
+          "color": {
+            "hue": 0.09803922,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Color 6 (R=255 G=255)",
+          "dmxFrom": 42,
+          "dmxTo": 48,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Color 7 (R=255 G=255 W=75)",
+          "dmxFrom": 49,
+          "dmxTo": 55,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 0.77254903
+          }
+        },
+        {
+          "name": "Color 8 (G=255 W=255)",
+          "dmxFrom": 56,
+          "dmxTo": 62,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 0.4980392
+          }
+        },
+        {
+          "name": "Color 9 (G=255 W=150)",
+          "dmxFrom": 63,
+          "dmxTo": 69,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 0.6313726
+          }
+        },
+        {
+          "name": "Color 10 (G=255 W=50)",
+          "dmxFrom": 70,
+          "dmxTo": 76,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 0.8352941
+          }
+        },
+        {
+          "name": "Color 11 (G=255)",
+          "dmxFrom": 77,
+          "dmxTo": 83,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Color 12 (G=255 B=50)",
+          "dmxFrom": 84,
+          "dmxTo": 90,
+          "color": {
+            "hue": 0.36601308,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Color 13 (G=255 B=150)",
+          "dmxFrom": 91,
+          "dmxTo": 97,
+          "color": {
+            "hue": 0.43137255,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Color 14 (G=255 B=255)",
+          "dmxFrom": 98,
+          "dmxTo": 104,
+          "color": {
+            "hue": 0.5,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Color 15 (G=255 B=255 W=75)",
+          "dmxFrom": 105,
+          "dmxTo": 111,
+          "color": {
+            "hue": 0.5,
+            "saturation": 0.77254903
+          }
+        },
+        {
+          "name": "Color 16 (G=255 B=255 W=150)",
+          "dmxFrom": 112,
+          "dmxTo": 118,
+          "color": {
+            "hue": 0.5,
+            "saturation": 0.6313726
+          }
+        },
+        {
+          "name": "Color 17 (G=100 B=255 W=255)",
+          "dmxFrom": 119,
+          "dmxTo": 125,
+          "color": {
+            "hue": 0.60104984,
+            "saturation": 0.4980392
+          }
+        },
+        {
+          "name": "Color 18 (B=255 W=100)",
+          "dmxFrom": 126,
+          "dmxTo": 132,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 0.7176471
+          }
+        },
+        {
+          "name": "Color 19 (B=255 W=50)",
+          "dmxFrom": 133,
+          "dmxTo": 139,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 0.8352941
+          }
+        },
+        {
+          "name": "Color 20 (B=255)",
+          "dmxFrom": 140,
+          "dmxTo": 146,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Color 21 (R=75 B=255)",
+          "dmxFrom": 147,
+          "dmxTo": 153,
+          "color": {
+            "hue": 0.71568626,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Color 22 (R=160 B=255)",
+          "dmxFrom": 154,
+          "dmxTo": 160,
+          "color": {
+            "hue": 0.77124184,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Color 23 (R=255 B=255)",
+          "dmxFrom": 161,
+          "dmxTo": 167,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Color 24 (R=255 B=175)",
+          "dmxFrom": 168,
+          "dmxTo": 174,
+          "color": {
+            "hue": 0.8856209,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Color 25 (R=255 B=100)",
+          "dmxFrom": 175,
+          "dmxTo": 181,
+          "color": {
+            "hue": 0.93464047,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Color 26 (R=255 B=100 W=50)",
+          "dmxFrom": 182,
+          "dmxTo": 188,
+          "color": {
+            "hue": 0.9350548,
+            "saturation": 0.8352941
+          }
+        },
+        {
+          "name": "Color 27 (R=255 B=25 W=50)",
+          "dmxFrom": 189,
+          "dmxTo": 195,
+          "color": {
+            "hue": 0.98356813,
+            "saturation": 0.8352941
+          }
+        },
+        {
+          "name": "Color 28 (R=255 B=25 W=25)",
+          "dmxFrom": 196,
+          "dmxTo": 202,
+          "color": {
+            "hue": 0.98347706,
+            "saturation": 0.9098039
+          }
+        },
+        {
+          "name": "Color 29 (R=255 B=25)",
+          "dmxFrom": 203,
+          "dmxTo": 209,
+          "color": {
+            "hue": 0.98366016,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Color 30 (W=255)",
+          "dmxFrom": 210,
+          "dmxTo": 216,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Color 31 (R=75 G=75 W=255)",
+          "dmxFrom": 217,
+          "dmxTo": 223,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 0.22745097
+          }
+        },
+        {
+          "name": "Color 32 (B=100 W=255)",
+          "dmxFrom": 224,
+          "dmxTo": 230,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 0.28235292
+          }
+        },
+        {
+          "name": "Color 33 (R=255 G=255 B=255 W=255)",
+          "dmxFrom": 231,
+          "dmxTo": 255,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 129,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Strobe (linear)",
+          "dmxFrom": 129,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

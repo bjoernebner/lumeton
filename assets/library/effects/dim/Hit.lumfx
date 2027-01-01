@@ -1,0 +1,162 @@
+{
+  "formatVersion": 1,
+  "description": "A hit on the beat that dies away within Width; with Spread it runs along the line. Map makes the fall, Curve makes it fast at first.",
+  "type": "dim",
+  "nodes": [
+    {
+      "id": "8f4f3f75-7c12-5584-9203-f1675c665029",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "1ab4fefb-6328-5e2c-b114-037d77231161",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 1,
+                "denominator": 4
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "f991c677-f4c1-526a-aeb9-87c1bfe33fa7",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "15f89d4b-b44b-5ccd-a891-add2f288ea7c",
+            "name": "Width",
+            "default": {
+              "percent": 0.6
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "985877b3-ab36-5d67-8a55-9595a5aacd57",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "d5000100-2c40-537b-8c51-ef8147918f9b",
+            "name": "Spread",
+            "default": {
+              "percent": 0.25
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "dbefab84-f8e2-5fec-b6e3-633b26dbdf63",
+      "type": "Place",
+      "place": {
+        "form": "line"
+      }
+    },
+    {
+      "id": "9fe36c31-9bce-5c3a-98d3-9a071b14b632",
+      "type": "Spread",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Phase per light",
+      "pins": {
+        "phase": {
+          "wire": {
+            "node": "8f4f3f75-7c12-5584-9203-f1675c665029",
+            "result": "phase"
+          }
+        },
+        "position": {
+          "wire": {
+            "node": "dbefab84-f8e2-5fec-b6e3-633b26dbdf63",
+            "result": "x"
+          }
+        },
+        "spread": {
+          "wire": {
+            "node": "985877b3-ab36-5d67-8a55-9595a5aacd57",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "2cc31cfa-6232-5876-9125-6f25c0739e31",
+      "type": "Map",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "label": "Fall in Width",
+      "pins": {
+        "inMax": {
+          "assign": {
+            "percent": 0.0
+          }
+        },
+        "inMin": {
+          "wire": {
+            "node": "f991c677-f4c1-526a-aeb9-87c1bfe33fa7",
+            "result": "out"
+          }
+        },
+        "input": {
+          "wire": {
+            "node": "9fe36c31-9bce-5c3a-98d3-9a071b14b632",
+            "result": "out"
+          }
+        },
+        "outMax": {
+          "assign": {
+            "percent": 1.0
+          }
+        },
+        "outMin": {
+          "assign": {
+            "percent": 0.0
+          }
+        }
+      }
+    },
+    {
+      "id": "a9887f81-6668-5609-a217-12385ef25f0f",
+      "type": "Curve",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "label": "Fast at first",
+      "pins": {
+        "bend": {
+          "assign": {
+            "percent": 0.7
+          }
+        },
+        "input": {
+          "wire": {
+            "node": "2cc31cfa-6232-5876-9125-6f25c0739e31",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "level": {
+      "wire": {
+        "node": "a9887f81-6668-5609-a217-12385ef25f0f",
+        "result": "out"
+      }
+    }
+  }
+}

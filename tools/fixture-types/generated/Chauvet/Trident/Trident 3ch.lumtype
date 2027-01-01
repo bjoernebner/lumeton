@@ -1,0 +1,100 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Chauvet",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 1
+      },
+      "settings": [
+        {
+          "name": "Blackout",
+          "dmxFrom": 0,
+          "dmxTo": 4,
+          "dark": true
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 5,
+          "dmxTo": 28,
+          "color": {
+            "hue": 0.99601597,
+            "saturation": 0.99603176
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 29,
+          "dmxTo": 56,
+          "color": {
+            "hue": 0.31526104,
+            "saturation": 0.9764706
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 57,
+          "dmxTo": 84,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green/Blue",
+          "dmxFrom": 85,
+          "dmxTo": 112
+        },
+        {
+          "name": "Red/Blue",
+          "dmxFrom": 113,
+          "dmxTo": 140
+        },
+        {
+          "name": "Red/Green",
+          "dmxFrom": 141,
+          "dmxTo": 168
+        },
+        {
+          "name": "Red/Green/Blue",
+          "dmxFrom": 169,
+          "dmxTo": 197,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "virtualDimmer"
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 5,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "No function",
+          "dmxFrom": 0,
+          "dmxTo": 4
+        }
+      ]
+    }
+  ]
+}

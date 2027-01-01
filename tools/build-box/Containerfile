@@ -1,0 +1,12 @@
+# The build box for machines that should not get development packages installed (e.g. Fedora
+# Bluefin, Silverblue). ./box.sh creates it on first use and again whenever this file changes.
+# Rust itself comes from rustup in the home directory, which the box shares with the machine.
+FROM registry.fedoraproject.org/fedora-toolbox:45
+
+RUN dnf install -y \
+      gcc gcc-c++ cmake clang pkg-config git python3 \
+      alsa-lib-devel dbus-devel \
+      mingw64-gcc mingw64-gcc-c++ mingw64-winpthreads-static \
+      nodejs npm \
+      rustup \
+    && dnf clean all

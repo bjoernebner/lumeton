@@ -1,0 +1,87 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Chauvet",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 1
+      },
+      "settings": [
+        {
+          "name": "Red",
+          "dmxFrom": 6,
+          "dmxTo": 13,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 14,
+          "dmxTo": 22,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 23,
+          "dmxTo": 31,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "White",
+          "dmxFrom": 32,
+          "dmxTo": 40,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Red Green",
+          "dmxFrom": 113,
+          "dmxTo": 121
+        },
+        {
+          "name": "Red Blue",
+          "dmxFrom": 122,
+          "dmxTo": 130
+        },
+        {
+          "name": "Red White",
+          "dmxFrom": 131,
+          "dmxTo": 139
+        },
+        {
+          "name": "Green Blue",
+          "dmxFrom": 140,
+          "dmxTo": 148
+        },
+        {
+          "name": "Green White",
+          "dmxFrom": 149,
+          "dmxTo": 157
+        },
+        {
+          "name": "Blue White",
+          "dmxFrom": 158,
+          "dmxTo": 166
+        }
+      ]
+    }
+  ]
+}

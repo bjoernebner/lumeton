@@ -1,0 +1,112 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "LEP-LASER",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "custom",
+      "name": "Laser",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Off",
+          "dmxFrom": 0,
+          "dmxTo": 63
+        },
+        {
+          "name": "On",
+          "dmxFrom": 192,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "custom",
+      "name": "Color",
+      "range": {
+        "ch": {
+          "coarse": 12
+        },
+        "dmxFrom": 0,
+        "dmxTo": 35
+      },
+      "settings": [
+        {
+          "name": "White",
+          "dmxFrom": 0,
+          "dmxTo": 4
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 5,
+          "dmxTo": 9
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 10,
+          "dmxTo": 14
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 15,
+          "dmxTo": 19
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 20,
+          "dmxTo": 24
+        },
+        {
+          "name": "Magenta",
+          "dmxFrom": 25,
+          "dmxTo": 29
+        },
+        {
+          "name": "Cyan",
+          "dmxFrom": 30,
+          "dmxTo": 35
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 255,
+        "dmxTo": 1
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 1,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

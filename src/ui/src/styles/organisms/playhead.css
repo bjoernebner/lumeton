@@ -1,0 +1,28 @@
+/* `playhead-jump` marks where a waiting seek will land. */
+.playhead,
+.playhead-jump {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 5;
+  width: 1px;
+  background: currentColor;
+  color: var(--ui-ink);
+  pointer-events: none;
+}
+
+.playhead::before,
+.playhead-jump::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -4px;
+  border: 5px solid transparent;
+  border-top: 7px solid currentColor;
+  border-bottom: 0;
+}
+
+.playhead-jump {
+  color: var(--ui-ink-muted);
+}

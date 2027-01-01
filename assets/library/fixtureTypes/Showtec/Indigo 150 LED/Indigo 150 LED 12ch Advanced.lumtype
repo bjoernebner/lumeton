@@ -1,0 +1,232 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Showtec",
+  "parts": [],
+  "defaults": [
+    128,
+    0,
+    128,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    32,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1,
+            "fine": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -265.0,
+        "toDeg": 265.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 3,
+            "fine": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -135.0,
+        "toDeg": 135.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 10
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 6
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 14,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 15,
+          "dmxTo": 29,
+          "color": {
+            "hue": 0.007936508,
+            "saturation": 0.8669725
+          }
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 30,
+          "dmxTo": 44,
+          "color": {
+            "hue": 0.16,
+            "saturation": 0.7874016
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 45,
+          "dmxTo": 59,
+          "color": {
+            "hue": 0.3910761,
+            "saturation": 0.86986303
+          }
+        },
+        {
+          "name": "Pink",
+          "dmxFrom": 60,
+          "dmxTo": 74,
+          "color": {
+            "hue": 0.9885058,
+            "saturation": 0.36099583
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 75,
+          "dmxTo": 89,
+          "color": {
+            "hue": 0.7055555,
+            "saturation": 0.8108108
+          }
+        },
+        {
+          "name": "Orange",
+          "dmxFrom": 90,
+          "dmxTo": 104,
+          "color": {
+            "hue": 0.07407407,
+            "saturation": 0.8608696
+          }
+        },
+        {
+          "name": "Magenta",
+          "dmxFrom": 105,
+          "dmxTo": 119,
+          "color": {
+            "hue": 0.8993711,
+            "saturation": 0.57608694
+          }
+        },
+        {
+          "name": "Light Blue",
+          "dmxFrom": 120,
+          "dmxTo": 134,
+          "color": {
+            "hue": 0.5662879,
+            "saturation": 0.9025641
+          }
+        },
+        {
+          "name": "Light Green",
+          "dmxFrom": 135,
+          "dmxTo": 149,
+          "color": {
+            "hue": 0.23051947,
+            "saturation": 0.7979275
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 7
+        },
+        "dmxFrom": 0,
+        "dmxTo": 79
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 9
+        },
+        {
+          "name": "Gobo 1",
+          "dmxFrom": 10,
+          "dmxTo": 19,
+          "image": "Gobo 1"
+        },
+        {
+          "name": "Gobo 2",
+          "dmxFrom": 20,
+          "dmxTo": 29,
+          "image": "Gobo 2"
+        },
+        {
+          "name": "Gobo 3",
+          "dmxFrom": 30,
+          "dmxTo": 39,
+          "image": "Gobo 3"
+        },
+        {
+          "name": "Gobo 4",
+          "dmxFrom": 40,
+          "dmxTo": 49,
+          "image": "Gobo 4"
+        },
+        {
+          "name": "Gobo 5",
+          "dmxFrom": 50,
+          "dmxTo": 59,
+          "image": "Gobo 5"
+        },
+        {
+          "name": "Gobo 6",
+          "dmxFrom": 60,
+          "dmxTo": 69,
+          "image": "Gobo 6"
+        },
+        {
+          "name": "Gobo 7",
+          "dmxFrom": 70,
+          "dmxTo": 79,
+          "image": "Gobo 7"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 11
+        },
+        "dmxFrom": 64,
+        "dmxTo": 95
+      },
+      "settings": []
+    }
+  ]
+}

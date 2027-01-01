@@ -1,0 +1,215 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Varytec",
+  "parts": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "name": "White Bar",
+      "offset": {
+        "x": -0.1115,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "parts": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "name": "Wash",
+      "offset": {
+        "x": 0.1115,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "parts": []
+    }
+  ],
+  "defaults": [
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [],
+      "partId": "00000000-0000-0000-0000-000000000001"
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "partId": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 3
+      },
+      "settings": [
+        {
+          "name": "LEDs off (blackout)",
+          "dmxFrom": 0,
+          "dmxTo": 5,
+          "dark": true
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 6,
+          "dmxTo": 13,
+          "color": {
+            "hue": 0,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Amber",
+          "dmxFrom": 14,
+          "dmxTo": 21,
+          "color": {
+            "hue": 0.12483660130718954,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 30,
+          "dmxTo": 37,
+          "color": {
+            "hue": 0.16666666666666666,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 38,
+          "dmxTo": 45,
+          "color": {
+            "hue": 0.3333333333333333,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Turquoise",
+          "dmxFrom": 46,
+          "dmxTo": 53,
+          "color": {
+            "hue": 0.4835164835164835,
+            "saturation": 0.7137254901960784
+          }
+        },
+        {
+          "name": "Cyan",
+          "dmxFrom": 54,
+          "dmxTo": 61,
+          "color": {
+            "hue": 0.5,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 62,
+          "dmxTo": 69,
+          "color": {
+            "hue": 0.6666666666666666,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Magenta",
+          "dmxFrom": 86,
+          "dmxTo": 93,
+          "color": {
+            "hue": 0.8333333333333334,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Pink",
+          "dmxFrom": 94,
+          "dmxTo": 101,
+          "color": {
+            "hue": 0.916010498687664,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Warm white",
+          "dmxFrom": 102,
+          "dmxTo": 109,
+          "color": {
+            "hue": 0.10052910052910047,
+            "saturation": 0.24705882352941178
+          }
+        },
+        {
+          "name": "White",
+          "dmxFrom": 110,
+          "dmxTo": 117,
+          "color": {
+            "hue": 0,
+            "saturation": 0
+          }
+        },
+        {
+          "name": "Cold white",
+          "dmxFrom": 118,
+          "dmxTo": 125,
+          "color": {
+            "hue": 0.6666666666666666,
+            "saturation": 0.0980392156862745
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "partId": "00000000-0000-0000-0000-000000000002",
+      "kind": "virtualDimmer"
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 128,
+        "dmxTo": 250
+      },
+      "settings": [
+        {
+          "name": "LEDs On",
+          "dmxFrom": 0,
+          "dmxTo": 5
+        },
+        {
+          "name": "LEDs Off",
+          "dmxFrom": 6,
+          "dmxTo": 10,
+          "dark": true
+        },
+        {
+          "name": "LEDs on",
+          "dmxFrom": 251,
+          "dmxTo": 255
+        }
+      ],
+      "partId": "00000000-0000-0000-0000-000000000001"
+    }
+  ]
+}

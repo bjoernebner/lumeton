@@ -1,0 +1,180 @@
+{
+  "formatVersion": 1,
+  "description": "The value breathes in waves along the line. The Dim effect Wave for a capability.",
+  "type": "generic",
+  "nodes": [
+    {
+      "id": "e407343b-1741-5ee4-a1d1-72e12e48e5c8",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "cc703c96-2225-51e4-9efe-2706de78d174",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 1,
+                "denominator": 1
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "960975cb-6078-5dd9-87b4-1b9f369b1b29",
+      "type": "Control",
+      "control": {
+        "kind": "step",
+        "parameters": [
+          {
+            "id": "c7dc6593-c146-52f9-b6ef-a9b3b067e441",
+            "name": "Waves",
+            "default": {
+              "step": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "9f913d1f-b4b9-53f8-bae6-184f501b759f",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "50771c9e-c98f-5030-b53b-b94315b65cfb",
+            "name": "Size",
+            "default": {
+              "percent": 1.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "7958df1e-8158-5d9b-a894-629fe650b641",
+      "type": "Place",
+      "place": {
+        "form": "line"
+      }
+    },
+    {
+      "id": "2d89bb6a-4b7e-57f9-9ced-c324ad388c89",
+      "type": "PhaseRepeat",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Waves along line",
+      "pins": {
+        "count": {
+          "wire": {
+            "node": "960975cb-6078-5dd9-87b4-1b9f369b1b29",
+            "result": "out"
+          }
+        },
+        "input": {
+          "wire": {
+            "node": "7958df1e-8158-5d9b-a894-629fe650b641",
+            "result": "x"
+          }
+        }
+      }
+    },
+    {
+      "id": "745b0073-cd4e-5775-86e6-39308c567393",
+      "type": "Invert",
+      "position": {
+        "x": 40.0,
+        "y": 180.0
+      },
+      "label": "Run forward",
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "e407343b-1741-5ee4-a1d1-72e12e48e5c8",
+            "result": "phase"
+          }
+        }
+      }
+    },
+    {
+      "id": "4ef6f7b4-47c2-5abd-8c35-a5e2ef72cdfc",
+      "type": "PhaseShift",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "label": "Run with the beat",
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "2d89bb6a-4b7e-57f9-9ced-c324ad388c89",
+            "result": "out"
+          }
+        },
+        "shift": {
+          "wire": {
+            "node": "745b0073-cd4e-5775-86e6-39308c567393",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "cd555e82-b4b0-57b7-a65e-aa8522bd9cc2",
+      "type": "Sine",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "pins": {
+        "phase": {
+          "wire": {
+            "node": "4ef6f7b4-47c2-5abd-8c35-a5e2ef72cdfc",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "b7670be2-40fc-58db-880c-8bf3b1812372",
+      "type": "Mix",
+      "position": {
+        "x": 760.0,
+        "y": 40.0
+      },
+      "label": "Dip by Size",
+      "pins": {
+        "a": {
+          "assign": {
+            "percent": 1.0
+          }
+        },
+        "amount": {
+          "wire": {
+            "node": "9f913d1f-b4b9-53f8-bae6-184f501b759f",
+            "result": "out"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "cd555e82-b4b0-57b7-a65e-aa8522bd9cc2",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "level": {
+      "wire": {
+        "node": "b7670be2-40fc-58db-880c-8bf3b1812372",
+        "result": "out"
+      }
+    }
+  }
+}

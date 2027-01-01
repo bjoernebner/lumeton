@@ -1,0 +1,100 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "JB Systems",
+  "parts": [],
+  "defaults": [
+    175,
+    0,
+    0,
+    0,
+    0,
+    76,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "custom",
+      "name": "Laser",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Off",
+          "dmxFrom": 0,
+          "dmxTo": 9
+        },
+        {
+          "name": "Red + Green",
+          "dmxFrom": 10,
+          "dmxTo": 63
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 64,
+          "dmxTo": 127
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 128,
+          "dmxTo": 191
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "custom",
+      "name": "Rotation",
+      "range": {
+        "ch": {
+          "coarse": 6
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Clockwise",
+          "dmxFrom": 0,
+          "dmxTo": 75
+        },
+        {
+          "name": "Stop",
+          "dmxFrom": 76,
+          "dmxTo": 150
+        },
+        {
+          "name": "Counterclockwise",
+          "dmxFrom": 151,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 5
+        },
+        "dmxFrom": 10,
+        "dmxTo": 249
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 10,
+          "dmxTo": 249
+        }
+      ]
+    }
+  ]
+}

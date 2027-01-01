@@ -1,0 +1,55 @@
+[package]
+name = "lumeton-engine"
+edition = "2024"
+publish = false
+
+[lib]
+name = "lumeton_engine"
+path = "src/lib.rs"
+
+[dependencies]
+# Gobo pictures go to the UI as text.
+base64 = "0.22"
+# `From` and `TryFrom` between a typed value and the kinds it holds.
+derive_more = { version = "2.1.1", features = ["from", "try_into"] }
+# The random numbers of the system, for the code and token of remote access. uuid uses it too.
+getrandom = { version = "0.4", features = ["std"] }
+# Reads the PNG of a gobo and shrinks it for the stage preview.
+image = { version = "0.25", default-features = false, features = ["png"] }
+# Persistent lists, so an undo step only costs what changed.
+imbl = { version = "7", features = ["serde"] }
+# The fixture files of QLC+.
+quick-xml = { version = "0.41", features = ["serialize"] }
+# The patterns by which an OFL file names the pixels of a group.
+regex-lite = "0.1.9"
+# The definition of a GDTF file. It reads deep nesting without recursion.
+roxmltree = "0.21"
+# Deletes into the system's Trash or Recycle Bin.
+trash = "5"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+# Says where in a broken file the error is.
+serde_path_to_error = "0.1"
+# The hash of an imported fixture file.
+sha2 = "0.10"
+# Lists the variants of an enum.
+strum = { version = "0.28.0", features = ["derive"] }
+# Files are written beside their place and renamed onto it.
+tempfile = "3.27.0"
+thiserror = "2"
+# Hands the live frame from the frame thread to the engine thread without waiting.
+triple_buffer = "9"
+# Writes the wire types as TypeScript.
+ts-rs = { version = "12", features = ["no-serde-warnings", "serde-json-impl", "uuid-impl"] }
+uuid = { version = "1", features = ["serde", "v4", "v5"] }
+# Unpacks GDTF files.
+zip = { version = "9.10", default-features = false, features = ["deflate-flate2-zlib-rs"] }
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+insta = "1.49.0"
+# Draws the SVG gobos for the factory library.
+resvg = { version = "0.51.0", default-features = false }
+

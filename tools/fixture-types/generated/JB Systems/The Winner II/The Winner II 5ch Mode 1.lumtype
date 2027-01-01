@@ -1,0 +1,337 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "JB Systems",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    128,
+    128
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -90.0,
+        "toDeg": 90.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 5
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -45.0,
+        "toDeg": 45.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 3
+      },
+      "settings": [
+        {
+          "name": "White",
+          "dmxFrom": 0,
+          "dmxTo": 0,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "White/Green",
+          "dmxFrom": 1,
+          "dmxTo": 10
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 11,
+          "dmxTo": 11,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green/Orange",
+          "dmxFrom": 12,
+          "dmxTo": 21
+        },
+        {
+          "name": "Orange",
+          "dmxFrom": 22,
+          "dmxTo": 22,
+          "color": {
+            "hue": 0.10784314,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Orange/Light blue",
+          "dmxFrom": 23,
+          "dmxTo": 32
+        },
+        {
+          "name": "Light blue",
+          "dmxFrom": 33,
+          "dmxTo": 33,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 0.50196075
+          }
+        },
+        {
+          "name": "Light blue/Amber",
+          "dmxFrom": 34,
+          "dmxTo": 43
+        },
+        {
+          "name": "Amber",
+          "dmxFrom": 44,
+          "dmxTo": 44,
+          "color": {
+            "hue": 0.1254902,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Amber/Red",
+          "dmxFrom": 45,
+          "dmxTo": 54
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 55,
+          "dmxTo": 55,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red/Purple",
+          "dmxFrom": 56,
+          "dmxTo": 65
+        },
+        {
+          "name": "Purple",
+          "dmxFrom": 66,
+          "dmxTo": 66,
+          "color": {
+            "hue": 0.7496732,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Purple/Pink",
+          "dmxFrom": 67,
+          "dmxTo": 76
+        },
+        {
+          "name": "Pink",
+          "dmxFrom": 77,
+          "dmxTo": 77,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 0.3333333
+          }
+        },
+        {
+          "name": "Pink/Light green",
+          "dmxFrom": 78,
+          "dmxTo": 87
+        },
+        {
+          "name": "Light green",
+          "dmxFrom": 88,
+          "dmxTo": 88,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 0.50196075
+          }
+        },
+        {
+          "name": "Light green/Blue",
+          "dmxFrom": 89,
+          "dmxTo": 98
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 99,
+          "dmxTo": 99,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue/Yellow",
+          "dmxFrom": 100,
+          "dmxTo": 109
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 110,
+          "dmxTo": 110,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Yellow/Magenta",
+          "dmxFrom": 111,
+          "dmxTo": 120
+        },
+        {
+          "name": "Magenta",
+          "dmxFrom": 121,
+          "dmxTo": 121,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Magenta/White",
+          "dmxFrom": 122,
+          "dmxTo": 127
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 10,
+        "dmxTo": 91
+      },
+      "settings": [
+        {
+          "name": "Stopped",
+          "dmxFrom": 0,
+          "dmxTo": 9
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 8,
+        "dmxTo": 8
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 8,
+          "dmxTo": 8
+        },
+        {
+          "name": "1 - Circle",
+          "dmxFrom": 16,
+          "dmxTo": 16,
+          "image": "aebac63d07fc64baf5a9a5789d3e2d760a9736b0c02ba8f6ec4971741b633007"
+        },
+        {
+          "name": "2 - Square outline",
+          "dmxFrom": 24,
+          "dmxTo": 24,
+          "image": "a9497a84a61b20c502e859cf805fec113c5c046e0df4294c38914e31563ac674"
+        },
+        {
+          "name": "3 - Circle outline",
+          "dmxFrom": 32,
+          "dmxTo": 32,
+          "image": "c1dc9105e06770b1cc69b97720e351b6f56fd3d032c6d8b862aea9714376be81"
+        },
+        {
+          "name": "4 - Circle dotted outline",
+          "dmxFrom": 40,
+          "dmxTo": 40,
+          "image": "89ea7e7a7f6e71ca2bc04a46597ae21c2e37c6d04a18abf32eed9e5893ccd945"
+        },
+        {
+          "name": "5 - Sunrise",
+          "dmxFrom": 48,
+          "dmxTo": 48,
+          "image": "5d3a01ae87a0b8a1ebe431567b55b63dffc9d23ce966b72a87d943d969664a80"
+        },
+        {
+          "name": "6 - Circle zoom",
+          "dmxFrom": 56,
+          "dmxTo": 56,
+          "image": "c650328e61774654ae9eb46ea277f33838791869e30221f8e24197b5caf32957"
+        },
+        {
+          "name": "7 - Four circles",
+          "dmxFrom": 64,
+          "dmxTo": 64,
+          "image": "ae664ffad1e785946004e1868ade01ec2777611fecc5d672fc0a501934f3e492"
+        },
+        {
+          "name": "8 - Hand",
+          "dmxFrom": 72,
+          "dmxTo": 72,
+          "image": "1a0d2f872cb7794e5219f06409bb79e8dc77ffda849493a9f9f85d021852bff1"
+        },
+        {
+          "name": "10 - Circle woods texture",
+          "dmxFrom": 80,
+          "dmxTo": 80,
+          "image": "dd356ec55e85cacffba7213bd71d6670772cce4992853f1df02dc0a6e8f41073"
+        },
+        {
+          "name": "11 - Circle stripes",
+          "dmxFrom": 88,
+          "dmxTo": 88,
+          "image": "b82cc48942c568e1f7bb8fc5e5bed920dc813978416e65713dd2a98b8b6ab0a1"
+        },
+        {
+          "name": "11 - Circle tilted",
+          "dmxFrom": 96,
+          "dmxTo": 96,
+          "image": "84db0aff7399ca7857dc2b6142eec4aa137744c731c1bcb0eb6e18263ce8a07d"
+        },
+        {
+          "name": "12 - Dots",
+          "dmxFrom": 104,
+          "dmxTo": 104,
+          "image": "568bfe78e18de852b2fbf317b80657506ff580e0b9ba62458438660e958564fa"
+        },
+        {
+          "name": "13 - Pinwheel",
+          "dmxFrom": 112,
+          "dmxTo": 112,
+          "image": "20f55eeebb4372195e2ec7fd42158196bf17c4deeb4b77d023ab9375b3e86625"
+        },
+        {
+          "name": "14 - Twirl",
+          "dmxFrom": 120,
+          "dmxTo": 120,
+          "image": "cd434b960a3e819a958e6cde52e6678e1088fc12f733a74e74788f2210ee93db"
+        }
+      ]
+    }
+  ]
+}

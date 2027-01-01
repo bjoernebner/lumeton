@@ -1,0 +1,346 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Prolights",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    128,
+    128,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 11
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -285.0,
+        "toDeg": 285.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 12
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -135.0,
+        "toDeg": 135.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 3
+      },
+      "settings": [
+        {
+          "name": "White",
+          "dmxFrom": 0,
+          "dmxTo": 13,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Steel Blue",
+          "dmxFrom": 14,
+          "dmxTo": 27,
+          "color": {
+            "hue": 0.5592783,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Orange",
+          "dmxFrom": 28,
+          "dmxTo": 41,
+          "color": {
+            "hue": 0.052147236,
+            "saturation": 0.70258623
+          }
+        },
+        {
+          "name": "Green Blue",
+          "dmxFrom": 42,
+          "dmxTo": 55,
+          "color": {
+            "hue": 0.23183759,
+            "saturation": 0.8041237
+          }
+        },
+        {
+          "name": "Bright Blue",
+          "dmxFrom": 56,
+          "dmxTo": 69,
+          "color": {
+            "hue": 0.7,
+            "saturation": 0.16355139
+          }
+        },
+        {
+          "name": "Bright Pink",
+          "dmxFrom": 70,
+          "dmxTo": 83,
+          "color": {
+            "hue": 0.9900794,
+            "saturation": 0.34999996
+          }
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 84,
+          "dmxTo": 97,
+          "color": {
+            "hue": 0.008818343,
+            "saturation": 0.87096775
+          }
+        },
+        {
+          "name": "Deep Blue",
+          "dmxFrom": 98,
+          "dmxTo": 111,
+          "color": {
+            "hue": 0.70037454,
+            "saturation": 0.79464287
+          }
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 112,
+          "dmxTo": 125,
+          "color": {
+            "hue": 0.16013072,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Dark Pink",
+          "dmxFrom": 126,
+          "dmxTo": 139,
+          "color": {
+            "hue": 0.89506173,
+            "saturation": 0.54
+          }
+        },
+        {
+          "name": "Moss Green",
+          "dmxFrom": 140,
+          "dmxTo": 153,
+          "color": {
+            "hue": 0.40689656,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Light Blue",
+          "dmxFrom": 154,
+          "dmxTo": 167,
+          "color": {
+            "hue": 0.55962056,
+            "saturation": 0.5125
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 4
+      },
+      "settings": [
+        {
+          "name": "White",
+          "dmxFrom": 0,
+          "dmxTo": 13,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Steel Blue",
+          "dmxFrom": 14,
+          "dmxTo": 27,
+          "color": {
+            "hue": 0.55962056,
+            "saturation": 0.5125
+          }
+        },
+        {
+          "name": "Rose Pink",
+          "dmxFrom": 28,
+          "dmxTo": 41,
+          "color": {
+            "hue": 0.9900794,
+            "saturation": 0.34999996
+          }
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 42,
+          "dmxTo": 55,
+          "color": {
+            "hue": 0.16013072,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Pale Blue",
+          "dmxFrom": 56,
+          "dmxTo": 69,
+          "color": {
+            "hue": 0.40650406,
+            "saturation": 0.18468468
+          }
+        },
+        {
+          "name": "Central Orange",
+          "dmxFrom": 70,
+          "dmxTo": 83,
+          "color": {
+            "hue": 0.15824915,
+            "saturation": 0.38823527
+          }
+        },
+        {
+          "name": "Pale Blue - Central Orange",
+          "dmxFrom": 84,
+          "dmxTo": 97
+        },
+        {
+          "name": "Steel Blue - Orange",
+          "dmxFrom": 98,
+          "dmxTo": 111
+        },
+        {
+          "name": "Green - Yellow",
+          "dmxFrom": 112,
+          "dmxTo": 125
+        },
+        {
+          "name": "Rose Pink - Moss Green",
+          "dmxFrom": 126,
+          "dmxTo": 139
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 8,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Shutter closed",
+          "dmxFrom": 0,
+          "dmxTo": 7,
+          "dark": true
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 6
+        },
+        "dmxFrom": 0,
+        "dmxTo": 167
+      },
+      "settings": [
+        {
+          "name": "No Gobo",
+          "dmxFrom": 0,
+          "dmxTo": 23
+        },
+        {
+          "name": "Gobo1 (Colours)",
+          "dmxFrom": 24,
+          "dmxTo": 47,
+          "image": "0c9e09336f22c4ef733cd72a90edb76fefbe8cd12d9a3fef27c15c63a3574dd3"
+        },
+        {
+          "name": "Gobo2 (Bars)",
+          "dmxFrom": 48,
+          "dmxTo": 71,
+          "image": "c07776f4fc75c44265c2e9d696da65ad5f975b0ce161b91c15319f5091374734"
+        },
+        {
+          "name": "Gobo3 (Atomic)",
+          "dmxFrom": 72,
+          "dmxTo": 95,
+          "image": "5c33e9d87dc2b92f074e57f8864263b351ccebe87bca3ac3ed6d30b56a87efe2"
+        },
+        {
+          "name": "Gobo4 (Ring)",
+          "dmxFrom": 96,
+          "dmxTo": 119,
+          "image": "69d4d7e2f014ec3b42a29efed21003fd221ba71629d6780cf3007f745d9ce8e2"
+        },
+        {
+          "name": "Gobo5 (Moon)",
+          "dmxFrom": 120,
+          "dmxTo": 143,
+          "image": "2f7fc8c1cd544526484145a53f98c1f2f4b8c3f69754cfe122794362983fae6a"
+        },
+        {
+          "name": "Gobo6 (Sun)",
+          "dmxFrom": 144,
+          "dmxTo": 167,
+          "image": "84db0aff7399ca7857dc2b6142eec4aa137744c731c1bcb0eb6e18263ce8a07d"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "kind": "focus",
+      "range": {
+        "ch": {
+          "coarse": 10
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    }
+  ]
+}

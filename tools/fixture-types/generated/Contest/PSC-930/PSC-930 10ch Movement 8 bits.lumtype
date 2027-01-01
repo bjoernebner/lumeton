@@ -1,0 +1,231 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Contest",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    111,
+    128,
+    128,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 5
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -78.0,
+        "toDeg": 78.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 6
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -22.5,
+        "toDeg": 22.5
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "onOff",
+      "ch": {
+        "coarse": 4
+      },
+      "settings": [
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 31,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 96,
+          "dmxTo": 127
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 160,
+          "dmxTo": 191
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 224,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 1
+      },
+      "settings": [
+        {
+          "name": "White",
+          "dmxFrom": 0,
+          "dmxTo": 13,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 14,
+          "dmxTo": 27,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 28,
+          "dmxTo": 41,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 42,
+          "dmxTo": 55,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 56,
+          "dmxTo": 69,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Magenta",
+          "dmxFrom": 70,
+          "dmxTo": 83,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Orange",
+          "dmxFrom": 84,
+          "dmxTo": 97,
+          "color": {
+            "hue": 0.055555556,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Purple",
+          "dmxFrom": 98,
+          "dmxTo": 111,
+          "color": {
+            "hue": 0.77777773,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Pink",
+          "dmxFrom": 112,
+          "dmxTo": 127,
+          "color": {
+            "hue": 0.9588235,
+            "saturation": 0.6666666
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 69
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 9
+        },
+        {
+          "name": "Dot",
+          "dmxFrom": 10,
+          "dmxTo": 19,
+          "image": "a488ea2c6981f6deac8b7d2f102491399e30609e0a307974d263a35e61184519"
+        },
+        {
+          "name": "Dots",
+          "dmxFrom": 20,
+          "dmxTo": 29,
+          "image": "b895c320a2a24f3e7bb03e4c4e36620a76ea088aa57d1a8bfe29de0258fb4ee3"
+        },
+        {
+          "name": "Turbine",
+          "dmxFrom": 30,
+          "dmxTo": 39,
+          "image": "92986d4d1fe639120a2c9e2f4a7893fa0591548db5b2707be885476efca539a7"
+        },
+        {
+          "name": "Lines",
+          "dmxFrom": 40,
+          "dmxTo": 49,
+          "image": "1d134c65ed2491a2121ef916bf03695ee6464dc50c45a316aa148c8cf2f9098d"
+        },
+        {
+          "name": "Triangle",
+          "dmxFrom": 50,
+          "dmxTo": 59,
+          "image": "c638ea7b3563ced2451bfd03f148f4ce1b725fde05a31b01e07c0d75771a229f"
+        },
+        {
+          "name": "Cross",
+          "dmxFrom": 60,
+          "dmxTo": 69,
+          "image": "81696b6ff9a8b49a1069a7236b605e2db15ce5e86b32b146fc1bcdcfc93cb009"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 64,
+        "dmxTo": 95
+      },
+      "settings": []
+    }
+  ]
+}

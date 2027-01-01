@@ -1,0 +1,288 @@
+---
+source: engine/src/tests/wire_snapshots.rs
+expression: readable(&session.show_message())
+---
+{
+  "factoryGobos": {}
+  "fixturePatches": [{"addresses":{"first":301,"last":308,"universe":3},"fixtureId":"022","problem":null}]
+  "fixtureTypeWarnings": []
+  "formatVersion": 1
+  "groupsOnStages": [
+    {
+      "allBox": {"from":{"x":-4.75,"y":-2.0,"z":0.0},"to":{"x":4.75,"y":2.0,"z":4.0}}
+      "notSetUp": []
+      "stageId": "020"
+      "zoneGroups": [{"groupId":"101","instanceIds":["108"]},{"groupId":"102","instanceIds":["10a"]},{"groupId":"103","instanceIds":["109"]}]
+      "zones": [{"instanceIds":["108","109","10a"],"zoneId":null},{"instanceIds":["108","109","10a"],"zoneId":"030"}]
+    }
+  ]
+  "missingPins": []
+  "programsWithoutAudioFile": []
+  "removalBlocks": [
+    {"id":"010","reason":{"kind":"lastProgram"}}
+    {"id":"020","reason":{"kind":"lastStage"}}
+    {"id":"040","reason":{"clipIds":["070"],"kind":"playedInClips"}}
+    {"id":"050","reason":{"clipIds":["071"],"kind":"playedInClips"}}
+    {"id":"060","reason":{"clipIds":["072"],"kind":"playedInClips"}}
+    {"id":"021","reason":{"fixtureIds":["022"],"kind":"usedInFixtures"}}
+    {"id":"030","reason":{"groupIds":["103"],"kind":"heldByGroups"}}
+  ]
+  "session": {
+    "activeProgramId": "010"
+    "activeStageId": "020"
+    "beat": 0.0
+    "dirty": false
+    "path": null
+    "playing": false
+    "prefs": {
+      "controllers": []
+      "dawInput": null
+      "dmxOutputs": []
+      "lightAheadMs": 30
+      "programControl": {"channels":{"kind":"omni"},"input":null}
+      "remoteAccess": false
+      "tempo": "markers"
+      "tickHz": 40.0
+      "tourSeen": false
+      "usbConverters": []
+    }
+    "remoteCode": null
+  }
+  "show": {
+    "effects": [
+      {
+        "id": "040"
+        "name": "Level"
+        "nodes": [
+          {"id":"04f","place":{"form":"point"},"type":"Place"}
+          {"control":{"kind":"level","parameters":[{"default":{"percent":0.4},"id":"041","name":"Level"}]},"id":"041","type":"Control"}
+        ]
+        "output": {"level":{"wire":{"node":"041","result":"out"}}}
+        "type": "dim"
+      }
+      {
+        "id": "050"
+        "name": "Rainbow"
+        "nodes": [
+          {"id":"05f","place":{"form":"point"},"type":"Place"}
+          {
+            "control": {"kind":"beatCycle","parameters":[{"default":{"noteValue":{"denominator":8,"numerator":3}},"id":"051","name":"Rate"}]}
+            "id": "051"
+            "type": "Control"
+          }
+          {
+            "id": "052"
+            "pins": {"position":{"wire":{"node":"051","result":"phase"}}}
+            "position": {"x":320.0,"y":48.0}
+            "stops": [{"hue":0.6,"position":0.2,"saturation":0.75},{"hue":0.05,"position":0.9,"saturation":0.35}]
+            "type": "Gradient"
+          }
+        ]
+        "output": {"hue":{"wire":{"node":"052","result":"hue"}},"saturation":{"wire":{"node":"052","result":"saturation"}}}
+        "type": "color"
+      }
+      {
+        "id": "060"
+        "name": "Swing"
+        "nodes": [
+          {"id":"06f","place":{"form":"point"},"type":"Place"}
+          {"control":{"kind":"timeCycle","parameters":[{"default":{"milliseconds":1500},"id":"061","name":"Speed"}]},"id":"061","type":"Control"}
+          {"control":{"kind":"motion","parameters":[{"default":{"percent":0.3},"id":"062","name":"Tilt"}]},"id":"062","type":"Control"}
+        ]
+        "output": {"pan":{"wire":{"node":"061","result":"phase"}},"tilt":{"wire":{"node":"062","result":"out"}}}
+        "type": "motion"
+      }
+    ]
+    "groups": [
+      {
+        "color": "amber"
+        "content": {"mix":{"blend":1.0,"scale":1.0,"speed":1.0},"type":"dim"}
+        "holds": {"kind":"zone","zoneId":null}
+        "id": "101"
+        "muted": false
+        "name": "All Dim"
+        "soloed": false
+      }
+      {
+        "color": "pink"
+        "content": {"mix":{"blend":1.0,"scale":1.0,"speed":1.0},"type":"color"}
+        "holds": {"kind":"zone","zoneId":null}
+        "id": "102"
+        "muted": false
+        "name": "All Color"
+        "soloed": false
+      }
+      {
+        "color": "cyan"
+        "content": {"mix":{"blend":0.7,"scale":1.4,"speed":0.5},"motionMapping":"realDegrees","type":"motion"}
+        "holds": {"kind":"zone","mask":{"axis":"depth","reverse":false,"shape":"linear"},"zoneId":"030"}
+        "id": "103"
+        "muted": false
+        "name": "All Motion"
+        "soloed": false
+      }
+    ]
+    "id": "001"
+    "master": {"hue":-0.15,"masterDim":0.8,"speed":1.0}
+    "programs": [
+      {
+        "audioOffsetMs": 250
+        "audioPath": null
+        "cueNames": []
+        "id": "010"
+        "markers": [
+          {"beat":0.0,"bpm":96.5,"id":"104","meter":{"denominator":4,"numerator":3}}
+          {"beat":9.0,"bpm":140.0,"id":"011","meter":{"denominator":8,"numerator":7},"name":"Chorus"}
+        ]
+        "name": "Program"
+        "tracks": [
+          {
+            "arrangementClips": [
+              {
+                "clip": {
+                  "blendMode": "override"
+                  "content": {
+                    "effect": {
+                      "blend": {"value":0.85}
+                      "effectId": "040"
+                      "mode": {"form":"point"}
+                      "parameters": {"041":{"curve":{"keys":[{"beat":0.0,"outSegment":"linear","value":0.2},{"beat":8.0,"outSegment":"linear","value":0.9}]},"kind":"percent"}}
+                    }
+                  }
+                  "fadeIn": 1.5
+                  "fadeOut": 0.75
+                  "id": "070"
+                  "length": 12.0
+                  "name": "Level"
+                  "offset": 0.5
+                }
+                "start": 4.5
+              }
+            ]
+            "groupId": "101"
+            "id": "105"
+            "performClips": []
+          }
+          {
+            "arrangementClips": []
+            "groupId": "102"
+            "id": "106"
+            "performClips": [
+              {
+                "clip": {
+                  "blendMode": "override"
+                  "content": {
+                    "effect": {"blend":{"value":0.95},"effectId":"050","mode":{"form":"point"},"parameters":{"051":{"kind":"noteValue","value":{"denominator":8,"numerator":3}}}}
+                  }
+                  "fadeIn": 1.5
+                  "fadeOut": 0.75
+                  "id": "071"
+                  "length": 12.0
+                  "name": "Rainbow"
+                  "offset": 0.5
+                }
+                "play": "loop"
+              }
+            ]
+          }
+          {
+            "arrangementClips": [
+              {
+                "clip": {
+                  "blendMode": "override"
+                  "content": {
+                    "effect": {
+                      "blend": {"value":0.9}
+                      "effectId": "060"
+                      "mode": {"form":"point"}
+                      "parameters": {"061":{"kind":"milliseconds","value":2300},"062":{"kind":"percent","value":0.35}}
+                    }
+                  }
+                  "fadeIn": 1.5
+                  "fadeOut": 0.75
+                  "id": "072"
+                  "length": 12.0
+                  "name": "Swing"
+                  "offset": 0.5
+                }
+                "start": 5.25
+              }
+            ]
+            "groupId": "103"
+            "id": "107"
+            "performClips": []
+          }
+        ]
+      }
+    ]
+    "sceneGroups": []
+    "stages": [
+      {
+        "depth": 4.0
+        "fixtureTypes": [
+          {
+            "capabilities": [
+              {"id":"000000d1-0000-0000-0000-000000000021","kind":"dim","range":{"ch":{"coarse":5},"dmxFrom":0,"dmxTo":255},"settings":[]}
+              {
+                "id": "000000a0-0000-0000-0000-000000000021"
+                "kind": "motion"
+                "pan": {"fromDeg":-270.0,"range":{"ch":{"coarse":1,"fine":2},"dmxFrom":0,"dmxTo":65535},"toDeg":270.0}
+                "tilt": {"fromDeg":-120.0,"range":{"ch":{"coarse":3,"fine":4},"dmxFrom":0,"dmxTo":65535},"toDeg":120.0}
+              }
+              {
+                "colorSpace": "rgb"
+                "id": "000000c0-0000-0000-0000-000000000021"
+                "kind": "colorMixer"
+                "ranges": {
+                  "blue": {"ch":{"coarse":8},"dmxFrom":0,"dmxTo":255}
+                  "green": {"ch":{"coarse":7},"dmxFrom":0,"dmxTo":255}
+                  "red": {"ch":{"coarse":6},"dmxFrom":0,"dmxTo":255}
+                }
+              }
+            ]
+            "defaults": [128,0,128,0,0,0,0,0]
+            "id": "021"
+            "manufacturer": "Generic"
+            "name": "Head"
+            "parts": []
+          }
+        ]
+        "fixtures": [
+          {
+            "capabilityInstances": [
+              {"capabilityId":"000000d1-0000-0000-0000-000000000021","id":"108"}
+              {"capabilityId":"000000a0-0000-0000-0000-000000000021","id":"109"}
+              {"capabilityId":"000000c0-0000-0000-0000-000000000021","id":"10a"}
+            ]
+            "fixtureTypeId": "021"
+            "id": "022"
+            "number": 7
+            "rotationXDeg": 35.0
+            "rotationYDeg": 0.0
+            "rotationZDeg": 0.0
+            "startAddress": {"address":301,"universe":3}
+            "x": -2.5
+            "y": 1.25
+            "z": 3.4
+          }
+        ]
+        "height": 4.0
+        "id": "020"
+        "name": "Stage"
+        "showSetup": {"groupAssignments":[],"groupsLeftOut":[],"zoneBoxes":[{"from":{"x":-4.5,"y":-1.5,"z":0.0},"to":{"x":-0.5,"y":2.0,"z":3.75},"zoneId":"030"}]}
+        "universes": [1,3]
+        "width": 9.5
+      }
+    ]
+    "zones": [{"id":"030","name":"Dance Floor"}]
+  }
+  "sourceFiles": []
+  "sourceOfferCounts": {}
+  "tempoMaps": {
+    "010": [
+      {"bar":1,"barBeat":0.0,"beat":0.0,"bpm":96.5,"meterDenominator":4,"meterNumerator":3,"seconds":0.0}
+      {"bar":4,"barBeat":9.0,"beat":9.0,"bpm":140.0,"meterDenominator":8,"meterNumerator":7,"seconds":5.595854922279793}
+    ]
+  }
+  "type": "show"
+}

@@ -1,0 +1,109 @@
+# The Rust checks on Linux, Windows and Mac and the UI checks. Runs every night until the newest commit of
+# `dev` has passed, by hand and before each release.
+name: CI
+
+on:
+  schedule:
+    - cron: "23 1 * * *"
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  commit:
+    name: What to check
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      sha: ${{ steps.commit.outputs.sha }}
+      is_new: ${{ steps.checked.outputs.cache-hit != 'true' }}
+    steps:
+      # A scheduled run starts on the default branch, but the work happens on `dev`.
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event_name == 'schedule' && 'dev' || github.ref }}
+      - id: commit
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      # Whether the last job of an earlier night left its mark for this commit.
+      - id: checked
+        if: github.event_name == 'schedule'
+        uses: actions/cache/restore@v6
+        with:
+          path: checked
+          key: checked-${{ steps.commit.outputs.sha }}
+
+  rust:
+    name: Rust (${{ matrix.os }})
+    needs: commit
+    if: needs.commit.outputs.is_new == 'true'
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-15]
+    defaults:
+      run:
+        working-directory: src
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ needs.commit.outputs.sha }}
+      - name: Install the development files
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            cmake libclang-dev pkg-config libasound2-dev libdbus-1-dev
+      - name: Install Rust as rust-toolchain.toml says
+        run: rustup toolchain install
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+        with:
+          workspaces: src
+      - run: cargo fmt --all --check
+      - run: cargo clippy --workspace --all-targets -- -D warnings
+      - run: cargo test --workspace --no-fail-fast
+
+  ui:
+    name: UI
+    needs: commit
+    if: needs.commit.outputs.is_new == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: src/ui
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ needs.commit.outputs.sha }}
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: src/ui/.nvmrc
+          cache: npm
+          cache-dependency-path: src/ui/package-lock.json
+      # The UI build lists the licenses of the Rust crates.
+      - run: rustup toolchain install
+      - run: npm ci
+      - run: npm run format:check
+      - run: npm run lint
+      - run: npm run knip
+      - run: npm run build
+      - run: npm run build-storybook
+
+  # A night without changes costs nothing. Runs only when both checks passed, so a commit that failed is
+  # checked again.
+  passed:
+    name: Remember the commit
+    needs: [commit, rust, ui]
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: touch checked
+      - uses: actions/cache/save@v6
+        with:
+          path: checked
+          key: checked-${{ needs.commit.outputs.sha }}

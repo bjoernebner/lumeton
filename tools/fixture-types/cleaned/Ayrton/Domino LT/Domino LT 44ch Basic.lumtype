@@ -1,0 +1,326 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Ayrton",
+  "parts": [],
+  "defaults": [
+    128,
+    128,
+    0,
+    15,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -270,
+        "toDeg": 270
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -135,
+        "toDeg": 135
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 5
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorMixer",
+      "colorSpace": "cmy",
+      "ranges": {
+        "cyan": {
+          "ch": {
+            "coarse": 11
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "magenta": {
+          "ch": {
+            "coarse": 12
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "yellow": {
+          "ch": {
+            "coarse": 13
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "colorTemperature",
+      "range": {
+        "ch": {
+          "coarse": 14
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "colorTemperature",
+      "range": {
+        "ch": {
+          "coarse": 15
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 21,
+        "dmxTo": 117
+      },
+      "settings": [
+        {
+          "name": "Shutter closed",
+          "dmxFrom": 0,
+          "dmxTo": 10,
+          "dark": true
+        },
+        {
+          "name": "No function (shutter open)",
+          "dmxFrom": 11,
+          "dmxTo": 20
+        },
+        {
+          "name": "No function (shutter open)",
+          "dmxFrom": 118,
+          "dmxTo": 126
+        },
+        {
+          "name": "No function (shutter open)",
+          "dmxFrom": 181,
+          "dmxTo": 191
+        },
+        {
+          "name": "No function (shutter open)",
+          "dmxFrom": 246,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "kind": "zoom",
+      "range": {
+        "ch": {
+          "coarse": 6
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000008",
+      "kind": "focus",
+      "range": {
+        "ch": {
+          "coarse": 7
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000009",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 21
+        },
+        "dmxFrom": 0,
+        "dmxTo": 77
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 9
+        },
+        {
+          "name": "Rot. Gobo 1",
+          "dmxFrom": 10,
+          "dmxTo": 19,
+          "image": "Rot. Gobo 1"
+        },
+        {
+          "name": "Rot. Gobo 2",
+          "dmxFrom": 20,
+          "dmxTo": 29,
+          "image": "Rot. Gobo 2"
+        },
+        {
+          "name": "Rot. Gobo 3",
+          "dmxFrom": 30,
+          "dmxTo": 39,
+          "image": "Rot. Gobo 3"
+        },
+        {
+          "name": "Rot. Gobo 4",
+          "dmxFrom": 40,
+          "dmxTo": 49,
+          "image": "Rot. Gobo 4"
+        },
+        {
+          "name": "Rot. Gobo 5",
+          "dmxFrom": 50,
+          "dmxTo": 59,
+          "image": "Rot. Gobo 5"
+        },
+        {
+          "name": "Rot. Gobo 6",
+          "dmxFrom": 60,
+          "dmxTo": 69,
+          "image": "Rot. Gobo 6"
+        },
+        {
+          "name": "Rot. Gobo 7",
+          "dmxFrom": 70,
+          "dmxTo": 77,
+          "image": "Rot. Gobo 7"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000a",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 23
+        },
+        "dmxFrom": 0,
+        "dmxTo": 77
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 9
+        },
+        {
+          "name": "Rot. Gobo 1",
+          "dmxFrom": 10,
+          "dmxTo": 19,
+          "image": "Rot. Gobo 1"
+        },
+        {
+          "name": "Rot. Gobo 2",
+          "dmxFrom": 20,
+          "dmxTo": 29,
+          "image": "Rot. Gobo 2"
+        },
+        {
+          "name": "Rot. Gobo 3",
+          "dmxFrom": 30,
+          "dmxTo": 39,
+          "image": "Rot. Gobo 3"
+        },
+        {
+          "name": "Rot. Gobo 4",
+          "dmxFrom": 40,
+          "dmxTo": 49,
+          "image": "Rot. Gobo 4"
+        },
+        {
+          "name": "Rot. Gobo 5",
+          "dmxFrom": 50,
+          "dmxTo": 59,
+          "image": "Rot. Gobo 5"
+        },
+        {
+          "name": "Rot. Gobo 6",
+          "dmxFrom": 60,
+          "dmxTo": 69,
+          "image": "Rot. Gobo 6"
+        },
+        {
+          "name": "Rot. Gobo 7",
+          "dmxFrom": 70,
+          "dmxTo": 77,
+          "image": "Rot. Gobo 7"
+        }
+      ]
+    }
+  ]
+}

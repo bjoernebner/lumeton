@@ -1,0 +1,257 @@
+{
+  "formatVersion": 1,
+  "description": "One half of the line, then the other. Quantize splits the line in two, Phase Shift lets the second half run half a cycle later; with more Waves the halves lie side by side several times.",
+  "type": "dim",
+  "nodes": [
+    {
+      "id": "1a4efc93-0b37-5b7d-94c1-6045b6bdb254",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "71936050-1d69-525c-9787-06f967b29815",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 1,
+                "denominator": 2
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "8f2e0ef5-1854-5e95-bc25-9c0da55a511f",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "539a9c59-70db-5c0d-9769-26f690a20e6a",
+            "name": "Width",
+            "default": {
+              "percent": 0.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "e1941f38-b28a-5749-9b67-fea0e44403ea",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "c07bb221-947c-5ed5-8ef2-ab0f61b6ebba",
+            "name": "Soft",
+            "default": {
+              "percent": 0.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "6620a05f-bbb5-519d-9259-b4fd2251fb46",
+      "type": "Control",
+      "control": {
+        "kind": "step",
+        "parameters": [
+          {
+            "id": "2213546f-cc18-50cb-8734-b1d91f498666",
+            "name": "Waves",
+            "default": {
+              "step": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "829c080e-58ca-53bb-b6b3-1d805fa98afd",
+      "type": "Place",
+      "place": {
+        "form": "line"
+      }
+    },
+    {
+      "id": "9756b142-69af-5088-8b43-fcc0e09882bf",
+      "type": "PhaseRepeat",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Waves on line",
+      "pins": {
+        "count": {
+          "wire": {
+            "node": "6620a05f-bbb5-519d-9259-b4fd2251fb46",
+            "result": "out"
+          }
+        },
+        "input": {
+          "wire": {
+            "node": "829c080e-58ca-53bb-b6b3-1d805fa98afd",
+            "result": "x"
+          }
+        }
+      }
+    },
+    {
+      "id": "fe4272f5-b3df-5cf9-b175-c9efaffea496",
+      "type": "Quantize",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "label": "Which half",
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "9756b142-69af-5088-8b43-fcc0e09882bf",
+            "result": "out"
+          }
+        },
+        "steps": {
+          "assign": {
+            "step": 2
+          }
+        }
+      }
+    },
+    {
+      "id": "ec570d08-63eb-5a3b-8814-efdef03cedf1",
+      "type": "PhaseShift",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "label": "Second later",
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "1a4efc93-0b37-5b7d-94c1-6045b6bdb254",
+            "result": "phase"
+          }
+        },
+        "shift": {
+          "wire": {
+            "node": "fe4272f5-b3df-5cf9-b175-c9efaffea496",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "aa01e46f-5b80-58dc-a882-ba74ff57b2b6",
+      "type": "Map",
+      "position": {
+        "x": 760.0,
+        "y": 40.0
+      },
+      "label": "Rise in Soft",
+      "pins": {
+        "inMax": {
+          "assign": {
+            "percent": 0.0
+          }
+        },
+        "inMin": {
+          "wire": {
+            "node": "e1941f38-b28a-5749-9b67-fea0e44403ea",
+            "result": "out"
+          }
+        },
+        "input": {
+          "wire": {
+            "node": "ec570d08-63eb-5a3b-8814-efdef03cedf1",
+            "result": "out"
+          }
+        },
+        "outMax": {
+          "assign": {
+            "percent": 0.0
+          }
+        },
+        "outMin": {
+          "assign": {
+            "percent": 1.0
+          }
+        }
+      }
+    },
+    {
+      "id": "dad092e6-90b6-5e76-a91f-f625d0682e29",
+      "type": "Map",
+      "position": {
+        "x": 760.0,
+        "y": 280.0
+      },
+      "label": "Fall to Width",
+      "pins": {
+        "inMax": {
+          "wire": {
+            "node": "e1941f38-b28a-5749-9b67-fea0e44403ea",
+            "result": "out"
+          }
+        },
+        "inMin": {
+          "wire": {
+            "node": "8f2e0ef5-1854-5e95-bc25-9c0da55a511f",
+            "result": "out"
+          }
+        },
+        "input": {
+          "wire": {
+            "node": "ec570d08-63eb-5a3b-8814-efdef03cedf1",
+            "result": "out"
+          }
+        },
+        "outMax": {
+          "assign": {
+            "percent": 1.0
+          }
+        },
+        "outMin": {
+          "assign": {
+            "percent": 0.0
+          }
+        }
+      }
+    },
+    {
+      "id": "ffce2272-8d4f-57d4-a1e4-bdedf782ae54",
+      "type": "Minimum",
+      "position": {
+        "x": 1000.0,
+        "y": 40.0
+      },
+      "label": "Rise and fall",
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "aa01e46f-5b80-58dc-a882-ba74ff57b2b6",
+            "result": "out"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "dad092e6-90b6-5e76-a91f-f625d0682e29",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "level": {
+      "wire": {
+        "node": "ffce2272-8d4f-57d4-a1e4-bdedf782ae54",
+        "result": "out"
+      }
+    }
+  }
+}

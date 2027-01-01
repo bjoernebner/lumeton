@@ -1,0 +1,351 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Martin",
+  "parts": [],
+  "defaults": [
+    34,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    128,
+    0,
+    128,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 18,
+            "fine": 19
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -270.0,
+        "toDeg": 270.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 20,
+            "fine": 21
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -123.0,
+        "toDeg": 123.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorMixer",
+      "colorSpace": "cmy",
+      "ranges": {
+        "cyan": {
+          "ch": {
+            "coarse": 3
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "magenta": {
+          "ch": {
+            "coarse": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "yellow": {
+          "ch": {
+            "coarse": 5
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 72,
+        "dmxTo": 50
+      },
+      "settings": [
+        {
+          "name": "Shutter closed (lamp switches to 400 W mode after 10 seconds while shutter is closed)",
+          "dmxFrom": 0,
+          "dmxTo": 19,
+          "dark": true
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 20,
+          "dmxTo": 49
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 73,
+          "dmxTo": 79
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 120,
+          "dmxTo": 127
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 188,
+          "dmxTo": 190
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 203,
+          "dmxTo": 207
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 218,
+          "dmxTo": 227
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 7
+        },
+        "dmxFrom": 0,
+        "dmxTo": 59
+      },
+      "settings": [
+        {
+          "name": "Open - Indexed",
+          "dmxFrom": 0,
+          "dmxTo": 11
+        },
+        {
+          "name": "Gobo 1 (Spiral) - Indexed",
+          "dmxFrom": 12,
+          "dmxTo": 15,
+          "image": "5362050a8dfb0d96d9884901b329f3f716804ff41dd36f6a5ee1e18858483975"
+        },
+        {
+          "name": "Gobo 2 (Radial Circles) - Indexed",
+          "dmxFrom": 16,
+          "dmxTo": 19,
+          "image": "419aef42560ce223dc2016fe00047da9ddd45484b1b950583e4994cd1dac1420"
+        },
+        {
+          "name": "Gobo 3 (Fused Dicro Red/Yellow) - Indexed",
+          "dmxFrom": 20,
+          "dmxTo": 23,
+          "image": "301241ae081be0fe4b09398d7d2f8cd9eeadf5dfa934e4da619117820c9af645"
+        },
+        {
+          "name": "Gobo 4 (Milky Way)",
+          "dmxFrom": 24,
+          "dmxTo": 27,
+          "image": "69bf4d7043548db5c9f6dc8d7ee5bea41022e2e98aa55897680b4edcc4568d7c"
+        },
+        {
+          "name": "Gobo 5 (Water) - Indexed",
+          "dmxFrom": 28,
+          "dmxTo": 31,
+          "image": "b08611ed655c96974c2bfa8d451e86cfa946c646e99b1850b7bdaa21a07baece"
+        },
+        {
+          "name": "Gobo 6 (Flames) - Indexed",
+          "dmxFrom": 32,
+          "dmxTo": 35,
+          "image": "2a33c3007f895a2d4464ec1a3066d61a44f536913885b74e52b861c8b3af25eb"
+        },
+        {
+          "name": "Gobo 1 (Spiral) - Continuous Rotation",
+          "dmxFrom": 36,
+          "dmxTo": 39,
+          "image": "5362050a8dfb0d96d9884901b329f3f716804ff41dd36f6a5ee1e18858483975"
+        },
+        {
+          "name": "Gobo 2 (Radial Circles) - Continuous Rotation",
+          "dmxFrom": 40,
+          "dmxTo": 43,
+          "image": "419aef42560ce223dc2016fe00047da9ddd45484b1b950583e4994cd1dac1420"
+        },
+        {
+          "name": "Gobo 3 (Fused Dichro Red/Yellow) - Continuous Rotation",
+          "dmxFrom": 44,
+          "dmxTo": 47,
+          "image": "301241ae081be0fe4b09398d7d2f8cd9eeadf5dfa934e4da619117820c9af645"
+        },
+        {
+          "name": "Gobo 4 (Milky Way) - Continuous Rotation",
+          "dmxFrom": 48,
+          "dmxTo": 51,
+          "image": "69bf4d7043548db5c9f6dc8d7ee5bea41022e2e98aa55897680b4edcc4568d7c"
+        },
+        {
+          "name": "Gobo 5 (Water) - Continuous Rotation",
+          "dmxFrom": 52,
+          "dmxTo": 55,
+          "image": "b08611ed655c96974c2bfa8d451e86cfa946c646e99b1850b7bdaa21a07baece"
+        },
+        {
+          "name": "Gobo 6 (Flames) - Continuous Rotation",
+          "dmxFrom": 56,
+          "dmxTo": 59,
+          "image": "2a33c3007f895a2d4464ec1a3066d61a44f536913885b74e52b861c8b3af25eb"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 10
+        },
+        "dmxFrom": 0,
+        "dmxTo": 0
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 0
+        },
+        {
+          "name": "Slot 2 (Triangles Small)",
+          "dmxFrom": 22,
+          "dmxTo": 22,
+          "image": "6d99821a982398705d676aa7a9968cf047e08a74b510830c4ab26c564a7f3922"
+        },
+        {
+          "name": "Slot 4 (Globo)",
+          "dmxFrom": 44,
+          "dmxTo": 44,
+          "image": "db71f7036c6825189b6543a0d2a0914d75f84e7c4b56db5d966121170473e097"
+        },
+        {
+          "name": "Slot 5 (Worms)",
+          "dmxFrom": 55,
+          "dmxTo": 55,
+          "image": "2c9f2cc5fe6909bf4ca1936b54e6686b1717f35055e44c1318df98f946738ea6"
+        },
+        {
+          "name": "Slot 6 (Bio)",
+          "dmxFrom": 66,
+          "dmxTo": 66,
+          "image": "b8896d549742448d65b907a5382f04929a0c05c44cec2c1db5272468db12cf7e"
+        },
+        {
+          "name": "Slot 8 (\"Les Mis\" Whirl Pool)",
+          "dmxFrom": 88,
+          "dmxTo": 88,
+          "image": "036de31999f10a0d88bf514a530ee3f8174d1d1f4e684126e3dbaba8e5ce76cc"
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 110,
+          "dmxTo": 112
+        },
+        {
+          "name": "Slot 8 (\"Les Mis\" Whirl Pool)",
+          "dmxFrom": 122,
+          "dmxTo": 130,
+          "image": "036de31999f10a0d88bf514a530ee3f8174d1d1f4e684126e3dbaba8e5ce76cc"
+        },
+        {
+          "name": "Slot 6 (Bio)",
+          "dmxFrom": 140,
+          "dmxTo": 148,
+          "image": "b8896d549742448d65b907a5382f04929a0c05c44cec2c1db5272468db12cf7e"
+        },
+        {
+          "name": "Slot 5 (Worms)",
+          "dmxFrom": 149,
+          "dmxTo": 157,
+          "image": "2c9f2cc5fe6909bf4ca1936b54e6686b1717f35055e44c1318df98f946738ea6"
+        },
+        {
+          "name": "Slot 4 (Globo)",
+          "dmxFrom": 158,
+          "dmxTo": 166,
+          "image": "db71f7036c6825189b6543a0d2a0914d75f84e7c4b56db5d966121170473e097"
+        },
+        {
+          "name": "Slot 2 (Triangles Small)",
+          "dmxFrom": 176,
+          "dmxTo": 184,
+          "image": "6d99821a982398705d676aa7a9968cf047e08a74b510830c4ab26c564a7f3922"
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 194,
+          "dmxTo": 202
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "kind": "focus",
+      "range": {
+        "ch": {
+          "coarse": 16
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000008",
+      "kind": "zoom",
+      "range": {
+        "ch": {
+          "coarse": 17
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    }
+  ]
+}

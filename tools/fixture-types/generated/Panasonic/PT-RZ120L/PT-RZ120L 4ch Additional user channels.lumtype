@@ -1,0 +1,12 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Panasonic",
+  "parts": [],
+  "defaults": [
+    255,
+    0,
+    0,
+    0
+  ],
+  "capabilities": []
+}

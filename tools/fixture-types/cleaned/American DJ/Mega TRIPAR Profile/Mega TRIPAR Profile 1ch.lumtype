@@ -1,0 +1,83 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "American DJ",
+  "parts": [],
+  "defaults": [
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 1
+      },
+      "settings": [
+        {
+          "name": "No function",
+          "dmxFrom": 0,
+          "dmxTo": 0,
+          "dark": true
+        },
+        {
+          "name": "Sky Blue",
+          "dmxFrom": 144,
+          "dmxTo": 151,
+          "color": {
+            "hue": 0.5826771653543307,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Bright Blue",
+          "dmxFrom": 168,
+          "dmxTo": 175,
+          "color": {
+            "hue": 0.5826771653543307,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Primary Blue",
+          "dmxFrom": 176,
+          "dmxTo": 183,
+          "color": {
+            "hue": 0.6666666666666666,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Primary Green",
+          "dmxFrom": 208,
+          "dmxTo": 215,
+          "color": {
+            "hue": 0.3333333333333333,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Dark Blue",
+          "dmxFrom": 240,
+          "dmxTo": 247,
+          "color": {
+            "hue": 0.6666666666666666,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "White",
+          "dmxFrom": 248,
+          "dmxTo": 255,
+          "color": {
+            "hue": 0,
+            "saturation": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "virtualDimmer"
+    }
+  ]
+}

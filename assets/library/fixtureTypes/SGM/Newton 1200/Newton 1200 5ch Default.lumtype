@@ -1,0 +1,192 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "SGM",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    247,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 2
+      },
+      "settings": [
+        {
+          "name": "White | White+Yellow",
+          "dmxFrom": 0,
+          "dmxTo": 35,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Yellow | Yellow+Magenta",
+          "dmxFrom": 36,
+          "dmxTo": 71,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Magenta | Magenta+Cyan",
+          "dmxFrom": 72,
+          "dmxTo": 107,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Cyan | Cyan+Green",
+          "dmxFrom": 108,
+          "dmxTo": 143,
+          "color": {
+            "hue": 0.5,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green | Green+Blue",
+          "dmxFrom": 144,
+          "dmxTo": 179,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue | Blue+Red",
+          "dmxFrom": 180,
+          "dmxTo": 215,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red | Red + White",
+          "dmxFrom": 216,
+          "dmxTo": 255,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 16,
+        "dmxTo": 239
+      },
+      "settings": [
+        {
+          "name": "Strobe - 0.5 fps",
+          "dmxFrom": 16,
+          "dmxTo": 31
+        },
+        {
+          "name": "Strobe - 1.42 fps",
+          "dmxFrom": 32,
+          "dmxTo": 47
+        },
+        {
+          "name": "Strobe - 1.7 fps",
+          "dmxFrom": 48,
+          "dmxTo": 63
+        },
+        {
+          "name": "Strobe - 2.0 fps",
+          "dmxFrom": 64,
+          "dmxTo": 79
+        },
+        {
+          "name": "Strobe - 2.42 fps",
+          "dmxFrom": 80,
+          "dmxTo": 95
+        },
+        {
+          "name": "Strobe - 2.9 fps",
+          "dmxFrom": 96,
+          "dmxTo": 111
+        },
+        {
+          "name": "Strobe - 3.46 fps",
+          "dmxFrom": 112,
+          "dmxTo": 127
+        },
+        {
+          "name": "Strobe - 4.15 fps",
+          "dmxFrom": 128,
+          "dmxTo": 143
+        },
+        {
+          "name": "Strobe - 4.89 fps",
+          "dmxFrom": 144,
+          "dmxTo": 159
+        },
+        {
+          "name": "Strobe - 5.93 fps",
+          "dmxFrom": 160,
+          "dmxTo": 175
+        },
+        {
+          "name": "Strobe - 6.91 fps",
+          "dmxFrom": 176,
+          "dmxTo": 191
+        },
+        {
+          "name": "Strobe - 8.29 fps",
+          "dmxFrom": 192,
+          "dmxTo": 207
+        },
+        {
+          "name": "Strobe - 9.95 fps",
+          "dmxFrom": 208,
+          "dmxTo": 223
+        },
+        {
+          "name": "Strobe - 11.83 fps",
+          "dmxFrom": 224,
+          "dmxTo": 239
+        },
+        {
+          "name": "Shutter closed",
+          "dmxFrom": 0,
+          "dmxTo": 15,
+          "dark": true
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 240,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

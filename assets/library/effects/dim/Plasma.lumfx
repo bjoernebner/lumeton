@@ -1,0 +1,250 @@
+{
+  "formatVersion": 1,
+  "description": "A soft, flowing surface. Perlin Noise read on a wide circle that the cycle walks once.",
+  "type": "dim",
+  "nodes": [
+    {
+      "id": "f892d032-5fa1-55b6-b1bf-14f1fdd9172c",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "2783367e-46dc-5680-b482-24e2ad1bd7a3",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 16,
+                "denominator": 1
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "83cd4b37-fe63-5e7e-b41f-3fd21e43debc",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "f9141137-b644-5640-9ca6-b993199f9704",
+            "name": "Size",
+            "default": {
+              "percent": 0.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "e91bf881-8d1b-5016-b2fe-a409f29669b8",
+      "type": "Place",
+      "place": {
+        "form": "area"
+      }
+    },
+    {
+      "id": "e2739c27-cb68-5722-95a9-4b2feb8ce09c",
+      "type": "PhaseShift",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Quarter turn on",
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "f892d032-5fa1-55b6-b1bf-14f1fdd9172c",
+            "result": "phase"
+          }
+        },
+        "shift": {
+          "assign": {
+            "percent": 0.25
+          }
+        }
+      }
+    },
+    {
+      "id": "b672da75-7e90-5157-b77e-24be5f07285c",
+      "type": "Sine",
+      "position": {
+        "x": 40.0,
+        "y": 200.0
+      },
+      "pins": {
+        "phase": {
+          "wire": {
+            "node": "f892d032-5fa1-55b6-b1bf-14f1fdd9172c",
+            "result": "phase"
+          }
+        }
+      }
+    },
+    {
+      "id": "454fc5a3-9b79-5a75-b90a-3684d4f63644",
+      "type": "Sine",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "pins": {
+        "phase": {
+          "wire": {
+            "node": "e2739c27-cb68-5722-95a9-4b2feb8ce09c",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "4bc013c3-12d5-57fa-b530-fba97754e5da",
+      "type": "Mix",
+      "position": {
+        "x": 280.0,
+        "y": 180.0
+      },
+      "label": "Circle X",
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "e91bf881-8d1b-5016-b2fe-a409f29669b8",
+            "result": "x"
+          }
+        },
+        "amount": {
+          "assign": {
+            "percent": 0.7
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "b672da75-7e90-5157-b77e-24be5f07285c",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "32554d0c-c628-5b1c-999b-e4e25183d682",
+      "type": "Mix",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "label": "Circle Y",
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "e91bf881-8d1b-5016-b2fe-a409f29669b8",
+            "result": "y"
+          }
+        },
+        "amount": {
+          "assign": {
+            "percent": 0.7
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "454fc5a3-9b79-5a75-b90a-3684d4f63644",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "1b4483bf-7344-5194-9493-4ef0bc57eb32",
+      "type": "Invert",
+      "position": {
+        "x": 40.0,
+        "y": 320.0
+      },
+      "label": "Bigger blobs",
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "83cd4b37-fe63-5e7e-b41f-3fd21e43debc",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "39d05eb0-a6c3-5873-b15b-f169612ab48f",
+      "type": "PerlinNoise",
+      "position": {
+        "x": 760.0,
+        "y": 40.0
+      },
+      "seed": 0,
+      "pins": {
+        "grain": {
+          "wire": {
+            "node": "1b4483bf-7344-5194-9493-4ef0bc57eb32",
+            "result": "out"
+          }
+        },
+        "x": {
+          "wire": {
+            "node": "4bc013c3-12d5-57fa-b530-fba97754e5da",
+            "result": "out"
+          }
+        },
+        "y": {
+          "wire": {
+            "node": "32554d0c-c628-5b1c-999b-e4e25183d682",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "104d8179-6ccf-5ccb-a59b-ac808078b41a",
+      "type": "Map",
+      "position": {
+        "x": 1000.0,
+        "y": 40.0
+      },
+      "label": "Contrast",
+      "pins": {
+        "inMax": {
+          "assign": {
+            "percent": 0.75
+          }
+        },
+        "inMin": {
+          "assign": {
+            "percent": 0.25
+          }
+        },
+        "input": {
+          "wire": {
+            "node": "39d05eb0-a6c3-5873-b15b-f169612ab48f",
+            "result": "out"
+          }
+        },
+        "outMax": {
+          "assign": {
+            "percent": 1.0
+          }
+        },
+        "outMin": {
+          "assign": {
+            "percent": 0.0
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "level": {
+      "wire": {
+        "node": "104d8179-6ccf-5ccb-a59b-ac808078b41a",
+        "result": "out"
+      }
+    }
+  }
+}

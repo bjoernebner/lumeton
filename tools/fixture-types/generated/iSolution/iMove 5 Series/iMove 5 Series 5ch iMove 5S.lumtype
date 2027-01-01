@@ -1,0 +1,254 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "iSolution",
+  "parts": [],
+  "defaults": [
+    128,
+    128,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -270.0,
+        "toDeg": 270.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -135.0,
+        "toDeg": 135.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 5
+      },
+      "settings": [
+        {
+          "name": "White",
+          "dmxFrom": 0,
+          "dmxTo": 10,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 11,
+          "dmxTo": 21,
+          "color": {
+            "hue": 0.25,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Magenta",
+          "dmxFrom": 22,
+          "dmxTo": 31,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 0.6666666
+          }
+        },
+        {
+          "name": "Light Blue",
+          "dmxFrom": 32,
+          "dmxTo": 42,
+          "color": {
+            "hue": 0.5409357,
+            "saturation": 0.24782607
+          }
+        },
+        {
+          "name": "Amber",
+          "dmxFrom": 43,
+          "dmxTo": 53,
+          "color": {
+            "hue": 0.11111111,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 54,
+          "dmxTo": 63,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 64,
+          "dmxTo": 74,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "UV Purple",
+          "dmxFrom": 75,
+          "dmxTo": 85,
+          "color": {
+            "hue": 0.73333335,
+            "saturation": 0.9607843
+          }
+        },
+        {
+          "name": "Light Green",
+          "dmxFrom": 86,
+          "dmxTo": 95,
+          "color": {
+            "hue": 0.3745098,
+            "saturation": 0.6666666
+          }
+        },
+        {
+          "name": "Orange",
+          "dmxFrom": 96,
+          "dmxTo": 106,
+          "color": {
+            "hue": 0.08874459,
+            "saturation": 0.90588236
+          }
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 107,
+          "dmxTo": 117,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Pink",
+          "dmxFrom": 118,
+          "dmxTo": 127,
+          "color": {
+            "hue": 0.9708995,
+            "saturation": 0.24705881
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 0,
+        "dmxTo": 76
+      },
+      "settings": [
+        {
+          "name": "Spot",
+          "dmxFrom": 0,
+          "dmxTo": 8,
+          "image": "d1b13ea62b48f8e375c78a62525cbf803b941707a110546bc38927ea2faa5e65"
+        },
+        {
+          "name": "Spot Ring",
+          "dmxFrom": 9,
+          "dmxTo": 17,
+          "image": "4407f9e18624d46065581dd603edc9474b678722f01883d3725544c698be5ab3"
+        },
+        {
+          "name": "Taurus",
+          "dmxFrom": 18,
+          "dmxTo": 25,
+          "image": "b5dcfe1eb067a252a4a337560a96485a17e5bc8bab8c7ff9fac1e913e577c29c"
+        },
+        {
+          "name": "Bio Hazard",
+          "dmxFrom": 26,
+          "dmxTo": 34,
+          "image": "b8896d549742448d65b907a5382f04929a0c05c44cec2c1db5272468db12cf7e"
+        },
+        {
+          "name": "Web",
+          "dmxFrom": 35,
+          "dmxTo": 43,
+          "image": "f36248e91e8849ffdd5a7b738c09bb9947edaf6bc6f7fab4b3be246e0a762edf"
+        },
+        {
+          "name": "3 Comas",
+          "dmxFrom": 44,
+          "dmxTo": 51,
+          "image": "83e79c8208e4f94b468516f46409f637a4e934f791b0ae5f9fa49fd66bab90d3"
+        },
+        {
+          "name": "Honeycomb",
+          "dmxFrom": 52,
+          "dmxTo": 59,
+          "image": "9b8d3dcf2d09c184a7bb13f327433f02da71df289cec3b68f568b55e89c3d342"
+        },
+        {
+          "name": "Square",
+          "dmxFrom": 60,
+          "dmxTo": 68,
+          "image": "cb31558fb35c6b820cd9e86a98e2168f1aac07e79892019ca96d0f4a4da3519f"
+        },
+        {
+          "name": "Radiation",
+          "dmxFrom": 69,
+          "dmxTo": 76,
+          "image": "7d815e050a933ce437d307f22f7bad27e52bdd6c6139e8ac750ee9e353a120eb"
+        },
+        {
+          "name": "Star",
+          "dmxFrom": 86,
+          "dmxTo": 93,
+          "image": "d03f8f9dccd21802f475022653bbd9db395ffd05f789cc6849bfd5db2efa357a"
+        },
+        {
+          "name": "Dotted Line",
+          "dmxFrom": 94,
+          "dmxTo": 102,
+          "image": "7cd6fe152782b8c26634a3c981d5074e065ad7f655fc428d5d936957f718da27"
+        },
+        {
+          "name": "Circle",
+          "dmxFrom": 103,
+          "dmxTo": 110,
+          "image": "c1dc9105e06770b1cc69b97720e351b6f56fd3d032c6d8b862aea9714376be81"
+        },
+        {
+          "name": "Energy",
+          "dmxFrom": 111,
+          "dmxTo": 119,
+          "image": "6a18957b32ecd9099e4f12b510cbedbdc77c4d5e04f8d5fbd79941add1306328"
+        },
+        {
+          "name": "Cross Stamp",
+          "dmxFrom": 120,
+          "dmxTo": 127,
+          "image": "c7a6844a3acbc5a64a40919742fb96c97782ba6a55ff0d910023ca939fb91946"
+        }
+      ]
+    }
+  ]
+}

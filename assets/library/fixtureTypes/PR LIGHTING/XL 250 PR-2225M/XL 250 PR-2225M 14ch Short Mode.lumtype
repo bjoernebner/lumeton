@@ -1,0 +1,249 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "PR LIGHTING",
+  "parts": [],
+  "defaults": [
+    15,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    128,
+    128,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 12
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -270.0,
+        "toDeg": 270.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 13
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -135.0,
+        "toDeg": 135.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 3
+      },
+      "settings": [
+        {
+          "name": "White",
+          "dmxFrom": 0,
+          "dmxTo": 20,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Colour 1 (red)",
+          "dmxFrom": 21,
+          "dmxTo": 28,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Colour 2 (green)",
+          "dmxFrom": 29,
+          "dmxTo": 37,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Colour 3 (blue)",
+          "dmxFrom": 38,
+          "dmxTo": 45,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Colour 4 (light blue)",
+          "dmxFrom": 46,
+          "dmxTo": 54,
+          "color": {
+            "hue": 0.5555555,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Colour 5 (yellow)",
+          "dmxFrom": 55,
+          "dmxTo": 62,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Colour 6 (magenta)",
+          "dmxFrom": 63,
+          "dmxTo": 71,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 0.5098039
+          }
+        },
+        {
+          "name": "Colour 7 (orange)",
+          "dmxFrom": 72,
+          "dmxTo": 80,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.4980392
+          }
+        },
+        {
+          "name": "Colour 8 (mint)",
+          "dmxFrom": 81,
+          "dmxTo": 88,
+          "color": {
+            "hue": 0.43931624,
+            "saturation": 0.7647059
+          }
+        },
+        {
+          "name": "Colour 9 (ocean)",
+          "dmxFrom": 89,
+          "dmxTo": 97,
+          "color": {
+            "hue": 0.6028369,
+            "saturation": 0.5529412
+          }
+        },
+        {
+          "name": "Colour 10 (violet)",
+          "dmxFrom": 98,
+          "dmxTo": 105,
+          "color": {
+            "hue": 0.7201018,
+            "saturation": 0.5137255
+          }
+        },
+        {
+          "name": "Colour 11 (moonlight)",
+          "dmxFrom": 106,
+          "dmxTo": 114,
+          "color": {
+            "hue": 0.13440861,
+            "saturation": 0.12156862
+          }
+        },
+        {
+          "name": "Colour 12 (light gray)",
+          "dmxFrom": 115,
+          "dmxTo": 123,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "White",
+          "dmxFrom": 124,
+          "dmxTo": 127,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 21,
+        "dmxTo": 244
+      },
+      "settings": [
+        {
+          "name": "Black",
+          "dmxFrom": 0,
+          "dmxTo": 9,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 10,
+          "dmxTo": 20
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 245,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "focus",
+      "range": {
+        "ch": {
+          "coarse": 10
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "zoom",
+      "range": {
+        "ch": {
+          "coarse": 11
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    }
+  ]
+}

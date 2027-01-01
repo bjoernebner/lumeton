@@ -1,0 +1,15 @@
+.add-button,
+.filter-button {
+  flex: none;
+  display: inline-flex;
+}
+
+.add-button .button-tiny {
+  width: 22px;
+  height: 22px;
+  font-size: var(--ui-fs-title);
+}
+
+.add-button .button-tiny:enabled {
+  color: var(--ui-ink);
+}

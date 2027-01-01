@@ -1,0 +1,38 @@
+.zoom-scrollbar {
+  position: relative;
+  flex: none;
+}
+
+.zoom-scrollbar-thumb {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  cursor: grab;
+}
+
+/* Dragging an end zooms. */
+.zoom-scrollbar-end {
+  position: absolute;
+  top: 3px;
+  bottom: 3px;
+  width: 6px;
+  cursor: ew-resize;
+}
+
+.zoom-scrollbar-end::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 2px;
+  width: 1px;
+  background: var(--ui-ink-faint);
+}
+
+.zoom-scrollbar-end.is-start {
+  left: 0;
+}
+
+.zoom-scrollbar-end.is-end {
+  right: 0;
+}

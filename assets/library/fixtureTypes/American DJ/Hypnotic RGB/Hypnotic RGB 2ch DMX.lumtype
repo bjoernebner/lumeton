@@ -1,0 +1,104 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "American DJ",
+  "parts": [],
+  "defaults": [
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "custom",
+      "name": "Laser",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Off",
+          "dmxFrom": 0,
+          "dmxTo": 7
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 8,
+          "dmxTo": 37
+        },
+        {
+          "name": "Red + Green",
+          "dmxFrom": 38,
+          "dmxTo": 67
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 68,
+          "dmxTo": 97
+        },
+        {
+          "name": "Green + Blue",
+          "dmxFrom": 98,
+          "dmxTo": 127
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 128,
+          "dmxTo": 157
+        },
+        {
+          "name": "Red + Blue",
+          "dmxFrom": 158,
+          "dmxTo": 187
+        },
+        {
+          "name": "Red + Green + Blue",
+          "dmxFrom": 188,
+          "dmxTo": 217
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "custom",
+      "name": "Rotation",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Stop",
+          "dmxFrom": 0,
+          "dmxTo": 9
+        },
+        {
+          "name": "Counterclockwise",
+          "dmxFrom": 10,
+          "dmxTo": 120
+        },
+        {
+          "name": "Stop",
+          "dmxFrom": 121,
+          "dmxTo": 134
+        },
+        {
+          "name": "Clockwise",
+          "dmxFrom": 135,
+          "dmxTo": 245
+        },
+        {
+          "name": "Stop",
+          "dmxFrom": 246,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

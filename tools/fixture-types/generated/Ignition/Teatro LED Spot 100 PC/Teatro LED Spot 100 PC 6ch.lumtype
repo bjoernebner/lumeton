@@ -1,0 +1,80 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Ignition",
+  "parts": [],
+  "defaults": [
+    14,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 2,
+          "fine": 3
+        },
+        "dmxFrom": 0,
+        "dmxTo": 65535
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 30,
+        "dmxTo": 119
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 30,
+          "dmxTo": 119
+        },
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 9,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 10,
+          "dmxTo": 19
+        },
+        {
+          "name": "Closed",
+          "dmxFrom": 20,
+          "dmxTo": 29,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 236,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "zoom",
+      "range": {
+        "ch": {
+          "coarse": 5
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    }
+  ]
+}

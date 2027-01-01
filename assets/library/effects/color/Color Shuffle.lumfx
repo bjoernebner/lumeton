@@ -1,0 +1,203 @@
+{
+  "formatVersion": 1,
+  "description": "Every light rolls between A and B. Random Step and Less Than; Width is the share of B.",
+  "type": "color",
+  "nodes": [
+    {
+      "id": "63c70c36-300a-5423-b81f-d6a1b8390a8b",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "c437ba5a-38b5-5f4a-9299-fd924b612604",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 1,
+                "denominator": 4
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "9e6778c6-5436-5a66-a26f-f8729ba7d956",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "eb2e83fd-3e99-5abc-b936-723b26bfe714",
+            "name": "Width",
+            "default": {
+              "percent": 0.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "57251901-2e2e-57b9-8b06-ad693d7a5f7c",
+      "type": "Control",
+      "control": {
+        "kind": "color",
+        "parameters": [
+          {
+            "id": "71a34a68-9ae7-54ac-a2e8-322cffc066ce",
+            "name": "A",
+            "default": {
+              "percent": 0.5138889
+            }
+          },
+          {
+            "id": "38cd2adb-be36-5c67-b7b4-a04dd49eaad1",
+            "name": "A Sat",
+            "default": {
+              "percent": 1.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "f13b7d12-81ef-5faa-9654-7f9af832ee87",
+      "type": "Control",
+      "control": {
+        "kind": "color",
+        "parameters": [
+          {
+            "id": "2b14155b-1d93-5670-b69c-1472c9c07d1a",
+            "name": "B",
+            "default": {
+              "percent": 0.8888889
+            }
+          },
+          {
+            "id": "9547f942-8acf-55df-869b-4944507a69a3",
+            "name": "B Sat",
+            "default": {
+              "percent": 1.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "5b821585-bd0c-5cc0-ab32-19482ca34208",
+      "type": "Place",
+      "place": {
+        "form": "area"
+      }
+    },
+    {
+      "id": "1bbd7e97-29c6-5305-bcd9-b5d18e713dee",
+      "type": "RandomStep",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Roll per light",
+      "seed": 0,
+      "pins": {
+        "step": {
+          "wire": {
+            "node": "63c70c36-300a-5423-b81f-d6a1b8390a8b",
+            "result": "step"
+          }
+        },
+        "x": {
+          "wire": {
+            "node": "5b821585-bd0c-5cc0-ab32-19482ca34208",
+            "result": "x"
+          }
+        },
+        "y": {
+          "wire": {
+            "node": "5b821585-bd0c-5cc0-ab32-19482ca34208",
+            "result": "y"
+          }
+        }
+      }
+    },
+    {
+      "id": "617c1313-36a0-5bb4-a4e2-69d8a89bddcd",
+      "type": "LessThan",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "label": "B under Width",
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "1bbd7e97-29c6-5305-bcd9-b5d18e713dee",
+            "result": "out"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "9e6778c6-5436-5a66-a26f-f8729ba7d956",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "308c7486-addd-5dc1-b06a-e7aa2a1bdf7c",
+      "type": "ColorMix",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "label": "A to B",
+      "pins": {
+        "aHue": {
+          "wire": {
+            "node": "57251901-2e2e-57b9-8b06-ad693d7a5f7c",
+            "result": "hue"
+          }
+        },
+        "aSaturation": {
+          "wire": {
+            "node": "57251901-2e2e-57b9-8b06-ad693d7a5f7c",
+            "result": "saturation"
+          }
+        },
+        "amount": {
+          "wire": {
+            "node": "617c1313-36a0-5bb4-a4e2-69d8a89bddcd",
+            "result": "out"
+          }
+        },
+        "bHue": {
+          "wire": {
+            "node": "f13b7d12-81ef-5faa-9654-7f9af832ee87",
+            "result": "hue"
+          }
+        },
+        "bSaturation": {
+          "wire": {
+            "node": "f13b7d12-81ef-5faa-9654-7f9af832ee87",
+            "result": "saturation"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "hue": {
+      "wire": {
+        "node": "308c7486-addd-5dc1-b06a-e7aa2a1bdf7c",
+        "result": "hue"
+      }
+    },
+    "saturation": {
+      "wire": {
+        "node": "308c7486-addd-5dc1-b06a-e7aa2a1bdf7c",
+        "result": "saturation"
+      }
+    }
+  }
+}

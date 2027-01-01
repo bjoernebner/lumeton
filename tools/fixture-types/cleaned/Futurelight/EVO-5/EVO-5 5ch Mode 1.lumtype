@@ -1,0 +1,34 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Futurelight",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "onOff",
+      "ch": {
+        "coarse": 2
+      },
+      "settings": [
+        {
+          "name": "Closed",
+          "dmxFrom": 8,
+          "dmxTo": 19,
+          "dark": true
+        },
+        {
+          "name": "Gobo 1",
+          "dmxFrom": 20,
+          "dmxTo": 39
+        }
+      ]
+    }
+  ]
+}

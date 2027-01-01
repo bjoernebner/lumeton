@@ -1,0 +1,274 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Martin",
+  "parts": [],
+  "defaults": [
+    245,
+    0,
+    15,
+    127,
+    127
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -86.5,
+        "toDeg": 86.5
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 5
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -41.5,
+        "toDeg": 41.5
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 2
+      },
+      "settings": [
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 0,
+          "dark": true
+        },
+        {
+          "name": "White",
+          "dmxFrom": 15,
+          "dmxTo": 15,
+          "color": {
+            "hue": 0,
+            "saturation": 0
+          }
+        },
+        {
+          "name": "Magenta",
+          "dmxFrom": 30,
+          "dmxTo": 30,
+          "color": {
+            "hue": 0.8333333333333334,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Pink",
+          "dmxFrom": 45,
+          "dmxTo": 45,
+          "color": {
+            "hue": 0.916010498687664,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 60,
+          "dmxTo": 60,
+          "color": {
+            "hue": 0,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Orange",
+          "dmxFrom": 75,
+          "dmxTo": 75,
+          "color": {
+            "hue": 0.08366013071895424,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Amber",
+          "dmxFrom": 90,
+          "dmxTo": 90,
+          "color": {
+            "hue": 0.12483660130718954,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 105,
+          "dmxTo": 105,
+          "color": {
+            "hue": 0.16666666666666666,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Light Green",
+          "dmxFrom": 120,
+          "dmxTo": 120,
+          "color": {
+            "hue": 0.3333333333333333,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 135,
+          "dmxTo": 135,
+          "color": {
+            "hue": 0.3333333333333333,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Cyan",
+          "dmxFrom": 150,
+          "dmxTo": 150,
+          "color": {
+            "hue": 0.5,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 165,
+          "dmxTo": 165,
+          "color": {
+            "hue": 0.6666666666666666,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Dark Blue",
+          "dmxFrom": 180,
+          "dmxTo": 184,
+          "color": {
+            "hue": 0.6666666666666666,
+            "saturation": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "virtualDimmer"
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 74,
+        "dmxTo": 11
+      },
+      "settings": [
+        {
+          "name": "Strobe (Gobo strobe)",
+          "dmxFrom": 11,
+          "dmxTo": 74
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 236,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 15,
+        "dmxTo": 184
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 15,
+          "dmxTo": 15
+        },
+        {
+          "name": "Dot",
+          "dmxFrom": 30,
+          "dmxTo": 30,
+          "image": "Dot"
+        },
+        {
+          "name": "Line",
+          "dmxFrom": 45,
+          "dmxTo": 45,
+          "image": "Line"
+        },
+        {
+          "name": "Stars",
+          "dmxFrom": 60,
+          "dmxTo": 60,
+          "image": "Stars"
+        },
+        {
+          "name": "Triangles",
+          "dmxFrom": 75,
+          "dmxTo": 75,
+          "image": "Triangles"
+        },
+        {
+          "name": "Star",
+          "dmxFrom": 90,
+          "dmxTo": 90,
+          "image": "Star"
+        },
+        {
+          "name": "Dots",
+          "dmxFrom": 105,
+          "dmxTo": 105,
+          "image": "Dots"
+        },
+        {
+          "name": "Bells",
+          "dmxFrom": 120,
+          "dmxTo": 120,
+          "image": "Bells"
+        },
+        {
+          "name": "Cone",
+          "dmxFrom": 135,
+          "dmxTo": 135,
+          "image": "Cone"
+        },
+        {
+          "name": "Phone",
+          "dmxFrom": 150,
+          "dmxTo": 150,
+          "image": "Phone"
+        },
+        {
+          "name": "Window",
+          "dmxFrom": 165,
+          "dmxTo": 165,
+          "image": "Window"
+        },
+        {
+          "name": "Triangle",
+          "dmxFrom": 180,
+          "dmxTo": 184,
+          "image": "Triangle"
+        }
+      ]
+    }
+  ]
+}

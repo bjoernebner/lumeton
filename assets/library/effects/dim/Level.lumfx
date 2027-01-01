@@ -1,0 +1,38 @@
+{
+  "formatVersion": 1,
+  "description": "All lights on one level. The Level control feeds the Output.",
+  "type": "dim",
+  "nodes": [
+    {
+      "id": "8be2a576-6820-5729-803f-4bb8d4b1b480",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "f98f8068-62b2-5fc1-87a6-12558b656309",
+            "name": "Level",
+            "default": {
+              "percent": 1.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "4fa5aae3-bb35-5c43-a687-caacf692cebb",
+      "type": "Place",
+      "place": {
+        "form": "point"
+      }
+    }
+  ],
+  "output": {
+    "level": {
+      "wire": {
+        "node": "8be2a576-6820-5729-803f-4bb8d4b1b480",
+        "result": "out"
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+/* Takes no pointer events, so the panel below it still accepts drops. */
+.empty-state {
+  margin: auto;
+  padding: var(--ui-space-5);
+  color: var(--ui-ink-faint);
+  font-size: var(--ui-fs-body);
+  text-align: center;
+  pointer-events: none;
+  user-select: none;
+}

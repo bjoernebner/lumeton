@@ -1,0 +1,440 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Elation",
+  "parts": [],
+  "defaults": [
+    47,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 5
+      },
+      "settings": [
+        {
+          "name": "Color Preset 1",
+          "dmxFrom": 1,
+          "dmxTo": 4
+        },
+        {
+          "name": "Color Preset 2",
+          "dmxFrom": 5,
+          "dmxTo": 8
+        },
+        {
+          "name": "Color Preset 3",
+          "dmxFrom": 9,
+          "dmxTo": 12
+        },
+        {
+          "name": "Color Preset 4",
+          "dmxFrom": 13,
+          "dmxTo": 16
+        },
+        {
+          "name": "Color Preset 5",
+          "dmxFrom": 17,
+          "dmxTo": 20
+        },
+        {
+          "name": "Color Preset 6",
+          "dmxFrom": 21,
+          "dmxTo": 24
+        },
+        {
+          "name": "Color Preset 7",
+          "dmxFrom": 25,
+          "dmxTo": 28
+        },
+        {
+          "name": "Color Preset 8",
+          "dmxFrom": 29,
+          "dmxTo": 32
+        },
+        {
+          "name": "Color Preset 9",
+          "dmxFrom": 33,
+          "dmxTo": 36
+        },
+        {
+          "name": "Color Preset 10",
+          "dmxFrom": 37,
+          "dmxTo": 40
+        },
+        {
+          "name": "Color Preset 11",
+          "dmxFrom": 41,
+          "dmxTo": 44
+        },
+        {
+          "name": "Color Preset 12",
+          "dmxFrom": 45,
+          "dmxTo": 48
+        },
+        {
+          "name": "Color Preset 13",
+          "dmxFrom": 49,
+          "dmxTo": 52
+        },
+        {
+          "name": "Color Preset 14",
+          "dmxFrom": 53,
+          "dmxTo": 56
+        },
+        {
+          "name": "Color Preset 15",
+          "dmxFrom": 57,
+          "dmxTo": 60
+        },
+        {
+          "name": "Color Preset 16",
+          "dmxFrom": 61,
+          "dmxTo": 64
+        },
+        {
+          "name": "Color Preset 17",
+          "dmxFrom": 65,
+          "dmxTo": 68
+        },
+        {
+          "name": "Color Preset 18",
+          "dmxFrom": 69,
+          "dmxTo": 72
+        },
+        {
+          "name": "Color Preset 19",
+          "dmxFrom": 73,
+          "dmxTo": 76
+        },
+        {
+          "name": "Color Preset 20",
+          "dmxFrom": 77,
+          "dmxTo": 80
+        },
+        {
+          "name": "Color Preset 21",
+          "dmxFrom": 81,
+          "dmxTo": 84
+        },
+        {
+          "name": "Color Preset 22",
+          "dmxFrom": 85,
+          "dmxTo": 88
+        },
+        {
+          "name": "Color Preset 23",
+          "dmxFrom": 89,
+          "dmxTo": 92
+        },
+        {
+          "name": "Color Preset 24",
+          "dmxFrom": 93,
+          "dmxTo": 96
+        },
+        {
+          "name": "Color Preset 25",
+          "dmxFrom": 97,
+          "dmxTo": 100
+        },
+        {
+          "name": "Color Preset 26",
+          "dmxFrom": 101,
+          "dmxTo": 104
+        },
+        {
+          "name": "Color Preset 27",
+          "dmxFrom": 105,
+          "dmxTo": 108
+        },
+        {
+          "name": "Color Preset 28",
+          "dmxFrom": 109,
+          "dmxTo": 112
+        },
+        {
+          "name": "Color Preset 29",
+          "dmxFrom": 113,
+          "dmxTo": 116
+        },
+        {
+          "name": "Color Preset 30",
+          "dmxFrom": 117,
+          "dmxTo": 120
+        },
+        {
+          "name": "Color Preset 31",
+          "dmxFrom": 121,
+          "dmxTo": 124
+        },
+        {
+          "name": "Color Preset 32",
+          "dmxFrom": 125,
+          "dmxTo": 128
+        },
+        {
+          "name": "Color Preset 33",
+          "dmxFrom": 129,
+          "dmxTo": 132
+        },
+        {
+          "name": "Color Preset 34",
+          "dmxFrom": 133,
+          "dmxTo": 136
+        },
+        {
+          "name": "Color Preset 35",
+          "dmxFrom": 137,
+          "dmxTo": 140
+        },
+        {
+          "name": "Color Preset 36",
+          "dmxFrom": 141,
+          "dmxTo": 144
+        },
+        {
+          "name": "Color Preset 37",
+          "dmxFrom": 145,
+          "dmxTo": 148
+        },
+        {
+          "name": "Color Preset 38",
+          "dmxFrom": 149,
+          "dmxTo": 152
+        },
+        {
+          "name": "Color Preset 39",
+          "dmxFrom": 153,
+          "dmxTo": 156
+        },
+        {
+          "name": "Color Preset 40",
+          "dmxFrom": 157,
+          "dmxTo": 160
+        },
+        {
+          "name": "Color Preset 41",
+          "dmxFrom": 161,
+          "dmxTo": 164
+        },
+        {
+          "name": "Color Preset 42",
+          "dmxFrom": 165,
+          "dmxTo": 168
+        },
+        {
+          "name": "Color Preset 43",
+          "dmxFrom": 169,
+          "dmxTo": 172
+        },
+        {
+          "name": "Color Preset 44",
+          "dmxFrom": 173,
+          "dmxTo": 176
+        },
+        {
+          "name": "Color Preset 45",
+          "dmxFrom": 177,
+          "dmxTo": 180
+        },
+        {
+          "name": "Color Preset 46",
+          "dmxFrom": 181,
+          "dmxTo": 184
+        },
+        {
+          "name": "Color Preset 47",
+          "dmxFrom": 185,
+          "dmxTo": 188
+        },
+        {
+          "name": "Color Preset 48",
+          "dmxFrom": 189,
+          "dmxTo": 192
+        },
+        {
+          "name": "Color Preset 49",
+          "dmxFrom": 193,
+          "dmxTo": 196
+        },
+        {
+          "name": "Color Preset 50",
+          "dmxFrom": 197,
+          "dmxTo": 200
+        },
+        {
+          "name": "Color Preset 51",
+          "dmxFrom": 201,
+          "dmxTo": 204
+        },
+        {
+          "name": "Color Preset 52",
+          "dmxFrom": 205,
+          "dmxTo": 208
+        },
+        {
+          "name": "Color Preset 53",
+          "dmxFrom": 209,
+          "dmxTo": 212
+        },
+        {
+          "name": "Color Preset 54",
+          "dmxFrom": 213,
+          "dmxTo": 216
+        },
+        {
+          "name": "Color Preset 55",
+          "dmxFrom": 217,
+          "dmxTo": 220
+        },
+        {
+          "name": "Color Preset 56",
+          "dmxFrom": 221,
+          "dmxTo": 224
+        },
+        {
+          "name": "Color Preset 57",
+          "dmxFrom": 225,
+          "dmxTo": 228
+        },
+        {
+          "name": "Color Preset 58",
+          "dmxFrom": 229,
+          "dmxTo": 232
+        },
+        {
+          "name": "Color Preset 59",
+          "dmxFrom": 233,
+          "dmxTo": 236
+        },
+        {
+          "name": "Color Preset 60",
+          "dmxFrom": 237,
+          "dmxTo": 240
+        },
+        {
+          "name": "Color Preset 61",
+          "dmxFrom": 241,
+          "dmxTo": 244
+        },
+        {
+          "name": "Color Preset 62",
+          "dmxFrom": 245,
+          "dmxTo": 248
+        },
+        {
+          "name": "Color Preset 63",
+          "dmxFrom": 249,
+          "dmxTo": 252
+        },
+        {
+          "name": "Color Preset 64",
+          "dmxFrom": 253,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 64,
+        "dmxTo": 95
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 64,
+          "dmxTo": 95
+        },
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 31,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 32,
+          "dmxTo": 63
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 96,
+          "dmxTo": 127
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 160,
+          "dmxTo": 191
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 224,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "zoom",
+      "range": {
+        "ch": {
+          "coarse": 6
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    }
+  ]
+}

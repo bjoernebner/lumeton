@@ -1,0 +1,76 @@
+{
+  "formatVersion": 1,
+  "description": "Every light jumps to a random color. Random Step is the hue.",
+  "type": "color",
+  "nodes": [
+    {
+      "id": "7cc5bbff-de72-5978-9d5a-e5ec7c91e537",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "5c2fee3f-5d8e-51d1-8e1d-902168d8de0c",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 1,
+                "denominator": 4
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "05748d1f-0936-5c9a-a169-c77f2292f076",
+      "type": "Place",
+      "place": {
+        "form": "area"
+      }
+    },
+    {
+      "id": "8369e73d-813b-566b-b942-ece74c72b526",
+      "type": "RandomStep",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Hue roll per light",
+      "seed": 0,
+      "pins": {
+        "step": {
+          "wire": {
+            "node": "7cc5bbff-de72-5978-9d5a-e5ec7c91e537",
+            "result": "step"
+          }
+        },
+        "x": {
+          "wire": {
+            "node": "05748d1f-0936-5c9a-a169-c77f2292f076",
+            "result": "x"
+          }
+        },
+        "y": {
+          "wire": {
+            "node": "05748d1f-0936-5c9a-a169-c77f2292f076",
+            "result": "y"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "hue": {
+      "wire": {
+        "node": "8369e73d-813b-566b-b942-ece74c72b526",
+        "result": "out"
+      }
+    },
+    "saturation": {
+      "assign": {
+        "percent": 1.0
+      }
+    }
+  }
+}

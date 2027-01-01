@@ -1,0 +1,87 @@
+.segmented {
+  display: flex;
+  align-items: stretch;
+  height: var(--control-h);
+  gap: 1px;
+  padding: var(--ui-space-1);
+  overflow: hidden;
+  border-radius: var(--ui-radius-key);
+  background: var(--ui-panel-deep);
+}
+
+.segmented-option {
+  flex: 1 1 0;
+  min-width: 0;
+  padding: 0 var(--ui-space-2);
+  border-radius: var(--ui-radius-clip);
+  color: var(--ui-ink-muted);
+  font-size: var(--ui-fs-label);
+  line-height: var(--ui-lh-none);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.segmented-option:hover {
+  color: var(--ui-ink);
+  background: var(--ui-panel);
+}
+
+.segmented-option.is-selected {
+  color: var(--ui-ink);
+  background: var(--ui-panel-control);
+}
+
+.segmented-option:is(:focus-visible, [data-focus-visible]) {
+  outline-offset: -2px;
+  z-index: 1;
+}
+
+.segmented.is-disabled {
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--ui-panel-control);
+}
+
+.segmented-option:disabled {
+  background: transparent;
+  color: var(--ui-ink-faint);
+  cursor: default;
+}
+
+.segmented-option.is-selected:disabled {
+  background: var(--ui-panel);
+  color: var(--ui-ink-muted);
+}
+
+/* `form="key"`: as wide as its words, for use outside of a form. */
+.segmented.is-key {
+  flex: none;
+  height: 22px;
+  gap: 0;
+  padding: 0;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--ui-print-line);
+}
+
+.segmented.is-key .segmented-option {
+  flex: 0 0 auto;
+  padding: 0 9px;
+  border-radius: 0;
+  font-weight: var(--ui-fw-medium);
+}
+
+.segmented.is-key .segmented-option:hover {
+  background: transparent;
+  color: var(--ui-ink);
+}
+
+.segmented.is-key .segmented-option.is-selected,
+.segmented.is-key .segmented-option.is-selected:hover {
+  background: var(--ui-ink);
+  color: var(--ui-clip-ink);
+}
+
+.segmented.is-key .segmented-option:is(:focus-visible, [data-focus-visible]) {
+  outline: var(--ui-focus);
+  outline-offset: 2px;
+}

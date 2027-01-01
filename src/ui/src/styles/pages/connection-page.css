@@ -1,0 +1,20 @@
+.connection-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ui-space-7);
+  height: 100%;
+  color: var(--ui-ink-faint);
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+}
+
+.connection-page img {
+  height: 44px;
+}
+
+/* Keeps its line while empty, so the wordmark does not move. */
+.connection-page p {
+  min-height: 1lh;
+}

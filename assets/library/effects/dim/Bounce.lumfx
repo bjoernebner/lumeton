@@ -1,0 +1,124 @@
+{
+  "formatVersion": 1,
+  "description": "The window runs there and back. A Triangle moves the center of the Window.",
+  "type": "dim",
+  "nodes": [
+    {
+      "id": "c41db03c-e075-5728-9eff-53121c99ab0d",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "458c4d5c-982f-5ac7-b4a5-3d9e2cb041d8",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 2,
+                "denominator": 1
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "c7912de0-a275-588e-8dd2-ab2331bb6f0c",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "eddb281c-b277-5e2a-97d5-68c35b79d729",
+            "name": "Width",
+            "default": {
+              "percent": 0.3
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "65a461ef-11a5-5006-94fd-240e9e7228b2",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "3586d63d-f57a-5244-9790-9d8bcfdc932d",
+            "name": "Soft",
+            "default": {
+              "percent": 0.6
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "8ec9193e-dd12-5323-87a4-f115e6ee22cc",
+      "type": "Place",
+      "place": {
+        "form": "line"
+      }
+    },
+    {
+      "id": "045e5781-707a-52d9-9b6e-d2387e150b85",
+      "type": "Triangle",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "There and back",
+      "pins": {
+        "phase": {
+          "wire": {
+            "node": "c41db03c-e075-5728-9eff-53121c99ab0d",
+            "result": "phase"
+          }
+        }
+      }
+    },
+    {
+      "id": "6d79f9f1-9cb5-5ac2-bfd2-a22554903e9b",
+      "type": "Window",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "pins": {
+        "center": {
+          "wire": {
+            "node": "045e5781-707a-52d9-9b6e-d2387e150b85",
+            "result": "out"
+          }
+        },
+        "feather": {
+          "wire": {
+            "node": "65a461ef-11a5-5006-94fd-240e9e7228b2",
+            "result": "out"
+          }
+        },
+        "pos": {
+          "wire": {
+            "node": "8ec9193e-dd12-5323-87a4-f115e6ee22cc",
+            "result": "x"
+          }
+        },
+        "width": {
+          "wire": {
+            "node": "c7912de0-a275-588e-8dd2-ab2331bb6f0c",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "level": {
+      "wire": {
+        "node": "6d79f9f1-9cb5-5ac2-bfd2-a22554903e9b",
+        "result": "out"
+      }
+    }
+  }
+}

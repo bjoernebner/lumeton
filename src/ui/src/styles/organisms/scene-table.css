@@ -1,0 +1,132 @@
+.scene-table-frame {
+  display: flex;
+  width: max-content;
+}
+
+.scene-table-frame.is-empty {
+  flex-wrap: wrap;
+}
+
+.scene-table-frame.is-empty > .empty-state {
+  order: 3;
+  flex-basis: 100%;
+}
+
+.scene-table-scene {
+  cursor: pointer;
+}
+
+.scene-table-scene.is-selected {
+  box-shadow: inset 0 -2px 0 var(--ui-ink);
+}
+
+.scene-table-create.ghost-track {
+  flex: 0 0 128px;
+  align-items: flex-start;
+  height: auto;
+  min-height: 28px;
+  padding: 0 var(--ui-space-3);
+}
+
+.scene-table-create .ghost-track-label {
+  line-height: 26px;
+}
+
+.scene-table {
+  border-collapse: collapse;
+  font-size: var(--ui-fs-body);
+}
+
+.scene-table :is(th, td) {
+  height: 28px;
+  padding: 0 var(--ui-space-3);
+  border-bottom: 1px solid var(--ui-panel-deep);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.scene-table th {
+  color: var(--ui-ink-muted);
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+}
+
+.scene-table th.scene-table-channel {
+  width: 230px;
+}
+
+.scene-table :is(th, td):first-child {
+  padding-left: var(--ui-space-4);
+}
+
+.scene-table th.scene-table-scene {
+  width: 128px;
+  max-width: 128px;
+  color: var(--ui-ink);
+}
+
+.scene-table-scene .inline-edit {
+  font-size: inherit;
+}
+
+.scene-table-name {
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-2);
+}
+
+.scene-table-name.is-fixture {
+  padding-left: 28px;
+}
+
+.scene-table-name b {
+  font-family: var(--ui-font-mono);
+  font-weight: var(--ui-fw-regular);
+}
+
+.scene-table-name small {
+  color: var(--ui-ink-faint);
+  font-size: var(--ui-fs-figure-small);
+}
+
+.scene-table-count {
+  font-family: var(--ui-font-mono);
+}
+
+.scene-field {
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-3);
+  width: 116px;
+  height: var(--control-h);
+  padding: 0 var(--ui-space-3);
+  border: 1px solid var(--ui-panel-deep);
+  border-radius: var(--ui-radius-key);
+  background: var(--ui-panel-deep);
+  color: var(--ui-ink);
+  text-align: left;
+}
+
+.scene-field:hover {
+  border-color: var(--ui-ink-muted);
+}
+
+/* The field sends nothing. */
+.scene-field[data-empty]:not(:hover) {
+  border-color: var(--ui-panel-control);
+  background: transparent;
+}
+
+.scene-field-name {
+  flex: 1;
+}
+
+.scene-field-value {
+  color: var(--ui-ink-muted);
+  font-family: var(--ui-font-mono);
+  font-size: var(--ui-fs-figure-small);
+}
+
+.scene-field-various {
+  color: var(--ui-ink-muted);
+}

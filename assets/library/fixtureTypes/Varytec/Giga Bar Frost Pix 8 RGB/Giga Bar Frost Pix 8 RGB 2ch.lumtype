@@ -1,0 +1,81 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Varytec",
+  "parts": [],
+  "defaults": [
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 1
+      },
+      "settings": [
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 7,
+          "dark": true
+        },
+        {
+          "name": "Constant uni-colored pattern in red",
+          "dmxFrom": 8,
+          "dmxTo": 15,
+          "color": {
+            "hue": 0.024836602,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Constant uni-colored pattern in red and green",
+          "dmxFrom": 16,
+          "dmxTo": 23
+        },
+        {
+          "name": "Constant uni-colored pattern in green",
+          "dmxFrom": 24,
+          "dmxTo": 31,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Constant uni-colored pattern in blue and green",
+          "dmxFrom": 32,
+          "dmxTo": 39
+        },
+        {
+          "name": "Constant uni-colored pattern in blue",
+          "dmxFrom": 40,
+          "dmxTo": 47,
+          "color": {
+            "hue": 0.6354582,
+            "saturation": 0.9843137
+          }
+        },
+        {
+          "name": "Constant uni-colored pattern in blue and red",
+          "dmxFrom": 48,
+          "dmxTo": 55
+        },
+        {
+          "name": "Constant uni-colored pattern in red, green and blue",
+          "dmxFrom": 56,
+          "dmxTo": 63,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "virtualDimmer"
+    }
+  ]
+}

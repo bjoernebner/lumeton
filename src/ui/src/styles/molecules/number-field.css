@@ -1,0 +1,225 @@
+.number-field {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 3px;
+  width: 100%;
+  min-width: 0;
+  height: var(--control-h);
+  margin: 0;
+  /* 6px, so that `-12.50 m` and `60000 ms` fit into 78px. */
+  padding: 0 var(--ui-space-3);
+  border: 0;
+  border-radius: var(--ui-radius-key);
+  outline: none;
+  background: var(--ui-panel-deep);
+  color: var(--ui-ink);
+  font-family: var(--ui-font-mono);
+  font-size: var(--ui-fs-body);
+  font-weight: var(--ui-fw-regular);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  white-space: nowrap;
+  cursor: ns-resize;
+  touch-action: none;
+}
+
+.number-field:hover,
+.number-field:focus {
+  box-shadow: inset 0 0 0 1px var(--ui-ink-muted);
+}
+
+.number-field.is-dragged {
+  box-shadow: inset 0 0 0 1px var(--ui-ink);
+}
+
+/* A number that is too long is visibly cut off, never shown as a shorter one. */
+
+.number-field-unit {
+  flex: none;
+  color: var(--ui-ink-muted);
+  font-size: var(--ui-fs-figure-small);
+}
+
+/* As close as in a printed figure. */
+.number-field-unit.is-degree {
+  margin-left: -3px;
+  color: inherit;
+  font-size: inherit;
+}
+
+/* At the left edge, so it does not move with the number. */
+.number-field-swatch {
+  flex: none;
+  margin-right: auto;
+}
+
+.number-field-part-name + .number-field-swatch {
+  margin-left: var(--ui-space-2);
+}
+
+.number-field--part:has(.number-field-swatch) > .number-field-part-name {
+  margin-right: 0;
+}
+
+.number-field.is-typing {
+  box-shadow: inset 0 -1px 0 var(--ui-ink);
+  cursor: text;
+  user-select: text;
+}
+
+.number-field.is-locked {
+  cursor: default;
+}
+
+.number-field.is-locked:hover {
+  box-shadow: none;
+}
+
+/* For a library effect. */
+.number-field.is-read-only {
+  background: transparent;
+}
+
+.number-field.is-inactive {
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--ui-panel-control);
+  color: var(--ui-ink-faint);
+  cursor: default;
+}
+
+.number-field.is-inactive .number-field-unit {
+  color: var(--ui-ink-faint);
+}
+
+/* With room for a swatch and three digits, so the fields on a card have the same width. */
+.number-field--small {
+  width: auto;
+  min-width: 52px;
+  max-width: 88px;
+  height: 18px;
+  padding: 0 var(--ui-space-3);
+  font-size: var(--ui-fs-figure-small);
+}
+
+.number-field--small.is-typing .number-field-input {
+  width: auto;
+  field-sizing: content;
+}
+
+/* Several numbers in one field. */
+.number-field-group {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  height: var(--control-h);
+  border-radius: var(--ui-radius-key);
+  background: var(--ui-panel-deep);
+}
+
+.number-field--part {
+  flex: 1 1 0;
+  width: 0;
+  /* More room before the name than after the number, so it is clear which belong together. */
+  padding: 0 5px 0 var(--ui-space-3);
+  border-radius: 0;
+  background: transparent;
+}
+
+.number-field--part:first-child {
+  border-radius: var(--ui-radius-key) 0 0 var(--ui-radius-key);
+}
+
+.number-field--part:last-child {
+  padding-right: var(--ui-space-3);
+  border-radius: 0 var(--ui-radius-key) var(--ui-radius-key) 0;
+}
+
+/* Enough room for `65535` twice. */
+.number-field-group.is-from-to > .number-field--part {
+  gap: 1px;
+  padding-left: 3px;
+}
+
+.number-field-group.is-from-to > :first-child {
+  flex-basis: 21px;
+  padding-right: var(--ui-space-1);
+}
+
+.number-field-group.is-from-to > .number-field--part:last-child {
+  padding-left: var(--ui-space-2);
+}
+
+.number-field-part-name {
+  flex: none;
+  margin-right: auto;
+  color: var(--ui-ink-faint);
+  font-family: var(--ui-font);
+  font-size: var(--ui-fs-label);
+}
+
+/* Follows from the other numbers. */
+.number-field--part.is-read-only {
+  color: var(--ui-ink-faint);
+  cursor: default;
+}
+
+.number-field--part.is-read-only:hover {
+  box-shadow: -1px 0 0 var(--ui-print-line);
+}
+
+/* A result of the check that is not applied yet. */
+.number-field-group.is-found {
+  box-shadow: inset 0 0 0 1px var(--ui-ink);
+}
+
+.number-field-group.is-found .number-field--part.is-read-only {
+  color: var(--ui-ink);
+}
+
+/* A number that may be empty, e.g. a fine byte. */
+.number-field--part.is-text-part {
+  cursor: text;
+}
+
+.number-field-input {
+  flex: 1;
+  width: 0;
+  min-width: 0;
+  height: 100%;
+  letter-spacing: inherit;
+  text-align: inherit;
+}
+
+.number-field--part + .number-field--part {
+  box-shadow: -1px 0 0 var(--ui-print-line);
+}
+
+.number-field--part + .number-field--part:hover,
+.number-field--part + .number-field--part:focus {
+  box-shadow: inset 0 0 0 1px var(--ui-ink-muted);
+}
+
+.number-field--part:is(.is-typing, .is-text-part):focus-within {
+  box-shadow: inset 0 -1px 0 var(--ui-ink);
+}
+
+.number-field--part + .number-field--part.is-dragged {
+  box-shadow: inset 0 0 0 1px var(--ui-ink);
+}
+
+/* Cannot be typed now, e.g. a micro byte without a fine byte. */
+.number-field--part.is-text-part.is-inactive,
+.number-field--part + .number-field--part.is-text-part.is-inactive:hover {
+  background: var(--ui-panel);
+  box-shadow: inset 0 0 0 1px var(--ui-panel-control);
+  cursor: default;
+}
+
+.number-field--part.is-text-part.is-inactive .number-field-input {
+  cursor: default;
+}
+
+.number-field-input::placeholder {
+  color: var(--ui-ink-faint);
+}

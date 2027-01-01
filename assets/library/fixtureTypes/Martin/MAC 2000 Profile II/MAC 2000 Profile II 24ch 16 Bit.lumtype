@@ -1,0 +1,371 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Martin",
+  "parts": [],
+  "defaults": [
+    34,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    128,
+    0,
+    128,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 19,
+            "fine": 20
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -270.0,
+        "toDeg": 270.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 21,
+            "fine": 22
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -133.5,
+        "toDeg": 133.5
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorMixer",
+      "colorSpace": "cmy",
+      "ranges": {
+        "cyan": {
+          "ch": {
+            "coarse": 3
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "magenta": {
+          "ch": {
+            "coarse": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "yellow": {
+          "ch": {
+            "coarse": 5
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 72,
+        "dmxTo": 50
+      },
+      "settings": [
+        {
+          "name": "Shutter closed",
+          "dmxFrom": 0,
+          "dmxTo": 19,
+          "dark": true
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 20,
+          "dmxTo": 49
+        },
+        {
+          "name": "Shutter open, lamp power reduced (MAC 2000 E only)",
+          "dmxFrom": 73,
+          "dmxTo": 79
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 120,
+          "dmxTo": 127
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 188,
+          "dmxTo": 190
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 203,
+          "dmxTo": 207
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 218,
+          "dmxTo": 227
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 238,
+          "dmxTo": 247
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 7
+        },
+        "dmxFrom": 161,
+        "dmxTo": 171
+      },
+      "settings": [
+        {
+          "name": "Position 7 (Dots)",
+          "dmxFrom": 161,
+          "dmxTo": 163,
+          "image": "a7812bb1aa189781f55c0bb0914edf9b573043cad9159c0823cbbbe1e25aaad3"
+        },
+        {
+          "name": "Position 6 (Highways)",
+          "dmxFrom": 164,
+          "dmxTo": 167,
+          "image": "58769c370f92ae12f02d58327b9b54fe5a6dbf96ebed30a1bb1d176c4b6b207d"
+        },
+        {
+          "name": "Position 5 (Triple Cone)",
+          "dmxFrom": 168,
+          "dmxTo": 171,
+          "image": "3b87972e121c315cbb8dc8b12f370c1abe204a86f5288b33a9add92f943692c7"
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 188,
+          "dmxTo": 191
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 8
+        },
+        "dmxFrom": 0,
+        "dmxTo": 59
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 9
+        },
+        {
+          "name": "Indexed rotation Gobo 1 (Jet Fan)",
+          "dmxFrom": 10,
+          "dmxTo": 14,
+          "image": "9b8d3dedd6136aecf527c1cb256ad9deb0f83139be3aa674a672689b9c26df1b"
+        },
+        {
+          "name": "Indexed rotation Gobo 2 (Pipe Dreams)",
+          "dmxFrom": 15,
+          "dmxTo": 19,
+          "image": "b26d532d195eb7ca03d3423951b7a759774da600ecd5976e55667fb045536f74"
+        },
+        {
+          "name": "Indexed rotation Gobo 3 (Double Worms)",
+          "dmxFrom": 20,
+          "dmxTo": 24,
+          "image": "56ca63bce4347c8025903ba2861c46849b3b5d118401a7c6e3eb6ba2619a5429"
+        },
+        {
+          "name": "Indexed rotation Gobo 4 (Inverted King Star)",
+          "dmxFrom": 25,
+          "dmxTo": 29,
+          "image": "4b375c5e5694591763836fce6dce51a3ac0f67e0d7255b29d696b274a4616e18"
+        },
+        {
+          "name": "Indexed rotation Gobo 5 (Limbo)",
+          "dmxFrom": 30,
+          "dmxTo": 34,
+          "image": "3befd7185a883c2d320dac66d723be52d7f94dbc90a7ebdaee41569d803570d4"
+        },
+        {
+          "name": "Continuous rotation Gobo 1",
+          "dmxFrom": 35,
+          "dmxTo": 39,
+          "image": "9b8d3dedd6136aecf527c1cb256ad9deb0f83139be3aa674a672689b9c26df1b"
+        },
+        {
+          "name": "Continuous rotation Gobo 2",
+          "dmxFrom": 40,
+          "dmxTo": 44,
+          "image": "b26d532d195eb7ca03d3423951b7a759774da600ecd5976e55667fb045536f74"
+        },
+        {
+          "name": "Continuous rotation Gobo 3",
+          "dmxFrom": 45,
+          "dmxTo": 49,
+          "image": "56ca63bce4347c8025903ba2861c46849b3b5d118401a7c6e3eb6ba2619a5429"
+        },
+        {
+          "name": "Continuous rotation Gobo 4",
+          "dmxFrom": 50,
+          "dmxTo": 54,
+          "image": "4b375c5e5694591763836fce6dce51a3ac0f67e0d7255b29d696b274a4616e18"
+        },
+        {
+          "name": "Continuous rotation Gobo 5",
+          "dmxFrom": 55,
+          "dmxTo": 59,
+          "image": "3befd7185a883c2d320dac66d723be52d7f94dbc90a7ebdaee41569d803570d4"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 11
+        },
+        "dmxFrom": 0,
+        "dmxTo": 59
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 9
+        },
+        {
+          "name": "Indexed rotation Gobo 1 (Limbo Donut)",
+          "dmxFrom": 10,
+          "dmxTo": 14,
+          "image": "86c192a948d5596ed25e43b0c00f99ab056c5011678ec513fa4b2c360bf6845e"
+        },
+        {
+          "name": "Indexed rotation Gobo 2 (Triangle Cones)",
+          "dmxFrom": 15,
+          "dmxTo": 19,
+          "image": "9dfce1b09ce8a75f4da1e8ac4a88e2c90386868a0291bcf87155f306e6b5cef0"
+        },
+        {
+          "name": "Indexed rotation Gobo 3 (Congo Star)",
+          "dmxFrom": 20,
+          "dmxTo": 24,
+          "image": "5bfe24632c1be24e7c0749f943b4889930a9196bb75988d8ca23fa5db1994d6a"
+        },
+        {
+          "name": "Indexed rotation Gobo 4 (Space Sun)",
+          "dmxFrom": 25,
+          "dmxTo": 29,
+          "image": "ebe8613b195b9b7f3fedc54562aa82d7ee3d3424191c9ca8cc9d67854e3c4850"
+        },
+        {
+          "name": "Indexed rotation Gobo 5 (Waves)",
+          "dmxFrom": 30,
+          "dmxTo": 34,
+          "image": "ea92083cee2948adbcac27e81f27b8186fbf82d6493610906ea57e7c760ea04d"
+        },
+        {
+          "name": "Continuous rotation Gobo 1",
+          "dmxFrom": 35,
+          "dmxTo": 39,
+          "image": "86c192a948d5596ed25e43b0c00f99ab056c5011678ec513fa4b2c360bf6845e"
+        },
+        {
+          "name": "Continuous rotation Gobo 2",
+          "dmxFrom": 40,
+          "dmxTo": 44,
+          "image": "9dfce1b09ce8a75f4da1e8ac4a88e2c90386868a0291bcf87155f306e6b5cef0"
+        },
+        {
+          "name": "Continuous rotation Gobo 3",
+          "dmxFrom": 45,
+          "dmxTo": 49,
+          "image": "5bfe24632c1be24e7c0749f943b4889930a9196bb75988d8ca23fa5db1994d6a"
+        },
+        {
+          "name": "Continuous rotation Gobo 4",
+          "dmxFrom": 50,
+          "dmxTo": 54,
+          "image": "ebe8613b195b9b7f3fedc54562aa82d7ee3d3424191c9ca8cc9d67854e3c4850"
+        },
+        {
+          "name": "Continuous rotation Gobo 5",
+          "dmxFrom": 55,
+          "dmxTo": 59,
+          "image": "ea92083cee2948adbcac27e81f27b8186fbf82d6493610906ea57e7c760ea04d"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000008",
+      "kind": "focus",
+      "range": {
+        "ch": {
+          "coarse": 17
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000009",
+      "kind": "zoom",
+      "range": {
+        "ch": {
+          "coarse": 18
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    }
+  ]
+}

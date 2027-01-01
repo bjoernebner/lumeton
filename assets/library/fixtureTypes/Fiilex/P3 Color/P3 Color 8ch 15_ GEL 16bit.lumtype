@@ -1,0 +1,245 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Fiilex",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1,
+          "fine": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 65535
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 3
+      },
+      "settings": [
+        {
+          "name": "Bastard Amber",
+          "dmxFrom": 10,
+          "dmxTo": 19,
+          "color": {
+            "hue": 0.06989247,
+            "saturation": 0.48627448
+          }
+        },
+        {
+          "name": "Straw",
+          "dmxFrom": 20,
+          "dmxTo": 29,
+          "color": {
+            "hue": 0.09666667,
+            "saturation": 0.58823526
+          }
+        },
+        {
+          "name": "Light Amber",
+          "dmxFrom": 30,
+          "dmxTo": 39,
+          "color": {
+            "hue": 0.10483872,
+            "saturation": 0.7294117
+          }
+        },
+        {
+          "name": "Light Flame",
+          "dmxFrom": 40,
+          "dmxTo": 49,
+          "color": {
+            "hue": 0.021929825,
+            "saturation": 0.89411765
+          }
+        },
+        {
+          "name": "Golden Amber",
+          "dmxFrom": 50,
+          "dmxTo": 59,
+          "color": {
+            "hue": 0.061497327,
+            "saturation": 0.73333335
+          }
+        },
+        {
+          "name": "Light Red",
+          "dmxFrom": 60,
+          "dmxTo": 69,
+          "color": {
+            "hue": 0.026241133,
+            "saturation": 0.92156863
+          }
+        },
+        {
+          "name": "No Color Pink",
+          "dmxFrom": 70,
+          "dmxTo": 79,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.3333333
+          }
+        },
+        {
+          "name": "Middle Rose",
+          "dmxFrom": 80,
+          "dmxTo": 89,
+          "color": {
+            "hue": 0.99,
+            "saturation": 0.39215684
+          }
+        },
+        {
+          "name": "Light Rose Purple",
+          "dmxFrom": 90,
+          "dmxTo": 99,
+          "color": {
+            "hue": 0.8820755,
+            "saturation": 0.41568625
+          }
+        },
+        {
+          "name": "Surprise Pink",
+          "dmxFrom": 100,
+          "dmxTo": 109,
+          "color": {
+            "hue": 0.75595236,
+            "saturation": 0.21960783
+          }
+        },
+        {
+          "name": "No Color Blue",
+          "dmxFrom": 110,
+          "dmxTo": 119,
+          "color": {
+            "hue": 0.5620915,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Daylight Blue",
+          "dmxFrom": 120,
+          "dmxTo": 129,
+          "color": {
+            "hue": 0.53986925,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Primary Blue",
+          "dmxFrom": 130,
+          "dmxTo": 139,
+          "color": {
+            "hue": 0.5354839,
+            "saturation": 0.60784316
+          }
+        },
+        {
+          "name": "Moss Green",
+          "dmxFrom": 140,
+          "dmxTo": 149,
+          "color": {
+            "hue": 0.254491,
+            "saturation": 0.654902
+          }
+        },
+        {
+          "name": "Blue Green",
+          "dmxFrom": 150,
+          "dmxTo": 159,
+          "color": {
+            "hue": 0.10964912,
+            "saturation": 0.2980392
+          }
+        },
+        {
+          "name": "Gel 1",
+          "dmxFrom": 160,
+          "dmxTo": 169
+        },
+        {
+          "name": "Gel 2",
+          "dmxFrom": 170,
+          "dmxTo": 179
+        },
+        {
+          "name": "Gel 3",
+          "dmxFrom": 180,
+          "dmxTo": 189
+        },
+        {
+          "name": "Gel 4",
+          "dmxFrom": 190,
+          "dmxTo": 199
+        },
+        {
+          "name": "Gel 5",
+          "dmxFrom": 200,
+          "dmxTo": 209
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorTemperature",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "3200K",
+          "dmxFrom": 0,
+          "dmxTo": 99
+        },
+        {
+          "name": "6500K",
+          "dmxFrom": 100,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 7
+        },
+        "dmxFrom": 10,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 10,
+          "dmxTo": 255
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 9
+        }
+      ]
+    }
+  ]
+}

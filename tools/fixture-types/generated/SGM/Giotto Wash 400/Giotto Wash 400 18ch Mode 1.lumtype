@@ -1,0 +1,203 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "SGM",
+  "parts": [],
+  "defaults": [
+    128,
+    0,
+    128,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    247,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1,
+            "fine": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -270.0,
+        "toDeg": 270.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 3,
+            "fine": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -135.0,
+        "toDeg": 135.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 9
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorMixer",
+      "colorSpace": "cmy",
+      "ranges": {
+        "cyan": {
+          "ch": {
+            "coarse": 6
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "magenta": {
+          "ch": {
+            "coarse": 7
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "yellow": {
+          "ch": {
+            "coarse": 8
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "colorTemperature",
+      "range": {
+        "ch": {
+          "coarse": 14
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 10
+        },
+        "dmxFrom": 18,
+        "dmxTo": 238
+      },
+      "settings": [
+        {
+          "name": "Strobe 1.80 Hz",
+          "dmxFrom": 18,
+          "dmxTo": 36
+        },
+        {
+          "name": "Strobe 2.00 Hz",
+          "dmxFrom": 37,
+          "dmxTo": 54
+        },
+        {
+          "name": "Strobe 2.42 Hz",
+          "dmxFrom": 55,
+          "dmxTo": 73
+        },
+        {
+          "name": "Strobe 2.90 Hz",
+          "dmxFrom": 74,
+          "dmxTo": 91
+        },
+        {
+          "name": "Strobe 3.46 Hz",
+          "dmxFrom": 92,
+          "dmxTo": 110
+        },
+        {
+          "name": "Strobe 4.15 Hz",
+          "dmxFrom": 111,
+          "dmxTo": 128
+        },
+        {
+          "name": "Strobe 4.89 Hz",
+          "dmxFrom": 129,
+          "dmxTo": 147
+        },
+        {
+          "name": "Strobe 5.93 Hz",
+          "dmxFrom": 148,
+          "dmxTo": 165
+        },
+        {
+          "name": "Strobe 6.91 Hz",
+          "dmxFrom": 166,
+          "dmxTo": 183
+        },
+        {
+          "name": "Strobe 8.29 Hz",
+          "dmxFrom": 184,
+          "dmxTo": 202
+        },
+        {
+          "name": "Strobe 9.95 Hz",
+          "dmxFrom": 203,
+          "dmxTo": 220
+        },
+        {
+          "name": "Strobe 11.83 Hz",
+          "dmxFrom": 221,
+          "dmxTo": 238
+        },
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 17,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 239,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "zoom",
+      "range": {
+        "ch": {
+          "coarse": 11
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    }
+  ]
+}

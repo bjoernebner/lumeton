@@ -1,0 +1,36 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "BeamZ",
+  "parts": [],
+  "defaults": [
+    90,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 90,
+        "dmxTo": 129
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 180,
+        "dmxTo": 255
+      },
+      "settings": []
+    }
+  ]
+}

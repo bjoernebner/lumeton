@@ -1,0 +1,133 @@
+.type-tree {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden auto;
+  /* Without it the column `ch` would jump when a part is folded. */
+  scrollbar-gutter: stable;
+  background: var(--ui-panel);
+}
+
+/* The rows are subgrids, so the column `ch` is as wide as its widest entry. */
+.type-tree-rows {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content;
+}
+
+.type-tree-row {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: subgrid;
+  align-items: center;
+  height: 26px;
+  border-bottom: 1px solid var(--ui-panel-deep);
+  font-size: var(--ui-fs-body);
+  cursor: pointer;
+}
+
+.type-tree-row:hover {
+  background: var(--ui-panel-raised);
+}
+
+.type-tree-row.is-selected {
+  background: var(--ui-panel-control);
+}
+
+.type-tree-row.is-drop {
+  outline: 2px solid var(--ui-ink);
+  outline-offset: -2px;
+}
+
+.type-tree-head {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  height: 28px;
+  background: var(--ui-panel);
+  color: var(--ui-ink-faint);
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+  cursor: default;
+}
+
+.type-tree-head:hover {
+  background: var(--ui-panel);
+}
+
+.type-tree-head-name {
+  margin-left: var(--ui-space-4);
+  padding-left: 20px;
+}
+
+.type-tree-head-channels,
+.type-tree-channels {
+  padding: 0 var(--ui-space-6) 0 var(--ui-space-7);
+  text-align: right;
+}
+
+.type-tree-channels {
+  color: var(--ui-ink-muted);
+  font-family: var(--ui-font-mono);
+  font-size: var(--ui-fs-figure-small);
+}
+
+.type-tree-name {
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-3);
+  min-width: 0;
+  margin-left: var(--ui-space-4);
+  overflow: hidden;
+}
+
+.type-tree-name .inline-edit {
+  font-weight: inherit;
+}
+
+.type-tree > .empty-state {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+
+.type-tree-create {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: subgrid;
+  align-items: center;
+  height: 26px;
+  margin: var(--ui-space-3) 0;
+  border: 1px dashed var(--ui-print-line);
+}
+
+.type-tree-create-keys {
+  grid-column: 1 / -1;
+  padding-left: var(--ui-space-6);
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-7);
+  height: 100%;
+}
+
+.type-tree-create:hover {
+  border-color: var(--ui-ink-muted);
+}
+
+.type-tree-create-key {
+  height: 100%;
+  color: var(--ui-ink-faint);
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+}
+
+.type-tree-create-key:hover {
+  color: var(--ui-ink);
+}
+
+.select-input-option .warning-mark {
+  margin-right: var(--ui-space-2);
+}

@@ -1,0 +1,129 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Chauvet",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "custom",
+      "name": "Laser",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Off",
+          "dmxFrom": 0,
+          "dmxTo": 4
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 5,
+          "dmxTo": 28
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 29,
+          "dmxTo": 56
+        },
+        {
+          "name": "Red & Green",
+          "dmxFrom": 57,
+          "dmxTo": 84
+        },
+        {
+          "name": "Green strobing",
+          "dmxFrom": 85,
+          "dmxTo": 112
+        },
+        {
+          "name": "Red strobing",
+          "dmxFrom": 113,
+          "dmxTo": 140
+        },
+        {
+          "name": "Red on & Green strobing",
+          "dmxFrom": 141,
+          "dmxTo": 168
+        },
+        {
+          "name": "Green on & Red strobing",
+          "dmxFrom": 169,
+          "dmxTo": 197
+        },
+        {
+          "name": "Red & Green strobing",
+          "dmxFrom": 198,
+          "dmxTo": 224
+        },
+        {
+          "name": "Red & green (alternate strobing)",
+          "dmxFrom": 225,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "custom",
+      "name": "Rotation",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Stop",
+          "dmxFrom": 0,
+          "dmxTo": 4
+        },
+        {
+          "name": "Clockwise",
+          "dmxFrom": 5,
+          "dmxTo": 127
+        },
+        {
+          "name": "Stop",
+          "dmxFrom": 128,
+          "dmxTo": 133
+        },
+        {
+          "name": "Counterclockwise",
+          "dmxFrom": 134,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 5,
+        "dmxTo": 254
+      },
+      "settings": [
+        {
+          "name": "No function",
+          "dmxFrom": 0,
+          "dmxTo": 4
+        }
+      ]
+    }
+  ]
+}

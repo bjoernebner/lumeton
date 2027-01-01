@@ -1,0 +1,88 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "BeamZ",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 3
+      },
+      "settings": [
+        {
+          "name": "Red",
+          "dmxFrom": 10,
+          "dmxTo": 19,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 20,
+          "dmxTo": 29,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 30,
+          "dmxTo": 39,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "White",
+          "dmxFrom": 40,
+          "dmxTo": 49,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Red + Green",
+          "dmxFrom": 50,
+          "dmxTo": 59
+        },
+        {
+          "name": "Green + Blue",
+          "dmxFrom": 60,
+          "dmxTo": 69
+        },
+        {
+          "name": "Blue + White",
+          "dmxFrom": 70,
+          "dmxTo": 79
+        },
+        {
+          "name": "Red + White",
+          "dmxFrom": 80,
+          "dmxTo": 89
+        },
+        {
+          "name": "Red + Blue",
+          "dmxFrom": 90,
+          "dmxTo": 99
+        },
+        {
+          "name": "Green + White",
+          "dmxFrom": 100,
+          "dmxTo": 109
+        }
+      ]
+    }
+  ]
+}

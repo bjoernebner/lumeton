@@ -1,0 +1,125 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Mac Mah",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 5
+        },
+        "dmxFrom": 5,
+        "dmxTo": 253
+      },
+      "settings": [
+        {
+          "name": "Nothing",
+          "dmxFrom": 0,
+          "dmxTo": 4
+        },
+        {
+          "name": "Full intensity",
+          "dmxFrom": 254,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 11
+        },
+        "dmxFrom": 5,
+        "dmxTo": 253
+      },
+      "settings": [
+        {
+          "name": "Nothing",
+          "dmxFrom": 0,
+          "dmxTo": 4
+        },
+        {
+          "name": "Full intensity",
+          "dmxFrom": 254,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 17
+        },
+        "dmxFrom": 5,
+        "dmxTo": 253
+      },
+      "settings": [
+        {
+          "name": "Nothing",
+          "dmxFrom": 0,
+          "dmxTo": 4
+        },
+        {
+          "name": "Full intensity",
+          "dmxFrom": 254,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 23
+        },
+        "dmxFrom": 5,
+        "dmxTo": 253
+      },
+      "settings": [
+        {
+          "name": "Nothing",
+          "dmxFrom": 0,
+          "dmxTo": 4
+        },
+        {
+          "name": "Full intensity",
+          "dmxFrom": 254,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

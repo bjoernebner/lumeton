@@ -1,0 +1,155 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Chauvet",
+  "parts": [],
+  "defaults": [
+    128,
+    128,
+    247,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -270.0,
+        "toDeg": 270.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -135.0,
+        "toDeg": 135.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "white": {
+          "ch": {
+            "coarse": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "virtualDimmer"
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 16,
+        "dmxTo": 239
+      },
+      "settings": [
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 7,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 240,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 6
+        },
+        "dmxFrom": 0,
+        "dmxTo": 127
+      },
+      "settings": [
+        {
+          "name": "Round",
+          "dmxFrom": 0,
+          "dmxTo": 12
+        },
+        {
+          "name": "Lightning",
+          "dmxFrom": 13,
+          "dmxTo": 25,
+          "image": "4f369b8a5809aacac7300d8c5b9f2c47b73ab5f69b0c82c1a4d5b73077c99dc1"
+        },
+        {
+          "name": "Ring (approx)",
+          "dmxFrom": 26,
+          "dmxTo": 38,
+          "image": "27c8ce14486ef789b2caed6c8cb4227a626d9df8f1cdfaf81ce10ee8c48023a0"
+        },
+        {
+          "name": "Rose (approx)",
+          "dmxFrom": 39,
+          "dmxTo": 51,
+          "image": "840a38545582b5fa06a24d04c036a4888d126ccb049a05c9f6117820b5d65265"
+        },
+        {
+          "name": "Lace",
+          "dmxFrom": 52,
+          "dmxTo": 64,
+          "image": "9371bbc46bd4501f533da03366947b8d2b23e7bd3fb3634a9c3177e90175c0d2"
+        },
+        {
+          "name": "Dots",
+          "dmxFrom": 65,
+          "dmxTo": 77,
+          "image": "c6ae0af9386ef0b75ee343b28217b9a90b676162682c36eaf997fe82b7f52020"
+        },
+        {
+          "name": "Flower (approx)",
+          "dmxFrom": 78,
+          "dmxTo": 90,
+          "image": "045a9244b4d14a9e82e9519af4f22bb567920e50aae0174e5ee9941dafb0f93e"
+        },
+        {
+          "name": "Celtic",
+          "dmxFrom": 91,
+          "dmxTo": 103,
+          "image": "c3cec8f6056c6fb5df537feae875851ce37d1035fe0794a19fc555a024d43503"
+        },
+        {
+          "name": "Spinner (approx)",
+          "dmxFrom": 104,
+          "dmxTo": 116,
+          "image": "318b3404261c655b6a2095e75ac9569cb62e527207ee8165c663d6014d281f90"
+        },
+        {
+          "name": "Shards (approx)",
+          "dmxFrom": 117,
+          "dmxTo": 127,
+          "image": "07c92101ee0e4c569e78dfc8c99e8e8919a70473595b9972cc398f91f332d526"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+/* The field for typing has the same width as the figure. */
+.readout-field {
+  flex: none;
+  display: inline-flex;
+  align-items: baseline;
+  justify-content: flex-end;
+  gap: var(--ui-space-2);
+  height: 22px;
+  padding: var(--ui-space-1) var(--ui-space-1) 0;
+  border-radius: var(--ui-radius-clip);
+  color: var(--ui-ink);
+  white-space: nowrap;
+  cursor: text;
+  transition: background var(--ui-snap);
+}
+
+.readout-field:hover {
+  background: var(--ui-panel);
+}
+
+/* Wide enough for `240.0 bpm` and `99/16`. */
+.readout-field.transport-tempo {
+  width: 88px;
+}
+
+/* As wide as the widest word, so the figures stand still when the source changes. */
+.transport-tempo .readout-field-unit {
+  width: 23px;
+  text-align: left;
+}
+
+.readout-field.transport-meter {
+  width: 60px;
+  justify-content: center;
+}
+
+.readout-field-value {
+  font-family: var(--ui-font-mono);
+  font-size: var(--ui-fs-readout);
+  font-weight: var(--ui-fw-medium);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+  line-height: var(--ui-lh-none);
+}
+
+.readout-field-unit {
+  font-size: var(--ui-fs-figure-small);
+  color: var(--ui-ink-faint);
+}
+
+.readout-field.is-editing {
+  --control-h: 22px;
+  padding: 0;
+}
+
+.readout-field.is-editing :is(.value-field, .number-field) {
+  width: 100%;
+  border-radius: var(--ui-radius-clip);
+  font-size: var(--ui-fs-body);
+  text-align: center;
+}
+
+/* The tempo of the MIDI clock or of taps. */
+.readout-field.is-read-only {
+  cursor: default;
+}
+
+.readout-field.is-read-only:hover {
+  background: transparent;
+}
+
+.readout-field.is-read-only .readout-field-value {
+  color: var(--ui-ink-muted);
+}

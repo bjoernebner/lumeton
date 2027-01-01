@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Chauvet",
+  "parts": [],
+  "defaults": [
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "onOff",
+      "ch": {
+        "coarse": 1
+      },
+      "settings": [
+        {
+          "name": "Slow <-> fast/No function",
+          "dmxFrom": 0,
+          "dmxTo": 42,
+          "dark": true
+        },
+        {
+          "name": "Slow <-> fast/Blinder (requires ch. 2 to be at DMX value 000)",
+          "dmxFrom": 43,
+          "dmxTo": 211
+        }
+      ]
+    }
+  ]
+}

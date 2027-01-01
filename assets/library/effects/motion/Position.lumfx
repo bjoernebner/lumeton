@@ -1,0 +1,60 @@
+{
+  "formatVersion": 1,
+  "description": "All heads aim at one point. Pan and Tilt feed the Output.",
+  "type": "motion",
+  "nodes": [
+    {
+      "id": "82dfe02d-404c-5d79-b587-75ecbf12bc96",
+      "type": "Control",
+      "control": {
+        "kind": "motion",
+        "parameters": [
+          {
+            "id": "aa8ce883-4a49-5a09-8c64-496f346d8c2a",
+            "name": "Pan",
+            "default": {
+              "percent": 0.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "77d5b66e-d61f-5154-81ad-d732db9d4b0a",
+      "type": "Control",
+      "control": {
+        "kind": "motion",
+        "parameters": [
+          {
+            "id": "875b629a-2714-5b4c-9cad-99ee2822d30a",
+            "name": "Tilt",
+            "default": {
+              "percent": 0.4
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "27604467-43f1-56da-8824-c49d4ec85720",
+      "type": "Place",
+      "place": {
+        "form": "point"
+      }
+    }
+  ],
+  "output": {
+    "pan": {
+      "wire": {
+        "node": "82dfe02d-404c-5d79-b587-75ecbf12bc96",
+        "result": "out"
+      }
+    },
+    "tilt": {
+      "wire": {
+        "node": "77d5b66e-d61f-5154-81ad-d732db9d4b0a",
+        "result": "out"
+      }
+    }
+  }
+}

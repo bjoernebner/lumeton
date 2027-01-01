@@ -1,0 +1,139 @@
+.browser-row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-1);
+  padding: 0 var(--ui-space-2) 0 0;
+  min-height: 24px;
+}
+
+.browser-row.draggable .browser-row-main {
+  cursor: grab;
+}
+
+.browser-row-main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-3);
+  padding: 3px var(--ui-space-4);
+  font-size: var(--ui-fs-body);
+  color: var(--ui-ink-muted);
+  /* A whole number of pixels, or the text blurs. */
+  line-height: 16px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.browser-row-main:hover {
+  color: var(--ui-ink);
+}
+
+.browser-row-main:disabled,
+.browser-row.select-disabled .browser-row-main {
+  cursor: default;
+  opacity: 0.55;
+}
+
+.browser-row-main:disabled:hover,
+.browser-row.select-disabled .browser-row-main:hover {
+  color: var(--ui-ink-muted);
+}
+
+.browser-row-main.selected {
+  color: var(--ui-ink);
+}
+
+.browser-row-leading {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ui-space-2);
+  flex-shrink: 0;
+  color: var(--ui-ink-faint);
+}
+
+.browser-row-label {
+  font-size: var(--ui-fs-body);
+  font-weight: var(--ui-fw-medium);
+}
+
+.browser-row-figure {
+  flex: none;
+  margin-left: auto;
+  padding-left: var(--ui-space-3);
+  font-family: var(--ui-font-mono);
+  font-size: var(--ui-fs-figure-small);
+  color: var(--ui-ink-faint);
+  white-space: nowrap;
+}
+
+.browser-row.selected .browser-row-figure,
+.browser-row:hover .browser-row-figure {
+  color: var(--ui-ink-muted);
+}
+
+/* The result of the fixture check colors the whole row, except for a warning. */
+.browser-row-main.is-check-ok,
+.browser-row-main.is-check-ok :not(.warning-mark, .warning-mark *) {
+  color: var(--ui-accent-green);
+}
+
+.browser-row-main.is-check-not-in-order,
+.browser-row-main.is-check-not-in-order :not(.warning-mark, .warning-mark *) {
+  color: var(--ui-accent-amber);
+}
+
+/* Marks the open object. The background is only for the selection. */
+.browser-row.is-place::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(-1 * var(--ui-space-4));
+  width: 4px;
+  background: var(--ui-ink);
+}
+
+.browser-row:is(.is-place, .selected) .browser-row-label {
+  color: var(--ui-ink);
+}
+
+li.is-faded .browser-row:not(.selected) .browser-row-label {
+  color: var(--ui-ink-faint);
+}
+
+.browser-row-warning {
+  display: inline-flex;
+  flex: none;
+  margin-right: auto;
+  margin-left: var(--ui-space-2);
+}
+
+.browser-row-main > .inline-edit {
+  margin-block: -3px;
+}
+
+.browser-row:hover,
+.browser-row.selected,
+.tree-node-row:hover {
+  background: var(--ui-panel-control);
+}
+
+/* The folder or manufacturer of a search hit. It is shortened before the name. */
+.browser-row-where {
+  flex: 1 1 0;
+  padding-left: var(--ui-space-3);
+  text-align: right;
+  font-size: var(--ui-fs-body);
+  color: var(--ui-ink-faint);
+}
+
+.browser-row-trailing {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-2);
+  margin-left: auto;
+  padding-left: var(--ui-space-3);
+}

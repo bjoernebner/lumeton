@@ -1,0 +1,164 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "American DJ",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 199
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "custom",
+      "name": "Color",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Color 1",
+          "dmxFrom": 0,
+          "dmxTo": 16
+        },
+        {
+          "name": "Color 2",
+          "dmxFrom": 17,
+          "dmxTo": 33
+        },
+        {
+          "name": "Color 3",
+          "dmxFrom": 34,
+          "dmxTo": 50
+        },
+        {
+          "name": "Color 4",
+          "dmxFrom": 51,
+          "dmxTo": 67
+        },
+        {
+          "name": "Color 5",
+          "dmxFrom": 68,
+          "dmxTo": 84
+        },
+        {
+          "name": "Color 6",
+          "dmxFrom": 85,
+          "dmxTo": 101
+        },
+        {
+          "name": "Color 7",
+          "dmxFrom": 102,
+          "dmxTo": 118
+        },
+        {
+          "name": "Color 8",
+          "dmxFrom": 119,
+          "dmxTo": 135
+        },
+        {
+          "name": "Color 9",
+          "dmxFrom": 136,
+          "dmxTo": 152
+        },
+        {
+          "name": "Color 10",
+          "dmxFrom": 153,
+          "dmxTo": 169
+        },
+        {
+          "name": "Color 11",
+          "dmxFrom": 170,
+          "dmxTo": 186
+        },
+        {
+          "name": "Color 12",
+          "dmxFrom": 187,
+          "dmxTo": 203
+        },
+        {
+          "name": "Color 13",
+          "dmxFrom": 204,
+          "dmxTo": 220
+        },
+        {
+          "name": "Color 14",
+          "dmxFrom": 221,
+          "dmxTo": 237
+        },
+        {
+          "name": "Color 15",
+          "dmxFrom": 238,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "custom",
+      "name": "Rotation",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Stop",
+          "dmxFrom": 0,
+          "dmxTo": 9
+        },
+        {
+          "name": "Clockwise",
+          "dmxFrom": 10,
+          "dmxTo": 120
+        },
+        {
+          "name": "Stop",
+          "dmxFrom": 121,
+          "dmxTo": 134
+        },
+        {
+          "name": "Counterclockwise",
+          "dmxFrom": 135,
+          "dmxTo": 245
+        },
+        {
+          "name": "Stop",
+          "dmxFrom": 246,
+          "dmxTo": 249
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 200,
+        "dmxTo": 247
+      },
+      "settings": []
+    }
+  ]
+}

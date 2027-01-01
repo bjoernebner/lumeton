@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Panasonic",
+  "parts": [],
+  "defaults": [
+    128,
+    0,
+    0,
+    100,
+    128,
+    0,
+    0,
+    255,
+    255,
+    255,
+    255
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 6
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    }
+  ]
+}

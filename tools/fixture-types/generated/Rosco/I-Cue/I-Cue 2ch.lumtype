@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Rosco",
+  "parts": [],
+  "defaults": [
+    128,
+    128
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -115.0,
+        "toDeg": 115.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -28.5,
+        "toDeg": 28.5
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "formatVersion": 1,
+  "description": "The light jumps on, light by light. One Chase Step counts the steps of the cycle.",
+  "type": "dim",
+  "nodes": [
+    {
+      "id": "e77b1109-6b9b-5618-8805-e0e204623165",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "455fece0-4665-5f74-b182-f6d44ca27312",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 1,
+                "denominator": 4
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "0dbe608f-70e8-5225-ab64-af3ec4731cfb",
+      "type": "Control",
+      "control": {
+        "kind": "step",
+        "parameters": [
+          {
+            "id": "56388b57-6ea2-52ed-964f-861c941e33b7",
+            "name": "Width",
+            "default": {
+              "step": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "257f3751-4041-575d-bfa6-03cde9a427da",
+      "type": "Place",
+      "place": {
+        "form": "line"
+      }
+    },
+    {
+      "id": "da74225b-2da9-5a29-8ff2-81f1fb292483",
+      "type": "ChaseStep",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "One light per step",
+      "pins": {
+        "index": {
+          "wire": {
+            "node": "257f3751-4041-575d-bfa6-03cde9a427da",
+            "result": "xIndex"
+          }
+        },
+        "step": {
+          "wire": {
+            "node": "e77b1109-6b9b-5618-8805-e0e204623165",
+            "result": "step"
+          }
+        },
+        "width": {
+          "wire": {
+            "node": "0dbe608f-70e8-5225-ab64-af3ec4731cfb",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "level": {
+      "wire": {
+        "node": "da74225b-2da9-5a29-8ff2-81f1fb292483",
+        "result": "out"
+      }
+    }
+  }
+}

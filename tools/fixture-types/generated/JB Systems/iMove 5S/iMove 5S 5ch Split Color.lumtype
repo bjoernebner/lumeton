@@ -1,0 +1,327 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "JB Systems",
+  "parts": [],
+  "defaults": [
+    128,
+    128,
+    11,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -270.0,
+        "toDeg": 270.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -135.0,
+        "toDeg": 135.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "onOff",
+      "ch": {
+        "coarse": 3
+      },
+      "settings": [
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 7,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 8,
+          "dmxTo": 15
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 248,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 5
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 7,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 8,
+          "dmxTo": 15,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green / Magenta",
+          "dmxFrom": 16,
+          "dmxTo": 22
+        },
+        {
+          "name": "Magenta",
+          "dmxFrom": 23,
+          "dmxTo": 30,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Light Blue",
+          "dmxFrom": 31,
+          "dmxTo": 37,
+          "color": {
+            "hue": 0.5833333,
+            "saturation": 0.39999998
+          }
+        },
+        {
+          "name": "Amber",
+          "dmxFrom": 38,
+          "dmxTo": 45,
+          "color": {
+            "hue": 0.1248366,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 46,
+          "dmxTo": 52,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red / Blue",
+          "dmxFrom": 53,
+          "dmxTo": 60
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 61,
+          "dmxTo": 67,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "UV Purple",
+          "dmxFrom": 68,
+          "dmxTo": 75,
+          "color": {
+            "hue": 0.75555557,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Light Green",
+          "dmxFrom": 76,
+          "dmxTo": 82,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 0.4588235
+          }
+        },
+        {
+          "name": "Light Green / Orange",
+          "dmxFrom": 83,
+          "dmxTo": 90
+        },
+        {
+          "name": "Orange",
+          "dmxFrom": 91,
+          "dmxTo": 97,
+          "color": {
+            "hue": 0.08888889,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Orange / Yellow",
+          "dmxFrom": 98,
+          "dmxTo": 105
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 106,
+          "dmxTo": 112,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Yellow / Pink",
+          "dmxFrom": 113,
+          "dmxTo": 120
+        },
+        {
+          "name": "Pink",
+          "dmxFrom": 121,
+          "dmxTo": 127,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 0.46666664
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 16,
+        "dmxTo": 131
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 16,
+          "dmxTo": 131
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 0,
+        "dmxTo": 127
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 8
+        },
+        {
+          "name": "Gobo 2",
+          "dmxFrom": 9,
+          "dmxTo": 17,
+          "image": "7f68c80a6b4b4ac4c172a9949979c16146a3e7ce670571c6e88d126fa4c5269e"
+        },
+        {
+          "name": "Donut",
+          "dmxFrom": 18,
+          "dmxTo": 25,
+          "image": "Donut"
+        },
+        {
+          "name": "Gobo 4",
+          "dmxFrom": 26,
+          "dmxTo": 34,
+          "image": "b8896d549742448d65b907a5382f04929a0c05c44cec2c1db5272468db12cf7e"
+        },
+        {
+          "name": "Spider web",
+          "dmxFrom": 35,
+          "dmxTo": 43,
+          "image": "Spider web"
+        },
+        {
+          "name": "3 circling drops",
+          "dmxFrom": 44,
+          "dmxTo": 51,
+          "image": "3 circling drops"
+        },
+        {
+          "name": "Sprinkles",
+          "dmxFrom": 52,
+          "dmxTo": 59,
+          "image": "Sprinkles"
+        },
+        {
+          "name": "Segmented square",
+          "dmxFrom": 60,
+          "dmxTo": 68,
+          "image": "Segmented square"
+        },
+        {
+          "name": "Radioactive",
+          "dmxFrom": 69,
+          "dmxTo": 76,
+          "image": "Radioactive"
+        },
+        {
+          "name": "Emblem",
+          "dmxFrom": 77,
+          "dmxTo": 85,
+          "image": "Emblem"
+        },
+        {
+          "name": "5-pointed star",
+          "dmxFrom": 86,
+          "dmxTo": 93,
+          "image": "5-pointed star"
+        },
+        {
+          "name": "5 dots row",
+          "dmxFrom": 94,
+          "dmxTo": 102,
+          "image": "5 dots row"
+        },
+        {
+          "name": "Segmented circle",
+          "dmxFrom": 103,
+          "dmxTo": 110,
+          "image": "Segmented circle"
+        },
+        {
+          "name": "Atomic orbits",
+          "dmxFrom": 111,
+          "dmxTo": 119,
+          "image": "Atomic orbits"
+        },
+        {
+          "name": "Cross pattern",
+          "dmxFrom": 120,
+          "dmxTo": 127,
+          "image": "Cross pattern"
+        }
+      ]
+    }
+  ]
+}

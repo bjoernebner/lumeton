@@ -1,0 +1,175 @@
+/* Cells, blocks and drop marks share one grid. */
+.dmx-map-pane {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--ui-panel);
+}
+
+.dmx-map-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+  padding: var(--ui-space-3) var(--ui-space-4);
+}
+
+.dmx-map-grid {
+  display: grid;
+}
+
+.dmx-map-cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  border: 1px solid var(--ui-panel-deep);
+  border-radius: var(--ui-radius-clip);
+  background: var(--ui-panel-deep);
+  font-family: var(--ui-font-mono);
+  font-size: var(--ui-fs-figure-small);
+  font-variant-numeric: tabular-nums;
+  color: var(--ui-ink-faint);
+}
+
+.dmx-block {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: var(--ui-radius-clip);
+  background: var(--ui-panel-deep);
+  cursor: grab;
+}
+
+.dmx-block.continued {
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+}
+
+.dmx-block.continues {
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+/* Between the channels and the frame. */
+.dmx-block.problem::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(135deg, var(--ui-print-line) 0 1px, transparent 1px 6px);
+}
+
+/* Where a fixture continues in the next row the frame is open. */
+.dmx-block::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  border: 1px solid var(--ui-print-line);
+  border-radius: inherit;
+}
+
+.dmx-block.continues::before {
+  border-right: 0;
+}
+
+.dmx-block.continued::before {
+  border-left: 0;
+}
+
+.dmx-block.selected::before {
+  border-color: var(--ui-ink);
+}
+
+.dmx-block-channel {
+  flex: 1;
+  min-width: 0;
+}
+
+.dmx-block-channel + .dmx-block-channel {
+  border-left: 1px solid var(--ui-panel-ground);
+}
+
+.dmx-block-label {
+  position: absolute;
+  inset: 0 var(--ui-space-2);
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-3);
+  overflow: hidden;
+  z-index: 1;
+  white-space: nowrap;
+  pointer-events: none;
+  font-size: var(--ui-fs-label);
+}
+
+/* A block of one tile only has room for the address. */
+.dmx-block-channel:first-child + .dmx-block-label {
+  inset: 0;
+  justify-content: center;
+}
+
+.dmx-block-start {
+  font-family: var(--ui-font-mono);
+  font-variant-numeric: tabular-nums;
+  font-weight: var(--ui-fw-medium);
+  color: var(--ui-ink);
+}
+
+.dmx-block-start.is-continued {
+  color: var(--ui-ink-faint);
+}
+
+.dmx-block-name {
+  color: var(--ui-ink-muted);
+}
+
+.dmx-drop-mark {
+  z-index: 2;
+  pointer-events: none;
+  border-radius: var(--ui-radius-clip);
+  outline: 1px solid var(--ui-ink);
+  outline-offset: -1px;
+}
+
+.dmx-drop-mark.taken {
+  background: repeating-linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--ui-ink) 15%, transparent) 0 3px,
+    transparent 3px 6px
+  );
+}
+
+.dmx-map-tabs {
+  flex: 0 1 auto;
+  min-width: 0;
+}
+
+.dmx-map-tabs-dropdown {
+  display: flex;
+}
+
+.dmx-map-new-universe {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: var(--ui-space-3);
+  color: var(--ui-ink-muted);
+  font-size: var(--ui-fs-label);
+}
+
+.dmx-map-universe-field.value-field {
+  width: 64px;
+}
+
+.dmx-map-tabs .select-input {
+  --select-key-h: var(--control-h);
+  flex: none;
+  width: auto;
+}

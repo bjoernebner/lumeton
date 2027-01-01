@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lumeton: free DMX light show software for musicians</title>
+    <meta
+      name="description"
+      content="Free DMX light show software for bands, solo musicians and DJs. Program your show on a timeline right under the song, or play it live on pads. Open source, for Windows, Mac and Linux."
+    />
+    <meta property="og:title" content="Lumeton" />
+    <meta property="og:description" content="Free DMX light show software for musicians." />
+    <meta property="og:url" content="https://lumeton.lighting/" />
+    <meta property="og:image" content="https://lumeton.lighting/media/share.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Lumeton: a stage with cyan and magenta light above the colored clips of its timeline"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://lumeton.lighting/" />
+    <meta name="theme-color" content="#050506" />
+    <link rel="icon" href="media/icon.svg" />
+    <link rel="preload" href="fonts/chivo.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <noscript>
+      <style>
+        .song {
+          height: 100vh;
+        }
+        .song-view {
+          --timeline: 0px;
+        }
+        .player,
+        .timeline {
+          display: none;
+        }
+      </style>
+    </noscript>
+    <script src="media/song.js" defer></script>
+    <script src="main.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <section class="song" aria-label="One song, from the dark stage to the finished light">
+        <div class="song-view">
+          <header>
+            <img src="media/lumeton.svg" alt="Lumeton" width="104" height="24" />
+            <nav aria-label="Page">
+              <a href="#perform">Play live</a>
+              <a href="#works-with">Works with</a>
+              <a href="https://github.com/bjoernebner/lumeton/blob/main/QUICKSTART.md">Quickstart</a>
+              <a class="stays" href="#download">Download</a>
+              <a href="https://github.com/bjoernebner/lumeton">
+                <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z" /></svg>
+                GitHub
+              </a>
+              <a class="stays" href="https://www.instagram.com/lumeton.lighting/">
+                <svg class="outline" viewBox="0 0 20 20" aria-hidden="true"><rect x="2" y="2" width="16" height="16" rx="4.5" /><circle cx="10" cy="10" r="3.8" /><path d="M14.6 5.4h.01" /></svg>
+                Instagram
+              </a>
+            </nav>
+          </header>
+
+          <div class="stage">
+            <video
+              class="stage-film"
+              poster="media/dark.webp"
+              playsinline
+              muted
+              preload="auto"
+              tabindex="-1"
+            >
+              <source src="media/song.webm" type='video/webm; codecs="av01.0.08M.08, opus"' />
+              <source src="media/song.mp4" type="video/mp4" />
+            </video>
+          </div>
+
+          <div class="step is-on">
+            <h1>Make light the way you make music.</h1>
+            <p>
+              Lumeton is DMX software that puts your light show on a timeline, right under the song. For
+              bands, solo musicians and DJs, on your own lamps or the ones in the venue. Free and open source.
+            </p>
+          </div>
+          <div class="step" data-beat="68">
+            <h2>Put an effect on a track.</h2>
+            <p>
+              Every group of lamps is a track. Put Big Pulse on the PARs and they beat with the
+              kick.
+            </p>
+          </div>
+          <div class="step" data-beat="76">
+            <h2>Color gets its own track.</h2>
+            <p>Brightness and color are separate, so a new color leaves the rhythm alone.</p>
+          </div>
+          <div class="step" data-beat="84">
+            <h2>Then let the heads move.</h2>
+            <p>Tilt Wave swings the moving heads, one after the other.</p>
+          </div>
+          <div class="step" data-beat="92">
+            <h2>Now everything plays.</h2>
+            <p>The stage on the screen shows the light that goes out to your lamps.</p>
+          </div>
+
+          <div class="keys transport">
+            <div class="player">
+              <button class="key is-lit" type="button" data-play>
+                <span class="while-still">
+                  <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 0v14l11-7z" /></svg>
+                  Play the song
+                </span>
+                <span class="while-playing">
+                  <svg viewBox="0 0 14 14" aria-hidden="true">
+                    <path d="M1 0h4v14H1zM9 0h4v14H9z" />
+                  </svg>
+                  Pause
+                </span>
+              </button>
+              <button class="key" type="button" data-mute aria-label="Sound" aria-pressed="true">
+                <svg viewBox="0 0 20 16" aria-hidden="true">
+                  <path d="M1 5.5v5h3.5L9 14.5v-13L4.5 5.5z" />
+                  <path class="waves" d="M12 5a4 4 0 0 1 0 6M14.5 2.5a7.5 7.5 0 0 1 0 11" />
+                  <path class="cross" d="M12.5 5.5l5 5M17.5 5.5l-5 5" />
+                </svg>
+              </button>
+              <input type="range" min="0" max="100" value="50" aria-label="Volume" data-volume />
+            </div>
+            <a class="key" href="#download">Download</a>
+          </div>
+
+          <div class="timeline" aria-hidden="true">
+            <div class="ruler"></div>
+            <div class="readout"></div>
+            <div class="wave">
+              <svg preserveAspectRatio="none"><path /></svg>
+            </div>
+            <div class="wave-end"></div>
+            <div class="lanes"></div>
+            <div class="names"></div>
+            <div class="over-lanes"><div class="playhead"></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="story">
+        <h2>WTF is <img src="media/lumeton.svg" alt="Lumeton" /><span>?!</span></h2>
+        <div>
+          <p>
+            The light show software I wanted for my own band and couldn't find. What's out there was way too
+            complicated, barely built around music, or an expensive subscription. And none of it was any fun.
+          </p>
+          <p>I'm Björn. Musician, programmer, tinkerer. So I built the damn thing myself.</p>
+          <p><a href="https://github.com/bjoernebner/lumeton#readme">Read the whole story on GitHub</a></p>
+        </div>
+      </section>
+
+      <section class="panel beside" id="perform">
+        <div>
+          <h2><span>Put your feet up.</span> <span>Or get your hands dirty.</span></h2>
+          <p>
+            Let Lumeton fire off your show, the same every night. Or launch your looks yourself, on pads with the
+            mouse or a MIDI controller. They land on the beat, even if you don't.
+          </p>
+        </div>
+        <video
+          class="picture is-right whole-view"
+          poster="media/perform.webp"
+          width="2006"
+          height="1174"
+          muted
+          loop
+          playsinline
+          preload="none"
+          data-loop
+          aria-label="The perform view: colored pads above the mixer, and the light they make"
+        >
+          <source src="media/perform.webm" type='video/webm; codecs="av01.0.08M.08"' />
+          <source src="media/perform.mp4" type="video/mp4" />
+        </video>
+        <video
+          class="picture pads-view"
+          poster="media/pads.webp"
+          width="1062"
+          height="936"
+          muted
+          loop
+          playsinline
+          preload="none"
+          data-loop
+          aria-label="Colored pads, and the light they make on the stage below"
+        >
+          <source src="media/pads.webm" type='video/webm; codecs="av01.0.05M.08"' />
+          <source src="media/pads.mp4" type="video/mp4" />
+        </video>
+      </section>
+
+      <section class="rooms">
+        <div class="rooms-words">
+          <h2>Take the show to another room.</h2>
+          <p>
+            Tell Lumeton what hangs there and which group plays it. Your songs and effects stay as
+            they are.
+          </p>
+        </div>
+        <div class="rooms-pair">
+          <figure>
+            <img
+              src="media/club.webp"
+              width="1600"
+              height="948"
+              loading="lazy"
+              alt="A moment of the show in a club: four moving heads stand on the floor"
+            />
+            <figcaption>Club</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="media/wedding.webp"
+              width="1600"
+              height="948"
+              loading="lazy"
+              alt="The same moment at a wedding: the moving heads hang from the truss"
+            />
+            <figcaption>Wedding</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="panel beside is-turned">
+        <div>
+          <h2>Look inside an effect.</h2>
+          <p>
+            Lumeton comes with ready-made effects. Each one is a small network of nodes. Change it,
+            or build your own.
+          </p>
+        </div>
+        <img
+          class="picture is-left"
+          src="media/effect.webp"
+          width="2096"
+          height="752"
+          loading="lazy"
+          alt="The effect Pulse as a network: a sine makes the lamps breathe on the beat"
+        />
+      </section>
+
+      <section class="panel works-with" id="works-with">
+        <h2>Works with</h2>
+        <dl>
+          <div>
+            <dt>Lamps</dt>
+            <dd>
+              <strong
+                >Many are built in, from the
+                <a href="https://open-fixture-library.org">Open Fixture Library</a>
+                and <a href="https://www.qlcplus.org">QLC+</a>.</strong
+              >
+              If your lamp is missing, load its GDTF, QLC+, Open Fixture Library or Lightkey file or enter its channels yourself.
+            </dd>
+          </div>
+          <div>
+            <dt>DMX</dt>
+            <dd>
+              <strong
+                >Art-Net, Enttec DMX USB Pro, Enttec Open DMX USB, IMG Stageline DMX-1USB.</strong
+              >
+              The Enttec DMXIS, the DMXking ultraDMX Micro and ultraDMX MAX and the Eurolite USB-DMX512 PRO, PRO MK2
+              and PRO Cable Interface should work too.
+            </dd>
+          </div>
+          <div>
+            <dt>Music</dt>
+            <dd>
+              <strong>Your DAW over MIDI, DJ software with Ableton Link, and MIDI controllers.</strong>
+              The DAW picks the song and sets the tempo. Traktor, Serato, rekordbox and djay have Link. The
+              controllers are Akai APC40 mkII, APC mini mk2 and MIDImix, Korg nanoKONTROL2, Novation Launchpad and
+              Launch Control XL 3.
+            </dd>
+          </div>
+          <div>
+            <dt>Computer</dt>
+            <dd><strong>Windows, Mac and Linux</strong></dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="end" id="download">
+        <img src="media/end.webp" alt="" loading="lazy" />
+        <div>
+          <h2>Download Lumeton</h2>
+          <p>Free and open source, under the AGPL.</p>
+          <div class="downloads">
+            <h3>Windows</h3>
+            <div class="keys">
+              <a class="key is-lit" href="https://github.com/bjoernebner/lumeton/releases/latest/download/Lumeton-windows-setup.exe">Installer</a>
+              <a class="key" href="https://github.com/bjoernebner/lumeton/releases/latest/download/Lumeton-windows.zip">ZIP</a>
+            </div>
+            <h3>Mac</h3>
+            <div class="keys">
+              <a class="key is-lit" href="https://github.com/bjoernebner/lumeton/releases/latest/download/Lumeton-mac-apple.dmg">Apple chip</a>
+              <a class="key" href="https://github.com/bjoernebner/lumeton/releases/latest/download/Lumeton-mac-intel.dmg">Intel chip</a>
+            </div>
+            <h3>Linux</h3>
+            <div class="keys">
+              <a class="key is-lit" href="https://github.com/bjoernebner/lumeton/releases/latest/download/Lumeton-linux.flatpak">Flatpak</a>
+              <a class="key" href="https://github.com/bjoernebner/lumeton/releases/latest/download/Lumeton-linux.AppImage">AppImage</a>
+            </div>
+          </div>
+          <p class="after-download">
+            New here? The <a href="https://github.com/bjoernebner/lumeton/blob/main/QUICKSTART.md">Quickstart</a> takes you through one gig, from your couch to the stage.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>No cookies, no tracking.</span>
+      <a href="https://www.instagram.com/lumeton.lighting/">Lumeton on Instagram</a>
+      <a href="https://github.com/bjoernebner/lumeton">Source code on GitHub</a>
+      <a href="https://github.com/bjoernebner/lumeton/blob/main/LICENSE">License: AGPL-3.0</a>
+      <a href="https://pixabay.com/music/deep-house-deep-house-deep-house-music-339703/">Music by JonasBlakewood, Pixabay</a>
+    </footer>
+  </body>
+</html>

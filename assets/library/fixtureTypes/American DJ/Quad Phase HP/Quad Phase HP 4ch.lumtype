@@ -1,0 +1,190 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "American DJ",
+  "parts": [],
+  "defaults": [
+    0,
+    128,
+    0,
+    135
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "onOff",
+      "ch": {
+        "coarse": 4
+      },
+      "settings": [
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 15,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 16,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 1
+      },
+      "settings": [
+        {
+          "name": "Red",
+          "dmxFrom": 0,
+          "dmxTo": 16,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 17,
+          "dmxTo": 33,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 34,
+          "dmxTo": 50,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "White",
+          "dmxFrom": 51,
+          "dmxTo": 67,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Red + Green",
+          "dmxFrom": 68,
+          "dmxTo": 84
+        },
+        {
+          "name": "Red + Blue",
+          "dmxFrom": 85,
+          "dmxTo": 101
+        },
+        {
+          "name": "Red + White",
+          "dmxFrom": 102,
+          "dmxTo": 118
+        },
+        {
+          "name": "Green + Blue",
+          "dmxFrom": 119,
+          "dmxTo": 135
+        },
+        {
+          "name": "Green + White",
+          "dmxFrom": 136,
+          "dmxTo": 152
+        },
+        {
+          "name": "Blue + White",
+          "dmxFrom": 153,
+          "dmxTo": 169
+        },
+        {
+          "name": "Red + Green + Blue",
+          "dmxFrom": 170,
+          "dmxTo": 186
+        },
+        {
+          "name": "Red + Green + White",
+          "dmxFrom": 187,
+          "dmxTo": 203
+        },
+        {
+          "name": "Red + Blue + White",
+          "dmxFrom": 204,
+          "dmxTo": 220
+        },
+        {
+          "name": "Green + Blue + White",
+          "dmxFrom": 221,
+          "dmxTo": 237
+        },
+        {
+          "name": "Red + Green + Blue + White",
+          "dmxFrom": 238,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "custom",
+      "name": "Rotation",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Stop",
+          "dmxFrom": 0,
+          "dmxTo": 9
+        },
+        {
+          "name": "Clockwise",
+          "dmxFrom": 10,
+          "dmxTo": 120
+        },
+        {
+          "name": "Stop",
+          "dmxFrom": 121,
+          "dmxTo": 134
+        },
+        {
+          "name": "Counterclockwise",
+          "dmxFrom": 135,
+          "dmxTo": 245
+        },
+        {
+          "name": "Stop",
+          "dmxFrom": 246,
+          "dmxTo": 249
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 1,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 1,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

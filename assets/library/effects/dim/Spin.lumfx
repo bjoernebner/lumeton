@@ -1,0 +1,153 @@
+{
+  "formatVersion": 1,
+  "description": "A beam turns around the middle like a radar. For a matrix. Angle is the direction from the middle, the Window is the beam.",
+  "type": "dim",
+  "nodes": [
+    {
+      "id": "bd8bdfc7-51cf-559f-a06f-f512b1487017",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "82e471e5-c345-58bb-8ee1-afa12f82c4da",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 2,
+                "denominator": 1
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "e0195b90-f725-5a3a-bab1-69bf42c47b41",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "79ad778c-3bd3-56c0-be0c-de962ec179df",
+            "name": "Width",
+            "default": {
+              "percent": 0.25
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "12f62711-5fd5-5df7-b3cd-3263baff700f",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "7b34828e-5d3c-5f47-a1b7-cd7f814dd0a9",
+            "name": "Soft",
+            "default": {
+              "percent": 0.7
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "8835461d-3e7d-5e04-bb15-4feeb65713b0",
+      "type": "Place",
+      "place": {
+        "form": "area"
+      }
+    },
+    {
+      "id": "24b0681d-1216-5782-a74a-b3efc514104c",
+      "type": "Angle",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Direction",
+      "pins": {
+        "x": {
+          "wire": {
+            "node": "8835461d-3e7d-5e04-bb15-4feeb65713b0",
+            "result": "x"
+          }
+        },
+        "y": {
+          "wire": {
+            "node": "8835461d-3e7d-5e04-bb15-4feeb65713b0",
+            "result": "y"
+          }
+        }
+      }
+    },
+    {
+      "id": "0e54fd4a-db78-5520-bc49-300f0d0809ea",
+      "type": "PhaseShift",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "label": "Turn with cycle",
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "24b0681d-1216-5782-a74a-b3efc514104c",
+            "result": "out"
+          }
+        },
+        "shift": {
+          "wire": {
+            "node": "bd8bdfc7-51cf-559f-a06f-f512b1487017",
+            "result": "phase"
+          }
+        }
+      }
+    },
+    {
+      "id": "31122a13-8292-57e4-9588-7b7bb6b1c491",
+      "type": "Window",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "label": "The beam",
+      "pins": {
+        "center": {
+          "assign": {
+            "percent": 0.5
+          }
+        },
+        "feather": {
+          "wire": {
+            "node": "12f62711-5fd5-5df7-b3cd-3263baff700f",
+            "result": "out"
+          }
+        },
+        "pos": {
+          "wire": {
+            "node": "0e54fd4a-db78-5520-bc49-300f0d0809ea",
+            "result": "out"
+          }
+        },
+        "width": {
+          "wire": {
+            "node": "e0195b90-f725-5a3a-bab1-69bf42c47b41",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "level": {
+      "wire": {
+        "node": "31122a13-8292-57e4-9588-7b7bb6b1c491",
+        "result": "out"
+      }
+    }
+  }
+}

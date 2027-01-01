@@ -1,0 +1,232 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Chauvet",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 1
+      },
+      "settings": [
+        {
+          "name": "Automatic mode (red)",
+          "dmxFrom": 35,
+          "dmxTo": 51,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Automatic mode (green)",
+          "dmxFrom": 52,
+          "dmxTo": 68,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Automatic mode (blue)",
+          "dmxFrom": 69,
+          "dmxTo": 85,
+          "color": {
+            "hue": 0.6475771,
+            "saturation": 0.8901961
+          }
+        },
+        {
+          "name": "Automatic mode (yellow)",
+          "dmxFrom": 86,
+          "dmxTo": 102,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Automatic mode (magenta)",
+          "dmxFrom": 103,
+          "dmxTo": 119,
+          "color": {
+            "hue": 0.79047614,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Automatic mode (cyan)",
+          "dmxFrom": 120,
+          "dmxTo": 136,
+          "color": {
+            "hue": 0.5,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Sound-active mode (red)",
+          "dmxFrom": 154,
+          "dmxTo": 170,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Sound-active mode (green)",
+          "dmxFrom": 171,
+          "dmxTo": 187,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Sound-active mode (blue)",
+          "dmxFrom": 188,
+          "dmxTo": 204,
+          "color": {
+            "hue": 0.63503087,
+            "saturation": 0.84705883
+          }
+        },
+        {
+          "name": "Sound-active mode (yellow)",
+          "dmxFrom": 205,
+          "dmxTo": 221,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Sound-active mode (magenta)",
+          "dmxFrom": 222,
+          "dmxTo": 238,
+          "color": {
+            "hue": 0.79047614,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Sound-active mode (cyan)",
+          "dmxFrom": 239,
+          "dmxTo": 255,
+          "color": {
+            "hue": 0.5,
+            "saturation": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 3
+      },
+      "settings": [
+        {
+          "name": "Red",
+          "dmxFrom": 31,
+          "dmxTo": 46,
+          "color": {
+            "hue": 0.99140215,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 47,
+          "dmxTo": 62,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 63,
+          "dmxTo": 78,
+          "color": {
+            "hue": 0.63529414,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 79,
+          "dmxTo": 94,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Magenta",
+          "dmxFrom": 95,
+          "dmxTo": 110,
+          "color": {
+            "hue": 0.80833334,
+            "saturation": 0.97959185
+          }
+        },
+        {
+          "name": "Cyan",
+          "dmxFrom": 111,
+          "dmxTo": 126,
+          "color": {
+            "hue": 0.5,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red & Green",
+          "dmxFrom": 127,
+          "dmxTo": 149
+        },
+        {
+          "name": "Green & Blue",
+          "dmxFrom": 150,
+          "dmxTo": 174
+        },
+        {
+          "name": "Red & Blue",
+          "dmxFrom": 175,
+          "dmxTo": 199
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 5,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "No function",
+          "dmxFrom": 0,
+          "dmxTo": 4
+        }
+      ]
+    }
+  ]
+}

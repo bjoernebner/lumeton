@@ -1,0 +1,252 @@
+{
+  "formatVersion": 1,
+  "description": "The beams trace a diamond. Two Triangles a quarter turn apart.",
+  "type": "motion",
+  "nodes": [
+    {
+      "id": "6fd68c82-0689-5719-87c6-276f8216b296",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "b320adaf-e324-56ef-b5ba-29d647b5955f",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 2,
+                "denominator": 1
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "c70e0e92-2c2a-503d-b7c8-a37cbdd90784",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "2b44eb0b-7b14-58e4-b2a0-8c740306caf4",
+            "name": "Size",
+            "default": {
+              "percent": 0.1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "b4cd9066-bd3d-5091-b4fd-379b1ae09877",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "51edad58-ac86-5d84-b015-497aba7ddc8c",
+            "name": "Spread",
+            "default": {
+              "percent": 0.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8321188-9669-50a6-bec4-10e71716b6ed",
+      "type": "Control",
+      "control": {
+        "kind": "motion",
+        "parameters": [
+          {
+            "id": "be52ad52-ed80-5f0a-a92c-46fc325a142b",
+            "name": "Pan",
+            "default": {
+              "percent": 0.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "bba61738-d174-5221-9e8d-49aa730321bc",
+      "type": "Control",
+      "control": {
+        "kind": "motion",
+        "parameters": [
+          {
+            "id": "9114bda2-8b6b-53fe-9e5e-df6ca472cc78",
+            "name": "Tilt",
+            "default": {
+              "percent": 0.4
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "f6e087d2-4421-5ff3-8748-c0c41979a775",
+      "type": "Place",
+      "place": {
+        "form": "line"
+      }
+    },
+    {
+      "id": "d32d9665-9b1a-5c80-bcbf-adf68f133463",
+      "type": "Spread",
+      "position": {
+        "x": 40.0,
+        "y": 80.0
+      },
+      "label": "Phase per light",
+      "pins": {
+        "phase": {
+          "wire": {
+            "node": "6fd68c82-0689-5719-87c6-276f8216b296",
+            "result": "phase"
+          }
+        },
+        "position": {
+          "wire": {
+            "node": "f6e087d2-4421-5ff3-8748-c0c41979a775",
+            "result": "x"
+          }
+        },
+        "spread": {
+          "wire": {
+            "node": "b4cd9066-bd3d-5091-b4fd-379b1ae09877",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "70dcf671-b30e-54f7-b2d1-93ef71cdc60d",
+      "type": "PhaseShift",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "label": "Quarter turn on",
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "d32d9665-9b1a-5c80-bcbf-adf68f133463",
+            "result": "out"
+          }
+        },
+        "shift": {
+          "assign": {
+            "percent": 0.25
+          }
+        }
+      }
+    },
+    {
+      "id": "cc574544-6371-5ed7-bb0e-d75200c91365",
+      "type": "Triangle",
+      "position": {
+        "x": 280.0,
+        "y": 200.0
+      },
+      "pins": {
+        "phase": {
+          "wire": {
+            "node": "d32d9665-9b1a-5c80-bcbf-adf68f133463",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "edb9cf04-b1d4-5bc9-b624-190897debce7",
+      "type": "Mix",
+      "position": {
+        "x": 520.0,
+        "y": 180.0
+      },
+      "label": "Around Pan",
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "c8321188-9669-50a6-bec4-10e71716b6ed",
+            "result": "out"
+          }
+        },
+        "amount": {
+          "wire": {
+            "node": "c70e0e92-2c2a-503d-b7c8-a37cbdd90784",
+            "result": "out"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "cc574544-6371-5ed7-bb0e-d75200c91365",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "6346f399-6e35-5865-a715-b90210920323",
+      "type": "Triangle",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "pins": {
+        "phase": {
+          "wire": {
+            "node": "70dcf671-b30e-54f7-b2d1-93ef71cdc60d",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "23672123-11e9-5083-a78d-0a475954fabe",
+      "type": "Mix",
+      "position": {
+        "x": 760.0,
+        "y": 40.0
+      },
+      "label": "Around Tilt",
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "bba61738-d174-5221-9e8d-49aa730321bc",
+            "result": "out"
+          }
+        },
+        "amount": {
+          "wire": {
+            "node": "c70e0e92-2c2a-503d-b7c8-a37cbdd90784",
+            "result": "out"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "6346f399-6e35-5865-a715-b90210920323",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "pan": {
+      "wire": {
+        "node": "edb9cf04-b1d4-5bc9-b624-190897debce7",
+        "result": "out"
+      }
+    },
+    "tilt": {
+      "wire": {
+        "node": "23672123-11e9-5083-a78d-0a475954fabe",
+        "result": "out"
+      }
+    }
+  }
+}

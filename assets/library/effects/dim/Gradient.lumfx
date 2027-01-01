@@ -1,0 +1,83 @@
+{
+  "formatVersion": 1,
+  "description": "A fixed slope of brightness along the line. Mix from full to the level at the far end.",
+  "type": "dim",
+  "nodes": [
+    {
+      "id": "eceb7045-6303-5cd9-8b7b-ce8570194589",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "9489552d-e1bf-5b0e-8815-9fe167533f8f",
+            "name": "Size",
+            "default": {
+              "percent": 0.9
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "2a5e0b2f-5722-5295-a1e4-1c40525c440b",
+      "type": "Place",
+      "place": {
+        "form": "line"
+      }
+    },
+    {
+      "id": "fd596b61-5a66-5186-b0d7-f070f3406271",
+      "type": "Invert",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Level at far end",
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "eceb7045-6303-5cd9-8b7b-ce8570194589",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "78e003f9-81cf-56a7-a713-6b6637208d58",
+      "type": "Mix",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "label": "Full to far end",
+      "pins": {
+        "a": {
+          "assign": {
+            "percent": 1.0
+          }
+        },
+        "amount": {
+          "wire": {
+            "node": "2a5e0b2f-5722-5295-a1e4-1c40525c440b",
+            "result": "x"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "fd596b61-5a66-5186-b0d7-f070f3406271",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "level": {
+      "wire": {
+        "node": "78e003f9-81cf-56a7-a713-6b6637208d58",
+        "result": "out"
+      }
+    }
+  }
+}

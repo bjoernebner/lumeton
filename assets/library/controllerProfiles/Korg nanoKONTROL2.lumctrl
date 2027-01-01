@@ -1,0 +1,569 @@
+{
+  "formatVersion": 1,
+  "shift": null,
+  "startMessage": [
+    240,
+    66,
+    64,
+    0,
+    1,
+    19,
+    0,
+    0,
+    0,
+    1,
+    247
+  ],
+  "endMessage": [
+    240,
+    66,
+    64,
+    0,
+    1,
+    19,
+    0,
+    0,
+    0,
+    0,
+    247
+  ],
+  "leds": {
+    "kind": "velocity",
+    "pads": {
+      "empty": 0,
+      "clip": 127,
+      "playing": 127,
+      "channel": null
+    },
+    "keys": {
+      "mute": 127,
+      "solo": 127,
+      "blind": 127,
+      "blackout": 127,
+      "lock": 127
+    }
+  },
+  "mappings": [
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 0
+      },
+      "target": {
+        "kind": "blend",
+        "column": 1
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 1
+      },
+      "target": {
+        "kind": "blend",
+        "column": 2
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 2
+      },
+      "target": {
+        "kind": "blend",
+        "column": 3
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 3
+      },
+      "target": {
+        "kind": "blend",
+        "column": 4
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 4
+      },
+      "target": {
+        "kind": "blend",
+        "column": 5
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 5
+      },
+      "target": {
+        "kind": "blend",
+        "column": 6
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 6
+      },
+      "target": {
+        "kind": "blend",
+        "column": 7
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 7
+      },
+      "target": {
+        "kind": "blend",
+        "column": 8
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 16
+      },
+      "target": {
+        "kind": "speed",
+        "column": 1
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 17
+      },
+      "target": {
+        "kind": "speed",
+        "column": 2
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 18
+      },
+      "target": {
+        "kind": "speed",
+        "column": 3
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 19
+      },
+      "target": {
+        "kind": "speed",
+        "column": 4
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 20
+      },
+      "target": {
+        "kind": "speed",
+        "column": 5
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 21
+      },
+      "target": {
+        "kind": "speed",
+        "column": 6
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 22
+      },
+      "target": {
+        "kind": "speed",
+        "column": 7
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 23
+      },
+      "target": {
+        "kind": "speed",
+        "column": 8
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 32
+      },
+      "target": {
+        "kind": "solo",
+        "column": 1
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 33
+      },
+      "target": {
+        "kind": "solo",
+        "column": 2
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 34
+      },
+      "target": {
+        "kind": "solo",
+        "column": 3
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 35
+      },
+      "target": {
+        "kind": "solo",
+        "column": 4
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 36
+      },
+      "target": {
+        "kind": "solo",
+        "column": 5
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 37
+      },
+      "target": {
+        "kind": "solo",
+        "column": 6
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 38
+      },
+      "target": {
+        "kind": "solo",
+        "column": 7
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 39
+      },
+      "target": {
+        "kind": "solo",
+        "column": 8
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 48
+      },
+      "target": {
+        "kind": "mute",
+        "column": 1
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 49
+      },
+      "target": {
+        "kind": "mute",
+        "column": 2
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 50
+      },
+      "target": {
+        "kind": "mute",
+        "column": 3
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 51
+      },
+      "target": {
+        "kind": "mute",
+        "column": 4
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 52
+      },
+      "target": {
+        "kind": "mute",
+        "column": 5
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 53
+      },
+      "target": {
+        "kind": "mute",
+        "column": 6
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 54
+      },
+      "target": {
+        "kind": "mute",
+        "column": 7
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 55
+      },
+      "target": {
+        "kind": "mute",
+        "column": 8
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 64
+      },
+      "target": {
+        "kind": "blind",
+        "column": 1
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 65
+      },
+      "target": {
+        "kind": "blind",
+        "column": 2
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 66
+      },
+      "target": {
+        "kind": "blind",
+        "column": 3
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 67
+      },
+      "target": {
+        "kind": "blind",
+        "column": 4
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 68
+      },
+      "target": {
+        "kind": "blind",
+        "column": 5
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 69
+      },
+      "target": {
+        "kind": "blind",
+        "column": 6
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 70
+      },
+      "target": {
+        "kind": "blind",
+        "column": 7
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 71
+      },
+      "target": {
+        "kind": "blind",
+        "column": 8
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 58
+      },
+      "target": {
+        "kind": "bankLeft"
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 59
+      },
+      "target": {
+        "kind": "bankRight"
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 43
+      },
+      "target": {
+        "kind": "previousProgram"
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 44
+      },
+      "target": {
+        "kind": "nextProgram"
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 42
+      },
+      "target": {
+        "kind": "stop"
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 41
+      },
+      "target": {
+        "kind": "play"
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 45
+      },
+      "target": {
+        "kind": "blackout"
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 16,
+        "number": 60
+      },
+      "target": {
+        "kind": "tap"
+      }
+    }
+  ],
+  "shiftMappings": []
+}

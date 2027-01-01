@@ -1,0 +1,76 @@
+# Each push to `main` runs all checks, builds the packages and replaces the draft release. Nothing is public until
+# someone publishes the draft; GitHub sets the tag then.
+name: Release
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+# Only the newest commit is worth a draft.
+concurrency:
+  group: release
+  cancel-in-progress: true
+
+jobs:
+  version:
+    name: What the release is called
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          # With all tags.
+          fetch-depth: 0
+      - id: version
+        # In a line of its own, so that a failure stops the job.
+        run: |
+          version="$(tools/next-release.sh version)"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+
+  ci:
+    name: CI
+    uses: ./.github/workflows/ci.yml
+
+  packages:
+    name: Packages
+    needs: version
+    uses: ./.github/workflows/packages.yml
+    with:
+      version: ${{ needs.version.outputs.version }}
+
+  draft:
+    name: Draft the release
+    needs: [version, ci, packages]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/download-artifact@v8
+        with:
+          pattern: packages-*
+          path: packages
+          merge-multiple: true
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: v${{ needs.version.outputs.version }}
+        # Not marked as a prerelease, not even a beta: GitHub leaves those out of `releases/latest`, where the
+        # download keys of the website lead.
+        run: |
+          if [[ -n "$(git tag --list "$TAG")" ]]; then
+            echo "::error::$TAG was published while this ran. Run all jobs again for the next number."
+            exit 1
+          fi
+          tools/next-release.sh notes > notes.md
+          gh api --paginate "repos/$GITHUB_REPOSITORY/releases" --jq '.[] | select(.draft) | .id' |
+            while read -r id; do gh api --method DELETE "repos/$GITHUB_REPOSITORY/releases/$id"; done
+          gh release create "$TAG" packages/* --draft --target "$GITHUB_SHA" \
+            --title "Lumeton ${TAG#v}" --notes-file notes.md

@@ -1,0 +1,77 @@
+{
+  "formatVersion": 1,
+  "description": "Hard flashes in milliseconds. A Square over a time cycle; Width is how long each flash lasts.",
+  "type": "dim",
+  "nodes": [
+    {
+      "id": "6e3d9468-9afb-5d97-ae5e-85f6c55c3af1",
+      "type": "Control",
+      "control": {
+        "kind": "timeCycle",
+        "parameters": [
+          {
+            "id": "fe5f6da5-bdd5-557b-84dd-6ec671a7fb4d",
+            "name": "Rate",
+            "default": {
+              "milliseconds": 90
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1d215e4f-5140-5eb3-9caa-b9c0cb85198a",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "bf3b0f71-1381-533c-a443-20be0a556560",
+            "name": "Width",
+            "default": {
+              "percent": 0.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "fe5f9d29-9f71-5c38-ab7c-213c5ef1c96c",
+      "type": "Place",
+      "place": {
+        "form": "point"
+      }
+    },
+    {
+      "id": "e24e7d13-fdbf-5601-8239-ac7ff6c43e15",
+      "type": "Square",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Flash for Width",
+      "pins": {
+        "duty": {
+          "wire": {
+            "node": "1d215e4f-5140-5eb3-9caa-b9c0cb85198a",
+            "result": "out"
+          }
+        },
+        "phase": {
+          "wire": {
+            "node": "6e3d9468-9afb-5d97-ae5e-85f6c55c3af1",
+            "result": "phase"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "level": {
+      "wire": {
+        "node": "e24e7d13-fdbf-5601-8239-ac7ff6c43e15",
+        "result": "out"
+      }
+    }
+  }
+}

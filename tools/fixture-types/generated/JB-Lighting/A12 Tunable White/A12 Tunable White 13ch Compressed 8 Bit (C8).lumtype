@@ -1,0 +1,157 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "JB-Lighting",
+  "parts": [],
+  "defaults": [
+    128,
+    0,
+    128,
+    0,
+    0,
+    55,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1,
+            "fine": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -216.5,
+        "toDeg": 216.5
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 3,
+            "fine": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -166.5,
+        "toDeg": 166.5
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 7
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 6
+        },
+        "dmxFrom": 125,
+        "dmxTo": 112
+      },
+      "settings": [
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 15,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 16,
+          "dmxTo": 95
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 111,
+          "dmxTo": 111
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 126,
+          "dmxTo": 126
+        },
+        {
+          "name": "Closed",
+          "dmxFrom": 127,
+          "dmxTo": 127,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 143,
+          "dmxTo": 143
+        },
+        {
+          "name": "Closed",
+          "dmxFrom": 159,
+          "dmxTo": 159,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 175,
+          "dmxTo": 175
+        },
+        {
+          "name": "Closed",
+          "dmxFrom": 191,
+          "dmxTo": 191,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 207,
+          "dmxTo": 207
+        },
+        {
+          "name": "Closed",
+          "dmxFrom": 223,
+          "dmxTo": 223,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 239,
+          "dmxTo": 239
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 255,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "zoom",
+      "range": {
+        "ch": {
+          "coarse": 8
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    }
+  ]
+}

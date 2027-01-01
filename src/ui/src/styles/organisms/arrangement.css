@@ -1,0 +1,241 @@
+/* Where the parts of a track head start. */
+.arrangement {
+  --arrangement-chevron-left: 10px;
+  --arrangement-name-left: 48px;
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--ui-panel);
+}
+
+.arrangement-body {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+}
+
+/* The scrollbars are drawn separately, below the lanes and to the right of the heads. */
+.arrangement-scroll {
+  flex: none;
+  overflow: scroll;
+  position: relative;
+  cursor: crosshair;
+  touch-action: none;
+  min-height: 0;
+  background: var(--ui-panel);
+}
+
+.arrangement-scroll::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+
+.arrangement.scrubbing {
+  cursor: ew-resize;
+}
+
+.arrangement.scrubbing .arrangement-scroll {
+  cursor: ew-resize;
+}
+
+.arrangement-inner {
+  display: flex;
+  align-items: stretch;
+  position: relative;
+  min-height: 100%;
+}
+
+.arrangement-gutter {
+  position: sticky;
+  right: 0;
+  z-index: 20;
+  flex-shrink: 0;
+  background: var(--ui-panel);
+  border-left: 1px solid var(--ui-panel-deep);
+  /* Covers the last pixel when the width of the view is not a whole number. */
+  box-shadow: 1px 0 0 var(--ui-panel);
+}
+
+.arrangement-ghost-head {
+  display: flex;
+}
+
+.arrangement-ghost-head .ghost-track {
+  padding-left: var(--arrangement-name-left);
+  border-left: 0;
+}
+
+/* An outline takes no room, so the lines of the bars stay aligned with the lanes above. */
+.arrangement-ghost-lane {
+  position: relative;
+  outline: 1px dashed var(--ui-print-line);
+  outline-offset: -1px;
+}
+
+.arrangement-ghost-lane.is-drop-target {
+  outline-color: var(--ui-ink);
+}
+
+/* The head and the lane light up together. */
+.arrangement-ghost-lane:not(.is-full) {
+  cursor: pointer;
+}
+
+.arrangement-ghost-lane:not(.is-full):hover,
+.arrangement-inner:has(.arrangement-ghost-head:not(.is-full) .ghost-track:hover)
+  .arrangement-ghost-lane {
+  outline-color: var(--ui-ink-muted);
+}
+
+.arrangement-inner:has(.arrangement-ghost-lane:not(.is-full):hover)
+  .arrangement-ghost-head
+  .ghost-track {
+  border-color: var(--ui-ink-muted);
+  color: var(--ui-ink);
+}
+
+.arrangement-ghost-lane.is-full {
+  outline-color: var(--ui-panel-deep);
+}
+
+/* Keeps the ghost track away from the bottom edge. */
+.arrangement-timeline {
+  position: relative;
+  flex-shrink: 0;
+  min-width: 0;
+  padding-bottom: var(--ui-space-4);
+}
+
+/* Outside of the track scroll, so the scrollbar does not cover it. */
+.arrangement-top {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: stretch;
+  min-width: 0;
+  border-bottom: 1px solid var(--ui-panel-deep);
+  background: var(--ui-panel);
+  z-index: 25;
+  cursor: crosshair;
+  touch-action: none;
+}
+
+.arrangement-corner {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: var(--ui-space-3);
+  padding: 0 var(--ui-space-2) var(--ui-space-4);
+  border-left: 1px solid var(--ui-panel-deep);
+  cursor: default;
+}
+
+/* Takes up the fraction of a pixel that the view may leave. */
+.arrangement-corner-rest {
+  flex: 1 0 var(--ui-scrollbar);
+}
+
+.arrangement-tool-key {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: var(--ui-space-2);
+  width: 100%;
+  height: 20px;
+  padding: 0 var(--ui-space-3);
+  border: 1px solid var(--ui-print-line);
+  border-radius: var(--ui-radius-key);
+  color: var(--ui-ink);
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+  white-space: nowrap;
+  transition:
+    color var(--ui-snap),
+    background var(--ui-snap),
+    border-color var(--ui-snap);
+}
+
+.arrangement-tool-key:not(.is-on) svg {
+  color: var(--ui-ink-muted);
+}
+
+.arrangement-tool-key.is-on {
+  border-color: var(--ui-panel-control);
+  background: var(--ui-panel-control);
+}
+
+.arrangement-tool-key:enabled:hover {
+  border-color: var(--ui-ink-muted);
+}
+
+.arrangement-tool-key:disabled {
+  color: var(--ui-ink-faint);
+  cursor: default;
+}
+
+.arrangement-strip-clip {
+  flex: none;
+  overflow: hidden;
+  position: relative;
+  background: var(--ui-panel-deep);
+}
+
+.arrangement-strip-shift {
+  position: relative;
+  height: 100%;
+  will-change: transform;
+}
+
+/* Over both the time strip and the lanes. */
+.arrangement-playhead-clip {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: var(--ui-scrollbar);
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 30;
+}
+
+/* Its border only shows while there is something to scroll. */
+.arrangement-upright-column {
+  position: relative;
+  flex: 1 0 var(--ui-scrollbar);
+  border-left: 1px solid transparent;
+}
+
+.arrangement-upright-column:has(> .is-needed) {
+  border-left-color: var(--ui-panel-deep);
+}
+
+.arrangement-upright-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: none;
+}
+
+.arrangement-upright-bar.is-needed {
+  display: block;
+}
+
+/* Moved by transform on every scroll, outside of React. */
+.arrangement-playhead-shift {
+  position: absolute;
+  inset: 0;
+  will-change: transform;
+}
+
+.arrangement-across-bar {
+  flex: none;
+  display: flex;
+}
+
+/* With a tempo from outside the audio of the program is silent. */
+.time-strip-canvas.is-resting {
+  opacity: 0.45;
+}

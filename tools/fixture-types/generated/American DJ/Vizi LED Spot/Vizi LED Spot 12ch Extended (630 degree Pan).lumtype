@@ -1,0 +1,160 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "American DJ",
+  "parts": [],
+  "defaults": [
+    128,
+    0,
+    128,
+    0,
+    0,
+    0,
+    0,
+    0,
+    47,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1,
+            "fine": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -315.0,
+        "toDeg": 315.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 3,
+            "fine": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -135.0,
+        "toDeg": 135.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 10
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 6
+        },
+        "dmxFrom": 0,
+        "dmxTo": 79
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 9
+        },
+        {
+          "name": "Rotating Gobo 1",
+          "dmxFrom": 10,
+          "dmxTo": 19,
+          "image": "Rotating Gobo 1"
+        },
+        {
+          "name": "Rotating Gobo 2",
+          "dmxFrom": 20,
+          "dmxTo": 29,
+          "image": "Rotating Gobo 2"
+        },
+        {
+          "name": "Rotating Gobo 3",
+          "dmxFrom": 30,
+          "dmxTo": 39,
+          "image": "Rotating Gobo 3"
+        },
+        {
+          "name": "Rotating Gobo 4",
+          "dmxFrom": 40,
+          "dmxTo": 49,
+          "image": "Rotating Gobo 4"
+        },
+        {
+          "name": "Rotating Gobo 5",
+          "dmxFrom": 50,
+          "dmxTo": 59,
+          "image": "Rotating Gobo 5"
+        },
+        {
+          "name": "Rotating Gobo 6",
+          "dmxFrom": 60,
+          "dmxTo": 69,
+          "image": "Rotating Gobo 6"
+        },
+        {
+          "name": "Rotating Gobo 7",
+          "dmxFrom": 70,
+          "dmxTo": 79,
+          "image": "Rotating Gobo 7"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 9
+        },
+        "dmxFrom": 64,
+        "dmxTo": 95
+      },
+      "settings": [
+        {
+          "name": "LED Off",
+          "dmxFrom": 0,
+          "dmxTo": 31,
+          "dark": true
+        },
+        {
+          "name": "LED on",
+          "dmxFrom": 32,
+          "dmxTo": 63
+        },
+        {
+          "name": "LED on",
+          "dmxFrom": 96,
+          "dmxTo": 127
+        },
+        {
+          "name": "LED on",
+          "dmxFrom": 160,
+          "dmxTo": 191
+        },
+        {
+          "name": "LED on",
+          "dmxFrom": 224,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1033 @@
+{
+  "formatVersion": 1,
+  "shift": null,
+  "startMessage": null,
+  "endMessage": null,
+  "leds": {
+    "kind": "velocity",
+    "pads": {
+      "empty": 0,
+      "clip": 29,
+      "playing": 60,
+      "channel": null
+    },
+    "keys": {
+      "mute": 60,
+      "solo": 60,
+      "blind": 62,
+      "blackout": 15,
+      "lock": 63
+    }
+  },
+  "mappings": [
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 0
+      },
+      "target": {
+        "kind": "pad",
+        "column": 1,
+        "row": 1,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 1
+      },
+      "target": {
+        "kind": "pad",
+        "column": 2,
+        "row": 1,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 2
+      },
+      "target": {
+        "kind": "pad",
+        "column": 3,
+        "row": 1,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 3
+      },
+      "target": {
+        "kind": "pad",
+        "column": 4,
+        "row": 1,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 4
+      },
+      "target": {
+        "kind": "pad",
+        "column": 5,
+        "row": 1,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 5
+      },
+      "target": {
+        "kind": "pad",
+        "column": 6,
+        "row": 1,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 6
+      },
+      "target": {
+        "kind": "pad",
+        "column": 7,
+        "row": 1,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 7
+      },
+      "target": {
+        "kind": "pad",
+        "column": 8,
+        "row": 1,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 16
+      },
+      "target": {
+        "kind": "pad",
+        "column": 1,
+        "row": 2,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 17
+      },
+      "target": {
+        "kind": "pad",
+        "column": 2,
+        "row": 2,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 18
+      },
+      "target": {
+        "kind": "pad",
+        "column": 3,
+        "row": 2,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 19
+      },
+      "target": {
+        "kind": "pad",
+        "column": 4,
+        "row": 2,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 20
+      },
+      "target": {
+        "kind": "pad",
+        "column": 5,
+        "row": 2,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 21
+      },
+      "target": {
+        "kind": "pad",
+        "column": 6,
+        "row": 2,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 22
+      },
+      "target": {
+        "kind": "pad",
+        "column": 7,
+        "row": 2,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 23
+      },
+      "target": {
+        "kind": "pad",
+        "column": 8,
+        "row": 2,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 32
+      },
+      "target": {
+        "kind": "pad",
+        "column": 1,
+        "row": 3,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 33
+      },
+      "target": {
+        "kind": "pad",
+        "column": 2,
+        "row": 3,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 34
+      },
+      "target": {
+        "kind": "pad",
+        "column": 3,
+        "row": 3,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 35
+      },
+      "target": {
+        "kind": "pad",
+        "column": 4,
+        "row": 3,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 36
+      },
+      "target": {
+        "kind": "pad",
+        "column": 5,
+        "row": 3,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 37
+      },
+      "target": {
+        "kind": "pad",
+        "column": 6,
+        "row": 3,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 38
+      },
+      "target": {
+        "kind": "pad",
+        "column": 7,
+        "row": 3,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 39
+      },
+      "target": {
+        "kind": "pad",
+        "column": 8,
+        "row": 3,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 48
+      },
+      "target": {
+        "kind": "pad",
+        "column": 1,
+        "row": 4,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 49
+      },
+      "target": {
+        "kind": "pad",
+        "column": 2,
+        "row": 4,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 50
+      },
+      "target": {
+        "kind": "pad",
+        "column": 3,
+        "row": 4,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 51
+      },
+      "target": {
+        "kind": "pad",
+        "column": 4,
+        "row": 4,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 52
+      },
+      "target": {
+        "kind": "pad",
+        "column": 5,
+        "row": 4,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 53
+      },
+      "target": {
+        "kind": "pad",
+        "column": 6,
+        "row": 4,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 54
+      },
+      "target": {
+        "kind": "pad",
+        "column": 7,
+        "row": 4,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 55
+      },
+      "target": {
+        "kind": "pad",
+        "column": 8,
+        "row": 4,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 64
+      },
+      "target": {
+        "kind": "pad",
+        "column": 1,
+        "row": 5,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 65
+      },
+      "target": {
+        "kind": "pad",
+        "column": 2,
+        "row": 5,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 66
+      },
+      "target": {
+        "kind": "pad",
+        "column": 3,
+        "row": 5,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 67
+      },
+      "target": {
+        "kind": "pad",
+        "column": 4,
+        "row": 5,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 68
+      },
+      "target": {
+        "kind": "pad",
+        "column": 5,
+        "row": 5,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 69
+      },
+      "target": {
+        "kind": "pad",
+        "column": 6,
+        "row": 5,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 70
+      },
+      "target": {
+        "kind": "pad",
+        "column": 7,
+        "row": 5,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 71
+      },
+      "target": {
+        "kind": "pad",
+        "column": 8,
+        "row": 5,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 80
+      },
+      "target": {
+        "kind": "pad",
+        "column": 1,
+        "row": 6,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 81
+      },
+      "target": {
+        "kind": "pad",
+        "column": 2,
+        "row": 6,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 82
+      },
+      "target": {
+        "kind": "pad",
+        "column": 3,
+        "row": 6,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 83
+      },
+      "target": {
+        "kind": "pad",
+        "column": 4,
+        "row": 6,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 84
+      },
+      "target": {
+        "kind": "pad",
+        "column": 5,
+        "row": 6,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 85
+      },
+      "target": {
+        "kind": "pad",
+        "column": 6,
+        "row": 6,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 86
+      },
+      "target": {
+        "kind": "pad",
+        "column": 7,
+        "row": 6,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 87
+      },
+      "target": {
+        "kind": "pad",
+        "column": 8,
+        "row": 6,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 96
+      },
+      "target": {
+        "kind": "pad",
+        "column": 1,
+        "row": 7,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 97
+      },
+      "target": {
+        "kind": "pad",
+        "column": 2,
+        "row": 7,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 98
+      },
+      "target": {
+        "kind": "pad",
+        "column": 3,
+        "row": 7,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 99
+      },
+      "target": {
+        "kind": "pad",
+        "column": 4,
+        "row": 7,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 100
+      },
+      "target": {
+        "kind": "pad",
+        "column": 5,
+        "row": 7,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 101
+      },
+      "target": {
+        "kind": "pad",
+        "column": 6,
+        "row": 7,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 102
+      },
+      "target": {
+        "kind": "pad",
+        "column": 7,
+        "row": 7,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 103
+      },
+      "target": {
+        "kind": "pad",
+        "column": 8,
+        "row": 7,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 112
+      },
+      "target": {
+        "kind": "pad",
+        "column": 1,
+        "row": 8,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 113
+      },
+      "target": {
+        "kind": "pad",
+        "column": 2,
+        "row": 8,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 114
+      },
+      "target": {
+        "kind": "pad",
+        "column": 3,
+        "row": 8,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 115
+      },
+      "target": {
+        "kind": "pad",
+        "column": 4,
+        "row": 8,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 116
+      },
+      "target": {
+        "kind": "pad",
+        "column": 5,
+        "row": 8,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 117
+      },
+      "target": {
+        "kind": "pad",
+        "column": 6,
+        "row": 8,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 118
+      },
+      "target": {
+        "kind": "pad",
+        "column": 7,
+        "row": 8,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 119
+      },
+      "target": {
+        "kind": "pad",
+        "column": 8,
+        "row": 8,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 8
+      },
+      "target": {
+        "kind": "cue",
+        "row": 1,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 24
+      },
+      "target": {
+        "kind": "cue",
+        "row": 2,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 40
+      },
+      "target": {
+        "kind": "cue",
+        "row": 3,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 56
+      },
+      "target": {
+        "kind": "cue",
+        "row": 4,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 72
+      },
+      "target": {
+        "kind": "cue",
+        "row": 5,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 88
+      },
+      "target": {
+        "kind": "cue",
+        "row": 6,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 104
+      },
+      "target": {
+        "kind": "cue",
+        "row": 7,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "note",
+        "channel": 1,
+        "number": 120
+      },
+      "target": {
+        "kind": "cue",
+        "row": 8,
+        "launch": "start"
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 1,
+        "number": 104
+      },
+      "target": {
+        "kind": "bankUp"
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 1,
+        "number": 105
+      },
+      "target": {
+        "kind": "bankDown"
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 1,
+        "number": 106
+      },
+      "target": {
+        "kind": "bankLeft"
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 1,
+        "number": 107
+      },
+      "target": {
+        "kind": "bankRight"
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 1,
+        "number": 108
+      },
+      "target": {
+        "kind": "stopPerform"
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 1,
+        "number": 109
+      },
+      "target": {
+        "kind": "tap"
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 1,
+        "number": 110
+      },
+      "target": {
+        "kind": "lock"
+      }
+    },
+    {
+      "control": {
+        "kind": "controlChange",
+        "channel": 1,
+        "number": 111
+      },
+      "target": {
+        "kind": "blackout"
+      }
+    }
+  ],
+  "shiftMappings": []
+}

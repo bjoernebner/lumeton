@@ -1,0 +1,21 @@
+.field {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+  background: var(--ui-panel);
+}
+
+.shell-column > .split-handle {
+  background: var(--ui-print-line);
+}
+
+.shell-column > .split-handle:hover,
+.shell-column > .split-handle:active {
+  background: var(--ui-ink-muted);
+}
+
+.shell-column > .split-handle:is(:focus-visible, [data-focus-visible]) {
+  background: var(--ui-ink);
+}

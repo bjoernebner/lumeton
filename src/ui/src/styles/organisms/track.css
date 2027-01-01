@@ -1,0 +1,84 @@
+/* Shared by the track heads in Arrange, Perform and the mixer. */
+
+/* The group has no fixtures on this stage. */
+.track-header.is-empty :is(.track-name, .type-symbol),
+.perform-column.is-empty :is(.perform-column-name, .perform-column-title .type-symbol) {
+  color: var(--ui-ink-faint);
+}
+
+/* While an effect is dragged, tracks that take it are marked and the others fade. */
+.track-header.drop-takes .type-symbol,
+.perform-column.takes-drag .perform-column-title .type-symbol,
+.mixer-strip.takes-drag .mixer-head .type-symbol {
+  color: var(--ui-ink);
+  outline: 1px solid var(--ui-ink);
+  outline-offset: 2px;
+  border-radius: 1px;
+}
+
+.track-header.drop-refuses :is(.track-name, .type-symbol),
+.perform-column.refuses-drag .perform-column-head :is(.perform-column-title, .type-symbol),
+.mixer-strip.refuses-drag .mixer-head :is(.mixer-head-name, .type-symbol) {
+  color: var(--ui-ink-faint);
+}
+
+.track-header.drop-refuses .track-header-slab,
+.perform-column.refuses-drag .perform-column-slab,
+.mixer-strip.refuses-drag .mixer-head-slab {
+  background: var(--ui-panel-control);
+}
+
+/* A dragged track will land here. */
+.track-header.reorder-target,
+.perform-column.is-reorder-target,
+.mixer-strip.is-reorder-target {
+  outline: 1px solid var(--ui-ink);
+  outline-offset: -1px;
+}
+
+/* The divider replaces the line of the track before it, so it takes no room. It stays below the playhead. */
+.is-first-scene {
+  position: relative;
+}
+
+.is-first-scene::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 -1px;
+  z-index: 3;
+  width: 1px;
+  background: var(--ui-print-line);
+  pointer-events: none;
+}
+
+:is(.track-block-gutter, .track-block-timeline).is-first-scene::before {
+  inset: -1px 0 auto;
+  width: auto;
+  height: 1px;
+}
+
+.ghost-track {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  font-weight: var(--ui-fw-medium);
+}
+
+.is-drop-target > .ghost-track {
+  border-color: var(--ui-ink-muted);
+  color: var(--ui-ink);
+}
+
+/* Lined up with the names of the tracks. */
+:is(.perform-ghost-column, .mixer-ghost-strip) > .ghost-track {
+  align-items: flex-start;
+  padding-left: 25px;
+}
+
+/* The show has its maximum of groups. */
+.is-full > .ghost-track {
+  border-color: var(--ui-panel-deep);
+  color: var(--ui-ink-faint);
+  opacity: 0.5;
+  cursor: default;
+}

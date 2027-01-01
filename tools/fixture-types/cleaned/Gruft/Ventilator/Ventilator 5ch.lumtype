@@ -1,0 +1,108 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Gruft",
+  "parts": [],
+  "defaults": [
+    128,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "red": {
+          "ch": {
+            "coarse": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "green": {
+          "ch": {
+            "coarse": 3
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "blue": {
+          "ch": {
+            "coarse": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "virtualDimmer"
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "custom",
+      "name": "Rotation",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Stop",
+          "dmxFrom": 0,
+          "dmxTo": 3
+        },
+        {
+          "name": "Counterclockwise",
+          "dmxFrom": 4,
+          "dmxTo": 119
+        },
+        {
+          "name": "Stop",
+          "dmxFrom": 120,
+          "dmxTo": 139
+        },
+        {
+          "name": "Clockwise",
+          "dmxFrom": 140,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 5
+        },
+        "dmxFrom": 30,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 30,
+          "dmxTo": 244
+        },
+        {
+          "name": "Strobe",
+          "dmxFrom": 245,
+          "dmxTo": 255
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 29
+        }
+      ]
+    }
+  ]
+}

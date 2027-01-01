@@ -1,0 +1,483 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Martin",
+  "parts": [],
+  "defaults": [
+    30,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    128,
+    0,
+    0,
+    0,
+    0,
+    0,
+    128,
+    0,
+    128,
+    0,
+    0,
+    127,
+    0,
+    127,
+    0,
+    127,
+    0,
+    127,
+    127,
+    128,
+    0,
+    128,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 29,
+            "fine": 30
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -270.0,
+        "toDeg": 270.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 31,
+            "fine": 32
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -134.0,
+        "toDeg": 134.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 2,
+          "fine": 3
+        },
+        "dmxFrom": 0,
+        "dmxTo": 65535
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorMixer",
+      "colorSpace": "cmy",
+      "ranges": {
+        "cyan": {
+          "ch": {
+            "coarse": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "magenta": {
+          "ch": {
+            "coarse": 5
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "yellow": {
+          "ch": {
+            "coarse": 6
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 8
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 0,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Blue 101 SP",
+          "dmxFrom": 14,
+          "dmxTo": 14,
+          "color": {
+            "hue": 0.6202186,
+            "saturation": 0.70520234
+          }
+        },
+        {
+          "name": "Green 203 SP",
+          "dmxFrom": 28,
+          "dmxTo": 28,
+          "color": {
+            "hue": 0.30626783,
+            "saturation": 0.6157895
+          }
+        },
+        {
+          "name": "Orange 311 SP",
+          "dmxFrom": 42,
+          "dmxTo": 42,
+          "color": {
+            "hue": 0.076388896,
+            "saturation": 0.7529412
+          }
+        },
+        {
+          "name": "Magenta 522 SP",
+          "dmxFrom": 56,
+          "dmxTo": 56,
+          "color": {
+            "hue": 0.8636363,
+            "saturation": 0.515625
+          }
+        },
+        {
+          "name": "Congo Blue 108 SP",
+          "dmxFrom": 70,
+          "dmxTo": 70,
+          "color": {
+            "hue": 0.6357527,
+            "saturation": 0.7798742
+          }
+        },
+        {
+          "name": "Red 310 SP",
+          "dmxFrom": 84,
+          "dmxTo": 84,
+          "color": {
+            "hue": 0.00905797,
+            "saturation": 0.7829787
+          }
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 98,
+          "dmxTo": 160,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Blue 101 SP",
+          "dmxFrom": 161,
+          "dmxTo": 163,
+          "color": {
+            "hue": 0.6202186,
+            "saturation": 0.70520234
+          }
+        },
+        {
+          "name": "Green 203 SP",
+          "dmxFrom": 164,
+          "dmxTo": 166,
+          "color": {
+            "hue": 0.30626783,
+            "saturation": 0.6157895
+          }
+        },
+        {
+          "name": "Orange 311 SP",
+          "dmxFrom": 167,
+          "dmxTo": 169,
+          "color": {
+            "hue": 0.076388896,
+            "saturation": 0.7529412
+          }
+        },
+        {
+          "name": "Magenta 522 SP",
+          "dmxFrom": 170,
+          "dmxTo": 172,
+          "color": {
+            "hue": 0.8636363,
+            "saturation": 0.515625
+          }
+        },
+        {
+          "name": "Congo Blue 108 SP",
+          "dmxFrom": 173,
+          "dmxTo": 175,
+          "color": {
+            "hue": 0.6357527,
+            "saturation": 0.7798742
+          }
+        },
+        {
+          "name": "Red 310 SP",
+          "dmxFrom": 176,
+          "dmxTo": 178,
+          "color": {
+            "hue": 0.00905797,
+            "saturation": 0.7829787
+          }
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 179,
+          "dmxTo": 192,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "colorTemperature",
+      "range": {
+        "ch": {
+          "coarse": 7
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 50,
+        "dmxTo": 200
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 50,
+          "dmxTo": 200
+        },
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 19,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 20,
+          "dmxTo": 49
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 201,
+          "dmxTo": 210
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 9
+        },
+        "dmxFrom": 0,
+        "dmxTo": 59
+      },
+      "settings": [
+        {
+          "name": "indexed",
+          "dmxFrom": 0,
+          "dmxTo": 9
+        },
+        {
+          "name": "indexed",
+          "dmxFrom": 10,
+          "dmxTo": 14,
+          "image": "indexed"
+        },
+        {
+          "name": "indexed",
+          "dmxFrom": 15,
+          "dmxTo": 19,
+          "image": "indexed"
+        },
+        {
+          "name": "indexed",
+          "dmxFrom": 20,
+          "dmxTo": 24,
+          "image": "indexed"
+        },
+        {
+          "name": "indexed",
+          "dmxFrom": 25,
+          "dmxTo": 29,
+          "image": "indexed"
+        },
+        {
+          "name": "indexed",
+          "dmxFrom": 30,
+          "dmxTo": 34,
+          "image": "indexed"
+        },
+        {
+          "name": "rotation",
+          "dmxFrom": 35,
+          "dmxTo": 39,
+          "image": "rotation"
+        },
+        {
+          "name": "rotation",
+          "dmxFrom": 40,
+          "dmxTo": 44,
+          "image": "rotation"
+        },
+        {
+          "name": "rotation",
+          "dmxFrom": 45,
+          "dmxTo": 49,
+          "image": "rotation"
+        },
+        {
+          "name": "rotation",
+          "dmxFrom": 50,
+          "dmxTo": 54,
+          "image": "rotation"
+        },
+        {
+          "name": "rotation",
+          "dmxFrom": 55,
+          "dmxTo": 59,
+          "image": "rotation"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000008",
+      "kind": "goboRotation",
+      "range": {
+        "ch": {
+          "coarse": 10,
+          "fine": 11
+        },
+        "dmxFrom": 0,
+        "dmxTo": 65535
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000009",
+      "kind": "frost",
+      "range": {
+        "ch": {
+          "coarse": 14
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000a",
+      "kind": "iris",
+      "range": {
+        "ch": {
+          "coarse": 15
+        },
+        "dmxFrom": 255,
+        "dmxTo": 0
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000b",
+      "kind": "zoom",
+      "range": {
+        "ch": {
+          "coarse": 16,
+          "fine": 17
+        },
+        "dmxFrom": 65535,
+        "dmxTo": 0
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000c",
+      "kind": "focus",
+      "range": {
+        "ch": {
+          "coarse": 18,
+          "fine": 19
+        },
+        "dmxFrom": 65535,
+        "dmxTo": 0
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000d",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 34
+        },
+        "dmxFrom": 13,
+        "dmxTo": 13
+      },
+      "settings": [
+        {
+          "name": "Strobe (Double)",
+          "dmxFrom": 13,
+          "dmxTo": 13
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000e",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 36
+        },
+        "dmxFrom": 13,
+        "dmxTo": 13
+      },
+      "settings": [
+        {
+          "name": "Strobe (Double)",
+          "dmxFrom": 13,
+          "dmxTo": 13
+        }
+      ]
+    }
+  ]
+}

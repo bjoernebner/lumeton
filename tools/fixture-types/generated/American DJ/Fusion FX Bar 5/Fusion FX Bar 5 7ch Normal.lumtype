@@ -1,0 +1,100 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "American DJ",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 3
+      },
+      "settings": [
+        {
+          "name": "Red",
+          "dmxFrom": 0,
+          "dmxTo": 18,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red & Green",
+          "dmxFrom": 19,
+          "dmxTo": 37
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 38,
+          "dmxTo": 56,
+          "color": {
+            "hue": 0.41666666,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green & Blue",
+          "dmxFrom": 57,
+          "dmxTo": 75
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 76,
+          "dmxTo": 94,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red & Blue",
+          "dmxFrom": 95,
+          "dmxTo": 113
+        },
+        {
+          "name": "Red, Green & Blue",
+          "dmxFrom": 114,
+          "dmxTo": 127,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Red - Green",
+          "dmxFrom": 128,
+          "dmxTo": 159
+        },
+        {
+          "name": "Green - Blue",
+          "dmxFrom": 160,
+          "dmxTo": 191
+        },
+        {
+          "name": "Red - Blue",
+          "dmxFrom": 192,
+          "dmxTo": 223
+        },
+        {
+          "name": "Red - Green - Blue",
+          "dmxFrom": 224,
+          "dmxTo": 255,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        }
+      ]
+    }
+  ]
+}

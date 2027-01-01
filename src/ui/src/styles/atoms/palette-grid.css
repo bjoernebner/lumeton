@@ -1,0 +1,28 @@
+.palette-grid {
+  display: grid;
+  /* Two rows for the 12 accent colors. */
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: var(--ui-space-2);
+}
+
+.palette-grid-cell {
+  width: 100%;
+  aspect-ratio: 1;
+  min-width: 0;
+  min-height: 0;
+  /* Without this the text size of the button would stretch the cells. */
+  font-size: 0;
+  line-height: 0;
+  overflow: hidden;
+  border: 1px solid var(--ui-panel-deep);
+}
+
+.palette-grid-cell:hover {
+  outline: 1px solid var(--ui-ink-muted);
+  outline-offset: 1px;
+}
+
+.palette-grid-cell.selected {
+  outline: 1px solid var(--ui-ink);
+  outline-offset: 1px;
+}

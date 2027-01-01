@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Lumeton</title>
+    <!-- Linked from the source, because this window must open even without the built UI. The font is
+       part of the build, so the fallback is used here. -->
+    <link rel="stylesheet" href="../src/styles/tokens.css" />
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        font-family: var(--ui-font);
+        font-size: var(--ui-fs-body);
+        line-height: var(--ui-lh-normal);
+        background: var(--ui-panel-deep);
+        color: var(--ui-ink);
+      }
+
+      main {
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: var(--ui-space-6);
+        min-height: 100%;
+        max-width: 36rem;
+        margin: 0 auto;
+        padding: 24px 20px;
+      }
+
+      main[hidden] {
+        display: none;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: var(--ui-fs-title);
+        font-weight: var(--ui-fw-bold);
+        line-height: var(--ui-lh-tight);
+      }
+
+      p {
+        margin: 0;
+        color: var(--ui-ink-muted);
+      }
+
+      .path {
+        font-family: var(--ui-font-mono);
+        font-size: var(--ui-fs-figure-small);
+        font-variant-numeric: tabular-nums;
+        color: var(--ui-ink-faint);
+        word-break: break-all;
+      }
+
+      /* Its room is there from the start, so nothing moves when the text comes. */
+      .reported {
+        min-height: 3lh;
+      }
+
+      .row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: var(--ui-space-3);
+        margin-top: var(--ui-space-2);
+      }
+
+      button {
+        appearance: none;
+        box-sizing: border-box;
+        height: 26px;
+        padding: 0 var(--ui-space-5);
+        margin: 0;
+        border: 1px solid var(--ui-print-line);
+        border-radius: var(--ui-radius-key);
+        background: transparent;
+        color: var(--ui-ink);
+        font: inherit;
+        font-size: var(--ui-fs-label);
+        font-weight: var(--ui-fw-medium);
+        cursor: pointer;
+      }
+
+      button:hover {
+        border-color: var(--ui-ink-muted);
+      }
+
+      button:focus-visible {
+        outline: var(--ui-focus);
+        outline-offset: 2px;
+      }
+
+      button.primary {
+        border-color: var(--ui-ink);
+        background: var(--ui-ink);
+        color: var(--ui-clip-ink);
+      }
+    </style>
+  </head>
+  <body>
+    <main id="crash">
+      <h1>Something went wrong</h1>
+      <p>
+        Lumeton hit an unexpected error. The crash report below holds the reason and the end of the
+        host log; both are in the log folder.
+        <span id="restart-opens">Restart opens the show as it was last saved.</span>
+      </p>
+      <p class="path" id="path"></p>
+      <div class="row">
+        <button type="button" class="primary" id="restart" autofocus>Restart</button>
+        <button type="button" id="report">Report on GitHub</button>
+        <button type="button" id="open">Open log folder</button>
+        <button type="button" id="quit">Quit</button>
+      </div>
+      <p class="reported" id="reported"></p>
+    </main>
+    <main id="settings" hidden>
+      <h1>Lumeton cannot read its settings</h1>
+      <p>
+        The settings file may come from another version of Lumeton. Reset settings deletes it and
+        starts Lumeton again: DMX outputs, controllers and remote access are set up anew. Shows and
+        the library stay as they are.
+      </p>
+      <p class="path" id="reason"></p>
+      <div class="row">
+        <button type="button" class="primary" id="reset">Reset settings</button>
+        <button type="button" id="settings-open">Open log folder</button>
+        <button type="button" id="settings-quit">Quit</button>
+      </div>
+    </main>
+    <script>
+      (async () => {
+        const info = await window.lumetonOops.info();
+        if (info.unreadableSettings != null) {
+          document.getElementById('crash').hidden = true;
+          document.getElementById('settings').hidden = false;
+          document.getElementById('reason').textContent = info.unreadableSettings;
+          document.getElementById('reset').focus();
+        }
+        if (!info.hasSavedShow) {
+          document.getElementById('restart-opens').textContent =
+            'There is no saved show, so Restart opens a new one.';
+        }
+        document.getElementById('reset').onclick = () => window.lumetonOops.resetSettings();
+        document.getElementById('settings-open').onclick = () => window.lumetonOops.openLogs();
+        document.getElementById('settings-quit').onclick = () => window.lumetonOops.quit();
+        document.getElementById('path').textContent = info.crashPath || '';
+        document.getElementById('restart').onclick = () => window.lumetonOops.restart();
+        document.getElementById('open').onclick = () => window.lumetonOops.openLogs();
+        document.getElementById('report').onclick = async () => {
+          document.getElementById('reported').textContent = await window.lumetonOops.report();
+        };
+        document.getElementById('quit').onclick = () => window.lumetonOops.quit();
+      })();
+    </script>
+  </body>
+</html>

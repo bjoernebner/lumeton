@@ -1,0 +1,253 @@
+{
+  "formatVersion": 1,
+  "description": "Deep red and orange, flowing slowly. Ocean with large patches and a red Gradient.",
+  "type": "color",
+  "nodes": [
+    {
+      "id": "394ff2e6-b60b-5687-90d5-3dbddefef8f6",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "fa770e97-de34-5972-89b0-b3891d0ce6f0",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 16,
+                "denominator": 1
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "cae25443-f14c-56d4-ba4c-581100750c77",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "92eca13e-5243-518f-874d-53dede5cd82a",
+            "name": "Size",
+            "default": {
+              "percent": 0.65
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "5e3ad6a7-b8cb-5b84-981f-853b87881a2f",
+      "type": "Place",
+      "place": {
+        "form": "area"
+      }
+    },
+    {
+      "id": "4c62e836-dd00-5b28-a9c2-1cef30214ed0",
+      "type": "PhaseShift",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Quarter turn on",
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "394ff2e6-b60b-5687-90d5-3dbddefef8f6",
+            "result": "phase"
+          }
+        },
+        "shift": {
+          "assign": {
+            "percent": 0.25
+          }
+        }
+      }
+    },
+    {
+      "id": "845363ea-b1ae-5e36-9cd1-529c8fb42e73",
+      "type": "Sine",
+      "position": {
+        "x": 40.0,
+        "y": 200.0
+      },
+      "pins": {
+        "phase": {
+          "wire": {
+            "node": "394ff2e6-b60b-5687-90d5-3dbddefef8f6",
+            "result": "phase"
+          }
+        }
+      }
+    },
+    {
+      "id": "b8dfda7f-d9b3-5a76-8aef-8996e32b26d3",
+      "type": "Sine",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "pins": {
+        "phase": {
+          "wire": {
+            "node": "4c62e836-dd00-5b28-a9c2-1cef30214ed0",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "62a03d58-8464-5c42-a27b-3135f4b0c4f8",
+      "type": "Mix",
+      "position": {
+        "x": 280.0,
+        "y": 180.0
+      },
+      "label": "Circle X",
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "5e3ad6a7-b8cb-5b84-981f-853b87881a2f",
+            "result": "x"
+          }
+        },
+        "amount": {
+          "assign": {
+            "percent": 0.5
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "845363ea-b1ae-5e36-9cd1-529c8fb42e73",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "3fe05b0d-2428-595c-9d7a-908b60ac6880",
+      "type": "Mix",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "label": "Circle Y",
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "5e3ad6a7-b8cb-5b84-981f-853b87881a2f",
+            "result": "y"
+          }
+        },
+        "amount": {
+          "assign": {
+            "percent": 0.5
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "b8dfda7f-d9b3-5a76-8aef-8996e32b26d3",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "e8a2a252-8dd3-5b7e-807f-44fbee37bccd",
+      "type": "Invert",
+      "position": {
+        "x": 40.0,
+        "y": 320.0
+      },
+      "label": "Bigger patches",
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "cae25443-f14c-56d4-ba4c-581100750c77",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "1f59a7b7-fe10-5ead-a2e3-f89d8b2d514f",
+      "type": "PerlinNoise",
+      "position": {
+        "x": 760.0,
+        "y": 40.0
+      },
+      "seed": 0,
+      "pins": {
+        "grain": {
+          "wire": {
+            "node": "e8a2a252-8dd3-5b7e-807f-44fbee37bccd",
+            "result": "out"
+          }
+        },
+        "x": {
+          "wire": {
+            "node": "62a03d58-8464-5c42-a27b-3135f4b0c4f8",
+            "result": "out"
+          }
+        },
+        "y": {
+          "wire": {
+            "node": "3fe05b0d-2428-595c-9d7a-908b60ac6880",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "958dd3bb-cf16-5d71-a0c8-5b309c945caf",
+      "type": "Gradient",
+      "position": {
+        "x": 1000.0,
+        "y": 40.0
+      },
+      "label": "Red to orange",
+      "stops": [
+        {
+          "position": 0.25,
+          "hue": 0.98888886,
+          "saturation": 1.0
+        },
+        {
+          "position": 0.55,
+          "hue": 0.027777778,
+          "saturation": 1.0
+        },
+        {
+          "position": 0.75,
+          "hue": 0.08888889,
+          "saturation": 1.0
+        }
+      ],
+      "pins": {
+        "position": {
+          "wire": {
+            "node": "1f59a7b7-fe10-5ead-a2e3-f89d8b2d514f",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "hue": {
+      "wire": {
+        "node": "958dd3bb-cf16-5d71-a0c8-5b309c945caf",
+        "result": "hue"
+      }
+    },
+    "saturation": {
+      "wire": {
+        "node": "958dd3bb-cf16-5d71-a0c8-5b309c945caf",
+        "result": "saturation"
+      }
+    }
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "formatVersion": 1,
+  "description": "Whole waves run along the line. Phase Repeat lays the waves along the line, Phase Shift moves them with the cycle.",
+  "type": "dim",
+  "nodes": [
+    {
+      "id": "c89181c2-9eaa-5442-b7f4-f5e4828d2dda",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "777d3555-b825-5da1-a57a-1335478ee3ff",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 1,
+                "denominator": 1
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "61491c2b-1290-5606-b3cf-d7ea99569cb5",
+      "type": "Control",
+      "control": {
+        "kind": "step",
+        "parameters": [
+          {
+            "id": "025bc667-8086-56c1-8667-8ef9e1280dc3",
+            "name": "Waves",
+            "default": {
+              "step": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "14abe024-7425-5f8f-b42e-81e234e9a68e",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "0599a69c-dfd6-5a23-918e-cb2afb35de19",
+            "name": "Size",
+            "default": {
+              "percent": 1.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "2471aaf3-fccd-5603-9d78-b02e0c92c117",
+      "type": "Place",
+      "place": {
+        "form": "line"
+      }
+    },
+    {
+      "id": "db5976f5-622b-567e-a161-88e7d5c2f107",
+      "type": "PhaseRepeat",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Waves along line",
+      "pins": {
+        "count": {
+          "wire": {
+            "node": "61491c2b-1290-5606-b3cf-d7ea99569cb5",
+            "result": "out"
+          }
+        },
+        "input": {
+          "wire": {
+            "node": "2471aaf3-fccd-5603-9d78-b02e0c92c117",
+            "result": "x"
+          }
+        }
+      }
+    },
+    {
+      "id": "f8e51e36-4d57-5169-8d2e-fa3e2d857903",
+      "type": "Invert",
+      "position": {
+        "x": 40.0,
+        "y": 180.0
+      },
+      "label": "Run forward",
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "c89181c2-9eaa-5442-b7f4-f5e4828d2dda",
+            "result": "phase"
+          }
+        }
+      }
+    },
+    {
+      "id": "ec9975f4-8722-53f7-9ae6-bc73c6a80f93",
+      "type": "PhaseShift",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "label": "Run with the beat",
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "db5976f5-622b-567e-a161-88e7d5c2f107",
+            "result": "out"
+          }
+        },
+        "shift": {
+          "wire": {
+            "node": "f8e51e36-4d57-5169-8d2e-fa3e2d857903",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "1d860170-59bd-5607-b0bf-818d8ec3cb1b",
+      "type": "Sine",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "pins": {
+        "phase": {
+          "wire": {
+            "node": "ec9975f4-8722-53f7-9ae6-bc73c6a80f93",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "0436fa38-099a-59a4-9a4c-b11d8609a803",
+      "type": "Mix",
+      "position": {
+        "x": 760.0,
+        "y": 40.0
+      },
+      "label": "Dip by Size",
+      "pins": {
+        "a": {
+          "assign": {
+            "percent": 1.0
+          }
+        },
+        "amount": {
+          "wire": {
+            "node": "14abe024-7425-5f8f-b42e-81e234e9a68e",
+            "result": "out"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "1d860170-59bd-5607-b0bf-818d8ec3cb1b",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "level": {
+      "wire": {
+        "node": "0436fa38-099a-59a4-9a4c-b11d8609a803",
+        "result": "out"
+      }
+    }
+  }
+}

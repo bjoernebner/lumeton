@@ -1,0 +1,98 @@
+.browser {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--ui-panel);
+}
+
+.browser-search {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-2);
+  padding: 0 var(--ui-space-3) 0 var(--ui-space-4);
+}
+
+.browser-search .search-field {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.browser-search .filter-button {
+  border-radius: var(--ui-radius-key);
+  background: var(--ui-panel-deep);
+}
+
+.browser-search .filter-button:hover {
+  background: var(--ui-panel-control);
+}
+
+.browser-search .filter-button .button-tiny {
+  width: 24px;
+  height: 24px;
+  color: var(--ui-ink-muted);
+}
+
+.browser-search .filter-button:hover .button-tiny {
+  color: var(--ui-ink);
+}
+
+/* The filter is active. */
+.browser-search .filter-button:has(.is-on),
+.browser-search .filter-button:has(.is-on):hover {
+  background: var(--ui-ink);
+}
+
+.browser-search .filter-button .button-tiny.is-on {
+  color: var(--ui-clip-ink);
+}
+
+.browser-room {
+  flex: 1 1 0;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.browser-room.is-empty {
+  display: flex;
+}
+
+/* Scrolls by whole rows (`BrowserLayout`). */
+.browser-list {
+  overflow-x: hidden;
+  overflow-y: auto;
+  /* Without it the content would jump when the list starts to scroll. */
+  scrollbar-gutter: stable;
+}
+
+.library-tree .tree-list--nested .tree-node-content > .browser-row.is-place::before {
+  left: calc(-1 * var(--ui-space-7) - var(--ui-space-2));
+}
+
+/* At the edge of the panel for every depth. */
+.factory-type-tree .browser-row.is-place::before {
+  left: calc(-1 * var(--tree-depth, 0) * var(--ui-space-7) - var(--ui-space-2));
+}
+
+/* A drop below the last row moves the entry to the top level. 100% is the height of the whole section, so the
+   room reaches one row past its end. It has no dots, because the next head can lie there. */
+.library-drop-room {
+  min-height: 100%;
+  padding-bottom: var(--ui-space-4);
+}
+
+.library-folder.is-drop-target {
+  outline: 1px solid var(--ui-ink);
+  outline-offset: -1px;
+}
+
+/* The switch has to fit into the 216px of the dock. */
+.browser .workspace-bar-end > .segmented > .segmented-option {
+  padding: 0 var(--ui-space-2);
+}
+
+.browser .workspace-bar-title {
+  flex-shrink: 0;
+}

@@ -1,0 +1,38 @@
+# The rules of `cargo deny check advisories licenses sources`: known security holes, licenses and where the crates
+# come from.
+
+[graph]
+# What Lumeton ships for. Windows is there twice, because GitHub builds with msvc and the build box with gnu.
+targets = [
+    "x86_64-unknown-linux-gnu",
+    "x86_64-pc-windows-msvc",
+    "x86_64-pc-windows-gnu",
+    "aarch64-apple-darwin",
+    "x86_64-apple-darwin",
+]
+
+[licenses]
+# A program under the AGPL-3.0 may contain code under each of these. Of a choice such as `MIT OR Apache-2.0` one is
+# enough.
+allow = [
+    "MIT",
+    "Apache-2.0",
+    "ISC",
+    "BSD-3-Clause",
+    "Zlib",
+    "Unicode-3.0",
+    # Not for a crate that carries the notice "Incompatible With Secondary Licenses". cargo-deny does not see it.
+    "MPL-2.0",
+    # Version 3 of the GPL may be combined with the AGPL-3.0.
+    "GPL-2.0-or-later",
+]
+
+[licenses.private]
+# Lumeton's own crates; LICENSE holds their license.
+ignore = true
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
+# The driver of the DMX-1USB, which is not on crates.io.
+allow-git = ["https://github.com/bjoernebner/img-dmx1usb"]

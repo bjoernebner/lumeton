@@ -1,0 +1,174 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Briteq",
+  "parts": [],
+  "defaults": [
+    34,
+    0,
+    128,
+    0,
+    128,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 3,
+            "fine": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -315.0,
+        "toDeg": 315.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 5,
+            "fine": 6
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -100.0,
+        "toDeg": 100.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "red": {
+          "ch": {
+            "coarse": 9
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "green": {
+          "ch": {
+            "coarse": 10
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "blue": {
+          "ch": {
+            "coarse": 11
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "white": {
+          "ch": {
+            "coarse": 12
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 50,
+        "dmxTo": 64
+      },
+      "settings": [
+        {
+          "name": "Shutter closed",
+          "dmxFrom": 0,
+          "dmxTo": 19,
+          "dark": true
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 20,
+          "dmxTo": 49
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 65,
+          "dmxTo": 69
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 85,
+          "dmxTo": 89
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 105,
+          "dmxTo": 109
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 125,
+          "dmxTo": 129
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 145,
+          "dmxTo": 149
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 165,
+          "dmxTo": 169
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 185,
+          "dmxTo": 189
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 205,
+          "dmxTo": 209
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 225,
+          "dmxTo": 229
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 245,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

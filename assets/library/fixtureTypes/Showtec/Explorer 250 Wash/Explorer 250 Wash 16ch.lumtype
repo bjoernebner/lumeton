@@ -1,0 +1,405 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Showtec",
+  "parts": [],
+  "defaults": [
+    128,
+    128,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    47,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1,
+            "fine": 3
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -265.0,
+        "toDeg": 265.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 2,
+            "fine": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -140.0,
+        "toDeg": 140.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 16
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorMixer",
+      "colorSpace": "cmy",
+      "ranges": {
+        "cyan": {
+          "ch": {
+            "coarse": 8
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "magenta": {
+          "ch": {
+            "coarse": 9
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "yellow": {
+          "ch": {
+            "coarse": 10
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 7
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 17,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 18,
+          "dmxTo": 35,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 36,
+          "dmxTo": 53,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 54,
+          "dmxTo": 72,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "CTF 3200K",
+          "dmxFrom": 73,
+          "dmxTo": 90,
+          "color": {
+            "hue": 0.083333336,
+            "saturation": 0.5714286
+          }
+        },
+        {
+          "name": "CTF 5300K",
+          "dmxFrom": 91,
+          "dmxTo": 108,
+          "color": {
+            "hue": 0.083333336,
+            "saturation": 0.071428575
+          }
+        },
+        {
+          "name": "UV",
+          "dmxFrom": 109,
+          "dmxTo": 127,
+          "color": {
+            "hue": 0.7503268,
+            "saturation": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 12
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 7,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Color 2",
+          "dmxFrom": 8,
+          "dmxTo": 15
+        },
+        {
+          "name": "Color 3",
+          "dmxFrom": 16,
+          "dmxTo": 23
+        },
+        {
+          "name": "Color 4",
+          "dmxFrom": 24,
+          "dmxTo": 31
+        },
+        {
+          "name": "Color 5",
+          "dmxFrom": 32,
+          "dmxTo": 39
+        },
+        {
+          "name": "Color 6",
+          "dmxFrom": 40,
+          "dmxTo": 47
+        },
+        {
+          "name": "Color 7",
+          "dmxFrom": 48,
+          "dmxTo": 55
+        },
+        {
+          "name": "Color 8",
+          "dmxFrom": 56,
+          "dmxTo": 63
+        },
+        {
+          "name": "Color 9",
+          "dmxFrom": 64,
+          "dmxTo": 71
+        },
+        {
+          "name": "Color 10",
+          "dmxFrom": 72,
+          "dmxTo": 79
+        },
+        {
+          "name": "Color 11",
+          "dmxFrom": 80,
+          "dmxTo": 87
+        },
+        {
+          "name": "Color 12",
+          "dmxFrom": 88,
+          "dmxTo": 95
+        },
+        {
+          "name": "Color 13",
+          "dmxFrom": 96,
+          "dmxTo": 103
+        },
+        {
+          "name": "Color 14",
+          "dmxFrom": 104,
+          "dmxTo": 111
+        },
+        {
+          "name": "Color 15",
+          "dmxFrom": 112,
+          "dmxTo": 119
+        },
+        {
+          "name": "Color 16",
+          "dmxFrom": 120,
+          "dmxTo": 127
+        },
+        {
+          "name": "Color 17",
+          "dmxFrom": 128,
+          "dmxTo": 135
+        },
+        {
+          "name": "Color 18",
+          "dmxFrom": 136,
+          "dmxTo": 143
+        },
+        {
+          "name": "Color 19",
+          "dmxFrom": 144,
+          "dmxTo": 151
+        },
+        {
+          "name": "Color 20",
+          "dmxFrom": 152,
+          "dmxTo": 159
+        },
+        {
+          "name": "Color 21",
+          "dmxFrom": 160,
+          "dmxTo": 167
+        },
+        {
+          "name": "Color 22",
+          "dmxFrom": 168,
+          "dmxTo": 175
+        },
+        {
+          "name": "Color 23",
+          "dmxFrom": 176,
+          "dmxTo": 183
+        },
+        {
+          "name": "Color 24",
+          "dmxFrom": 184,
+          "dmxTo": 191
+        },
+        {
+          "name": "Color 25",
+          "dmxFrom": 192,
+          "dmxTo": 199
+        },
+        {
+          "name": "Color 26",
+          "dmxFrom": 200,
+          "dmxTo": 207
+        },
+        {
+          "name": "Color 27",
+          "dmxFrom": 208,
+          "dmxTo": 215
+        },
+        {
+          "name": "Color 28",
+          "dmxFrom": 216,
+          "dmxTo": 223
+        },
+        {
+          "name": "Color 29",
+          "dmxFrom": 224,
+          "dmxTo": 231
+        },
+        {
+          "name": "Color 30",
+          "dmxFrom": 232,
+          "dmxTo": 239
+        },
+        {
+          "name": "Color 31",
+          "dmxFrom": 240,
+          "dmxTo": 247
+        },
+        {
+          "name": "Color 32",
+          "dmxFrom": 248,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 13
+        },
+        "dmxFrom": 0,
+        "dmxTo": 180
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 70
+        },
+        {
+          "name": "Frost 2",
+          "dmxFrom": 71,
+          "dmxTo": 180
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 15
+        },
+        "dmxFrom": 64,
+        "dmxTo": 95
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 64,
+          "dmxTo": 95
+        },
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 31,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 32,
+          "dmxTo": 63
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 96,
+          "dmxTo": 127
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 160,
+          "dmxTo": 191
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 224,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

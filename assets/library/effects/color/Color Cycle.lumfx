@@ -1,0 +1,96 @@
+{
+  "formatVersion": 1,
+  "description": "Fades through a fixed loop of colors. The phase is the position on the Gradient.",
+  "type": "color",
+  "nodes": [
+    {
+      "id": "a0dad35d-2550-5147-98cd-54f39901e9b4",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "fcf9eb39-4549-5bc3-aeae-85d95c8d4a50",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 4,
+                "denominator": 1
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "f164e2ed-85e8-59e6-8551-b9aec94a9004",
+      "type": "Place",
+      "place": {
+        "form": "point"
+      }
+    },
+    {
+      "id": "d7d0ca61-dbbe-530a-a904-011a176dbe91",
+      "type": "Gradient",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Loop of colors",
+      "stops": [
+        {
+          "position": 0.0,
+          "hue": 0.6666667,
+          "saturation": 1.0
+        },
+        {
+          "position": 0.2,
+          "hue": 0.8888889,
+          "saturation": 1.0
+        },
+        {
+          "position": 0.4,
+          "hue": 0.0,
+          "saturation": 1.0
+        },
+        {
+          "position": 0.6,
+          "hue": 0.083333336,
+          "saturation": 1.0
+        },
+        {
+          "position": 0.8,
+          "hue": 0.8888889,
+          "saturation": 1.0
+        },
+        {
+          "position": 1.0,
+          "hue": 0.6666667,
+          "saturation": 1.0
+        }
+      ],
+      "pins": {
+        "position": {
+          "wire": {
+            "node": "a0dad35d-2550-5147-98cd-54f39901e9b4",
+            "result": "phase"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "hue": {
+      "wire": {
+        "node": "d7d0ca61-dbbe-530a-a904-011a176dbe91",
+        "result": "hue"
+      }
+    },
+    "saturation": {
+      "wire": {
+        "node": "d7d0ca61-dbbe-530a-a904-011a176dbe91",
+        "result": "saturation"
+      }
+    }
+  }
+}

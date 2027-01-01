@@ -1,0 +1,105 @@
+{
+  "formatVersion": 1,
+  "description": "The beams fan out. Mix from Pan toward the place of the head, by Spread.",
+  "type": "motion",
+  "nodes": [
+    {
+      "id": "f3b76389-ec88-5830-a23b-840f61ecbdc2",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "811d80de-0f24-50ff-b45c-5e989a452df1",
+            "name": "Spread",
+            "default": {
+              "percent": 0.25
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "48a98c58-14c2-5220-9094-1364a2094e6a",
+      "type": "Control",
+      "control": {
+        "kind": "motion",
+        "parameters": [
+          {
+            "id": "f7038589-d385-5376-bb65-d1d52d61f783",
+            "name": "Pan",
+            "default": {
+              "percent": 0.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "4133d15e-c94c-50d0-b08e-d6900bdf00a5",
+      "type": "Control",
+      "control": {
+        "kind": "motion",
+        "parameters": [
+          {
+            "id": "62ebe9db-133d-55dd-9cf5-06952035f756",
+            "name": "Tilt",
+            "default": {
+              "percent": 0.4
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "ac48aff4-03a0-5088-9e74-96b89edc47c6",
+      "type": "Place",
+      "place": {
+        "form": "line"
+      }
+    },
+    {
+      "id": "c3726f83-721b-56a0-864c-33a53dd28791",
+      "type": "Mix",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Fan out from Pan",
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "48a98c58-14c2-5220-9094-1364a2094e6a",
+            "result": "out"
+          }
+        },
+        "amount": {
+          "wire": {
+            "node": "f3b76389-ec88-5830-a23b-840f61ecbdc2",
+            "result": "out"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "ac48aff4-03a0-5088-9e74-96b89edc47c6",
+            "result": "x"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "pan": {
+      "wire": {
+        "node": "c3726f83-721b-56a0-864c-33a53dd28791",
+        "result": "out"
+      }
+    },
+    "tilt": {
+      "wire": {
+        "node": "4133d15e-c94c-50d0-b08e-d6900bdf00a5",
+        "result": "out"
+      }
+    }
+  }
+}

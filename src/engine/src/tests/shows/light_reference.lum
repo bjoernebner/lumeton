@@ -1,0 +1,2360 @@
+{
+  "formatVersion": 1,
+  "activeStageId": "e0000000-0000-4000-8000-0000000000a0",
+  "show": {
+    "id": "e0000000-0000-4000-8000-000000000001",
+    "programs": [
+      {
+        "id": "e0000000-0000-4000-8000-000000000040",
+        "name": "Reference",
+        "markers": [
+          {
+            "id": "e0000000-0000-4000-8000-000000000041",
+            "beat": 0.0,
+            "bpm": 120.0,
+            "meter": {
+              "numerator": 4,
+              "denominator": 4
+            }
+          }
+        ],
+        "tracks": [
+          {
+            "id": "df65919d-d526-5625-af71-76d486caeed8",
+            "groupId": "a82f6f71-afae-5fa7-b7fe-85460e0da253",
+            "arrangementClips": [],
+            "performClips": []
+          },
+          {
+            "id": "8e737713-8aef-5591-985a-98b328942a91",
+            "groupId": "1911dff5-dd7a-50e6-94ec-8c2370fa83f4",
+            "arrangementClips": [],
+            "performClips": []
+          },
+          {
+            "id": "7929723f-e85e-5506-9b5c-f700d63ea3a2",
+            "groupId": "556fb234-232d-5ed0-9c8e-d1c3682dd62f",
+            "arrangementClips": [],
+            "performClips": []
+          },
+          {
+            "id": "e0000000-0000-4000-8000-000000000061",
+            "groupId": "8a4b4d69-ab11-586d-a106-c6447e4a1a29",
+            "arrangementClips": [
+              {
+                "start": 0.0,
+                "clip": {
+                  "id": "e0000000-0000-4000-8000-000000000301",
+                  "name": "Beat Pulse",
+                  "length": 96.0,
+                  "offset": 0.0,
+                  "fadeIn": 4.0,
+                  "fadeOut": 8.0,
+                  "blendMode": "override",
+                  "content": {
+                    "effect": {
+                      "effectId": "73d16ffa-f969-4e1f-9759-1d7a51b3c8b7",
+                      "mode": {
+                        "form": "point"
+                      },
+                      "blend": {
+                        "value": 1.0
+                      },
+                      "parameters": {
+                        "ff838d73-a844-5dc3-868c-2a680aa8dc42": {
+                          "kind": "percent",
+                          "curve": {
+                            "keys": [
+                              {
+                                "beat": 0.0,
+                                "value": 1.0,
+                                "outSegment": "linear"
+                              },
+                              {
+                                "beat": 96.0,
+                                "value": 0.7,
+                                "outSegment": "linear"
+                              },
+                              {
+                                "beat": 128.0,
+                                "value": 1.0,
+                                "outSegment": "linear"
+                              },
+                              {
+                                "beat": 176.0,
+                                "value": 0.5,
+                                "outSegment": "linear"
+                              }
+                            ]
+                          }
+                        },
+                        "a87d5471-8308-5b10-ac5f-aecdfaf42937": {
+                          "kind": "noteValue",
+                          "value": {
+                            "numerator": 1,
+                            "denominator": 8
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "performClips": []
+          },
+          {
+            "id": "e0000000-0000-4000-8000-000000000062",
+            "groupId": "a569cbd3-2284-5c66-a416-b4cd3d51737b",
+            "arrangementClips": [
+              {
+                "start": 32.0,
+                "clip": {
+                  "id": "e0000000-0000-4000-8000-000000000302",
+                  "name": "Index Chase",
+                  "length": 64.0,
+                  "offset": 0.0,
+                  "fadeIn": 0.0,
+                  "fadeOut": 0.0,
+                  "blendMode": "lighten",
+                  "content": {
+                    "effect": {
+                      "effectId": "9967bc85-d9eb-44c5-906b-d2561ce89529",
+                      "mode": {
+                        "form": "line",
+                        "x": {
+                          "axis": "column",
+                          "direction": "forward"
+                        }
+                      },
+                      "blend": {
+                        "value": 1.0
+                      },
+                      "parameters": {
+                        "28e3af1b-9ac8-572f-835b-e6e79f0392f6": {
+                          "kind": "step",
+                          "value": 1
+                        },
+                        "14d452f7-786b-521a-9429-2bd3a221b95f": {
+                          "kind": "noteValue",
+                          "value": {
+                            "numerator": 1,
+                            "denominator": 4
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "start": 128.0,
+                "clip": {
+                  "id": "e0000000-0000-4000-8000-000000000303",
+                  "name": "Index Chase",
+                  "length": 48.0,
+                  "offset": 0.0,
+                  "fadeIn": 0.0,
+                  "fadeOut": 0.0,
+                  "blendMode": "lighten",
+                  "content": {
+                    "effect": {
+                      "effectId": "9967bc85-d9eb-44c5-906b-d2561ce89529",
+                      "mode": {
+                        "form": "line",
+                        "x": {
+                          "axis": "column",
+                          "direction": "forward"
+                        }
+                      },
+                      "blend": {
+                        "value": 1.0
+                      },
+                      "parameters": {
+                        "28e3af1b-9ac8-572f-835b-e6e79f0392f6": {
+                          "kind": "step",
+                          "value": 1
+                        },
+                        "14d452f7-786b-521a-9429-2bd3a221b95f": {
+                          "kind": "noteValue",
+                          "value": {
+                            "numerator": 1,
+                            "denominator": 4
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "performClips": []
+          },
+          {
+            "id": "e0000000-0000-4000-8000-000000000063",
+            "groupId": "e0000000-0000-4000-8000-000000000042",
+            "arrangementClips": [
+              {
+                "start": 0.0,
+                "clip": {
+                  "id": "e0000000-0000-4000-8000-000000000304",
+                  "name": "Dual Wave Field",
+                  "length": 192.0,
+                  "offset": 0.0,
+                  "fadeIn": 0.0,
+                  "fadeOut": 16.0,
+                  "blendMode": "override",
+                  "content": {
+                    "effect": {
+                      "effectId": "afcfdc31-5196-4c09-a068-2c8b22a3ff1b",
+                      "mode": {
+                        "form": "area",
+                        "x": {
+                          "axis": "width",
+                          "direction": "forward"
+                        },
+                        "y": {
+                          "axis": "depth",
+                          "direction": "forward"
+                        },
+                        "linked": false
+                      },
+                      "blend": {
+                        "value": 1.0
+                      },
+                      "parameters": {
+                        "8c543c12-84bd-59da-88e7-c149d68a88c4": {
+                          "kind": "noteValue",
+                          "value": {
+                            "numerator": 1,
+                            "denominator": 1
+                          }
+                        },
+                        "d10ee578-10e1-58d2-b99f-304ca71b1f6f": {
+                          "kind": "percent",
+                          "value": 0.0
+                        },
+                        "2526b872-7865-58ae-9e72-9fbd1a0b530f": {
+                          "kind": "percent",
+                          "value": 1.0
+                        },
+                        "8afc8484-78fd-5c7f-8646-97fcba13c578": {
+                          "kind": "percent",
+                          "curve": {
+                            "keys": [
+                              {
+                                "beat": 0.0,
+                                "value": 0.2,
+                                "outSegment": "linear"
+                              },
+                              {
+                                "beat": 64.0,
+                                "value": 0.8,
+                                "outSegment": "linear"
+                              },
+                              {
+                                "beat": 128.0,
+                                "value": 0.4,
+                                "outSegment": "linear"
+                              }
+                            ]
+                          }
+                        },
+                        "da7c5e63-9eaf-5f8f-a20a-3049c93eb834": {
+                          "kind": "percent",
+                          "value": 0.9
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "performClips": []
+          },
+          {
+            "id": "e0000000-0000-4000-8000-000000000064",
+            "groupId": "e0000000-0000-4000-8000-000000000043",
+            "arrangementClips": [
+              {
+                "start": 0.0,
+                "clip": {
+                  "id": "e0000000-0000-4000-8000-000000000305",
+                  "name": "Index Fan Color",
+                  "length": 96.0,
+                  "offset": 0.0,
+                  "fadeIn": 2.0,
+                  "fadeOut": 2.0,
+                  "blendMode": "override",
+                  "content": {
+                    "effect": {
+                      "effectId": "4ab08235-1a07-48af-a987-03a756ffb973",
+                      "mode": {
+                        "form": "line",
+                        "x": {
+                          "axis": "column",
+                          "direction": "forward"
+                        }
+                      },
+                      "blend": {
+                        "value": 1.0
+                      },
+                      "parameters": {
+                        "9dde9f8a-4df6-5bae-a7d8-09e3b7f5d623": {
+                          "kind": "percent",
+                          "value": 0.0
+                        },
+                        "6054a175-bac4-5446-9de6-00d00b4bbede": {
+                          "kind": "percent",
+                          "value": 0.95
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "start": 128.0,
+                "clip": {
+                  "id": "e0000000-0000-4000-8000-000000000306",
+                  "name": "Index Fan Color",
+                  "length": 48.0,
+                  "offset": 0.0,
+                  "fadeIn": 0.0,
+                  "fadeOut": 0.0,
+                  "blendMode": "override",
+                  "content": {
+                    "effect": {
+                      "effectId": "4ab08235-1a07-48af-a987-03a756ffb973",
+                      "mode": {
+                        "form": "line",
+                        "x": {
+                          "axis": "column",
+                          "direction": "forward"
+                        }
+                      },
+                      "blend": {
+                        "value": 1.0
+                      },
+                      "parameters": {
+                        "9dde9f8a-4df6-5bae-a7d8-09e3b7f5d623": {
+                          "kind": "percent",
+                          "value": 0.0
+                        },
+                        "6054a175-bac4-5446-9de6-00d00b4bbede": {
+                          "kind": "percent",
+                          "value": 0.95
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "performClips": []
+          },
+          {
+            "id": "e0000000-0000-4000-8000-000000000065",
+            "groupId": "e0000000-0000-4000-8000-000000000044",
+            "arrangementClips": [
+              {
+                "start": 0.0,
+                "clip": {
+                  "id": "e0000000-0000-4000-8000-000000000307",
+                  "name": "Circle",
+                  "length": 192.0,
+                  "offset": 0.0,
+                  "fadeIn": 0.0,
+                  "fadeOut": 0.0,
+                  "blendMode": "override",
+                  "content": {
+                    "effect": {
+                      "effectId": "b707a665-1e50-52df-9cac-31e63c3363a7",
+                      "mode": {
+                        "form": "point"
+                      },
+                      "blend": {
+                        "value": 1.0
+                      },
+                      "parameters": {
+                        "3db257c2-2626-5cdb-869d-3308b77774c1": {
+                          "kind": "noteValue",
+                          "value": {
+                            "numerator": 2,
+                            "denominator": 1
+                          }
+                        },
+                        "76db9620-5336-5b12-81ab-9fad2cd25310": {
+                          "kind": "percent",
+                          "value": 0.55
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "performClips": []
+          },
+          {
+            "id": "e0000000-0000-4000-8000-000000000066",
+            "groupId": "e0000000-0000-4000-8000-000000000045",
+            "arrangementClips": [
+              {
+                "start": 16.0,
+                "clip": {
+                  "id": "e0000000-0000-4000-8000-000000000308",
+                  "name": "Circle Level",
+                  "length": 160.0,
+                  "offset": 0.0,
+                  "fadeIn": 8.0,
+                  "fadeOut": 8.0,
+                  "blendMode": "override",
+                  "content": {
+                    "effect": {
+                      "effectId": "6bb9c8a1-c49d-4cb9-8f6e-70bb043b80c4",
+                      "mode": {
+                        "form": "point"
+                      },
+                      "blend": {
+                        "value": 1.0
+                      },
+                      "parameters": {
+                        "7ab328ad-92cf-5e17-9e53-54e1b708b0ba": {
+                          "kind": "percent",
+                          "value": 1.0
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "performClips": []
+          },
+          {
+            "id": "e0000000-0000-4000-8000-000000000067",
+            "groupId": "e0000000-0000-4000-8000-000000000046",
+            "arrangementClips": [
+              {
+                "start": 0.0,
+                "clip": {
+                  "id": "e0000000-0000-4000-8000-000000000309",
+                  "name": "Circle Color",
+                  "length": 192.0,
+                  "offset": 0.0,
+                  "fadeIn": 0.0,
+                  "fadeOut": 0.0,
+                  "blendMode": "override",
+                  "content": {
+                    "effect": {
+                      "effectId": "caac2c1c-5166-5004-bb77-21b04add529c",
+                      "mode": {
+                        "form": "point"
+                      },
+                      "blend": {
+                        "value": 1.0
+                      },
+                      "parameters": {
+                        "3db257c2-2626-5cdb-869d-3308b77774c1": {
+                          "kind": "noteValue",
+                          "value": {
+                            "numerator": 2,
+                            "denominator": 1
+                          }
+                        },
+                        "92fdfff2-4136-5b1d-a313-f0a39bfe3576": {
+                          "kind": "percent",
+                          "value": 0.0
+                        },
+                        "b4ef17cc-ccce-5f9b-9b8f-8aa515b41874": {
+                          "kind": "percent",
+                          "value": 0.9
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "performClips": []
+          }
+        ],
+        "audioPath": null,
+        "audioOffsetMs": 0,
+        "cueNames": []
+      }
+    ],
+    "effects": [
+      {
+        "id": "4ab08235-1a07-48af-a987-03a756ffb973",
+        "name": "Index Fan Color",
+        "type": "color",
+        "nodes": [
+          {
+            "id": "40cefaec-5c1d-4ce9-94a9-76484b4f8fe6",
+            "type": "Control",
+            "control": {
+              "kind": "hue",
+              "parameters": [
+                {
+                  "id": "9dde9f8a-4df6-5bae-a7d8-09e3b7f5d623",
+                  "name": "Hue",
+                  "default": {
+                    "percent": 0.0
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "a165e0e2-92e4-5b7a-a823-90b1ad0cbb62",
+            "type": "Control",
+            "control": {
+              "kind": "level",
+              "parameters": [
+                {
+                  "id": "6054a175-bac4-5446-9de6-00d00b4bbede",
+                  "name": "Saturation",
+                  "default": {
+                    "percent": 0.95
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "edd55ff8-5b46-513e-9fdf-ac55f5786b4e",
+            "type": "Place",
+            "place": {
+              "form": "line"
+            }
+          },
+          {
+            "id": "68a338c6-0c7c-4ad9-8f0e-6093103267cf",
+            "type": "PhaseShift",
+            "position": {
+              "x": 300.0,
+              "y": 40.0
+            },
+            "pins": {
+              "input": {
+                "wire": {
+                  "node": "edd55ff8-5b46-513e-9fdf-ac55f5786b4e",
+                  "result": "x"
+                }
+              },
+              "shift": {
+                "wire": {
+                  "node": "40cefaec-5c1d-4ce9-94a9-76484b4f8fe6",
+                  "result": "out"
+                }
+              }
+            }
+          }
+        ],
+        "output": {
+          "hue": {
+            "wire": {
+              "node": "68a338c6-0c7c-4ad9-8f0e-6093103267cf",
+              "result": "out"
+            }
+          },
+          "saturation": {
+            "wire": {
+              "node": "a165e0e2-92e4-5b7a-a823-90b1ad0cbb62",
+              "result": "out"
+            }
+          }
+        }
+      },
+      {
+        "id": "6bb9c8a1-c49d-4cb9-8f6e-70bb043b80c4",
+        "name": "Circle Level",
+        "type": "dim",
+        "nodes": [
+          {
+            "id": "46cd11e3-99ca-4366-93f4-6d541781908d",
+            "type": "Control",
+            "control": {
+              "kind": "level",
+              "parameters": [
+                {
+                  "id": "7ab328ad-92cf-5e17-9e53-54e1b708b0ba",
+                  "name": "Dimmer",
+                  "default": {
+                    "percent": 1.0
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "618fefb2-5adc-55fd-b88d-0a84ddc8ca1b",
+            "type": "Place",
+            "place": {
+              "form": "point"
+            }
+          }
+        ],
+        "output": {
+          "level": {
+            "wire": {
+              "node": "46cd11e3-99ca-4366-93f4-6d541781908d",
+              "result": "out"
+            }
+          }
+        }
+      },
+      {
+        "id": "caac2c1c-5166-5004-bb77-21b04add529c",
+        "name": "Circle Color",
+        "type": "color",
+        "nodes": [
+          {
+            "id": "12961ec5-7a50-44d6-a461-ad41dfb6bb18",
+            "type": "Control",
+            "control": {
+              "kind": "beatCycle",
+              "parameters": [
+                {
+                  "id": "3db257c2-2626-5cdb-869d-3308b77774c1",
+                  "name": "Rate",
+                  "default": {
+                    "noteValue": {
+                      "numerator": 2,
+                      "denominator": 1
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "5650b9f7-1085-4ebb-82b9-4cbbb77cf593",
+            "type": "Control",
+            "control": {
+              "kind": "hue",
+              "parameters": [
+                {
+                  "id": "92fdfff2-4136-5b1d-a313-f0a39bfe3576",
+                  "name": "Hue",
+                  "default": {
+                    "percent": 0.0
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "84f216df-4b97-591a-8c1f-22395bdd4a32",
+            "type": "Control",
+            "control": {
+              "kind": "level",
+              "parameters": [
+                {
+                  "id": "b4ef17cc-ccce-5f9b-9b8f-8aa515b41874",
+                  "name": "Saturation",
+                  "default": {
+                    "percent": 0.9
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "bc38bc09-94db-53df-9fbb-d1c2b6de6525",
+            "type": "Place",
+            "place": {
+              "form": "point"
+            }
+          },
+          {
+            "id": "c89f7800-2159-4121-9552-976880a0e733",
+            "type": "PhaseShift",
+            "position": {
+              "x": 280.0,
+              "y": 40.0
+            },
+            "pins": {
+              "input": {
+                "wire": {
+                  "node": "12961ec5-7a50-44d6-a461-ad41dfb6bb18",
+                  "result": "phase"
+                }
+              },
+              "shift": {
+                "wire": {
+                  "node": "5650b9f7-1085-4ebb-82b9-4cbbb77cf593",
+                  "result": "out"
+                }
+              }
+            }
+          }
+        ],
+        "output": {
+          "hue": {
+            "wire": {
+              "node": "c89f7800-2159-4121-9552-976880a0e733",
+              "result": "out"
+            }
+          },
+          "saturation": {
+            "wire": {
+              "node": "84f216df-4b97-591a-8c1f-22395bdd4a32",
+              "result": "out"
+            }
+          }
+        }
+      },
+      {
+        "id": "b707a665-1e50-52df-9cac-31e63c3363a7",
+        "name": "Circle",
+        "type": "motion",
+        "nodes": [
+          {
+            "id": "12961ec5-7a50-44d6-a461-ad41dfb6bb18",
+            "type": "Control",
+            "control": {
+              "kind": "beatCycle",
+              "parameters": [
+                {
+                  "id": "3db257c2-2626-5cdb-869d-3308b77774c1",
+                  "name": "Rate",
+                  "default": {
+                    "noteValue": {
+                      "numerator": 2,
+                      "denominator": 1
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "d16b3b17-d61d-4fd6-ab9d-7646907ca67f",
+            "type": "Control",
+            "control": {
+              "kind": "level",
+              "parameters": [
+                {
+                  "id": "76db9620-5336-5b12-81ab-9fad2cd25310",
+                  "name": "Radius",
+                  "default": {
+                    "percent": 0.55
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "4ebe62cf-a9dd-55f2-8a33-0220a11bc615",
+            "type": "Place",
+            "place": {
+              "form": "point"
+            }
+          },
+          {
+            "id": "22c80e06-3c6d-43b1-8cfc-4cb23e81ecb5",
+            "type": "Sine",
+            "position": {
+              "x": 280.0,
+              "y": 180.0
+            },
+            "pins": {
+              "phase": {
+                "wire": {
+                  "node": "12961ec5-7a50-44d6-a461-ad41dfb6bb18",
+                  "result": "phase"
+                }
+              }
+            }
+          },
+          {
+            "id": "a25c06fb-95a4-426f-a663-75a4adcdd4ac",
+            "type": "PhaseShift",
+            "position": {
+              "x": 280.0,
+              "y": 40.0
+            },
+            "pins": {
+              "input": {
+                "wire": {
+                  "node": "12961ec5-7a50-44d6-a461-ad41dfb6bb18",
+                  "result": "phase"
+                }
+              },
+              "shift": {
+                "assign": {
+                  "percent": 0.25
+                }
+              }
+            }
+          },
+          {
+            "id": "2e14529d-8318-4ea6-8e74-91ca96fdf2a8",
+            "type": "Sine",
+            "position": {
+              "x": 520.0,
+              "y": 40.0
+            },
+            "pins": {
+              "phase": {
+                "wire": {
+                  "node": "a25c06fb-95a4-426f-a663-75a4adcdd4ac",
+                  "result": "out"
+                }
+              }
+            }
+          },
+          {
+            "id": "14ac01ff-5f25-4673-b661-cb2c9d4c9eb1",
+            "type": "Mix",
+            "position": {
+              "x": 520.0,
+              "y": 160.0
+            },
+            "pins": {
+              "a": {
+                "assign": {
+                  "percent": 0.5
+                }
+              },
+              "amount": {
+                "wire": {
+                  "node": "d16b3b17-d61d-4fd6-ab9d-7646907ca67f",
+                  "result": "out"
+                }
+              },
+              "b": {
+                "wire": {
+                  "node": "22c80e06-3c6d-43b1-8cfc-4cb23e81ecb5",
+                  "result": "out"
+                }
+              }
+            }
+          },
+          {
+            "id": "af310a08-e2ab-544c-9942-7e98ab08e17f",
+            "type": "Map",
+            "position": {
+              "x": 760.0,
+              "y": 40.0
+            },
+            "pins": {
+              "inMax": {
+                "assign": {
+                  "percent": 1.0
+                }
+              },
+              "inMin": {
+                "assign": {
+                  "percent": 0.0
+                }
+              },
+              "input": {
+                "wire": {
+                  "node": "2e14529d-8318-4ea6-8e74-91ca96fdf2a8",
+                  "result": "out"
+                }
+              },
+              "outMax": {
+                "assign": {
+                  "percent": 0.75
+                }
+              },
+              "outMin": {
+                "assign": {
+                  "percent": 0.25
+                }
+              }
+            }
+          },
+          {
+            "id": "49623dfe-350c-4ebf-8c91-3e52ecd1582a",
+            "type": "Mix",
+            "position": {
+              "x": 1000.0,
+              "y": 40.0
+            },
+            "pins": {
+              "a": {
+                "assign": {
+                  "percent": 0.5
+                }
+              },
+              "amount": {
+                "wire": {
+                  "node": "d16b3b17-d61d-4fd6-ab9d-7646907ca67f",
+                  "result": "out"
+                }
+              },
+              "b": {
+                "wire": {
+                  "node": "af310a08-e2ab-544c-9942-7e98ab08e17f",
+                  "result": "out"
+                }
+              }
+            }
+          }
+        ],
+        "output": {
+          "pan": {
+            "wire": {
+              "node": "14ac01ff-5f25-4673-b661-cb2c9d4c9eb1",
+              "result": "out"
+            }
+          },
+          "tilt": {
+            "wire": {
+              "node": "49623dfe-350c-4ebf-8c91-3e52ecd1582a",
+              "result": "out"
+            }
+          }
+        }
+      },
+      {
+        "id": "73d16ffa-f969-4e1f-9759-1d7a51b3c8b7",
+        "name": "Beat Pulse",
+        "type": "dim",
+        "nodes": [
+          {
+            "id": "d6a96731-ef59-4641-ab31-459c2b84a72e",
+            "type": "Control",
+            "control": {
+              "kind": "beatCycle",
+              "parameters": [
+                {
+                  "id": "a87d5471-8308-5b10-ac5f-aecdfaf42937",
+                  "name": "Rate",
+                  "default": {
+                    "noteValue": {
+                      "numerator": 1,
+                      "denominator": 4
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "591314bc-bddc-47d8-b7d5-ec1d937123a2",
+            "type": "Control",
+            "control": {
+              "kind": "level",
+              "parameters": [
+                {
+                  "id": "ff838d73-a844-5dc3-868c-2a680aa8dc42",
+                  "name": "Amount",
+                  "default": {
+                    "percent": 1.0
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "a709d90d-6155-5f34-81d7-32d3557dce0f",
+            "type": "Place",
+            "place": {
+              "form": "point"
+            }
+          },
+          {
+            "id": "8070217a-e97a-4b91-84a6-b03ef38e3a6c",
+            "type": "Sine",
+            "position": {
+              "x": 280.0,
+              "y": 40.0
+            },
+            "pins": {
+              "phase": {
+                "wire": {
+                  "node": "d6a96731-ef59-4641-ab31-459c2b84a72e",
+                  "result": "phase"
+                }
+              }
+            }
+          },
+          {
+            "id": "2c9bf3b8-c51e-4420-aa53-b3453fb3673e",
+            "type": "Multiply",
+            "position": {
+              "x": 520.0,
+              "y": 40.0
+            },
+            "pins": {
+              "a": {
+                "wire": {
+                  "node": "8070217a-e97a-4b91-84a6-b03ef38e3a6c",
+                  "result": "out"
+                }
+              },
+              "b": {
+                "wire": {
+                  "node": "591314bc-bddc-47d8-b7d5-ec1d937123a2",
+                  "result": "out"
+                }
+              }
+            }
+          }
+        ],
+        "output": {
+          "level": {
+            "wire": {
+              "node": "2c9bf3b8-c51e-4420-aa53-b3453fb3673e",
+              "result": "out"
+            }
+          }
+        }
+      },
+      {
+        "id": "9967bc85-d9eb-44c5-906b-d2561ce89529",
+        "name": "Index Chase",
+        "type": "dim",
+        "nodes": [
+          {
+            "id": "bd1e4a15-dcc9-4b9e-9b07-70c0eeca6462",
+            "type": "Control",
+            "control": {
+              "kind": "beatCycle",
+              "parameters": [
+                {
+                  "id": "14d452f7-786b-521a-9429-2bd3a221b95f",
+                  "name": "Rate",
+                  "default": {
+                    "noteValue": {
+                      "numerator": 1,
+                      "denominator": 4
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "0a80c99d-df67-42ad-9adc-d789a047c5db",
+            "type": "Control",
+            "control": {
+              "kind": "step",
+              "parameters": [
+                {
+                  "id": "28e3af1b-9ac8-572f-835b-e6e79f0392f6",
+                  "name": "Width",
+                  "default": {
+                    "step": 1
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "2649ccf0-311c-5dc2-b413-a2ad98ab4e4f",
+            "type": "Place",
+            "place": {
+              "form": "line"
+            }
+          },
+          {
+            "id": "1c11a104-1a9e-4378-999e-9828757af040",
+            "type": "ChaseWindow",
+            "position": {
+              "x": 300.0,
+              "y": 40.0
+            },
+            "pins": {
+              "index": {
+                "wire": {
+                  "node": "2649ccf0-311c-5dc2-b413-a2ad98ab4e4f",
+                  "result": "xIndex"
+                }
+              },
+              "phase": {
+                "wire": {
+                  "node": "bd1e4a15-dcc9-4b9e-9b07-70c0eeca6462",
+                  "result": "phase"
+                }
+              },
+              "width": {
+                "wire": {
+                  "node": "0a80c99d-df67-42ad-9adc-d789a047c5db",
+                  "result": "out"
+                }
+              }
+            }
+          }
+        ],
+        "output": {
+          "level": {
+            "wire": {
+              "node": "1c11a104-1a9e-4378-999e-9828757af040",
+              "result": "out"
+            }
+          }
+        }
+      },
+      {
+        "id": "afcfdc31-5196-4c09-a068-2c8b22a3ff1b",
+        "name": "Dual Wave Field",
+        "type": "dim",
+        "nodes": [
+          {
+            "id": "3b85186a-7a4e-4a8e-9de1-10938cd29d80",
+            "type": "Control",
+            "control": {
+              "kind": "beatCycle",
+              "parameters": [
+                {
+                  "id": "8c543c12-84bd-59da-88e7-c149d68a88c4",
+                  "name": "Rate",
+                  "default": {
+                    "noteValue": {
+                      "numerator": 1,
+                      "denominator": 1
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "53859dc4-e03a-4d59-9176-313d1a69831d",
+            "type": "Control",
+            "control": {
+              "kind": "level",
+              "parameters": [
+                {
+                  "id": "d10ee578-10e1-58d2-b99f-304ca71b1f6f",
+                  "name": "Y Offset",
+                  "default": {
+                    "percent": 0.0
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "91b9b184-a895-4877-b697-d9523091828e",
+            "type": "Control",
+            "control": {
+              "kind": "level",
+              "parameters": [
+                {
+                  "id": "2526b872-7865-58ae-9e72-9fbd1a0b530f",
+                  "name": "Amount X",
+                  "default": {
+                    "percent": 1.0
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "f1a44fac-ad4b-490d-8b52-c408450d1b43",
+            "type": "Control",
+            "control": {
+              "kind": "level",
+              "parameters": [
+                {
+                  "id": "da7c5e63-9eaf-5f8f-a20a-3049c93eb834",
+                  "name": "Amount Y",
+                  "default": {
+                    "percent": 1.0
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "dfc1efa2-9028-4fec-ace8-40391c9c4bf2",
+            "type": "Control",
+            "control": {
+              "kind": "level",
+              "parameters": [
+                {
+                  "id": "8afc8484-78fd-5c7f-8646-97fcba13c578",
+                  "name": "Mix",
+                  "default": {
+                    "percent": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "759e1b02-748f-56a0-adca-fab695960e3e",
+            "type": "Place",
+            "place": {
+              "form": "area"
+            }
+          },
+          {
+            "id": "94634f81-0cdb-4350-981b-ad7847b3ae69",
+            "type": "PhaseShift",
+            "position": {
+              "x": 300.0,
+              "y": 40.0
+            },
+            "pins": {
+              "input": {
+                "wire": {
+                  "node": "3b85186a-7a4e-4a8e-9de1-10938cd29d80",
+                  "result": "phase"
+                }
+              },
+              "shift": {
+                "wire": {
+                  "node": "759e1b02-748f-56a0-adca-fab695960e3e",
+                  "result": "x"
+                }
+              }
+            }
+          },
+          {
+            "id": "4c2c5063-5847-43fa-a071-8dd8bde0deae",
+            "type": "PhaseShift",
+            "position": {
+              "x": 300.0,
+              "y": 230.0
+            },
+            "pins": {
+              "input": {
+                "wire": {
+                  "node": "3b85186a-7a4e-4a8e-9de1-10938cd29d80",
+                  "result": "phase"
+                }
+              },
+              "shift": {
+                "wire": {
+                  "node": "759e1b02-748f-56a0-adca-fab695960e3e",
+                  "result": "y"
+                }
+              }
+            }
+          },
+          {
+            "id": "1675f7a4-43a8-44a6-9ae4-9c155aad4c69",
+            "type": "PhaseShift",
+            "position": {
+              "x": 560.0,
+              "y": 40.0
+            },
+            "pins": {
+              "input": {
+                "wire": {
+                  "node": "4c2c5063-5847-43fa-a071-8dd8bde0deae",
+                  "result": "out"
+                }
+              },
+              "shift": {
+                "wire": {
+                  "node": "53859dc4-e03a-4d59-9176-313d1a69831d",
+                  "result": "out"
+                }
+              }
+            }
+          },
+          {
+            "id": "5538d934-f5b6-4e0c-95a9-0bfff1fb728f",
+            "type": "Sine",
+            "position": {
+              "x": 560.0,
+              "y": 230.0
+            },
+            "pins": {
+              "phase": {
+                "wire": {
+                  "node": "94634f81-0cdb-4350-981b-ad7847b3ae69",
+                  "result": "out"
+                }
+              }
+            }
+          },
+          {
+            "id": "a2ef9c09-2a82-47dc-aafb-164c04724bd5",
+            "type": "Sine",
+            "position": {
+              "x": 820.0,
+              "y": 40.0
+            },
+            "pins": {
+              "phase": {
+                "wire": {
+                  "node": "1675f7a4-43a8-44a6-9ae4-9c155aad4c69",
+                  "result": "out"
+                }
+              }
+            }
+          },
+          {
+            "id": "8fbe80f0-eab1-4377-b7ca-d08a12edb74c",
+            "type": "Multiply",
+            "position": {
+              "x": 820.0,
+              "y": 230.0
+            },
+            "pins": {
+              "a": {
+                "wire": {
+                  "node": "5538d934-f5b6-4e0c-95a9-0bfff1fb728f",
+                  "result": "out"
+                }
+              },
+              "b": {
+                "wire": {
+                  "node": "91b9b184-a895-4877-b697-d9523091828e",
+                  "result": "out"
+                }
+              }
+            }
+          },
+          {
+            "id": "d4437077-652f-4837-9541-bc02a339b503",
+            "type": "Multiply",
+            "position": {
+              "x": 1080.0,
+              "y": 40.0
+            },
+            "pins": {
+              "a": {
+                "wire": {
+                  "node": "a2ef9c09-2a82-47dc-aafb-164c04724bd5",
+                  "result": "out"
+                }
+              },
+              "b": {
+                "wire": {
+                  "node": "f1a44fac-ad4b-490d-8b52-c408450d1b43",
+                  "result": "out"
+                }
+              }
+            }
+          },
+          {
+            "id": "f8950481-c8fc-4924-a248-85bfbff6190e",
+            "type": "Mix",
+            "position": {
+              "x": 1340.0,
+              "y": 40.0
+            },
+            "pins": {
+              "a": {
+                "wire": {
+                  "node": "8fbe80f0-eab1-4377-b7ca-d08a12edb74c",
+                  "result": "out"
+                }
+              },
+              "amount": {
+                "wire": {
+                  "node": "dfc1efa2-9028-4fec-ace8-40391c9c4bf2",
+                  "result": "out"
+                }
+              },
+              "b": {
+                "wire": {
+                  "node": "d4437077-652f-4837-9541-bc02a339b503",
+                  "result": "out"
+                }
+              }
+            }
+          }
+        ],
+        "output": {
+          "level": {
+            "wire": {
+              "node": "f8950481-c8fc-4924-a248-85bfbff6190e",
+              "result": "out"
+            }
+          }
+        }
+      }
+    ],
+    "groups": [
+      {
+        "id": "a82f6f71-afae-5fa7-b7fe-85460e0da253",
+        "name": "All Dim",
+        "color": "amber",
+        "muted": false,
+        "soloed": false,
+        "holds": {
+          "kind": "zone",
+          "zoneId": null
+        },
+        "content": {
+          "type": "dim",
+          "mix": {
+            "blend": 1.0,
+            "speed": 1.0,
+            "scale": 1.0
+          }
+        }
+      },
+      {
+        "id": "1911dff5-dd7a-50e6-94ec-8c2370fa83f4",
+        "name": "All Color",
+        "color": "pink",
+        "muted": false,
+        "soloed": false,
+        "holds": {
+          "kind": "zone",
+          "zoneId": null
+        },
+        "content": {
+          "type": "color",
+          "mix": {
+            "blend": 1.0,
+            "speed": 1.0,
+            "scale": 1.0
+          }
+        }
+      },
+      {
+        "id": "556fb234-232d-5ed0-9c8e-d1c3682dd62f",
+        "name": "All Motion",
+        "color": "cyan",
+        "muted": false,
+        "soloed": false,
+        "holds": {
+          "kind": "zone",
+          "zoneId": null
+        },
+        "content": {
+          "type": "motion",
+          "motionMapping": "realDegrees",
+          "mix": {
+            "blend": 1.0,
+            "speed": 1.0,
+            "scale": 1.0
+          }
+        }
+      },
+      {
+        "id": "8a4b4d69-ab11-586d-a106-c6447e4a1a29",
+        "name": "Dimmer Pulse",
+        "color": "amber",
+        "muted": false,
+        "soloed": false,
+        "holds": {
+          "kind": "grid"
+        },
+        "content": {
+          "type": "dim",
+          "mix": {
+            "blend": 1.0,
+            "speed": 1.0,
+            "scale": 1.0
+          }
+        }
+      },
+      {
+        "id": "a569cbd3-2284-5c66-a416-b4cd3d51737b",
+        "name": "Dimmer Chase",
+        "color": "green",
+        "muted": false,
+        "soloed": false,
+        "holds": {
+          "kind": "grid"
+        },
+        "content": {
+          "type": "dim",
+          "mix": {
+            "blend": 0.8,
+            "speed": 1.0,
+            "scale": 1.0
+          }
+        }
+      },
+      {
+        "id": "e0000000-0000-4000-8000-000000000042",
+        "name": "Bar Waves",
+        "color": "cyan",
+        "muted": false,
+        "soloed": false,
+        "holds": {
+          "kind": "zone",
+          "zoneId": "5a6e0000-0000-4000-8000-000000000001"
+        },
+        "content": {
+          "type": "dim",
+          "mix": {
+            "blend": 0.8,
+            "speed": 1.0,
+            "scale": 1.0
+          }
+        }
+      },
+      {
+        "id": "e0000000-0000-4000-8000-000000000043",
+        "name": "Bar Fan",
+        "color": "orange",
+        "muted": false,
+        "soloed": false,
+        "holds": {
+          "kind": "grid"
+        },
+        "content": {
+          "type": "color",
+          "mix": {
+            "blend": 0.85,
+            "speed": 1.0,
+            "scale": 1.0
+          }
+        }
+      },
+      {
+        "id": "e0000000-0000-4000-8000-000000000044",
+        "name": "Head Circle",
+        "color": "pink",
+        "muted": false,
+        "soloed": false,
+        "holds": {
+          "kind": "grid"
+        },
+        "content": {
+          "type": "motion",
+          "motionMapping": "realDegrees",
+          "mix": {
+            "blend": 1.0,
+            "speed": 1.0,
+            "scale": 1.0
+          }
+        }
+      },
+      {
+        "id": "e0000000-0000-4000-8000-000000000045",
+        "name": "Head Level",
+        "color": "pink",
+        "muted": false,
+        "soloed": false,
+        "holds": {
+          "kind": "grid"
+        },
+        "content": {
+          "type": "dim",
+          "mix": {
+            "blend": 1.0,
+            "speed": 1.0,
+            "scale": 1.0
+          }
+        }
+      },
+      {
+        "id": "e0000000-0000-4000-8000-000000000046",
+        "name": "Head Color",
+        "color": "pink",
+        "muted": false,
+        "soloed": false,
+        "holds": {
+          "kind": "grid"
+        },
+        "content": {
+          "type": "color",
+          "mix": {
+            "blend": 1.0,
+            "speed": 1.0,
+            "scale": 1.0
+          }
+        }
+      }
+    ],
+    "sceneGroups": [],
+    "zones": [
+      {
+        "id": "5a6e0000-0000-4000-8000-000000000001",
+        "name": "Stage"
+      }
+    ],
+    "stages": [
+      {
+        "id": "e0000000-0000-4000-8000-0000000000a0",
+        "name": "Stage",
+        "width": 12.0,
+        "depth": 8.0,
+        "height": 6.0,
+        "universes": [
+          1
+        ],
+        "fixtureTypes": [
+          {
+            "id": "a819381f-3e55-560d-ac44-5c69f26ac023",
+            "manufacturer": "Generic",
+            "name": "Dimmer",
+            "parts": [],
+            "defaults": [
+              0
+            ],
+            "capabilities": [
+              {
+                "id": "8dbff890-e6ed-5168-8637-00bef7b9369f",
+                "kind": "dim",
+                "range": {
+                  "ch": {
+                    "coarse": 1
+                  },
+                  "dmxFrom": 0,
+                  "dmxTo": 255
+                },
+                "settings": []
+              }
+            ]
+          },
+          {
+            "id": "f1000000-0000-4000-8000-000000000004",
+            "manufacturer": "Generic",
+            "name": "8-Cell RGB Bar",
+            "parts": [
+              {
+                "id": "f1000000-0000-4000-8000-000000000041",
+                "name": "Pixel",
+                "offset": {
+                  "x": -0.4375,
+                  "y": 0.0,
+                  "z": 0.0
+                },
+                "rotation": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                },
+                "parts": []
+              },
+              {
+                "id": "f1000000-0000-4000-8000-000000000042",
+                "name": "Pixel",
+                "offset": {
+                  "x": -0.3125,
+                  "y": 0.0,
+                  "z": 0.0
+                },
+                "rotation": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                },
+                "parts": []
+              },
+              {
+                "id": "f1000000-0000-4000-8000-000000000043",
+                "name": "Pixel",
+                "offset": {
+                  "x": -0.1875,
+                  "y": 0.0,
+                  "z": 0.0
+                },
+                "rotation": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                },
+                "parts": []
+              },
+              {
+                "id": "f1000000-0000-4000-8000-000000000044",
+                "name": "Pixel",
+                "offset": {
+                  "x": -0.0625,
+                  "y": 0.0,
+                  "z": 0.0
+                },
+                "rotation": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                },
+                "parts": []
+              },
+              {
+                "id": "f1000000-0000-4000-8000-000000000045",
+                "name": "Pixel",
+                "offset": {
+                  "x": 0.0625,
+                  "y": 0.0,
+                  "z": 0.0
+                },
+                "rotation": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                },
+                "parts": []
+              },
+              {
+                "id": "f1000000-0000-4000-8000-000000000046",
+                "name": "Pixel",
+                "offset": {
+                  "x": 0.1875,
+                  "y": 0.0,
+                  "z": 0.0
+                },
+                "rotation": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                },
+                "parts": []
+              },
+              {
+                "id": "f1000000-0000-4000-8000-000000000047",
+                "name": "Pixel",
+                "offset": {
+                  "x": 0.3125,
+                  "y": 0.0,
+                  "z": 0.0
+                },
+                "rotation": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                },
+                "parts": []
+              },
+              {
+                "id": "f1000000-0000-4000-8000-000000000048",
+                "name": "Pixel",
+                "offset": {
+                  "x": 0.4375,
+                  "y": 0.0,
+                  "z": 0.0
+                },
+                "rotation": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                },
+                "parts": []
+              }
+            ],
+            "defaults": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "capabilities": [
+              {
+                "id": "eb27bcb9-9e1f-57a5-8c19-9a3a7fd243bb",
+                "partId": "f1000000-0000-4000-8000-000000000041",
+                "kind": "colorMixer",
+                "colorSpace": "rgb",
+                "ranges": {
+                  "red": {
+                    "ch": {
+                      "coarse": 1
+                    },
+                    "dmxFrom": 0,
+                    "dmxTo": 255
+                  },
+                  "green": {
+                    "ch": {
+                      "coarse": 2
+                    },
+                    "dmxFrom": 0,
+                    "dmxTo": 255
+                  },
+                  "blue": {
+                    "ch": {
+                      "coarse": 3
+                    },
+                    "dmxFrom": 0,
+                    "dmxTo": 255
+                  }
+                }
+              },
+              {
+                "id": "6e7fe27a-9c44-51cf-83db-d2d15824b1ae",
+                "partId": "f1000000-0000-4000-8000-000000000041",
+                "kind": "virtualDimmer"
+              },
+              {
+                "id": "27d9cd1a-c4fb-582f-a0c9-1df95f463bfc",
+                "partId": "f1000000-0000-4000-8000-000000000042",
+                "kind": "colorMixer",
+                "colorSpace": "rgb",
+                "ranges": {
+                  "red": {
+                    "ch": {
+                      "coarse": 4
+                    },
+                    "dmxFrom": 0,
+                    "dmxTo": 255
+                  },
+                  "green": {
+                    "ch": {
+                      "coarse": 5
+                    },
+                    "dmxFrom": 0,
+                    "dmxTo": 255
+                  },
+                  "blue": {
+                    "ch": {
+                      "coarse": 6
+                    },
+                    "dmxFrom": 0,
+                    "dmxTo": 255
+                  }
+                }
+              },
+              {
+                "id": "fd8a5cd0-00b8-5a80-8bc3-20db5fc6505e",
+                "partId": "f1000000-0000-4000-8000-000000000042",
+                "kind": "virtualDimmer"
+              },
+              {
+                "id": "2879f411-96ac-5be6-abe2-0d19f5d32cf9",
+                "partId": "f1000000-0000-4000-8000-000000000043",
+                "kind": "colorMixer",
+                "colorSpace": "rgb",
+                "ranges": {
+                  "red": {
+                    "ch": {
+                      "coarse": 7
+                    },
+                    "dmxFrom": 0,
+                    "dmxTo": 255
+                  },
+                  "green": {
+                    "ch": {
+                      "coarse": 8
+                    },
+                    "dmxFrom": 0,
+                    "dmxTo": 255
+                  },
+                  "blue": {
+                    "ch": {
+                      "coarse": 9
+                    },
+                    "dmxFrom": 0,
+                    "dmxTo": 255
+                  }
+                }
+              },
+              {
+                "id": "3637b4c3-0fbe-56a2-a021-81a87e0ec419",
+                "partId": "f1000000-0000-4000-8000-000000000043",
+                "kind": "virtualDimmer"
+              },
+              {
+                "id": "b0721acc-5f8c-5b0b-a52a-2439fc8e73b1",
+                "partId": "f1000000-0000-4000-8000-000000000044",
+                "kind": "colorMixer",
+                "colorSpace": "rgb",
+                "ranges": {
+                  "red": {
+                    "ch": {
+                      "coarse": 10
+                    },
+                    "dmxFrom": 0,
+                    "dmxTo": 255
+                  },
+                  "green": {
+                    "ch": {
+                      "coarse": 11
+                    },
+                    "dmxFrom": 0,
+                    "dmxTo": 255
+                  },
+                  "blue": {
+                    "ch": {
+                      "coarse": 12
+                    },
+                    "dmxFrom": 0,
+                    "dmxTo": 255
+                  }
+                }
+              },
+              {
+                "id": "d5049156-95c9-5d0c-a20d-fefc64792254",
+                "partId": "f1000000-0000-4000-8000-000000000044",
+                "kind": "virtualDimmer"
+              },
+              {
+                "id": "9bbfe907-5ed4-54f5-aa61-e6c23ef2a80a",
+                "partId": "f1000000-0000-4000-8000-000000000045",
+                "kind": "colorMixer",
+                "colorSpace": "rgb",
+                "ranges": {
+                  "red": {
+                    "ch": {
+                      "coarse": 13
+                    },
+                    "dmxFrom": 0,
+                    "dmxTo": 255
+                  },
+                  "green": {
+                    "ch": {
+                      "coarse": 14
+                    },
+                    "dmxFrom": 0,
+                    "dmxTo": 255
+                  },
+                  "blue": {
+                    "ch": {
+                      "coarse": 15
+                    },
+                    "dmxFrom": 0,
+                    "dmxTo": 255
+                  }
+                }
+              },
+              {
+                "id": "46e21632-707a-5a56-811c-1e63303c37fe",
+                "partId": "f1000000-0000-4000-8000-000000000045",
+                "kind": "virtualDimmer"
+              },
+              {
+                "id": "dcd81383-c1d6-5ed5-9a68-20381bd02656",
+                "partId": "f1000000-0000-4000-8000-000000000046",
+                "kind": "colorMixer",
+                "colorSpace": "rgb",
+                "ranges": {
+                  "red": {
+                    "ch": {
+                      "coarse": 16
+                    },
+                    "dmxFrom": 0,
+                    "dmxTo": 255
+                  },
+                  "green": {
+                    "ch": {
+                      "coarse": 17
+                    },
+                    "dmxFrom": 0,
+                    "dmxTo": 255
+                  },
+                  "blue": {
+                    "ch": {
+                      "coarse": 18
+                    },
+                    "dmxFrom": 0,
+                    "dmxTo": 255
+                  }
+                }
+              },
+              {
+                "id": "e57f0cdc-aa4c-5f5b-bb57-08dee99bc622",
+                "partId": "f1000000-0000-4000-8000-000000000046",
+                "kind": "virtualDimmer"
+              },
+              {
+                "id": "6e515af9-a97a-5b7f-ace7-f34b2865c474",
+                "partId": "f1000000-0000-4000-8000-000000000047",
+                "kind": "colorMixer",
+                "colorSpace": "rgb",
+                "ranges": {
+                  "red": {
+                    "ch": {
+                      "coarse": 19
+                    },
+                    "dmxFrom": 0,
+                    "dmxTo": 255
+                  },
+                  "green": {
+                    "ch": {
+                      "coarse": 20
+                    },
+                    "dmxFrom": 0,
+                    "dmxTo": 255
+                  },
+                  "blue": {
+                    "ch": {
+                      "coarse": 21
+                    },
+                    "dmxFrom": 0,
+                    "dmxTo": 255
+                  }
+                }
+              },
+              {
+                "id": "eb0c167e-c046-5b07-8598-d2ced22f717c",
+                "partId": "f1000000-0000-4000-8000-000000000047",
+                "kind": "virtualDimmer"
+              },
+              {
+                "id": "061e5775-0c99-580b-abbb-469bae4352bf",
+                "partId": "f1000000-0000-4000-8000-000000000048",
+                "kind": "colorMixer",
+                "colorSpace": "rgb",
+                "ranges": {
+                  "red": {
+                    "ch": {
+                      "coarse": 22
+                    },
+                    "dmxFrom": 0,
+                    "dmxTo": 255
+                  },
+                  "green": {
+                    "ch": {
+                      "coarse": 23
+                    },
+                    "dmxFrom": 0,
+                    "dmxTo": 255
+                  },
+                  "blue": {
+                    "ch": {
+                      "coarse": 24
+                    },
+                    "dmxFrom": 0,
+                    "dmxTo": 255
+                  }
+                }
+              },
+              {
+                "id": "8c0badc5-721f-5b30-ac9a-3abe1d58cb7d",
+                "partId": "f1000000-0000-4000-8000-000000000048",
+                "kind": "virtualDimmer"
+              }
+            ]
+          },
+          {
+            "id": "50a14f02-1f7e-59fb-843b-231c30a7884a",
+            "manufacturer": "Generic",
+            "name": "RGB Moving Head",
+            "parts": [],
+            "defaults": [
+              128,
+              0,
+              128,
+              0,
+              0,
+              0,
+              0
+            ],
+            "capabilities": [
+              {
+                "id": "679e78ba-6f51-51b8-8a72-f4637be061d5",
+                "kind": "motion",
+                "pan": {
+                  "range": {
+                    "ch": {
+                      "coarse": 1,
+                      "fine": 2
+                    },
+                    "dmxFrom": 0,
+                    "dmxTo": 65535
+                  },
+                  "fromDeg": -180.0,
+                  "toDeg": 180.0
+                },
+                "tilt": {
+                  "range": {
+                    "ch": {
+                      "coarse": 3,
+                      "fine": 4
+                    },
+                    "dmxFrom": 0,
+                    "dmxTo": 65535
+                  },
+                  "fromDeg": -90.0,
+                  "toDeg": 90.0
+                }
+              },
+              {
+                "id": "56e760d3-cab0-5328-93ab-e052c305401f",
+                "kind": "colorMixer",
+                "colorSpace": "rgb",
+                "ranges": {
+                  "red": {
+                    "ch": {
+                      "coarse": 5
+                    },
+                    "dmxFrom": 0,
+                    "dmxTo": 255
+                  },
+                  "green": {
+                    "ch": {
+                      "coarse": 6
+                    },
+                    "dmxFrom": 0,
+                    "dmxTo": 255
+                  },
+                  "blue": {
+                    "ch": {
+                      "coarse": 7
+                    },
+                    "dmxFrom": 0,
+                    "dmxTo": 255
+                  }
+                }
+              },
+              {
+                "id": "25fbbf5e-cbc6-5290-9561-a2d9e6b2e42b",
+                "kind": "virtualDimmer"
+              }
+            ]
+          }
+        ],
+        "fixtures": [
+          {
+            "id": "e0000000-0000-4000-8000-000000000021",
+            "number": 1,
+            "fixtureTypeId": "a819381f-3e55-560d-ac44-5c69f26ac023",
+            "startAddress": {
+              "universe": 1,
+              "address": 1
+            },
+            "x": -4.0,
+            "y": -2.0,
+            "z": 3.0,
+            "rotationXDeg": 0.0,
+            "rotationYDeg": 0.0,
+            "rotationZDeg": 0.0,
+            "capabilityInstances": [
+              {
+                "id": "e0000000-0000-4000-8000-000000000101",
+                "capabilityId": "8dbff890-e6ed-5168-8637-00bef7b9369f"
+              }
+            ]
+          },
+          {
+            "id": "e0000000-0000-4000-8000-000000000022",
+            "number": 2,
+            "fixtureTypeId": "a819381f-3e55-560d-ac44-5c69f26ac023",
+            "startAddress": {
+              "universe": 1,
+              "address": 2
+            },
+            "x": 4.0,
+            "y": -2.0,
+            "z": 3.0,
+            "rotationXDeg": 0.0,
+            "rotationYDeg": 0.0,
+            "rotationZDeg": 0.0,
+            "capabilityInstances": [
+              {
+                "id": "e0000000-0000-4000-8000-000000000102",
+                "capabilityId": "8dbff890-e6ed-5168-8637-00bef7b9369f"
+              }
+            ]
+          },
+          {
+            "id": "e0000000-0000-4000-8000-000000000023",
+            "number": 3,
+            "fixtureTypeId": "f1000000-0000-4000-8000-000000000004",
+            "startAddress": {
+              "universe": 1,
+              "address": 10
+            },
+            "x": 0.0,
+            "y": -3.0,
+            "z": 1.0,
+            "rotationXDeg": 0.0,
+            "rotationYDeg": 0.0,
+            "rotationZDeg": 0.0,
+            "capabilityInstances": [
+              {
+                "id": "e0000000-0000-4000-8000-000000000110",
+                "capabilityId": "eb27bcb9-9e1f-57a5-8c19-9a3a7fd243bb"
+              },
+              {
+                "id": "e0000000-0000-4000-8000-000000000120",
+                "capabilityId": "6e7fe27a-9c44-51cf-83db-d2d15824b1ae"
+              },
+              {
+                "id": "e0000000-0000-4000-8000-000000000111",
+                "capabilityId": "27d9cd1a-c4fb-582f-a0c9-1df95f463bfc"
+              },
+              {
+                "id": "e0000000-0000-4000-8000-000000000121",
+                "capabilityId": "fd8a5cd0-00b8-5a80-8bc3-20db5fc6505e"
+              },
+              {
+                "id": "e0000000-0000-4000-8000-000000000112",
+                "capabilityId": "2879f411-96ac-5be6-abe2-0d19f5d32cf9"
+              },
+              {
+                "id": "e0000000-0000-4000-8000-000000000122",
+                "capabilityId": "3637b4c3-0fbe-56a2-a021-81a87e0ec419"
+              },
+              {
+                "id": "e0000000-0000-4000-8000-000000000113",
+                "capabilityId": "b0721acc-5f8c-5b0b-a52a-2439fc8e73b1"
+              },
+              {
+                "id": "e0000000-0000-4000-8000-000000000123",
+                "capabilityId": "d5049156-95c9-5d0c-a20d-fefc64792254"
+              },
+              {
+                "id": "e0000000-0000-4000-8000-000000000114",
+                "capabilityId": "9bbfe907-5ed4-54f5-aa61-e6c23ef2a80a"
+              },
+              {
+                "id": "e0000000-0000-4000-8000-000000000124",
+                "capabilityId": "46e21632-707a-5a56-811c-1e63303c37fe"
+              },
+              {
+                "id": "e0000000-0000-4000-8000-000000000115",
+                "capabilityId": "dcd81383-c1d6-5ed5-9a68-20381bd02656"
+              },
+              {
+                "id": "e0000000-0000-4000-8000-000000000125",
+                "capabilityId": "e57f0cdc-aa4c-5f5b-bb57-08dee99bc622"
+              },
+              {
+                "id": "e0000000-0000-4000-8000-000000000116",
+                "capabilityId": "6e515af9-a97a-5b7f-ace7-f34b2865c474"
+              },
+              {
+                "id": "e0000000-0000-4000-8000-000000000126",
+                "capabilityId": "eb0c167e-c046-5b07-8598-d2ced22f717c"
+              },
+              {
+                "id": "e0000000-0000-4000-8000-000000000117",
+                "capabilityId": "061e5775-0c99-580b-abbb-469bae4352bf"
+              },
+              {
+                "id": "e0000000-0000-4000-8000-000000000127",
+                "capabilityId": "8c0badc5-721f-5b30-ac9a-3abe1d58cb7d"
+              }
+            ]
+          },
+          {
+            "id": "e0000000-0000-4000-8000-000000000024",
+            "number": 4,
+            "fixtureTypeId": "50a14f02-1f7e-59fb-843b-231c30a7884a",
+            "startAddress": {
+              "universe": 1,
+              "address": 40
+            },
+            "x": 2.0,
+            "y": 2.0,
+            "z": 5.0,
+            "rotationXDeg": 0.0,
+            "rotationYDeg": 0.0,
+            "rotationZDeg": 30.0,
+            "capabilityInstances": [
+              {
+                "id": "e0000000-0000-4000-8000-000000000131",
+                "capabilityId": "679e78ba-6f51-51b8-8a72-f4637be061d5"
+              },
+              {
+                "id": "e0000000-0000-4000-8000-000000000132",
+                "capabilityId": "56e760d3-cab0-5328-93ab-e052c305401f"
+              },
+              {
+                "id": "e0000000-0000-4000-8000-000000000133",
+                "capabilityId": "25fbbf5e-cbc6-5290-9561-a2d9e6b2e42b"
+              }
+            ]
+          }
+        ],
+        "showSetup": {
+          "zoneBoxes": [
+            {
+              "zoneId": "5a6e0000-0000-4000-8000-000000000001",
+              "from": {
+                "x": -6.0,
+                "y": -4.0,
+                "z": 0.0
+              },
+              "to": {
+                "x": 6.0,
+                "y": 4.0,
+                "z": 6.0
+              }
+            }
+          ],
+          "groupAssignments": [
+            {
+              "holds": "grid",
+              "groupId": "8a4b4d69-ab11-586d-a106-c6447e4a1a29",
+              "columns": 2,
+              "rows": 1,
+              "cells": [
+                "e0000000-0000-4000-8000-000000000101",
+                "e0000000-0000-4000-8000-000000000102"
+              ]
+            },
+            {
+              "holds": "grid",
+              "groupId": "a569cbd3-2284-5c66-a416-b4cd3d51737b",
+              "columns": 2,
+              "rows": 1,
+              "cells": [
+                "e0000000-0000-4000-8000-000000000101",
+                "e0000000-0000-4000-8000-000000000102"
+              ]
+            },
+            {
+              "holds": "grid",
+              "groupId": "e0000000-0000-4000-8000-000000000043",
+              "columns": 8,
+              "rows": 1,
+              "cells": [
+                "e0000000-0000-4000-8000-000000000110",
+                "e0000000-0000-4000-8000-000000000111",
+                "e0000000-0000-4000-8000-000000000112",
+                "e0000000-0000-4000-8000-000000000113",
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "holds": "grid",
+              "groupId": "e0000000-0000-4000-8000-000000000044",
+              "columns": 1,
+              "rows": 1,
+              "cells": [
+                "e0000000-0000-4000-8000-000000000131"
+              ]
+            },
+            {
+              "holds": "grid",
+              "groupId": "e0000000-0000-4000-8000-000000000045",
+              "columns": 1,
+              "rows": 1,
+              "cells": [
+                "e0000000-0000-4000-8000-000000000133"
+              ]
+            },
+            {
+              "holds": "grid",
+              "groupId": "e0000000-0000-4000-8000-000000000046",
+              "columns": 1,
+              "rows": 1,
+              "cells": [
+                "e0000000-0000-4000-8000-000000000132"
+              ]
+            },
+            {
+              "holds": "zone",
+              "groupId": "e0000000-0000-4000-8000-000000000042",
+              "excluded": [
+                "e0000000-0000-4000-8000-000000000101",
+                "e0000000-0000-4000-8000-000000000102",
+                "e0000000-0000-4000-8000-000000000133"
+              ]
+            }
+          ],
+          "groupsLeftOut": []
+        }
+      }
+    ],
+    "master": {
+      "masterDim": 1.0,
+      "speed": 1.0,
+      "hue": 0.0
+    }
+  }
+}

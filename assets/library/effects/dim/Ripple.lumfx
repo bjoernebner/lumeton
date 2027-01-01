@@ -1,0 +1,131 @@
+{
+  "formatVersion": 1,
+  "description": "A ring grows from the middle outward. For a matrix. Radius is the distance from the middle, the Window is the ring.",
+  "type": "dim",
+  "nodes": [
+    {
+      "id": "39801d91-cd48-5769-b20f-074c23771a8b",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "04fc1e8b-856b-5fa4-ac84-d508c1126ca3",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 1,
+                "denominator": 1
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "4ba6deba-0664-5ce3-90f4-07664b900175",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "ef84e602-cbc6-58b5-92bf-ed0f581780c5",
+            "name": "Width",
+            "default": {
+              "percent": 0.4
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "c4d106b2-1923-59b6-81cd-1e07d9018e98",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "37639d98-a5c2-5bb2-a74c-f1ffc8aa0568",
+            "name": "Soft",
+            "default": {
+              "percent": 0.8
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "29e2688d-4e91-5d1e-9025-dbf11f9a3781",
+      "type": "Place",
+      "place": {
+        "form": "area"
+      }
+    },
+    {
+      "id": "f925a687-1a30-5676-a343-b629117fecef",
+      "type": "Radius",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Distance to middle",
+      "pins": {
+        "x": {
+          "wire": {
+            "node": "29e2688d-4e91-5d1e-9025-dbf11f9a3781",
+            "result": "x"
+          }
+        },
+        "y": {
+          "wire": {
+            "node": "29e2688d-4e91-5d1e-9025-dbf11f9a3781",
+            "result": "y"
+          }
+        }
+      }
+    },
+    {
+      "id": "5afa3b4f-bc0c-5162-9a22-55c8b37b6864",
+      "type": "Window",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "label": "Growing ring",
+      "pins": {
+        "center": {
+          "wire": {
+            "node": "39801d91-cd48-5769-b20f-074c23771a8b",
+            "result": "phase"
+          }
+        },
+        "feather": {
+          "wire": {
+            "node": "c4d106b2-1923-59b6-81cd-1e07d9018e98",
+            "result": "out"
+          }
+        },
+        "pos": {
+          "wire": {
+            "node": "f925a687-1a30-5676-a343-b629117fecef",
+            "result": "out"
+          }
+        },
+        "width": {
+          "wire": {
+            "node": "4ba6deba-0664-5ce3-90f4-07664b900175",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "level": {
+      "wire": {
+        "node": "5afa3b4f-bc0c-5162-9a22-55c8b37b6864",
+        "result": "out"
+      }
+    }
+  }
+}

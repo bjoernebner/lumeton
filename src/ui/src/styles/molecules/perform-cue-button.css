@@ -1,0 +1,81 @@
+.perform-cue,
+.perform-cue-rename {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: var(--ui-space-2);
+  width: 100%;
+  height: var(--ui-clip-h);
+  padding: 0 5px;
+  border: 1px solid var(--ui-print-line);
+  border-radius: var(--ui-radius-key);
+  color: var(--ui-ink-muted);
+}
+
+.perform-cue:hover {
+  border-color: var(--ui-ink-muted);
+  color: var(--ui-ink);
+}
+
+.perform-cue:active,
+.perform-cue:active .perform-cue-name {
+  background: var(--ui-ink);
+  color: var(--ui-clip-ink);
+}
+
+.perform-cue:is(:focus-visible, [data-focus-visible]) {
+  outline-offset: 1px;
+}
+
+.perform-cue-glyph {
+  flex: none;
+  display: block;
+}
+
+.perform-cue-glyph path {
+  fill: currentColor;
+}
+
+.perform-cue.is-waiting {
+  border-color: var(--ui-ink);
+  color: var(--ui-ink);
+}
+
+/* No track has a clip in this row. The menu still works. */
+.perform-cue.is-quiet:not(.is-waiting),
+.perform-cue.is-quiet:not(.is-waiting) .perform-cue-name {
+  border-color: var(--ui-panel-control);
+  background: transparent;
+  color: var(--ui-ink-faint);
+  cursor: default;
+}
+
+.perform-cue-name {
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+  color: var(--ui-ink);
+}
+
+.perform-cue-rename {
+  border-color: var(--ui-ink-muted);
+  background: var(--ui-panel-deep);
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+}
+
+.perform-cue-rename:focus-within {
+  border-color: var(--ui-ink);
+}
+
+.perform-cue-rename > input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  color: var(--ui-ink);
+}
+
+.perform-cue-row {
+  font-size: var(--ui-fs-figure-small);
+  font-weight: var(--ui-fw-medium);
+  font-variant-numeric: tabular-nums;
+}

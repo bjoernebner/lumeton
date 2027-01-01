@@ -1,0 +1,128 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "GLP",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    254,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    254,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 5,
+          "fine": 6
+        },
+        "dmxFrom": 2,
+        "dmxTo": 65535
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 20,
+          "fine": 21
+        },
+        "dmxFrom": 2,
+        "dmxTo": 65535
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 8
+        },
+        "dmxFrom": 2,
+        "dmxTo": 250
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 2,
+          "dmxTo": 250
+        },
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 1,
+          "dark": true
+        },
+        {
+          "name": "Open (Continuously on)",
+          "dmxFrom": 253,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 23
+        },
+        "dmxFrom": 2,
+        "dmxTo": 250
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 2,
+          "dmxTo": 250
+        },
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 1,
+          "dark": true
+        },
+        {
+          "name": "Open (Continuously on)",
+          "dmxFrom": 253,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

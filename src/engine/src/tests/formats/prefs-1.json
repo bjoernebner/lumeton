@@ -1,0 +1,70 @@
+{
+  "formatVersion": 1,
+  "prefs": {
+    "tickHz": 44.0,
+    "lightAheadMs": 30,
+    "dmxOutputs": [
+      {
+        "output": {
+          "kind": "enttecDmxUsbPro",
+          "serialNumber": "EN213456"
+        },
+        "universe": 1
+      },
+      {
+        "output": {
+          "kind": "imgStagelineDmx1Usb"
+        },
+        "universe": 2
+      },
+      {
+        "output": {
+          "kind": "usbConverter",
+          "serialNumber": "AK069R3T"
+        },
+        "universe": 3
+      }
+    ],
+    "usbConverters": [
+      {
+        "serialNumber": "AK069R3T",
+        "model": "euroliteUsbDmx512ProMk2"
+      },
+      {
+        "serialNumber": "A60303S5",
+        "model": "enttecOpenDmxUsb"
+      }
+    ],
+    "programControl": {
+      "input": {
+        "kind": "lumeton"
+      },
+      "channels": {
+        "kind": "one",
+        "channel": 3
+      }
+    },
+    "tempo": "midiClock",
+    "controllers": [
+      {
+        "input": {
+          "kind": "port",
+          "name": "APC mini mk2"
+        },
+        "profileId": "00000000-0000-0000-0000-000000000001"
+      }
+    ],
+    "remoteAccess": true,
+    "tourSeen": true
+  },
+  "console": {
+    "blackout": false,
+    "audioVolume": 0.5,
+    "audioMuted": false,
+    "locked": true
+  },
+  "remoteKey": {
+    "code": "123456",
+    "token": "0000000000000000000000000000000000000000000000000000000000000000"
+  }
+}

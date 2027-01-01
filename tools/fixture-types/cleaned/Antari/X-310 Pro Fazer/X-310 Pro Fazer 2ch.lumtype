@@ -1,0 +1,52 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Antari",
+  "parts": [],
+  "defaults": [
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "custom",
+      "name": "Fan",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Slow",
+          "dmxFrom": 0,
+          "dmxTo": 85
+        },
+        {
+          "name": "Medium",
+          "dmxFrom": 86,
+          "dmxTo": 170
+        },
+        {
+          "name": "Fast",
+          "dmxFrom": 171,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "haze",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    }
+  ]
+}

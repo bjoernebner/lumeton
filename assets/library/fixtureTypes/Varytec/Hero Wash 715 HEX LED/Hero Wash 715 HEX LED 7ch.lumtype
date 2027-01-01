@@ -1,0 +1,214 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Varytec",
+  "parts": [],
+  "defaults": [
+    128,
+    128,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -270.0,
+        "toDeg": 270.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -95.0,
+        "toDeg": 95.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 6
+      },
+      "settings": [
+        {
+          "name": "Red, 50% white",
+          "dmxFrom": 11,
+          "dmxTo": 20
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 21,
+          "dmxTo": 30,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red, Amber",
+          "dmxFrom": 31,
+          "dmxTo": 40
+        },
+        {
+          "name": "Amber",
+          "dmxFrom": 41,
+          "dmxTo": 50,
+          "color": {
+            "hue": 0.11111111,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red, Green",
+          "dmxFrom": 61,
+          "dmxTo": 70
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 71,
+          "dmxTo": 80,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green, White",
+          "dmxFrom": 81,
+          "dmxTo": 90
+        },
+        {
+          "name": "Green, UV",
+          "dmxFrom": 91,
+          "dmxTo": 100
+        },
+        {
+          "name": "Green, Blue",
+          "dmxFrom": 101,
+          "dmxTo": 110
+        },
+        {
+          "name": "Blue, UV",
+          "dmxFrom": 111,
+          "dmxTo": 120
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 121,
+          "dmxTo": 130,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "UV",
+          "dmxFrom": 131,
+          "dmxTo": 140,
+          "color": {
+            "hue": 0.77777773,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "UV, 50% red",
+          "dmxFrom": 141,
+          "dmxTo": 150
+        },
+        {
+          "name": "UV, Amber",
+          "dmxFrom": 151,
+          "dmxTo": 160
+        },
+        {
+          "name": "UV, Amber, Red",
+          "dmxFrom": 161,
+          "dmxTo": 170,
+          "color": {
+            "hue": 0.77777773,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "UV, Red",
+          "dmxFrom": 171,
+          "dmxTo": 180
+        },
+        {
+          "name": "Red, White, Amber",
+          "dmxFrom": 181,
+          "dmxTo": 190
+        },
+        {
+          "name": "White, Amber",
+          "dmxFrom": 191,
+          "dmxTo": 200
+        },
+        {
+          "name": "White",
+          "dmxFrom": 201,
+          "dmxTo": 210,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "White, Blue",
+          "dmxFrom": 211,
+          "dmxTo": 220
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 5
+        },
+        "dmxFrom": 10,
+        "dmxTo": 250
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 9
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 251,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

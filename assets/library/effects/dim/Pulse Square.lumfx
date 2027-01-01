@@ -1,0 +1,152 @@
+{
+  "formatVersion": 1,
+  "description": "Hard on and off on the beat. A Square over the phase per light.",
+  "type": "dim",
+  "nodes": [
+    {
+      "id": "97e62be8-a850-534e-bb42-b6f19090eda8",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "420a375a-fb23-5bcb-8417-9d289b563636",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 1,
+                "denominator": 4
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "e18a9453-1b59-5b3c-8503-42c69e3a256f",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "84b42f5f-b537-5566-8237-4c60be2337f8",
+            "name": "Size",
+            "default": {
+              "percent": 1.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "96e59223-f991-535f-a0b9-8e17b7852455",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "6828bec3-6f7f-5d4a-b2cd-f0dc415b2db2",
+            "name": "Spread",
+            "default": {
+              "percent": 0.25
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1bece99-e6a0-5f5e-9205-78eeeed1e405",
+      "type": "Place",
+      "place": {
+        "form": "line"
+      }
+    },
+    {
+      "id": "6db97c6d-6089-5e81-bec9-b3d8aafe311b",
+      "type": "Spread",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Phase per light",
+      "pins": {
+        "phase": {
+          "wire": {
+            "node": "97e62be8-a850-534e-bb42-b6f19090eda8",
+            "result": "phase"
+          }
+        },
+        "position": {
+          "wire": {
+            "node": "a1bece99-e6a0-5f5e-9205-78eeeed1e405",
+            "result": "x"
+          }
+        },
+        "spread": {
+          "wire": {
+            "node": "96e59223-f991-535f-a0b9-8e17b7852455",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "c6b8d172-e6d5-5887-ba0a-1a2f88cfa1f2",
+      "type": "Square",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "label": "First half on",
+      "pins": {
+        "duty": {
+          "assign": {
+            "percent": 0.5
+          }
+        },
+        "phase": {
+          "wire": {
+            "node": "6db97c6d-6089-5e81-bec9-b3d8aafe311b",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "8cad2071-80e9-5a12-9c0c-cb093efc3841",
+      "type": "Mix",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "label": "Dip by Size",
+      "pins": {
+        "a": {
+          "assign": {
+            "percent": 1.0
+          }
+        },
+        "amount": {
+          "wire": {
+            "node": "e18a9453-1b59-5b3c-8503-42c69e3a256f",
+            "result": "out"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "c6b8d172-e6d5-5887-ba0a-1a2f88cfa1f2",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "level": {
+      "wire": {
+        "node": "8cad2071-80e9-5a12-9c0c-cb093efc3841",
+        "result": "out"
+      }
+    }
+  }
+}

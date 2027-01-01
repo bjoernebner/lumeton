@@ -1,0 +1,268 @@
+/* The sizes must match lib/rowGeometry.ts and organisms/performance/layout.ts. */
+
+.performance-view,
+.perform-column,
+.perform-cues {
+  /* The lines between the rows, as in Arrange. */
+  --perform-row-lines: repeating-linear-gradient(
+    to bottom,
+    transparent 0 calc(var(--ui-row-h) - 1px),
+    var(--ui-panel-deep) calc(var(--ui-row-h) - 1px) var(--ui-row-h)
+  );
+}
+
+.performance-view {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--ui-panel);
+  overflow: hidden;
+}
+
+.performance-rows {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: stretch;
+  overflow: hidden;
+}
+
+/* Columns outside of the window are clipped, because it pages by whole columns. */
+.performance-work {
+  flex: none;
+  min-width: 0;
+  overflow-x: clip;
+  /* For the frame of the controller bank. */
+  position: relative;
+}
+
+.performance-columns {
+  display: flex;
+  align-items: stretch;
+  width: max-content;
+  height: 100%;
+}
+
+/* Takes up the fraction of a pixel that the view may leave, so the columns stay on whole pixels. */
+.performance-upright-column {
+  flex: 1 0 var(--ui-scrollbar);
+  display: flex;
+  flex-direction: column;
+  border-left: 1px solid transparent;
+}
+
+.performance-upright-column.is-needed {
+  border-left-color: var(--ui-panel-deep);
+}
+
+/* Always there, so nothing moves when the scrollbar appears. */
+.performance-across-bar {
+  flex: none;
+  display: flex;
+}
+
+.performance-across-track {
+  flex: none;
+  display: flex;
+  /* For the frame of the controller bank. */
+  position: relative;
+}
+
+.performance-across-bar > span {
+  flex: 1;
+}
+
+/* Above the columns that slide past. */
+.perform-cues {
+  position: relative;
+  z-index: 3;
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
+  background: var(--ui-panel);
+}
+
+.perform-cues-head {
+  flex: none;
+  border-bottom: 1px solid var(--ui-panel-deep);
+  position: relative;
+}
+
+/* The sizes come from performGeometry.ts. The frame lies in the gaps, so it is a little larger than the box. */
+.perform-mini-grid {
+  position: absolute;
+  cursor: pointer;
+  touch-action: none;
+}
+
+.perform-mini-grid-cells {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.perform-mini-grid-cell {
+  position: absolute;
+  border-radius: var(--ui-radius-clip);
+  background: var(--ui-panel-control);
+}
+
+.perform-mini-grid-cell[data-state='clip'] {
+  background: var(--track-color);
+}
+
+.perform-mini-grid-cell[data-state='playing'] {
+  background: var(--ui-ink);
+}
+
+.perform-cues-keys {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Clipped 2px outside of the window, so the frame of a selected pad is complete. */
+.perform-pad-window {
+  flex: none;
+  overflow: clip;
+  overflow-clip-margin: 2px;
+}
+
+.perform-pad-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ui-clip-gap);
+  padding: calc(var(--ui-clip-gap) / 2) 4px;
+  background: var(--perform-row-lines);
+}
+
+.perform-create-block {
+  flex: none;
+  display: flex;
+  height: var(--ui-row-h);
+  padding: calc(var(--ui-clip-gap) / 2) 4px;
+}
+
+/* With its 1px line. */
+.perform-column {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
+  min-height: 0;
+  border-right: 1px solid var(--ui-panel-deep);
+  background: var(--ui-panel);
+  color: var(--ui-ink);
+}
+
+.perform-column-head {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  border-bottom: 1px solid var(--ui-panel-deep);
+  cursor: pointer;
+}
+
+.perform-column.is-selected .perform-column-head {
+  background: var(--ui-panel-control);
+}
+
+.perform-column-slab {
+  flex: none;
+  height: 4px;
+  background: var(--track-color);
+}
+
+.perform-column-title {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-3);
+  /* An even height keeps the symbol on whole pixels. */
+  padding: 0 var(--ui-space-4) 1px;
+  min-width: 0;
+}
+
+.perform-column-name {
+  font-size: var(--ui-fs-body);
+  font-weight: var(--ui-fw-medium);
+}
+
+.perform-column-pads {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.perform-column-pads.is-dragging,
+.perform-column-pads.is-dragging .perform-pad {
+  cursor: grabbing;
+}
+
+.perform-column-pads.is-copying,
+.perform-column-pads.is-copying .perform-pad {
+  cursor: copy;
+}
+
+.perform-create-row {
+  flex: none;
+  height: var(--ui-clip-h);
+  border-radius: var(--ui-radius-clip);
+  line-height: calc(var(--ui-clip-h) - 2px);
+  text-align: center;
+}
+
+/* As an empty pad under a dragged effect. */
+.perform-create-row.is-drop-target {
+  outline: 2px dashed var(--ui-ink);
+  outline-offset: 1px;
+  background: var(--ui-panel-raised);
+}
+
+.perform-ghost-place {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.perform-ghost-column {
+  flex: none;
+  display: flex;
+  /* The lines of the rows continue behind the outline. */
+  background:
+    linear-gradient(var(--ui-panel-control), var(--ui-panel-control)) 0 0 / 100% 4px no-repeat,
+    linear-gradient(var(--ui-panel-deep), var(--ui-panel-deep)) 0 calc(var(--ui-top-row-h) - 1px) /
+      100% 1px no-repeat,
+    var(--perform-row-lines) 0 var(--ui-top-row-h) / 100% calc(100% - var(--ui-top-row-h)) no-repeat;
+}
+
+.perform-empty-column {
+  flex: 0 0 auto;
+  align-self: stretch;
+  background: var(--ui-panel);
+}
+
+.perform-empty-column:last-child {
+  border-right: 1px solid var(--ui-panel-deep);
+}
+
+.perform-empty-head {
+  border-bottom: 1px solid var(--ui-panel-deep);
+}
+
+.perform-empty-slab {
+  display: block;
+  height: 4px;
+  background: var(--ui-panel-control);
+}
+
+.perform-empty-rows {
+  background: var(--perform-row-lines);
+}
+
+.perform-ghost-column .ghost-track-label {
+  line-height: var(--ui-top-row-h);
+}

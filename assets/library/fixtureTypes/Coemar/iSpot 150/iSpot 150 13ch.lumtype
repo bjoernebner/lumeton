@@ -1,0 +1,207 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Coemar",
+  "parts": [],
+  "defaults": [
+    128,
+    0,
+    128,
+    0,
+    0,
+    129,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    60
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1,
+            "fine": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -269.0,
+        "toDeg": 269.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 3,
+            "fine": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -126.0,
+        "toDeg": 126.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "onOff",
+      "ch": {
+        "coarse": 6
+      },
+      "settings": [
+        {
+          "name": "Shutter closed",
+          "dmxFrom": 0,
+          "dmxTo": 9,
+          "dark": true
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 128,
+          "dmxTo": 130
+        },
+        {
+          "name": "Shutter open",
+          "dmxFrom": 249,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "custom",
+      "name": "Color",
+      "range": {
+        "ch": {
+          "coarse": 11
+        },
+        "dmxFrom": 0,
+        "dmxTo": 59
+      },
+      "settings": [
+        {
+          "name": "Open/white",
+          "dmxFrom": 0,
+          "dmxTo": 5
+        },
+        {
+          "name": "Colour 1",
+          "dmxFrom": 6,
+          "dmxTo": 13
+        },
+        {
+          "name": "Colour 2",
+          "dmxFrom": 14,
+          "dmxTo": 20
+        },
+        {
+          "name": "Colour 3",
+          "dmxFrom": 21,
+          "dmxTo": 27
+        },
+        {
+          "name": "Colour 4",
+          "dmxFrom": 28,
+          "dmxTo": 34
+        },
+        {
+          "name": "Colour 5",
+          "dmxFrom": 35,
+          "dmxTo": 41
+        },
+        {
+          "name": "Colour 6",
+          "dmxFrom": 42,
+          "dmxTo": 48
+        },
+        {
+          "name": "Colour 7",
+          "dmxFrom": 49,
+          "dmxTo": 59
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 6
+        },
+        "dmxFrom": 10,
+        "dmxTo": 127
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "focus",
+      "range": {
+        "ch": {
+          "coarse": 7
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 8
+        },
+        "dmxFrom": 0,
+        "dmxTo": 127
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 10
+        },
+        {
+          "name": "Rot. gobo 1",
+          "dmxFrom": 11,
+          "dmxTo": 30,
+          "image": "Rot. gobo 1"
+        },
+        {
+          "name": "Rot. gobo 2",
+          "dmxFrom": 31,
+          "dmxTo": 50,
+          "image": "Rot. gobo 2"
+        },
+        {
+          "name": "Rot. gobo 3",
+          "dmxFrom": 51,
+          "dmxTo": 70,
+          "image": "Rot. gobo 3"
+        },
+        {
+          "name": "Rot. gobo 4",
+          "dmxFrom": 71,
+          "dmxTo": 90,
+          "image": "Rot. gobo 4"
+        },
+        {
+          "name": "Rot. gobo 5",
+          "dmxFrom": 91,
+          "dmxTo": 110,
+          "image": "Rot. gobo 5"
+        },
+        {
+          "name": "Rot. gobo 6",
+          "dmxFrom": 111,
+          "dmxTo": 127,
+          "image": "Rot. gobo 6"
+        }
+      ]
+    }
+  ]
+}

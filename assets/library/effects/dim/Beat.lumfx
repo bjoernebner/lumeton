@@ -1,0 +1,117 @@
+{
+  "formatVersion": 1,
+  "description": "All lights hit on the beat together, then die away within Width. Map makes the fall, Curve makes it fast at first.",
+  "type": "dim",
+  "nodes": [
+    {
+      "id": "5fad62a0-b6b7-50a2-9b44-754ce4777440",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "49b09145-15a6-57d0-bd79-134299655cf6",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 1,
+                "denominator": 4
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "d46b93a7-20a8-52d0-ba01-157e53d5b63a",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "053e2bd2-2560-5d5e-978e-a1cbc947adf8",
+            "name": "Width",
+            "default": {
+              "percent": 0.6
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "3fef4a03-4024-503f-b8fc-0a82e93618df",
+      "type": "Place",
+      "place": {
+        "form": "point"
+      }
+    },
+    {
+      "id": "35478fc6-7502-53c5-8f1a-e56803325499",
+      "type": "Map",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Fall in Width",
+      "pins": {
+        "inMax": {
+          "assign": {
+            "percent": 0.0
+          }
+        },
+        "inMin": {
+          "wire": {
+            "node": "d46b93a7-20a8-52d0-ba01-157e53d5b63a",
+            "result": "out"
+          }
+        },
+        "input": {
+          "wire": {
+            "node": "5fad62a0-b6b7-50a2-9b44-754ce4777440",
+            "result": "phase"
+          }
+        },
+        "outMax": {
+          "assign": {
+            "percent": 1.0
+          }
+        },
+        "outMin": {
+          "assign": {
+            "percent": 0.0
+          }
+        }
+      }
+    },
+    {
+      "id": "1f446941-52aa-52a8-819f-ca953c34f6ce",
+      "type": "Curve",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "label": "Fast at first",
+      "pins": {
+        "bend": {
+          "assign": {
+            "percent": 0.7
+          }
+        },
+        "input": {
+          "wire": {
+            "node": "35478fc6-7502-53c5-8f1a-e56803325499",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "level": {
+      "wire": {
+        "node": "1f446941-52aa-52a8-819f-ca953c34f6ce",
+        "result": "out"
+      }
+    }
+  }
+}

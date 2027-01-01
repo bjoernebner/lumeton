@@ -1,0 +1,252 @@
+{
+  "formatVersion": 1,
+  "description": "An eight on its side. Phase Repeat lets tilt run twice as fast as pan.",
+  "type": "motion",
+  "nodes": [
+    {
+      "id": "67058b18-8b62-5722-b9b2-048ae06a16da",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "af706ffc-7c72-5199-9470-8a5e04a2d361",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 2,
+                "denominator": 1
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "cec4c7e7-4228-5ab2-a763-795c68f55fa2",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "39340d56-3d6c-5ff9-87f0-ecc120d4d5de",
+            "name": "Size",
+            "default": {
+              "percent": 0.1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "3d808e86-2dd4-52e8-9d4b-2e19229a4a4e",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "90f2d384-81c3-5489-9ad5-3b6a8ae3e22c",
+            "name": "Spread",
+            "default": {
+              "percent": 0.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "2c613f1e-f2c8-596c-bdd6-5462fcec27d9",
+      "type": "Control",
+      "control": {
+        "kind": "motion",
+        "parameters": [
+          {
+            "id": "589c1b31-9876-5c7a-96c9-81ab22838a59",
+            "name": "Pan",
+            "default": {
+              "percent": 0.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "6a861385-2739-5fd1-b73c-367130132a73",
+      "type": "Control",
+      "control": {
+        "kind": "motion",
+        "parameters": [
+          {
+            "id": "d45eb29b-f895-5a98-814f-7311e78d16ef",
+            "name": "Tilt",
+            "default": {
+              "percent": 0.4
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "6a5e865a-34c6-59c3-9506-76dea01dfec5",
+      "type": "Place",
+      "place": {
+        "form": "line"
+      }
+    },
+    {
+      "id": "fc7083d9-3740-56e2-8f05-9fc340f7c7d1",
+      "type": "Spread",
+      "position": {
+        "x": 40.0,
+        "y": 80.0
+      },
+      "label": "Phase per light",
+      "pins": {
+        "phase": {
+          "wire": {
+            "node": "67058b18-8b62-5722-b9b2-048ae06a16da",
+            "result": "phase"
+          }
+        },
+        "position": {
+          "wire": {
+            "node": "6a5e865a-34c6-59c3-9506-76dea01dfec5",
+            "result": "x"
+          }
+        },
+        "spread": {
+          "wire": {
+            "node": "3d808e86-2dd4-52e8-9d4b-2e19229a4a4e",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "043dfa21-3aab-5894-8b42-e798723a2e7b",
+      "type": "PhaseRepeat",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "label": "Tilt twice",
+      "pins": {
+        "count": {
+          "assign": {
+            "step": 2
+          }
+        },
+        "input": {
+          "wire": {
+            "node": "fc7083d9-3740-56e2-8f05-9fc340f7c7d1",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "e39fdaf8-e4e6-5ac8-9478-fb03d8fc14ba",
+      "type": "Sine",
+      "position": {
+        "x": 280.0,
+        "y": 200.0
+      },
+      "pins": {
+        "phase": {
+          "wire": {
+            "node": "fc7083d9-3740-56e2-8f05-9fc340f7c7d1",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "86ade46a-68bd-5593-9cb6-5b549919072e",
+      "type": "Mix",
+      "position": {
+        "x": 520.0,
+        "y": 180.0
+      },
+      "label": "Around Pan",
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "2c613f1e-f2c8-596c-bdd6-5462fcec27d9",
+            "result": "out"
+          }
+        },
+        "amount": {
+          "wire": {
+            "node": "cec4c7e7-4228-5ab2-a763-795c68f55fa2",
+            "result": "out"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "e39fdaf8-e4e6-5ac8-9478-fb03d8fc14ba",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "f7a64905-9a10-5d72-9e6c-3cf986af64b7",
+      "type": "Sine",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "pins": {
+        "phase": {
+          "wire": {
+            "node": "043dfa21-3aab-5894-8b42-e798723a2e7b",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "11de9083-c26b-53c7-987a-7cc830597281",
+      "type": "Mix",
+      "position": {
+        "x": 760.0,
+        "y": 40.0
+      },
+      "label": "Around Tilt",
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "6a861385-2739-5fd1-b73c-367130132a73",
+            "result": "out"
+          }
+        },
+        "amount": {
+          "wire": {
+            "node": "cec4c7e7-4228-5ab2-a763-795c68f55fa2",
+            "result": "out"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "f7a64905-9a10-5d72-9e6c-3cf986af64b7",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "pan": {
+      "wire": {
+        "node": "86ade46a-68bd-5593-9cb6-5b549919072e",
+        "result": "out"
+      }
+    },
+    "tilt": {
+      "wire": {
+        "node": "11de9083-c26b-53c7-987a-7cc830597281",
+        "result": "out"
+      }
+    }
+  }
+}

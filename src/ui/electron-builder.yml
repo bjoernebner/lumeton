@@ -1,0 +1,140 @@
+# The packages of Lumeton. ./build.sh builds them and names the targets; the version comes from
+# package.json.
+appId: lighting.lumeton.Lumeton
+productName: Lumeton
+executableName: lumeton
+# The unpacked apps and the packages.
+directories:
+  output: ../build/desktop
+  # icon.png, 512 px, and icon.icns for the Mac. For each file type an .ico and an .icns, which the
+  # Windows installer and the Mac app find by its ending.
+  buildResources: build-icons
+# The UI ships once, as resources/ui (see extraResources).
+files:
+  - electron/**/*
+  - build-icons/icon.png
+  - package.json
+  # The Oops window reads the design tokens from here (electron/oops.html).
+  - src/styles/tokens.css
+extraResources:
+  # The host must be named lumeton (Linux, Mac) or lumeton.exe (Windows); see build.sh.
+  - from: ../build/host-bin
+    to: .
+  - from: dist
+    to: ui
+  - from: ../../assets
+    to: assets
+# The endings a double click opens with Lumeton. The Windows installer, the Flatpak and the Mac app
+# register them; the ZIP and the AppImage register nothing. The Flatpak names each type again in
+# flatpak/mime-types.xml.
+fileAssociations:
+  - ext: lum
+    name: Lumeton Show
+    description: Lumeton show
+    mimeType: application/x-lumeton-show
+    role: Editor
+  - ext: lumctrl
+    name: Lumeton Controller Profile
+    description: Lumeton controller profile
+    mimeType: application/x-lumeton-controller-profile
+    role: Editor
+  - ext: lumfx
+    name: Lumeton Effect
+    description: Lumeton effect
+    mimeType: application/x-lumeton-effect
+    role: Editor
+  - ext: lumstage
+    name: Lumeton Stage
+    description: Lumeton stage
+    mimeType: application/x-lumeton-stage
+    role: Editor
+  - ext: lumtype
+    name: Lumeton Fixture Type
+    description: Lumeton fixture type
+    mimeType: application/x-lumeton-fixture-type
+    role: Editor
+
+# No version in the names of the packages: the website links to the newest of each by its name.
+win:
+  artifactName: ${productName}-windows.${ext}
+
+# Installs only for this user, so without admin rights. Uninstalling keeps Documents/Lumeton.
+nsis:
+  artifactName: ${productName}-windows-setup.${ext}
+  oneClick: true
+  perMachine: false
+  # Only needed for automatic updates.
+  packElevateHelper: false
+  differentialPackage: false
+  include: nsis/installer.nsh
+
+mac:
+  # The name of the app in the Finder.
+  executableName: Lumeton
+  category: public.app-category.music
+  # On the Mac electron-builder leaves out the licenses of Chromium and FFmpeg.
+  extraResources:
+    - from: node_modules/electron/dist/LICENSES.chromium.html
+      to: ui/licenses/chromium.html
+  # Older ones do not run this Electron.
+  minimumSystemVersion: '13.0'
+  # A signature without a certificate. Apple chips start nothing unsigned.
+  identity: '-'
+  # It accepts only libraries signed by the same team, and this signature names no team, so macOS would
+  # refuse the frameworks of Electron.
+  hardenedRuntime: false
+  # The seal of the app covers these files; without this each picture would get a signature of its own.
+  signIgnore: /Contents/Resources/(assets|ui)/
+  # What macOS shows when it asks the user.
+  extendInfo:
+    NSDocumentsFolderUsageDescription: Lumeton keeps your shows and your library in the folder Lumeton in Documents.
+    NSLocalNetworkUsageDescription: Lumeton looks for Art-Net nodes in your network and sends them the light of your show. With Ableton Link it follows the beat of your DJ software.
+dmg:
+  title: ${productName}
+  # The older HFS+ stores an accent in a file name in another way, and then the seal of the app is broken.
+  filesystem: APFS
+  # Only needed for automatic updates.
+  writeUpdateInfo: false
+
+linux:
+  # Stands under the name in the app entry. The description in package.json has to stay the bare name, because
+  # Windows shows that one as the name of the installer and of its process.
+  description: DMX lighting software for musicians
+  category: AudioVideo
+  syncDesktopName: true
+  artifactName: ${productName}-linux.${ext}
+# This runtime brings its own FUSE; the default one needs libfuse2, which many distributions lack.
+toolsets:
+  appimage: 1.0.3
+
+flatpak:
+  runtimeVersion: '26.08'
+  baseVersion: '26.08'
+  files:
+    - [flatpak/mime-types.xml, /share/mime/packages/lighting.lumeton.Lumeton.xml]
+    # Flatpak shows only icons outside that are named after the app.
+    - [flatpak/icons, /share/icons/hicolor/scalable/mimetypes]
+  finishArgs:
+    # The window: Wayland, or X11 with its shared memory.
+    - --socket=wayland
+    - --socket=fallback-x11
+    - --share=ipc
+    # Graphics, USB DMX interfaces and MIDI controllers.
+    - --device=all
+    # The program audio.
+    - --socket=pulseaudio
+    # Art-Net and remote access.
+    - --share=network
+    # The user's shows and library.
+    - --filesystem=xdg-documents/Lumeton:create
+    # Some desktops name no Documents folder. The line above then gives nothing, and without this one the
+    # library would be gone after closing Lumeton.
+    - --persist=Documents
+    # The audio files of the programs. Files from other folders come in through the file dialog.
+    - --filesystem=xdg-music:ro
+    # Keeps the computer awake during a show: GNOME, then KDE and others.
+    - --talk-name=org.gnome.SessionManager
+    - --talk-name=org.freedesktop.ScreenSaver
+    - --talk-name=org.freedesktop.PowerManagement
+    # `allow USB access` asks for the system password outside the sandbox.
+    - --talk-name=org.freedesktop.Flatpak

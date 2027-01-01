@@ -1,0 +1,123 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Laserworld",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "custom",
+      "name": "Laser",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Off",
+          "dmxFrom": 0,
+          "dmxTo": 49
+        },
+        {
+          "name": "Sound mode",
+          "dmxFrom": 50,
+          "dmxTo": 99
+        },
+        {
+          "name": "Automatic mode",
+          "dmxFrom": 100,
+          "dmxTo": 149
+        },
+        {
+          "name": "Static pattern",
+          "dmxFrom": 150,
+          "dmxTo": 199
+        },
+        {
+          "name": "Dynamic pattern",
+          "dmxFrom": 200,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "custom",
+      "name": "Color",
+      "range": {
+        "ch": {
+          "coarse": 8
+        },
+        "dmxFrom": 0,
+        "dmxTo": 15
+      },
+      "settings": [
+        {
+          "name": "Multi Color",
+          "dmxFrom": 0,
+          "dmxTo": 1
+        },
+        {
+          "name": "White",
+          "dmxFrom": 2,
+          "dmxTo": 3
+        },
+        {
+          "name": "Magenta",
+          "dmxFrom": 4,
+          "dmxTo": 5
+        },
+        {
+          "name": "Cyan",
+          "dmxFrom": 6,
+          "dmxTo": 7
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 8,
+          "dmxTo": 9
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 10,
+          "dmxTo": 11
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 12,
+          "dmxTo": 13
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 14,
+          "dmxTo": 15
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "zoom",
+      "range": {
+        "ch": {
+          "coarse": 7
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+.context-menu {
+  position: fixed;
+  z-index: var(--ui-z-menu);
+  min-width: 160px;
+  max-height: calc(100vh - 16px);
+  overflow-y: auto;
+  padding: var(--ui-space-2) 0;
+}
+
+.menu-item {
+  display: block;
+  width: 100%;
+  padding: var(--ui-space-3) var(--ui-space-6);
+  color: var(--ui-ink);
+  text-align: left;
+  font-size: var(--ui-fs-label);
+}
+
+.context-menu,
+.node-search,
+.automation-shape-menu {
+  background: var(--ui-panel);
+  border: 1px solid var(--ui-panel-deep);
+  border-radius: var(--ui-radius-key);
+  box-shadow: var(--ui-popover-shadow);
+  color: var(--ui-ink);
+}
+
+.menu-item:hover {
+  background: var(--ui-panel-control);
+}
+
+.context-menu .menu-item {
+  border-radius: var(--ui-radius-clip);
+}
+
+.menu-rule {
+  margin: var(--ui-space-2) 0;
+  border: 0;
+  border-top: 1px solid var(--ui-print-line);
+}
+
+.menu-item:disabled {
+  opacity: 0.45;
+  cursor: default;
+  pointer-events: none;
+}
+
+.context-menu:has(.context-menu-heading) {
+  max-width: 360px;
+}
+
+.context-menu-heading {
+  padding: var(--ui-space-3) var(--ui-space-6);
+  font-size: var(--ui-fs-label);
+  color: var(--ui-ink-faint);
+}
+
+.context-menu-colors {
+  /* Six cells of 31px. */
+  width: 222px;
+  padding: var(--ui-space-3) var(--ui-space-4);
+}
+
+.context-menu-entry {
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-3);
+}
+
+.context-menu-check {
+  flex: 0 0 12px;
+}
+
+.filter-menu-sort + .filter-menu-sort {
+  margin-top: var(--ui-space-4);
+}
+
+/* As wide as a type symbol, so the words line up. */
+.filter-menu .form-icon {
+  margin-right: 1px;
+}
+
+/* The `✓` comes from another font and would make the row higher. */
+.filter-menu-check {
+  flex: 0 0 12px;
+  line-height: 0;
+  margin-left: auto;
+  padding-left: var(--ui-space-6);
+  text-align: right;
+}
+
+.context-menu-entry .play-mode-glyph {
+  color: var(--ui-ink-muted);
+}
+
+.menu-item-line {
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-6);
+}
+
+.menu-item-label {
+  flex: 1 1 auto;
+}
+
+.menu-item-trailing {
+  flex: 0 0 auto;
+  color: var(--ui-ink-faint);
+}
+
+.value-field.menu-input {
+  width: calc(100% - 2 * var(--ui-space-4));
+  margin: var(--ui-space-1) var(--ui-space-4) var(--ui-space-2);
+}
+
+/* The reason why the entry above is disabled. */
+.context-menu-note {
+  padding: 0 var(--ui-space-6) var(--ui-space-3);
+  font-size: var(--ui-fs-label);
+  color: var(--ui-ink-faint);
+}
+
+.reset-menu {
+  display: contents;
+}

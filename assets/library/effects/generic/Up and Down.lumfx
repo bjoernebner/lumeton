@@ -1,0 +1,123 @@
+{
+  "formatVersion": 1,
+  "description": "The value glides up and down, the same on every light, as for a zoom or an iris. A Sine that starts low.",
+  "type": "generic",
+  "nodes": [
+    {
+      "id": "a9efadf5-2a31-59c9-a763-2dfac06c4f1d",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "3fd75016-ab27-515e-b213-fbf627e24ff4",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 2,
+                "denominator": 1
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "c75872ba-bb92-5e3f-bd87-0a2222584821",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "eba9d14d-b60c-58a8-ad1e-ff127ed15a76",
+            "name": "Size",
+            "default": {
+              "percent": 1.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "b1f5fc3e-4ab0-500d-8320-3b0d29b806e5",
+      "type": "Place",
+      "place": {
+        "form": "point"
+      }
+    },
+    {
+      "id": "6470c84e-0e13-5bb9-9148-1952e4f0c840",
+      "type": "PhaseShift",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Start low",
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "a9efadf5-2a31-59c9-a763-2dfac06c4f1d",
+            "result": "phase"
+          }
+        },
+        "shift": {
+          "assign": {
+            "percent": 0.75
+          }
+        }
+      }
+    },
+    {
+      "id": "22ba25a9-041e-5f94-97a6-6fb232dab1ff",
+      "type": "Sine",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "pins": {
+        "phase": {
+          "wire": {
+            "node": "6470c84e-0e13-5bb9-9148-1952e4f0c840",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "c78be8ef-f067-5af4-b359-b4fea6741dff",
+      "type": "Mix",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "label": "Dip by Size",
+      "pins": {
+        "a": {
+          "assign": {
+            "percent": 1.0
+          }
+        },
+        "amount": {
+          "wire": {
+            "node": "c75872ba-bb92-5e3f-bd87-0a2222584821",
+            "result": "out"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "22ba25a9-041e-5f94-97a6-6fb232dab1ff",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "level": {
+      "wire": {
+        "node": "c78be8ef-f067-5af4-b359-b4fea6741dff",
+        "result": "out"
+      }
+    }
+  }
+}

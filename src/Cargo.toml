@@ -1,0 +1,31 @@
+[workspace]
+members = ["engine", "host"]
+resolver = "3"
+
+# Only what the host uses is `pub`, the rest is `pub(crate)` or private, so the compiler reports
+# unused code.
+[workspace.lints.rust]
+missing_debug_implementations = "deny"
+unreachable_pub = "deny"
+
+# Production code must not panic. Exceptions use #[expect(lint, reason = "...")], which warns when
+# it is not needed.
+[workspace.lints.clippy]
+allow_attributes = "deny"
+allow_attributes_without_reason = "deny"
+dbg_macro = "deny"
+expect_used = "deny"
+fn_params_excessive_bools = "deny"
+panic = "deny"
+redundant_clone = "deny"
+struct_excessive_bools = "deny"
+todo = "deny"
+unimplemented = "deny"
+unreachable = "deny"
+unwrap_used = "deny"
+wildcard_imports = "deny"
+
+# Panics and backtraces still show file and line. With full debug info each development build of the
+# engine would be about 260 MB.
+[profile.dev]
+debug = "line-tables-only"

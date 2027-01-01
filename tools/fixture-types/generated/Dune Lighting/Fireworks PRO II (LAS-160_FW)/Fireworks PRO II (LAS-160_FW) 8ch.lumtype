@@ -1,0 +1,74 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Dune Lighting",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 7
+      },
+      "settings": [
+        {
+          "name": "Laser Black Out",
+          "dmxFrom": 0,
+          "dmxTo": 36,
+          "dark": true
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 37,
+          "dmxTo": 72,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 73,
+          "dmxTo": 108,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Alternately Strobe Red and Green",
+          "dmxFrom": 109,
+          "dmxTo": 144
+        },
+        {
+          "name": "Red on, Strobe Green",
+          "dmxFrom": 145,
+          "dmxTo": 180
+        },
+        {
+          "name": "Green On, Strobe Red",
+          "dmxFrom": 181,
+          "dmxTo": 216
+        },
+        {
+          "name": "Strobe Red and Green",
+          "dmxFrom": 217,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "virtualDimmer"
+    }
+  ]
+}

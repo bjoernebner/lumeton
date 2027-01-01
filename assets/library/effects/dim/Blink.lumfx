@@ -1,0 +1,80 @@
+{
+  "formatVersion": 1,
+  "description": "All lights go on and off on the beat together. A Square over the cycle; Width is how long they stay on.",
+  "type": "dim",
+  "nodes": [
+    {
+      "id": "b5d4e8bf-2ecf-54af-b596-a5aeec80505a",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "e45df9d0-19db-5de3-8348-8473d09808eb",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 1,
+                "denominator": 4
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1af7723a-9677-552a-a194-7aefa0a4917b",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "89fd3891-d903-5cee-8ed4-a07c48c395d4",
+            "name": "Width",
+            "default": {
+              "percent": 0.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "da1f754e-134c-5922-bbc1-1b032e4bd16e",
+      "type": "Place",
+      "place": {
+        "form": "point"
+      }
+    },
+    {
+      "id": "07aad259-7688-5046-928e-5598524ef056",
+      "type": "Square",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "On for Width",
+      "pins": {
+        "duty": {
+          "wire": {
+            "node": "1af7723a-9677-552a-a194-7aefa0a4917b",
+            "result": "out"
+          }
+        },
+        "phase": {
+          "wire": {
+            "node": "b5d4e8bf-2ecf-54af-b596-a5aeec80505a",
+            "result": "phase"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "level": {
+      "wire": {
+        "node": "07aad259-7688-5046-928e-5598524ef056",
+        "result": "out"
+      }
+    }
+  }
+}

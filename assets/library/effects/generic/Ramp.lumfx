@@ -1,0 +1,130 @@
+{
+  "formatVersion": 1,
+  "description": "The value ramps up and jumps back. The phase per light is the ramp.",
+  "type": "generic",
+  "nodes": [
+    {
+      "id": "e9482a37-3480-5d40-91b5-3e3195350749",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "97b3c61c-645d-530c-addc-584b52b62adf",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 1,
+                "denominator": 1
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "5153ae18-ab77-53ab-a26e-bf1131f7a5d9",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "c1c46032-d1cd-5db0-8d07-df0baecb1cb7",
+            "name": "Size",
+            "default": {
+              "percent": 1.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "9dbc4522-f79d-50e0-88cc-55f5c9992d47",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "b2480e81-db6c-5939-a91a-55ba4d6ff89b",
+            "name": "Spread",
+            "default": {
+              "percent": 0.25
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "89ddf749-91cb-52cb-893c-a97224ddf34e",
+      "type": "Place",
+      "place": {
+        "form": "line"
+      }
+    },
+    {
+      "id": "d4a3d3cb-2351-523c-95c8-715d13e9d6a5",
+      "type": "Spread",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Phase per light",
+      "pins": {
+        "phase": {
+          "wire": {
+            "node": "e9482a37-3480-5d40-91b5-3e3195350749",
+            "result": "phase"
+          }
+        },
+        "position": {
+          "wire": {
+            "node": "89ddf749-91cb-52cb-893c-a97224ddf34e",
+            "result": "x"
+          }
+        },
+        "spread": {
+          "wire": {
+            "node": "9dbc4522-f79d-50e0-88cc-55f5c9992d47",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "f78e2915-bd57-58df-9aba-c586fae8c8d0",
+      "type": "Mix",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "label": "Dip by Size",
+      "pins": {
+        "a": {
+          "assign": {
+            "percent": 1.0
+          }
+        },
+        "amount": {
+          "wire": {
+            "node": "5153ae18-ab77-53ab-a26e-bf1131f7a5d9",
+            "result": "out"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "d4a3d3cb-2351-523c-95c8-715d13e9d6a5",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "level": {
+      "wire": {
+        "node": "f78e2915-bd57-58df-9aba-c586fae8c8d0",
+        "result": "out"
+      }
+    }
+  }
+}

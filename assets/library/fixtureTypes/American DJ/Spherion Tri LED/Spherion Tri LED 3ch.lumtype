@@ -1,0 +1,124 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "American DJ",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 199
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "custom",
+      "name": "Color",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Color 1",
+          "dmxFrom": 0,
+          "dmxTo": 46
+        },
+        {
+          "name": "Color 2",
+          "dmxFrom": 47,
+          "dmxTo": 85
+        },
+        {
+          "name": "Color 3",
+          "dmxFrom": 86,
+          "dmxTo": 124
+        },
+        {
+          "name": "Color 4",
+          "dmxFrom": 125,
+          "dmxTo": 163
+        },
+        {
+          "name": "Color 5",
+          "dmxFrom": 164,
+          "dmxTo": 202
+        },
+        {
+          "name": "Color 6",
+          "dmxFrom": 203,
+          "dmxTo": 240
+        },
+        {
+          "name": "Color 7",
+          "dmxFrom": 241,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "custom",
+      "name": "Rotation",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Stop",
+          "dmxFrom": 0,
+          "dmxTo": 9
+        },
+        {
+          "name": "Clockwise",
+          "dmxFrom": 10,
+          "dmxTo": 113
+        },
+        {
+          "name": "Stop",
+          "dmxFrom": 114,
+          "dmxTo": 141
+        },
+        {
+          "name": "Counterclockwise",
+          "dmxFrom": 142,
+          "dmxTo": 245
+        },
+        {
+          "name": "Stop",
+          "dmxFrom": 246,
+          "dmxTo": 247
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 200,
+        "dmxTo": 247
+      },
+      "settings": []
+    }
+  ]
+}

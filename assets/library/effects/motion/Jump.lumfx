@@ -1,0 +1,213 @@
+{
+  "formatVersion": 1,
+  "description": "Jumps to random positions on the beat. One Random Step for pan, one for tilt.",
+  "type": "motion",
+  "nodes": [
+    {
+      "id": "00ad9b17-f05c-5cb7-82d4-fce7dc20a158",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "166823db-a78d-5482-8b6d-ccc69f3597a1",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 1,
+                "denominator": 1
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "bd18c364-5991-5b35-8437-95e28dac6147",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "4d6e1e92-9880-55ee-972d-36d0d1af4698",
+            "name": "Size",
+            "default": {
+              "percent": 0.3
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1a1bfc42-587d-54c5-800f-b6844874c1c0",
+      "type": "Control",
+      "control": {
+        "kind": "motion",
+        "parameters": [
+          {
+            "id": "9d134755-5c98-5c53-aba8-8d827fac437e",
+            "name": "Pan",
+            "default": {
+              "percent": 0.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "f67c53e8-ddac-5529-b124-4f58fa9625cc",
+      "type": "Control",
+      "control": {
+        "kind": "motion",
+        "parameters": [
+          {
+            "id": "65cd4059-9aea-5c61-a7dc-3cea08d5d666",
+            "name": "Tilt",
+            "default": {
+              "percent": 0.4
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "910efbdd-b740-52b8-95fa-dc5114099f5e",
+      "type": "Place",
+      "place": {
+        "form": "area"
+      }
+    },
+    {
+      "id": "650fb8eb-5a87-5177-987e-07dbd3ecfea9",
+      "type": "RandomStep",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Pan roll per head",
+      "seed": 0,
+      "pins": {
+        "step": {
+          "wire": {
+            "node": "00ad9b17-f05c-5cb7-82d4-fce7dc20a158",
+            "result": "step"
+          }
+        },
+        "x": {
+          "wire": {
+            "node": "910efbdd-b740-52b8-95fa-dc5114099f5e",
+            "result": "x"
+          }
+        },
+        "y": {
+          "wire": {
+            "node": "910efbdd-b740-52b8-95fa-dc5114099f5e",
+            "result": "y"
+          }
+        }
+      }
+    },
+    {
+      "id": "7aebcfb5-b780-56c6-a131-680a0768fbad",
+      "type": "RandomStep",
+      "position": {
+        "x": 40.0,
+        "y": 260.0
+      },
+      "label": "Tilt roll per head",
+      "seed": 1,
+      "pins": {
+        "step": {
+          "wire": {
+            "node": "00ad9b17-f05c-5cb7-82d4-fce7dc20a158",
+            "result": "step"
+          }
+        },
+        "x": {
+          "wire": {
+            "node": "910efbdd-b740-52b8-95fa-dc5114099f5e",
+            "result": "x"
+          }
+        },
+        "y": {
+          "wire": {
+            "node": "910efbdd-b740-52b8-95fa-dc5114099f5e",
+            "result": "y"
+          }
+        }
+      }
+    },
+    {
+      "id": "9ac8ca15-d57c-5337-a783-3a3a8b1e664c",
+      "type": "Mix",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "label": "Around Pan",
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "1a1bfc42-587d-54c5-800f-b6844874c1c0",
+            "result": "out"
+          }
+        },
+        "amount": {
+          "wire": {
+            "node": "bd18c364-5991-5b35-8437-95e28dac6147",
+            "result": "out"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "650fb8eb-5a87-5177-987e-07dbd3ecfea9",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "59e4ecd2-069a-5520-9dab-0055f0cecd39",
+      "type": "Mix",
+      "position": {
+        "x": 280.0,
+        "y": 200.0
+      },
+      "label": "Around Tilt",
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "f67c53e8-ddac-5529-b124-4f58fa9625cc",
+            "result": "out"
+          }
+        },
+        "amount": {
+          "wire": {
+            "node": "bd18c364-5991-5b35-8437-95e28dac6147",
+            "result": "out"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "7aebcfb5-b780-56c6-a131-680a0768fbad",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "pan": {
+      "wire": {
+        "node": "9ac8ca15-d57c-5337-a783-3a3a8b1e664c",
+        "result": "out"
+      }
+    },
+    "tilt": {
+      "wire": {
+        "node": "59e4ecd2-069a-5520-9dab-0055f0cecd39",
+        "result": "out"
+      }
+    }
+  }
+}

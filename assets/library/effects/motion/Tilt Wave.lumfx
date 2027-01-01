@@ -1,0 +1,185 @@
+{
+  "formatVersion": 1,
+  "description": "A tilt wave runs along the line. Spread puts one whole wave on the line.",
+  "type": "motion",
+  "nodes": [
+    {
+      "id": "e4111a38-d05e-5ba6-ab3a-13cfa6df3117",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "08abd3bc-fd87-5d05-bede-420e13b9971f",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 2,
+                "denominator": 1
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "82475a61-b946-5254-be49-276ec998d41f",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "cc20f494-0545-5ecf-a4d8-52ac1ad3f6c3",
+            "name": "Size",
+            "default": {
+              "percent": 0.3
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "bcf970b7-8136-56a2-b8ed-b780279c42a9",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "0071de0e-df03-5a58-be28-539c915077ef",
+            "name": "Spread",
+            "default": {
+              "percent": 1.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "a0df02cc-0bfb-5f56-a1de-c518fee6d127",
+      "type": "Control",
+      "control": {
+        "kind": "motion",
+        "parameters": [
+          {
+            "id": "c5c3b1e6-5a2b-561d-b46c-ab370412ac13",
+            "name": "Pan",
+            "default": {
+              "percent": 0.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "82de508f-7839-5f4f-b456-a5c8c798557e",
+      "type": "Control",
+      "control": {
+        "kind": "motion",
+        "parameters": [
+          {
+            "id": "5110e9d7-8d90-5edd-84dc-c8fb88b687af",
+            "name": "Tilt",
+            "default": {
+              "percent": 0.4
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "b9c5f4ad-67ec-55f9-be17-1b9b1a418340",
+      "type": "Place",
+      "place": {
+        "form": "line"
+      }
+    },
+    {
+      "id": "f326e357-6095-50cc-9120-9e8b1814d820",
+      "type": "Spread",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Phase per light",
+      "pins": {
+        "phase": {
+          "wire": {
+            "node": "e4111a38-d05e-5ba6-ab3a-13cfa6df3117",
+            "result": "phase"
+          }
+        },
+        "position": {
+          "wire": {
+            "node": "b9c5f4ad-67ec-55f9-be17-1b9b1a418340",
+            "result": "x"
+          }
+        },
+        "spread": {
+          "wire": {
+            "node": "bcf970b7-8136-56a2-b8ed-b780279c42a9",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "3ab6b54e-53a9-5e88-90c4-44f89248c90a",
+      "type": "Sine",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "pins": {
+        "phase": {
+          "wire": {
+            "node": "f326e357-6095-50cc-9120-9e8b1814d820",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "36cfa792-18e3-5aae-9da6-5c33e595f564",
+      "type": "Mix",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "label": "Around Tilt",
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "82de508f-7839-5f4f-b456-a5c8c798557e",
+            "result": "out"
+          }
+        },
+        "amount": {
+          "wire": {
+            "node": "82475a61-b946-5254-be49-276ec998d41f",
+            "result": "out"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "3ab6b54e-53a9-5e88-90c4-44f89248c90a",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "pan": {
+      "wire": {
+        "node": "a0df02cc-0bfb-5f56-a1de-c518fee6d127",
+        "result": "out"
+      }
+    },
+    "tilt": {
+      "wire": {
+        "node": "36cfa792-18e3-5aae-9da6-5c33e595f564",
+        "result": "out"
+      }
+    }
+  }
+}

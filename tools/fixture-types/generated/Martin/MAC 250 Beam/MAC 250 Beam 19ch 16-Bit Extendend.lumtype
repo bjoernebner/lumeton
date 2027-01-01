@@ -1,0 +1,230 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Martin",
+  "parts": [],
+  "defaults": [
+    34,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    128,
+    128,
+    128,
+    128,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 14,
+            "fine": 15
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -270.0,
+        "toDeg": 270.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 16,
+            "fine": 17
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -128.5,
+        "toDeg": 128.5
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 2,
+          "fine": 3
+        },
+        "dmxFrom": 0,
+        "dmxTo": 65535
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorMixer",
+      "colorSpace": "cmy",
+      "ranges": {
+        "cyan": {
+          "ch": {
+            "coarse": 4,
+            "fine": 5
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "magenta": {
+          "ch": {
+            "coarse": 6,
+            "fine": 7
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "yellow": {
+          "ch": {
+            "coarse": 8,
+            "fine": 9
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 72,
+        "dmxTo": 50
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 50,
+          "dmxTo": 72
+        },
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 19,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 20,
+          "dmxTo": 49
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 73,
+          "dmxTo": 79
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 120,
+          "dmxTo": 127
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 188,
+          "dmxTo": 190
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 203,
+          "dmxTo": 207
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 218,
+          "dmxTo": 227
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 238,
+          "dmxTo": 247
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 10,
+          "fine": 11
+        },
+        "dmxFrom": 0,
+        "dmxTo": 53247
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        {
+          "name": "Beamcone 15",
+          "dmxFrom": 46080,
+          "dmxTo": 47103,
+          "image": "Beamcone 15"
+        },
+        {
+          "name": "Beam two bars 10",
+          "dmxFrom": 47104,
+          "dmxTo": 48127,
+          "image": "Beam two bars 10"
+        },
+        {
+          "name": "Beam three dots",
+          "dmxFrom": 48128,
+          "dmxTo": 49151,
+          "image": "Beam three dots"
+        },
+        {
+          "name": "Beam two dots",
+          "dmxFrom": 49152,
+          "dmxTo": 50175,
+          "image": "Beam two dots"
+        },
+        {
+          "name": "Iris 3",
+          "dmxFrom": 50176,
+          "dmxTo": 51199
+        },
+        {
+          "name": "Iris 2",
+          "dmxFrom": 51200,
+          "dmxTo": 52223
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 52224,
+          "dmxTo": 53247
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "frost",
+      "range": {
+        "ch": {
+          "coarse": 12,
+          "fine": 13
+        },
+        "dmxFrom": 0,
+        "dmxTo": 65535
+      },
+      "settings": []
+    }
+  ]
+}

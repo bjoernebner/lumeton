@@ -1,0 +1,368 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "American DJ",
+  "parts": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "name": "Mirror 1",
+      "offset": {
+        "x": -0.1195,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "parts": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "name": "Mirror 2",
+      "offset": {
+        "x": 0.1195,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "parts": []
+    }
+  ],
+  "defaults": [
+    0,
+    23,
+    0,
+    0,
+    23,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "partId": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 199
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "partId": "00000000-0000-0000-0000-000000000001",
+      "kind": "custom",
+      "name": "Color",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Black",
+          "dmxFrom": 0,
+          "dmxTo": 15
+        },
+        {
+          "name": "Color 1",
+          "dmxFrom": 16,
+          "dmxTo": 31
+        },
+        {
+          "name": "Color 2",
+          "dmxFrom": 32,
+          "dmxTo": 47
+        },
+        {
+          "name": "Color 3",
+          "dmxFrom": 48,
+          "dmxTo": 63
+        },
+        {
+          "name": "Color 4",
+          "dmxFrom": 64,
+          "dmxTo": 79
+        },
+        {
+          "name": "Color 5",
+          "dmxFrom": 80,
+          "dmxTo": 95
+        },
+        {
+          "name": "Color 6",
+          "dmxFrom": 96,
+          "dmxTo": 111
+        },
+        {
+          "name": "Color 7",
+          "dmxFrom": 112,
+          "dmxTo": 127
+        },
+        {
+          "name": "Color 8",
+          "dmxFrom": 128,
+          "dmxTo": 143
+        },
+        {
+          "name": "Color 9",
+          "dmxFrom": 144,
+          "dmxTo": 159
+        },
+        {
+          "name": "Color 10",
+          "dmxFrom": 160,
+          "dmxTo": 175
+        },
+        {
+          "name": "Color 11",
+          "dmxFrom": 176,
+          "dmxTo": 191
+        },
+        {
+          "name": "Color 12",
+          "dmxFrom": 192,
+          "dmxTo": 207
+        },
+        {
+          "name": "Color 13",
+          "dmxFrom": 208,
+          "dmxTo": 223
+        },
+        {
+          "name": "Color 14",
+          "dmxFrom": 224,
+          "dmxTo": 239
+        },
+        {
+          "name": "Color 15",
+          "dmxFrom": 240,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "partId": "00000000-0000-0000-0000-000000000001",
+      "kind": "custom",
+      "name": "Rotation",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Stop",
+          "dmxFrom": 0,
+          "dmxTo": 9
+        },
+        {
+          "name": "Rotation Fast - Slow",
+          "dmxFrom": 10,
+          "dmxTo": 120
+        },
+        {
+          "name": "Stop",
+          "dmxFrom": 121,
+          "dmxTo": 134
+        },
+        {
+          "name": "Rotation Slow - Fast",
+          "dmxFrom": 135,
+          "dmxTo": 245
+        },
+        {
+          "name": "Stop",
+          "dmxFrom": 246,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "partId": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 0,
+        "dmxTo": 199
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "partId": "00000000-0000-0000-0000-000000000002",
+      "kind": "custom",
+      "name": "Color",
+      "range": {
+        "ch": {
+          "coarse": 5
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Black",
+          "dmxFrom": 0,
+          "dmxTo": 15
+        },
+        {
+          "name": "Color 1",
+          "dmxFrom": 16,
+          "dmxTo": 31
+        },
+        {
+          "name": "Color 2",
+          "dmxFrom": 32,
+          "dmxTo": 47
+        },
+        {
+          "name": "Color 3",
+          "dmxFrom": 48,
+          "dmxTo": 63
+        },
+        {
+          "name": "Color 4",
+          "dmxFrom": 64,
+          "dmxTo": 79
+        },
+        {
+          "name": "Color 5",
+          "dmxFrom": 80,
+          "dmxTo": 95
+        },
+        {
+          "name": "Color 6",
+          "dmxFrom": 96,
+          "dmxTo": 111
+        },
+        {
+          "name": "Color 7",
+          "dmxFrom": 112,
+          "dmxTo": 127
+        },
+        {
+          "name": "Color 8",
+          "dmxFrom": 128,
+          "dmxTo": 143
+        },
+        {
+          "name": "Color 9",
+          "dmxFrom": 144,
+          "dmxTo": 159
+        },
+        {
+          "name": "Color 10",
+          "dmxFrom": 160,
+          "dmxTo": 175
+        },
+        {
+          "name": "Color 11",
+          "dmxFrom": 176,
+          "dmxTo": 191
+        },
+        {
+          "name": "Color 12",
+          "dmxFrom": 192,
+          "dmxTo": 207
+        },
+        {
+          "name": "Color 13",
+          "dmxFrom": 208,
+          "dmxTo": 223
+        },
+        {
+          "name": "Color 14",
+          "dmxFrom": 224,
+          "dmxTo": 239
+        },
+        {
+          "name": "Color 15",
+          "dmxFrom": 240,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000008",
+      "partId": "00000000-0000-0000-0000-000000000002",
+      "kind": "custom",
+      "name": "Rotation",
+      "range": {
+        "ch": {
+          "coarse": 6
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Stop",
+          "dmxFrom": 0,
+          "dmxTo": 9
+        },
+        {
+          "name": "Rotation Fast - Slow",
+          "dmxFrom": 10,
+          "dmxTo": 120
+        },
+        {
+          "name": "Stop",
+          "dmxFrom": 121,
+          "dmxTo": 134
+        },
+        {
+          "name": "Rotation Slow - Fast",
+          "dmxFrom": 135,
+          "dmxTo": 245
+        },
+        {
+          "name": "Stop",
+          "dmxFrom": 246,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000009",
+      "partId": "00000000-0000-0000-0000-000000000001",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 200,
+        "dmxTo": 247
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000a",
+      "partId": "00000000-0000-0000-0000-000000000002",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 200,
+        "dmxTo": 247
+      },
+      "settings": []
+    }
+  ]
+}

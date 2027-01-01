@@ -1,0 +1,410 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Hive Lighting",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 5
+      },
+      "settings": [
+        {
+          "name": "Violet Glow Stick",
+          "dmxFrom": 11,
+          "dmxTo": 15,
+          "color": {
+            "hue": 0.8609898,
+            "saturation": 0.946281
+          }
+        },
+        {
+          "name": "Pink Glow Stick",
+          "dmxFrom": 16,
+          "dmxTo": 21,
+          "color": {
+            "hue": 0.930727,
+            "saturation": 0.97590363
+          }
+        },
+        {
+          "name": "Yellow Glow Stick",
+          "dmxFrom": 22,
+          "dmxTo": 27,
+          "color": {
+            "hue": 0.18049155,
+            "saturation": 0.9194915
+          }
+        },
+        {
+          "name": "Red Glow Stick",
+          "dmxFrom": 28,
+          "dmxTo": 34,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green Glow Stick",
+          "dmxFrom": 35,
+          "dmxTo": 41,
+          "color": {
+            "hue": 0.49477124,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue Glow Stick",
+          "dmxFrom": 42,
+          "dmxTo": 46,
+          "color": {
+            "hue": 0.6111111,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red Traffic Light",
+          "dmxFrom": 47,
+          "dmxTo": 52,
+          "color": {
+            "hue": 0.027656479,
+            "saturation": 0.946281
+          }
+        },
+        {
+          "name": "Yellow Traffic Light",
+          "dmxFrom": 53,
+          "dmxTo": 58,
+          "color": {
+            "hue": 0.20815139,
+            "saturation": 0.946281
+          }
+        },
+        {
+          "name": "Green Traffic Light",
+          "dmxFrom": 59,
+          "dmxTo": 64,
+          "color": {
+            "hue": 0.49464524,
+            "saturation": 0.9880952
+          }
+        },
+        {
+          "name": "Amber Caution",
+          "dmxFrom": 65,
+          "dmxTo": 70,
+          "color": {
+            "hue": 0.13901019,
+            "saturation": 0.946281
+          }
+        },
+        {
+          "name": "Road Flare",
+          "dmxFrom": 71,
+          "dmxTo": 76,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.9194915
+          }
+        },
+        {
+          "name": "Blowtorch",
+          "dmxFrom": 77,
+          "dmxTo": 82,
+          "color": {
+            "hue": 0.55531293,
+            "saturation": 0.946281
+          }
+        },
+        {
+          "name": "Luminescence",
+          "dmxFrom": 83,
+          "dmxTo": 88,
+          "color": {
+            "hue": 0.5053981,
+            "saturation": 0.98406374
+          }
+        },
+        {
+          "name": "Computer Monitor",
+          "dmxFrom": 89,
+          "dmxTo": 94,
+          "color": {
+            "hue": 0.9705882,
+            "saturation": 0.33333334
+          }
+        },
+        {
+          "name": "Mobile Phone",
+          "dmxFrom": 95,
+          "dmxTo": 100,
+          "color": {
+            "hue": 0.71999997,
+            "saturation": 0.17857146
+          }
+        },
+        {
+          "name": "Sun Blue Hour",
+          "dmxFrom": 101,
+          "dmxTo": 106,
+          "color": {
+            "hue": 0.5849673,
+            "saturation": 0.33333334
+          }
+        },
+        {
+          "name": "Sun Overcast",
+          "dmxFrom": 107,
+          "dmxTo": 112,
+          "color": {
+            "hue": 0.086666696,
+            "saturation": 0.17857146
+          }
+        },
+        {
+          "name": "Sun Direct",
+          "dmxFrom": 113,
+          "dmxTo": 123,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Gas Light",
+          "dmxFrom": 124,
+          "dmxTo": 130,
+          "color": {
+            "hue": 0.9466667,
+            "saturation": 0.17857146
+          }
+        },
+        {
+          "name": "Candlelight",
+          "dmxFrom": 131,
+          "dmxTo": 136,
+          "color": {
+            "hue": 0.19422571,
+            "saturation": 0.66492146
+          }
+        },
+        {
+          "name": "Antique Bulb",
+          "dmxFrom": 137,
+          "dmxTo": 142,
+          "color": {
+            "hue": 0.19281046,
+            "saturation": 0.33333334
+          }
+        },
+        {
+          "name": "Warm Antique Bulb",
+          "dmxFrom": 143,
+          "dmxTo": 148,
+          "color": {
+            "hue": 0.22222221,
+            "saturation": 0.33333334
+          }
+        },
+        {
+          "name": "Christmas Lights",
+          "dmxFrom": 149,
+          "dmxTo": 154,
+          "color": {
+            "hue": 0.21999998,
+            "saturation": 0.17857146
+          }
+        },
+        {
+          "name": "Night Light",
+          "dmxFrom": 155,
+          "dmxTo": 160,
+          "color": {
+            "hue": 0.22500001,
+            "saturation": 0.17857142
+          }
+        },
+        {
+          "name": "Heat Lamp",
+          "dmxFrom": 161,
+          "dmxTo": 166,
+          "color": {
+            "hue": 0.027777778,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Grow Light",
+          "dmxFrom": 167,
+          "dmxTo": 177,
+          "color": {
+            "hue": 0.47206703,
+            "saturation": 0.82488483
+          }
+        },
+        {
+          "name": "Tungsten Bulb",
+          "dmxFrom": 178,
+          "dmxTo": 184,
+          "color": {
+            "hue": 0.974359,
+            "saturation": 0.09701497
+          }
+        },
+        {
+          "name": "Incandescent",
+          "dmxFrom": 185,
+          "dmxTo": 190,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Halogen",
+          "dmxFrom": 191,
+          "dmxTo": 196,
+          "color": {
+            "hue": 0.051282022,
+            "saturation": 0.09701497
+          }
+        },
+        {
+          "name": "HMI",
+          "dmxFrom": 197,
+          "dmxTo": 202,
+          "color": {
+            "hue": 0.6372549,
+            "saturation": 0.33333334
+          }
+        },
+        {
+          "name": "High Pressure Sodium Vapor",
+          "dmxFrom": 203,
+          "dmxTo": 208,
+          "color": {
+            "hue": 0.18340611,
+            "saturation": 0.946281
+          }
+        },
+        {
+          "name": "Low Pressure Sodium Vapor",
+          "dmxFrom": 209,
+          "dmxTo": 214,
+          "color": {
+            "hue": 0.16747968,
+            "saturation": 0.8913044
+          }
+        },
+        {
+          "name": "Mercury Vapor",
+          "dmxFrom": 215,
+          "dmxTo": 220,
+          "color": {
+            "hue": 0.5,
+            "saturation": 0.46385542
+          }
+        },
+        {
+          "name": "Metal Halide",
+          "dmxFrom": 221,
+          "dmxTo": 225,
+          "color": {
+            "hue": 0.47186148,
+            "saturation": 0.46385542
+          }
+        },
+        {
+          "name": "Ceramic",
+          "dmxFrom": 226,
+          "dmxTo": 230,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.33333334
+          }
+        },
+        {
+          "name": "Carbon Arc",
+          "dmxFrom": 231,
+          "dmxTo": 235,
+          "color": {
+            "hue": 0.78000003,
+            "saturation": 0.17857146
+          }
+        },
+        {
+          "name": "Xenon",
+          "dmxFrom": 236,
+          "dmxTo": 240,
+          "color": {
+            "hue": 0.78000003,
+            "saturation": 0.17857146
+          }
+        },
+        {
+          "name": "Blacklight",
+          "dmxFrom": 241,
+          "dmxTo": 245,
+          "color": {
+            "hue": 0.72222227,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Cool White Fluorescent",
+          "dmxFrom": 246,
+          "dmxTo": 250,
+          "color": {
+            "hue": 0.35185185,
+            "saturation": 0.39622644
+          }
+        },
+        {
+          "name": "Warm White Fluorescent",
+          "dmxFrom": 251,
+          "dmxTo": 255,
+          "color": {
+            "hue": 0.35185185,
+            "saturation": 0.39622644
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorTemperature",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    }
+  ]
+}

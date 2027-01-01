@@ -1,0 +1,82 @@
+---
+source: engine/src/tests/wire_snapshots.rs
+expression: readable(&live.unwrap())
+---
+{
+  "audioError": null
+  "audioMuted": false
+  "audioRests": false
+  "audioVolume": 0.65
+  "bank": null
+  "beat": 11.957167530224526
+  "beatInBar": 2.9571675302245257
+  "blackout": false
+  "blind": null
+  "blindGroupIds": []
+  "bpm": 140.0
+  "controllerInputs": []
+  "dawInput": {"state":"off"}
+  "dmxOutputs": [
+    {
+      "artNet": {"ipAddress":"10.0.0.7","networkInterface":"eth0","nodeName":"Node","portAddress":291,"portName":"Stage left"}
+      "converterModel": null
+      "output": {"kind":"artNetPort","macAddress":"00:1a:2b:3c:4d:5e","port":2}
+      "status": {"framesPerSecond":39.5,"state":"sending"}
+      "universe": 3
+      "usbAccessDenied": false
+      "usbName": null
+    }
+  ]
+  "effectPreview": null
+  "engineBehind": null
+  "formatVersion": 1
+  "fxChain": {
+    "afterMaster": {"dim":0.60784316,"kind":"dim"}
+    "base": {"dim":0.0,"kind":"dim"}
+    "baseBlindFull": false
+    "instanceId": "108"
+    "output": {"blackout":false,"channels":[{"address":305,"byte":155,"role":{"kind":"level"}}],"mix":{"dim":0.60784316,"kind":"dim"}}
+    "tracks": [
+      {
+        "blend": {"blend":0.85,"clipBlend":0.85,"fade":1.0,"fader":1.0}
+        "clip": {"id":"070","source":"arrangement"}
+        "mask": 1.0
+        "mix": {"dim":0.7607843,"kind":"dim"}
+        "played": {"dim":0.8980392,"kind":"dim"}
+        "trackId": "105"
+      }
+    ]
+  }
+  "jumpBeat": 5.0
+  "locked": false
+  "meterDenominator": 8
+  "meterNumerator": 7
+  "midiInputs": []
+  "mixer": {
+    "groups": [
+      {"blend":1.0,"groupId":"101","scale":1.0,"speed":1.0}
+      {"blend":1.0,"groupId":"102","scale":1.0,"speed":1.0}
+      {"blend":0.7,"groupId":"103","scale":1.4,"speed":0.5}
+    ]
+    "master": {"hue":-0.15,"masterDim":0.8,"speed":1.0}
+  }
+  "parameters": [
+    {"clipId":"070","parameter":"blend","trackId":"105","value":0.8500000238418579}
+    {"clipId":"070","parameter":{"parameter":"041"},"trackId":"105","value":0.8962521553039551}
+    {"clipId":"071","parameter":"blend","trackId":"106","value":0.949999988079071}
+    {"clipId":"071","parameter":{"parameter":"051"},"trackId":"106","value":1.5}
+    {"clipId":"072","parameter":"blend","trackId":"107","value":0.8999999761581421}
+    {"clipId":"072","parameter":{"parameter":"061"},"trackId":"107","value":2300.0}
+    {"clipId":"072","parameter":{"parameter":"062"},"trackId":"107","value":0.3499999940395355}
+  ]
+  "performs": [{"clipBeat":3.9571675302245257,"coveredRow":null,"row":0,"trackId":"106","waiting":null}]
+  "playing": true
+  "previews": [{"fixtureId":"022","lights":[{"color":{"b":0.5267974,"g":0.4052288,"r":0.60784316},"prism":false}],"pan":0.6300183,"tilt":0.44355687}]
+  "programControlInput": {"state":"off"}
+  "seconds": 6.863212435233161
+  "showPreviews": null
+  "tempoBeat": 11.957167530224526
+  "tickHz": 40.0
+  "type": "live"
+  "unusableDmxDevices": ["Enttec DMX USB Pro on /dev/ttyUSB3 has no serial number."]
+}

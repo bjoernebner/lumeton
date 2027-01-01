@@ -1,0 +1,195 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Studio Due",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    128,
+    128,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 5
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -270,
+        "toDeg": 270
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 6
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -135,
+        "toDeg": 135
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 7
+        },
+        "dmxFrom": 0,
+        "dmxTo": 223
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 2
+      },
+      "settings": [
+        {
+          "name": "White",
+          "dmxFrom": 0,
+          "dmxTo": 0,
+          "color": {
+            "hue": 0,
+            "saturation": 0
+          }
+        },
+        {
+          "name": "C1 - Sky Blue",
+          "dmxFrom": 1,
+          "dmxTo": 30,
+          "color": {
+            "hue": 0.5555556,
+            "saturation": 0.6
+          }
+        },
+        {
+          "name": "C2 - Magenta",
+          "dmxFrom": 31,
+          "dmxTo": 58,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "C3 - Red",
+          "dmxFrom": 59,
+          "dmxTo": 88,
+          "color": {
+            "hue": 0,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "C4 - Orange",
+          "dmxFrom": 89,
+          "dmxTo": 118,
+          "color": {
+            "hue": 0.08366013,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "C5 - Yellow",
+          "dmxFrom": 119,
+          "dmxTo": 145,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "C6 - Green",
+          "dmxFrom": 146,
+          "dmxTo": 175,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Gobo-0",
+          "dmxFrom": 0,
+          "dmxTo": 31
+        },
+        {
+          "name": "Gobo-1",
+          "dmxFrom": 32,
+          "dmxTo": 95,
+          "image": "6d4ae2fdf3550f484e7f78515f58995159394b2a2c3fac8c3be52b9a390cc080"
+        },
+        {
+          "name": "Gobo-2",
+          "dmxFrom": 96,
+          "dmxTo": 159,
+          "image": "88a4dc40112523dd599477fa7e19617770eee83ee39f3291234ad1d9779fb242"
+        },
+        {
+          "name": "Gobo-3",
+          "dmxFrom": 160,
+          "dmxTo": 223,
+          "image": "6ec651afacc1d33c14bb5e76c19f8a4c16bc246886f724997c4273e9880f88b9"
+        },
+        {
+          "name": "Gobo-4",
+          "dmxFrom": 224,
+          "dmxTo": 255,
+          "image": "5f7cf286bf184f445f22c97671970bbceb80ed08ed6499bdcd373f3b0a7b7909"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 11,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "focus",
+      "range": {
+        "ch": {
+          "coarse": 8
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    }
+  ]
+}

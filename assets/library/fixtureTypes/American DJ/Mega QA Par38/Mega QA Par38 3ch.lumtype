@@ -1,0 +1,184 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "American DJ",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 1
+      },
+      "settings": [
+        {
+          "name": "Off",
+          "dmxFrom": 0,
+          "dmxTo": 15,
+          "dark": true
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 16,
+          "dmxTo": 31,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 32,
+          "dmxTo": 47,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 48,
+          "dmxTo": 63,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Amber",
+          "dmxFrom": 64,
+          "dmxTo": 79,
+          "color": {
+            "hue": 0.1248366,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red & green",
+          "dmxFrom": 80,
+          "dmxTo": 95
+        },
+        {
+          "name": "Red & blue",
+          "dmxFrom": 96,
+          "dmxTo": 111
+        },
+        {
+          "name": "Red & amber",
+          "dmxFrom": 112,
+          "dmxTo": 127,
+          "color": {
+            "hue": 0.0627451,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green & blue",
+          "dmxFrom": 128,
+          "dmxTo": 143,
+          "color": {
+            "hue": 0.5,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green & amber",
+          "dmxFrom": 144,
+          "dmxTo": 159,
+          "color": {
+            "hue": 0.23790848,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue & amber",
+          "dmxFrom": 160,
+          "dmxTo": 175,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 0.25098038
+          }
+        },
+        {
+          "name": "Red & green & blue",
+          "dmxFrom": 176,
+          "dmxTo": 191,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Red & green & amber",
+          "dmxFrom": 192,
+          "dmxTo": 207,
+          "color": {
+            "hue": 0.14575164,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Red & blue & amber",
+          "dmxFrom": 208,
+          "dmxTo": 223,
+          "color": {
+            "hue": 0.96645707,
+            "saturation": 0.62352943
+          }
+        },
+        {
+          "name": "Green & blue & amber",
+          "dmxFrom": 224,
+          "dmxTo": 239,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 0.42745095
+          }
+        },
+        {
+          "name": "Red & green & blue & amber",
+          "dmxFrom": 240,
+          "dmxTo": 255,
+          "color": {
+            "hue": 0.12467191,
+            "saturation": 0.4980392
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 16,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Off",
+          "dmxFrom": 0,
+          "dmxTo": 15
+        }
+      ]
+    }
+  ]
+}

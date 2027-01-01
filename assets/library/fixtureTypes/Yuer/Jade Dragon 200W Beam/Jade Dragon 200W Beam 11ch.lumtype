@@ -1,0 +1,279 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Yuer",
+  "parts": [],
+  "defaults": [
+    128,
+    128,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -270.0,
+        "toDeg": 270.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -90.0,
+        "toDeg": 90.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 6
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 19,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 20,
+          "dmxTo": 39,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 40,
+          "dmxTo": 59,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 60,
+          "dmxTo": 79,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 80,
+          "dmxTo": 99,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Amber",
+          "dmxFrom": 100,
+          "dmxTo": 119,
+          "color": {
+            "hue": 0.1248366,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Magenta",
+          "dmxFrom": 120,
+          "dmxTo": 139,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Cyan",
+          "dmxFrom": 140,
+          "dmxTo": 159,
+          "color": {
+            "hue": 0.5,
+            "saturation": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 5
+        },
+        "dmxFrom": 10,
+        "dmxTo": 249
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 10,
+          "dmxTo": 249
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 9
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 250,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 7
+        },
+        "dmxFrom": 0,
+        "dmxTo": 71
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 5
+        },
+        {
+          "name": "Medium spot",
+          "dmxFrom": 6,
+          "dmxTo": 11,
+          "image": "Medium spot"
+        },
+        {
+          "name": "Small spot",
+          "dmxFrom": 12,
+          "dmxTo": 17,
+          "image": "Small spot"
+        },
+        {
+          "name": "S shape",
+          "dmxFrom": 18,
+          "dmxTo": 23,
+          "image": "S shape"
+        },
+        {
+          "name": "Flower",
+          "dmxFrom": 24,
+          "dmxTo": 29,
+          "image": "Flower"
+        },
+        {
+          "name": "dots in a square",
+          "dmxFrom": 30,
+          "dmxTo": 35,
+          "image": "dots in a square"
+        },
+        {
+          "name": "Broken circle",
+          "dmxFrom": 36,
+          "dmxTo": 41,
+          "image": "Broken circle"
+        },
+        {
+          "name": "Circle of dots",
+          "dmxFrom": 42,
+          "dmxTo": 47,
+          "image": "Circle of dots"
+        },
+        {
+          "name": "8 dot line",
+          "dmxFrom": 48,
+          "dmxTo": 53,
+          "image": "8 dot line"
+        },
+        {
+          "name": "11 dots",
+          "dmxFrom": 54,
+          "dmxTo": 59,
+          "image": "11 dots"
+        },
+        {
+          "name": "Star",
+          "dmxFrom": 60,
+          "dmxTo": 65,
+          "image": "Star"
+        },
+        {
+          "name": "4 dots",
+          "dmxFrom": 66,
+          "dmxTo": 71,
+          "image": "4 dots"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "prism",
+      "range": {
+        "ch": {
+          "coarse": 8
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 99
+        },
+        {
+          "name": "Prism",
+          "dmxFrom": 100,
+          "dmxTo": 127
+        },
+        {
+          "name": "Prism slow CW to fast CW",
+          "dmxFrom": 128,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

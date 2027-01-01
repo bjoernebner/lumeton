@@ -1,0 +1,351 @@
+/* All parts have a fixed width, so nothing moves when a name or a program changes. */
+
+.transport {
+  /* 90px in a window of 1366px, so everything fits, and up to 140px from 1566px on. */
+  --transport-place-w: clamp(90px, 90px + (100vw - 1366px) / 4, 140px);
+  /* In the middle of the window, unless the left side needs the room. */
+  display: grid;
+  grid-template-columns: minmax(max-content, 1fr) auto minmax(max-content, 1fr);
+  align-items: stretch;
+  column-gap: var(--ui-space-4);
+  height: 44px;
+  /* Both sides bring their own 8px, or the middle would not be centered. */
+  padding: 0;
+  background: var(--ui-panel);
+  border-bottom: 1px solid var(--ui-panel-deep);
+  z-index: var(--ui-z-transport);
+}
+
+.transport-left {
+  justify-self: start;
+  display: flex;
+  align-items: stretch;
+  gap: var(--ui-space-2);
+}
+
+.transport-brand {
+  flex: none;
+  display: flex;
+  align-items: center;
+  padding: 0 var(--ui-space-4);
+}
+
+.transport-brand:hover .app-wordmark-glow {
+  opacity: 1;
+}
+
+/* A drop shadow spreads twice as far as a text shadow with the same blur. */
+.transport-brand.is-active .app-wordmark {
+  filter: drop-shadow(0 0 5px color-mix(in srgb, var(--ui-lit) 75%, transparent));
+  transition-duration: 60ms;
+}
+
+/* All layers are the same picture, cut to the letters or to the ring of the `o`, whose center is at
+   `--ring-at`. */
+.app-wordmark {
+  --ring-at: 76.4% 61.1%;
+  --ring-r: 5.1px;
+  position: relative;
+  display: block;
+  height: 15px;
+  filter: drop-shadow(0 0 5px transparent);
+  transition: filter 220ms linear;
+}
+
+.app-wordmark img {
+  display: block;
+  height: 15px;
+}
+
+.app-wordmark > :not(.app-wordmark-letters) {
+  position: absolute;
+  inset: 0;
+}
+
+/* Only visible during the animation. */
+.app-wordmark-dark {
+  opacity: 0;
+  filter: grayscale(1) brightness(0.36);
+}
+
+.app-wordmark-letters {
+  filter: brightness(1.08);
+  mask: radial-gradient(circle var(--ring-r) at var(--ring-at), transparent 98%, #000);
+}
+
+.app-wordmark-ring {
+  clip-path: circle(var(--ring-r) at var(--ring-at));
+  mask: conic-gradient(at var(--ring-at), #000 var(--ring-closed), transparent 0);
+}
+
+.app-wordmark-glow {
+  opacity: 0.6;
+  filter: blur(5px);
+}
+
+.workspace-tabs {
+  display: flex;
+  align-items: stretch;
+}
+
+.workspace-tab-group {
+  display: flex;
+  align-items: stretch;
+}
+
+.workspace-tabs-gap {
+  flex: none;
+  align-self: center;
+  width: 1px;
+  height: 16px;
+  margin: 0 var(--ui-space-4);
+  background: var(--ui-print-line);
+}
+
+.workspace-tab {
+  padding: 0 var(--ui-space-3);
+  color: var(--ui-ink-faint);
+  font-size: var(--ui-fs-body);
+  font-weight: var(--ui-fw-medium);
+  transition:
+    color 220ms linear,
+    text-shadow 220ms linear;
+}
+
+.workspace-tab:hover {
+  color: var(--ui-ink);
+  transition-duration: 60ms;
+}
+
+.workspace-tab.is-active {
+  color: var(--ui-lit);
+  text-shadow: var(--ui-lit-glow);
+  transition-duration: 60ms;
+}
+
+/* Plays once when the window opens, in less than 2s: the ring closes, the letters light up, then the tabs,
+   and at last all tabs but the open one go dark. */
+@property --ring-closed {
+  syntax: '<angle>';
+  inherits: true;
+  initial-value: 360deg;
+}
+
+.is-switching-on .app-wordmark-dark {
+  animation: wordmark-unlit 0.75s;
+}
+
+.is-switching-on .app-wordmark-ring {
+  animation: ring-closes 0.45s linear 0.1s backwards;
+}
+
+.is-switching-on .app-wordmark-glow {
+  animation: glow-rises 0.45s linear 0.1s backwards;
+}
+
+.is-switching-on .app-wordmark-letters {
+  animation: letters-light 0.3s step-end 0.4s backwards;
+}
+
+/* The later animation in the list wins. */
+.is-switching-on .workspace-tab {
+  animation:
+    tab-dies-down 0.35s linear calc(1.3s + var(--tab-place) * 0.03s) backwards,
+    tab-lights 0.05s linear calc(0.75s + var(--tab-place) * 0.07s) backwards;
+}
+
+@keyframes wordmark-unlit {
+  from,
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes ring-closes {
+  from {
+    --ring-closed: 0deg;
+  }
+}
+
+@keyframes glow-rises {
+  from {
+    opacity: 0;
+  }
+}
+
+/* The right edge of each letter. The ring of the `o` has its own layer. */
+@keyframes letters-light {
+  0% {
+    clip-path: inset(0 100% 0 0);
+  }
+  16.7% {
+    clip-path: inset(0 93.3% 0 0);
+  }
+  33.3% {
+    clip-path: inset(0 78.2% 0 0);
+  }
+  50% {
+    clip-path: inset(0 57.8% 0 0);
+  }
+  66.7% {
+    clip-path: inset(0 43.5% 0 0);
+  }
+  83.3% {
+    clip-path: inset(0 23.6% 0 0);
+  }
+  100% {
+    clip-path: inset(0);
+  }
+}
+
+@keyframes tab-lights {
+  from {
+    color: var(--ui-ink-faint);
+    text-shadow: 0 0 10px transparent;
+  }
+  to {
+    color: var(--ui-lit);
+    text-shadow: var(--ui-lit-glow);
+  }
+}
+
+@keyframes tab-dies-down {
+  from {
+    color: var(--ui-lit);
+    text-shadow: var(--ui-lit-glow);
+  }
+}
+
+.transport-center {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-3);
+}
+
+.transport-places,
+.transport-controls {
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-2);
+}
+
+.transport-place {
+  --select-key-h: 28px;
+}
+
+.transport-places .transport-place {
+  flex: none;
+  width: var(--transport-place-w);
+}
+
+.transport-controls .button-icon {
+  width: 34px;
+  height: 28px;
+}
+
+/* On its own layer, because every new digit would repaint a wide strip of the window. */
+.transport-display {
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-3);
+  height: 28px;
+  padding: 0 var(--ui-space-2) 0 var(--ui-space-4);
+  border-radius: var(--ui-radius-key);
+  background: var(--ui-panel-deep);
+  will-change: transform;
+}
+
+.transport-display-divider {
+  flex: none;
+  width: 1px;
+  height: 16px;
+  background: var(--ui-panel);
+}
+
+/* Outside the centered block, so nothing moves when the keys come and go. */
+.transport-tap {
+  position: absolute;
+  left: calc(100% + var(--ui-space-4));
+}
+
+/* Wide enough for `999.16.3`, so the digits do not move while playing. */
+.pos-readout {
+  display: inline-flex;
+  /* On one line with tempo and meter (`.readout-field`). */
+  align-items: baseline;
+  justify-content: flex-end;
+  height: 22px;
+  padding-top: var(--ui-space-1);
+  min-width: 8ch;
+  font-family: var(--ui-font-mono);
+  font-size: var(--ui-fs-readout);
+  font-weight: var(--ui-fw-medium);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+  line-height: var(--ui-lh-none);
+  color: var(--ui-ink-muted);
+  white-space: nowrap;
+}
+
+.transport.is-playing .pos-readout {
+  color: var(--ui-ink);
+}
+
+.transport-right {
+  justify-self: end;
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-4);
+  padding-right: var(--ui-space-4);
+}
+
+.transport-divider {
+  flex: none;
+  width: 1px;
+  height: 20px;
+  background: var(--ui-print-line);
+}
+
+.transport-right :is(.transport-blackout, .transport-lock) {
+  height: 28px;
+  padding: 0 var(--ui-space-5);
+  border-color: var(--ui-ink);
+}
+
+.transport-right :is(.transport-blackout, .transport-lock):not(.is-on):hover {
+  background: var(--ui-panel-raised);
+}
+
+.transport-right .transport-blackout.is-on {
+  background: var(--ui-accent-red);
+  border-color: var(--ui-accent-red);
+  color: var(--ui-clip-ink);
+}
+
+.transport-right .transport-lock.is-on {
+  background: var(--ui-accent-amber);
+  border-color: var(--ui-accent-amber);
+  color: var(--ui-clip-ink);
+}
+
+/* An input was stopped by the lock. */
+.transport-lock.is-blinking {
+  animation: transport-lock-blink 640ms steps(1, end);
+}
+
+@keyframes transport-lock-blink {
+  0%,
+  50% {
+    background: transparent;
+    border-color: var(--ui-accent-amber);
+    color: var(--ui-accent-amber);
+  }
+
+  25%,
+  75% {
+    background: var(--ui-accent-amber);
+    border-color: var(--ui-accent-amber);
+    color: var(--ui-clip-ink);
+  }
+}

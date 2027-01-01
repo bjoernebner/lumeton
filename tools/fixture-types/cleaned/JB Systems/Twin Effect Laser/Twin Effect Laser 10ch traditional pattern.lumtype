@@ -1,0 +1,77 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "JB Systems",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "custom",
+      "name": "Laser",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Off",
+          "dmxFrom": 0,
+          "dmxTo": 24
+        },
+        {
+          "name": "On",
+          "dmxFrom": 225,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "custom",
+      "name": "Color",
+      "range": {
+        "ch": {
+          "coarse": 9
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Original",
+          "dmxFrom": 0,
+          "dmxTo": 16
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 17,
+          "dmxTo": 31
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 32,
+          "dmxTo": 47
+        },
+        {
+          "name": "Red + Green",
+          "dmxFrom": 48,
+          "dmxTo": 62
+        }
+      ]
+    }
+  ]
+}

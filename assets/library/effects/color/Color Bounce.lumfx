@@ -1,0 +1,218 @@
+{
+  "formatVersion": 1,
+  "description": "A window of B runs there and back on A. A Triangle moves the Window.",
+  "type": "color",
+  "nodes": [
+    {
+      "id": "b9616330-245f-5ce2-84f8-6f5d93f2b543",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "3419b889-7c54-5366-86c3-b29055c8f3f2",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 2,
+                "denominator": 1
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "3ae7f4db-f7bd-5924-a7bb-b70ae5e0cbf2",
+      "type": "Control",
+      "control": {
+        "kind": "color",
+        "parameters": [
+          {
+            "id": "fbc21f6c-b0c0-5b89-9d68-3d4a04a2a41c",
+            "name": "A",
+            "default": {
+              "percent": 0.8888889
+            }
+          },
+          {
+            "id": "5f771ae1-792f-5f9c-900f-bbd8448ee5ed",
+            "name": "A Sat",
+            "default": {
+              "percent": 1.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "0bbce2e3-f141-546d-988e-67edc63664f2",
+      "type": "Control",
+      "control": {
+        "kind": "color",
+        "parameters": [
+          {
+            "id": "8ec8ed22-524e-50d4-8ba5-35701f8877a6",
+            "name": "B",
+            "default": {
+              "percent": 0.5138889
+            }
+          },
+          {
+            "id": "518026c9-4a5d-5f50-8ff6-5577e059234c",
+            "name": "B Sat",
+            "default": {
+              "percent": 1.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "72e3d0fb-ab0c-547f-9513-b88068a42778",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "ab39f151-b7ed-50d7-8b77-b21ddbc24d2c",
+            "name": "Width",
+            "default": {
+              "percent": 0.4
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "aeb6f743-a064-5804-92f9-e77d3dc72e92",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "4035616b-61ac-557b-84f1-fb0747f37ec8",
+            "name": "Soft",
+            "default": {
+              "percent": 0.6
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1a945e28-c328-5db0-9e7b-26d708727d86",
+      "type": "Place",
+      "place": {
+        "form": "line"
+      }
+    },
+    {
+      "id": "adbaf867-e207-5bd5-b91f-45c2e4eb7634",
+      "type": "Triangle",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "There and back",
+      "pins": {
+        "phase": {
+          "wire": {
+            "node": "b9616330-245f-5ce2-84f8-6f5d93f2b543",
+            "result": "phase"
+          }
+        }
+      }
+    },
+    {
+      "id": "326919bb-4d8b-5ffa-9dca-5ccc67278746",
+      "type": "Window",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "label": "Window of B on A",
+      "pins": {
+        "center": {
+          "wire": {
+            "node": "adbaf867-e207-5bd5-b91f-45c2e4eb7634",
+            "result": "out"
+          }
+        },
+        "feather": {
+          "wire": {
+            "node": "aeb6f743-a064-5804-92f9-e77d3dc72e92",
+            "result": "out"
+          }
+        },
+        "pos": {
+          "wire": {
+            "node": "1a945e28-c328-5db0-9e7b-26d708727d86",
+            "result": "x"
+          }
+        },
+        "width": {
+          "wire": {
+            "node": "72e3d0fb-ab0c-547f-9513-b88068a42778",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "9f167397-f9e4-5451-8cfb-2604e9a6a745",
+      "type": "ColorMix",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "label": "A to B",
+      "pins": {
+        "aHue": {
+          "wire": {
+            "node": "3ae7f4db-f7bd-5924-a7bb-b70ae5e0cbf2",
+            "result": "hue"
+          }
+        },
+        "aSaturation": {
+          "wire": {
+            "node": "3ae7f4db-f7bd-5924-a7bb-b70ae5e0cbf2",
+            "result": "saturation"
+          }
+        },
+        "amount": {
+          "wire": {
+            "node": "326919bb-4d8b-5ffa-9dca-5ccc67278746",
+            "result": "out"
+          }
+        },
+        "bHue": {
+          "wire": {
+            "node": "0bbce2e3-f141-546d-988e-67edc63664f2",
+            "result": "hue"
+          }
+        },
+        "bSaturation": {
+          "wire": {
+            "node": "0bbce2e3-f141-546d-988e-67edc63664f2",
+            "result": "saturation"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "hue": {
+      "wire": {
+        "node": "9f167397-f9e4-5451-8cfb-2604e9a6a745",
+        "result": "hue"
+      }
+    },
+    "saturation": {
+      "wire": {
+        "node": "9f167397-f9e4-5451-8cfb-2604e9a6a745",
+        "result": "saturation"
+      }
+    }
+  }
+}

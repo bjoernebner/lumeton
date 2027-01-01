@@ -1,0 +1,134 @@
+/* `--percent-fill` is the color up to the middle of the cap. */
+.percent-slider {
+  --percent-thumb-w: 6px;
+  position: relative;
+  min-width: 0;
+  height: 24px;
+  cursor: ew-resize;
+  touch-action: none;
+}
+
+.percent-slider::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 10px;
+  height: 4px;
+  border-radius: var(--ui-radius-clip);
+  background: var(--ui-panel-deep);
+  pointer-events: none;
+}
+
+.percent-slider:hover::before {
+  box-shadow: 0 0 0 1px var(--ui-ink-muted);
+}
+
+.percent-slider.is-held::before {
+  box-shadow: 0 0 0 1px var(--ui-ink);
+}
+
+/* Hue and saturation have a gradient instead of a fill. */
+.percent-slider.has-track::before {
+  background: var(--percent-track);
+}
+
+.percent-slider.has-track .percent-slider-fill {
+  display: none;
+}
+
+.percent-slider-fill {
+  position: absolute;
+  left: 0;
+  top: 10px;
+  height: 4px;
+  width: calc(var(--percent-t, 0) * (100% - var(--percent-thumb-w)) + var(--percent-thumb-w) / 2);
+  border-radius: var(--ui-radius-clip);
+  background: var(--percent-fill, var(--ui-ink-muted));
+  pointer-events: none;
+}
+
+/* The fill starts in the middle. */
+.percent-slider.is-centered .percent-slider-fill {
+  --percent-cap: calc(
+    var(--percent-t, 0) * (100% - var(--percent-thumb-w)) + var(--percent-thumb-w) / 2
+  );
+  left: min(50%, var(--percent-cap));
+  width: max(50% - var(--percent-cap), var(--percent-cap) - 50%);
+}
+
+.percent-slider-thumb {
+  position: absolute;
+  top: 5px;
+  left: calc(var(--percent-t, 0) * (100% - var(--percent-thumb-w)));
+  width: var(--percent-thumb-w);
+  height: 14px;
+  border-radius: 1px;
+  background: var(--ui-ink);
+  pointer-events: none;
+}
+
+.percent-slider:is(:focus-visible, [data-focus-visible]) .percent-slider-thumb {
+  outline: 1px solid var(--ui-ink);
+  outline-offset: 1px;
+}
+
+.percent-slider.is-locked {
+  cursor: default;
+}
+
+.percent-slider.is-locked::before {
+  box-shadow: none;
+}
+
+.percent-slider.is-locked .percent-slider-fill {
+  background: var(--ui-control-auto);
+}
+
+.percent-slider.is-locked .percent-slider-thumb {
+  display: none;
+}
+
+.percent-slider-mark {
+  position: absolute;
+  top: 8px;
+  left: calc(var(--percent-t, 0) * (100% - 2px));
+  width: 2px;
+  height: 8px;
+  background: var(--ui-control-auto);
+  pointer-events: none;
+}
+
+/* Vertical, with 0 at the bottom and a wide cap. */
+.percent-slider.is-upright {
+  --percent-thumb-w: 14px;
+  width: 26px;
+  height: auto;
+  cursor: ns-resize;
+}
+
+.percent-slider.is-upright::before {
+  left: 11px;
+  right: auto;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  height: auto;
+}
+
+.percent-slider.is-upright .percent-slider-fill {
+  left: 11px;
+  top: auto;
+  bottom: 0;
+  width: 4px;
+  height: calc(var(--percent-t, 0) * (100% - var(--percent-thumb-w)) + var(--percent-thumb-w) / 2);
+}
+
+.percent-slider.is-upright .percent-slider-thumb {
+  left: 0;
+  top: auto;
+  bottom: calc(var(--percent-t, 0) * (100% - var(--percent-thumb-w)));
+  width: 100%;
+  height: var(--percent-thumb-w);
+  border-radius: var(--ui-radius-clip);
+}

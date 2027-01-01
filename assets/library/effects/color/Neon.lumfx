@@ -1,0 +1,170 @@
+{
+  "formatVersion": 1,
+  "description": "Pink, violet, cyan and blue flow along the line. Rainbow with a Gradient of neon colors in place of the color circle.",
+  "type": "color",
+  "nodes": [
+    {
+      "id": "a7491dae-c65a-502d-aaea-dc3c212ec44e",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "f41561f8-f1cf-5cf2-a7bc-51e0ce6001c8",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 4,
+                "denominator": 1
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "124462dc-6e5a-5ddc-9dbc-fa32b8631232",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "650c3190-8269-5493-8be0-c8a0f4bc56e7",
+            "name": "Spread",
+            "default": {
+              "percent": 0.6
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "d2236f03-61f3-5888-8636-43e49a68ebe3",
+      "type": "Place",
+      "place": {
+        "form": "line"
+      }
+    },
+    {
+      "id": "73cc750d-4268-5ea9-9ef8-e3ab899df8cf",
+      "type": "Multiply",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Span of gradient",
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "d2236f03-61f3-5888-8636-43e49a68ebe3",
+            "result": "x"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "124462dc-6e5a-5ddc-9dbc-fa32b8631232",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "ae8edfaa-7ee4-50d1-8932-3d20e9b5e2b7",
+      "type": "Invert",
+      "position": {
+        "x": 40.0,
+        "y": 180.0
+      },
+      "label": "Run forward",
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "a7491dae-c65a-502d-aaea-dc3c212ec44e",
+            "result": "phase"
+          }
+        }
+      }
+    },
+    {
+      "id": "1962cfd4-e106-5e9d-af10-a0e97881c871",
+      "type": "PhaseShift",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "label": "Travel with cycle",
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "73cc750d-4268-5ea9-9ef8-e3ab899df8cf",
+            "result": "out"
+          }
+        },
+        "shift": {
+          "wire": {
+            "node": "ae8edfaa-7ee4-50d1-8932-3d20e9b5e2b7",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "aa8f3dd7-6133-5e39-ad56-c163491f0e19",
+      "type": "Gradient",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "label": "Neon colors",
+      "stops": [
+        {
+          "position": 0.0,
+          "hue": 0.8888889,
+          "saturation": 1.0
+        },
+        {
+          "position": 0.25,
+          "hue": 0.7638889,
+          "saturation": 1.0
+        },
+        {
+          "position": 0.5,
+          "hue": 0.5138889,
+          "saturation": 1.0
+        },
+        {
+          "position": 0.75,
+          "hue": 0.625,
+          "saturation": 1.0
+        },
+        {
+          "position": 1.0,
+          "hue": 0.8888889,
+          "saturation": 1.0
+        }
+      ],
+      "pins": {
+        "position": {
+          "wire": {
+            "node": "1962cfd4-e106-5e9d-af10-a0e97881c871",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "hue": {
+      "wire": {
+        "node": "aa8f3dd7-6133-5e39-ad56-c163491f0e19",
+        "result": "hue"
+      }
+    },
+    "saturation": {
+      "wire": {
+        "node": "aa8f3dd7-6133-5e39-ad56-c163491f0e19",
+        "result": "saturation"
+      }
+    }
+  }
+}

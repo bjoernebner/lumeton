@@ -1,0 +1,181 @@
+.curve-field {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* The waveform behind the curve, darker than elsewhere. */
+.curve-field-program-audio {
+  --ui-ink-faint: var(--ui-print-line);
+  position: absolute;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+}
+
+.curve-display {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  margin-right: var(--ui-space-4);
+}
+
+/* Its own scrollbar is hidden, because `ZoomScrollbar` replaces it. */
+.curve-display-view {
+  position: absolute;
+  top: 0;
+  bottom: var(--ui-scrollbar);
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.curve-display-view::-webkit-scrollbar {
+  height: 0;
+}
+
+/* Fade grips may reach past the ends of the clip and must not add scroll. */
+.curve-display-content {
+  position: relative;
+  overflow: hidden;
+}
+
+.curve-display-plot {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: var(--ui-panel-deep);
+}
+
+/* The lines at 0 and 100 %, as strong as a beat line. */
+.curve-display-range {
+  position: absolute;
+  left: 0;
+  border-block: 1px solid color-mix(in srgb, var(--ui-ink) 12%, transparent);
+  pointer-events: none;
+}
+
+.curve-display-marks {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+}
+
+.curve-display-step {
+  stroke: rgb(255 255 255 / 6%);
+}
+
+.curve-display-fade {
+  fill: rgb(255 255 255 / 7%);
+}
+
+/* The hit area covers the whole height. */
+.curve-display-grip {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  z-index: 6;
+  cursor: ew-resize;
+  touch-action: none;
+}
+
+.curve-display-grip svg {
+  display: block;
+  fill: var(--ui-ink-muted);
+}
+
+.curve-display-grip:hover svg {
+  fill: var(--ui-ink);
+}
+
+/* 56px wide for every curve, so the display does not move. */
+.curve-display-scale {
+  --curve-display-scale-end: var(--ui-space-2);
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.curve-display-scale.has-hue {
+  --curve-display-scale-end: 14px;
+}
+
+.curve-display-scale-step {
+  position: absolute;
+  right: var(--curve-display-scale-end);
+  max-width: calc(100% - var(--curve-display-scale-end) - var(--ui-space-2));
+  /* The middle of the digits is above the middle of the line box. */
+  transform: translateY(calc(-50% + 1.5px));
+  font-size: var(--ui-fs-figure-small);
+  line-height: var(--ui-lh-none);
+  color: var(--ui-ink-faint);
+}
+
+.curve-display-scale.is-figures .curve-display-scale-step {
+  font-family: var(--ui-font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.curve-display-hue {
+  position: absolute;
+  right: var(--ui-space-2);
+  width: 6px;
+  background: linear-gradient(
+    to top,
+    hsl(0 100% 50%),
+    hsl(60 100% 50%),
+    hsl(120 100% 50%),
+    hsl(180 100% 50%),
+    hsl(240 100% 50%),
+    hsl(300 100% 50%),
+    hsl(360 100% 50%)
+  );
+}
+
+.curve-display-ruler {
+  position: absolute;
+}
+
+.curve-display-unit {
+  position: absolute;
+  left: 0;
+  padding-top: 3px;
+  /* Aligned with the figures above. */
+  padding-right: var(--ui-space-2);
+  text-align: right;
+  font-family: var(--ui-font-mono);
+  font-size: var(--ui-fs-figure-small);
+  color: var(--ui-ink-faint);
+}
+
+.curve-display-bar {
+  position: absolute;
+  top: 3px;
+  padding-left: 3px;
+  font-family: var(--ui-font-mono);
+  font-size: var(--ui-fs-figure-small);
+  color: var(--ui-ink-faint);
+}
+
+/* With many curves the segments get shorter names. */
+.curve-field-bar .workspace-bar-start {
+  flex: 1 0 auto;
+}
+
+.curve-field-bar .workspace-bar-end {
+  flex: 0 1 auto;
+  overflow: hidden;
+}
+
+.curve-field-bar .workspace-bar-end > .segmented {
+  flex: 0 1 auto;
+  min-width: 0;
+}
+
+.curve-field-bar .workspace-bar-end > .segmented > .segmented-option {
+  flex: 0 1 auto;
+  min-width: 24px;
+  max-width: 120px;
+}

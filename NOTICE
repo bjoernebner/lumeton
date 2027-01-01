@@ -1,0 +1,55 @@
+Lumeton
+Copyright (C) 2027 Björn Ebner
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU Affero General Public License, version 3, as published by
+the Free Software Foundation. The file LICENSE holds its text.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE. See the GNU Affero General Public License for more details.
+
+
+Additional terms under section 7 of the GNU Affero General Public License
+
+1. Author. Keep the line "Based on Lumeton, created by Björn Ebner" or the
+   copyright line above in this file and in the legal notices that a work based
+   on Lumeton shows to its users, as Lumeton does under Help > About Lumeton.
+
+2. Name. This license grants no right to use the name Lumeton or its logo as a
+   trademark. Do not present a changed version as the original; give it a name
+   of its own.
+
+3. Your work is yours. Shows, stages, effects and other files that you make with
+   Lumeton do not come under this license, even if they contain effects, stages
+   or other content from the library that ships with it.
+
+
+Parts by others
+
+These parts keep their own licenses. Whoever passes on Lumeton has to comply
+with them. Help > About Lumeton shows all of them with their texts.
+
+Libraries. The Cargo crates and npm packages that Lumeton is built with.
+
+Fixture types. The fixture types in assets/library/fixtureTypes and their gobo
+pictures in assets/library/gobos are made from two projects. Neither project
+ships with Lumeton; both license texts do, in assets/licenses.
+tools/fixture-types.sh makes the types, and tools/fixture-types.json names the
+state of each project.
+
+- Open Fixture Library, https://open-fixture-library.org
+  Copyright (c) 2017 Florian & Felix Edelmann, MIT License.
+  Its gobo pictures name their source; many come from QLC+.
+- QLC+, https://www.qlcplus.org
+  Copyright (c) Heikki Junnila, Massimo Callegari, Apache License 2.0.
+  The notice in assets/licenses/qlcplus says what Lumeton changes.
+
+Music. The songs of the demo show in assets/audio/demo come from Pixabay under
+the Pixabay Content License, https://pixabay.com/service/license-summary/.
+The AGPL does not cover them.
+
+- Sport - Sports Rock Music, by lNPLUSMUSIC
+  https://pixabay.com/music/rock-sport-sports-rock-music-597971/
+- Deep House - Deep House Music, by JonasBlakewood
+  https://pixabay.com/music/deep-house-deep-house-deep-house-music-339703/

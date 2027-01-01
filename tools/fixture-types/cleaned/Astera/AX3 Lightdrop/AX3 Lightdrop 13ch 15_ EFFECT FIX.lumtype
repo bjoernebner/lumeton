@@ -1,0 +1,3637 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Astera",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 10
+      },
+      "settings": [
+        {
+          "name": "No effect",
+          "dmxFrom": 0,
+          "dmxTo": 1
+        },
+        {
+          "name": "Rose Pink",
+          "dmxFrom": 2,
+          "dmxTo": 2
+        },
+        {
+          "name": "Lavender Tint",
+          "dmxFrom": 3,
+          "dmxTo": 3
+        },
+        {
+          "name": "Medium Bastard Amber",
+          "dmxFrom": 4,
+          "dmxTo": 6
+        },
+        {
+          "name": "Pale Yellow",
+          "dmxFrom": 7,
+          "dmxTo": 7
+        },
+        {
+          "name": "Dark Salmon",
+          "dmxFrom": 8,
+          "dmxTo": 8
+        },
+        {
+          "name": "Pale Amber Gold",
+          "dmxFrom": 9,
+          "dmxTo": 9
+        },
+        {
+          "name": "Medium Yellow",
+          "dmxFrom": 10,
+          "dmxTo": 12
+        },
+        {
+          "name": "Straw Tint",
+          "dmxFrom": 13,
+          "dmxTo": 14
+        },
+        {
+          "name": "Deep Straw",
+          "dmxFrom": 15,
+          "dmxTo": 16
+        },
+        {
+          "name": "Surprise Peach",
+          "dmxFrom": 17,
+          "dmxTo": 18
+        },
+        {
+          "name": "Fire",
+          "dmxFrom": 19,
+          "dmxTo": 19
+        },
+        {
+          "name": "Medium Amber",
+          "dmxFrom": 20,
+          "dmxTo": 20
+        },
+        {
+          "name": "Gold Amber",
+          "dmxFrom": 21,
+          "dmxTo": 21
+        },
+        {
+          "name": "Dark Amber",
+          "dmxFrom": 22,
+          "dmxTo": 23,
+          "color": {
+            "hue": 0.12483660130718954,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Scarlet",
+          "dmxFrom": 24,
+          "dmxTo": 24
+        },
+        {
+          "name": "Sunset Red",
+          "dmxFrom": 25,
+          "dmxTo": 25
+        },
+        {
+          "name": "Bright Red",
+          "dmxFrom": 26,
+          "dmxTo": 26
+        },
+        {
+          "name": "Medium Red",
+          "dmxFrom": 27,
+          "dmxTo": 28
+        },
+        {
+          "name": "Plasa Red",
+          "dmxFrom": 29,
+          "dmxTo": 34
+        },
+        {
+          "name": "Light Pink",
+          "dmxFrom": 35,
+          "dmxTo": 35
+        },
+        {
+          "name": "Medium Pink",
+          "dmxFrom": 36,
+          "dmxTo": 45
+        },
+        {
+          "name": "Dark Magenta",
+          "dmxFrom": 46,
+          "dmxTo": 47,
+          "color": {
+            "hue": 0.8333333333333334,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Rose Purple",
+          "dmxFrom": 48,
+          "dmxTo": 48
+        },
+        {
+          "name": "Medium Purple",
+          "dmxFrom": 49,
+          "dmxTo": 51
+        },
+        {
+          "name": "Light Lavender",
+          "dmxFrom": 52,
+          "dmxTo": 52
+        },
+        {
+          "name": "Paler Lavender",
+          "dmxFrom": 53,
+          "dmxTo": 57
+        },
+        {
+          "name": "Lavender",
+          "dmxFrom": 58,
+          "dmxTo": 60
+        },
+        {
+          "name": "Mist Blue",
+          "dmxFrom": 61,
+          "dmxTo": 62
+        },
+        {
+          "name": "Pale Blue",
+          "dmxFrom": 63,
+          "dmxTo": 67
+        },
+        {
+          "name": "Sky Blue",
+          "dmxFrom": 68,
+          "dmxTo": 70,
+          "color": {
+            "hue": 0.5826771653543307,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Tokyo Blue",
+          "dmxFrom": 71,
+          "dmxTo": 74
+        },
+        {
+          "name": "Evening Blue",
+          "dmxFrom": 75,
+          "dmxTo": 78
+        },
+        {
+          "name": "Just Blue",
+          "dmxFrom": 79,
+          "dmxTo": 84
+        },
+        {
+          "name": "Deeper Blue",
+          "dmxFrom": 85,
+          "dmxTo": 87
+        },
+        {
+          "name": "Lime Green",
+          "dmxFrom": 88,
+          "dmxTo": 88,
+          "color": {
+            "hue": 0.2496732026143791,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Moss Green",
+          "dmxFrom": 89,
+          "dmxTo": 89
+        },
+        {
+          "name": "Dark Yellow Green",
+          "dmxFrom": 90,
+          "dmxTo": 99
+        },
+        {
+          "name": "Spring Yellow",
+          "dmxFrom": 100,
+          "dmxTo": 100
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 101,
+          "dmxTo": 101,
+          "color": {
+            "hue": 0.16666666666666666,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Light Amber",
+          "dmxFrom": 102,
+          "dmxTo": 102
+        },
+        {
+          "name": "Straw",
+          "dmxFrom": 103,
+          "dmxTo": 103
+        },
+        {
+          "name": "Deep Amber",
+          "dmxFrom": 104,
+          "dmxTo": 104,
+          "color": {
+            "hue": 0.12483660130718954,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Orange",
+          "dmxFrom": 105,
+          "dmxTo": 105,
+          "color": {
+            "hue": 0.08366013071895424,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Primary Red",
+          "dmxFrom": 106,
+          "dmxTo": 106,
+          "color": {
+            "hue": 0,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Light Rose",
+          "dmxFrom": 107,
+          "dmxTo": 107
+        },
+        {
+          "name": "English Rose",
+          "dmxFrom": 108,
+          "dmxTo": 108
+        },
+        {
+          "name": "Light Salmon",
+          "dmxFrom": 109,
+          "dmxTo": 109
+        },
+        {
+          "name": "Middle Rose",
+          "dmxFrom": 110,
+          "dmxTo": 110
+        },
+        {
+          "name": "Dark Pink",
+          "dmxFrom": 111,
+          "dmxTo": 112,
+          "color": {
+            "hue": 0.916010498687664,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Magenta",
+          "dmxFrom": 113,
+          "dmxTo": 114,
+          "color": {
+            "hue": 0.8333333333333334,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Peacock Blue",
+          "dmxFrom": 115,
+          "dmxTo": 115
+        },
+        {
+          "name": "Medium Blue-Green",
+          "dmxFrom": 116,
+          "dmxTo": 116
+        },
+        {
+          "name": "Steel Blue",
+          "dmxFrom": 117,
+          "dmxTo": 117
+        },
+        {
+          "name": "Light Blue",
+          "dmxFrom": 118,
+          "dmxTo": 118,
+          "color": {
+            "hue": 0.5826771653543307,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Dark Blue",
+          "dmxFrom": 119,
+          "dmxTo": 119,
+          "color": {
+            "hue": 0.6666666666666666,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Deep Blue",
+          "dmxFrom": 120,
+          "dmxTo": 120,
+          "color": {
+            "hue": 0.6666666666666666,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "LEE Green",
+          "dmxFrom": 121,
+          "dmxTo": 121
+        },
+        {
+          "name": "Fern Green",
+          "dmxFrom": 122,
+          "dmxTo": 123
+        },
+        {
+          "name": "Dark Green",
+          "dmxFrom": 124,
+          "dmxTo": 125,
+          "color": {
+            "hue": 0.3333333333333333,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Mauve",
+          "dmxFrom": 126,
+          "dmxTo": 126
+        },
+        {
+          "name": "Smokey Pink",
+          "dmxFrom": 127,
+          "dmxTo": 127
+        },
+        {
+          "name": "Bright Pink",
+          "dmxFrom": 128,
+          "dmxTo": 128
+        },
+        {
+          "name": "Heavy Frost",
+          "dmxFrom": 129,
+          "dmxTo": 129
+        },
+        {
+          "name": "Clear",
+          "dmxFrom": 130,
+          "dmxTo": 130,
+          "color": {
+            "hue": 0,
+            "saturation": 0
+          }
+        },
+        {
+          "name": "Marine Blue",
+          "dmxFrom": 131,
+          "dmxTo": 131
+        },
+        {
+          "name": "Medium Blue",
+          "dmxFrom": 132,
+          "dmxTo": 133
+        },
+        {
+          "name": "Golden Amber",
+          "dmxFrom": 134,
+          "dmxTo": 134
+        },
+        {
+          "name": "Deep Golden Amber",
+          "dmxFrom": 135,
+          "dmxTo": 135
+        },
+        {
+          "name": "Pale Lavender",
+          "dmxFrom": 136,
+          "dmxTo": 136
+        },
+        {
+          "name": "Special Lavender",
+          "dmxFrom": 137,
+          "dmxTo": 137
+        },
+        {
+          "name": "Pale Green",
+          "dmxFrom": 138,
+          "dmxTo": 138
+        },
+        {
+          "name": "Primary Green",
+          "dmxFrom": 139,
+          "dmxTo": 139,
+          "color": {
+            "hue": 0.3333333333333333,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Summer Blue",
+          "dmxFrom": 140,
+          "dmxTo": 140
+        },
+        {
+          "name": "Bright Blue",
+          "dmxFrom": 141,
+          "dmxTo": 141,
+          "color": {
+            "hue": 0.5826771653543307,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Pale Violet",
+          "dmxFrom": 142,
+          "dmxTo": 142
+        },
+        {
+          "name": "Pale Navy Blue",
+          "dmxFrom": 143,
+          "dmxTo": 143
+        },
+        {
+          "name": "No Colour Blue",
+          "dmxFrom": 144,
+          "dmxTo": 146
+        },
+        {
+          "name": "Apricot",
+          "dmxFrom": 147,
+          "dmxTo": 147
+        },
+        {
+          "name": "Bright Rose",
+          "dmxFrom": 148,
+          "dmxTo": 150
+        },
+        {
+          "name": "Gold Tint",
+          "dmxFrom": 151,
+          "dmxTo": 151
+        },
+        {
+          "name": "Pale Gold",
+          "dmxFrom": 152,
+          "dmxTo": 152
+        },
+        {
+          "name": "Pale Salmon",
+          "dmxFrom": 153,
+          "dmxTo": 153
+        },
+        {
+          "name": "Pale Rose",
+          "dmxFrom": 154,
+          "dmxTo": 155
+        },
+        {
+          "name": "Chocolate",
+          "dmxFrom": 156,
+          "dmxTo": 156
+        },
+        {
+          "name": "Pink",
+          "dmxFrom": 157,
+          "dmxTo": 157,
+          "color": {
+            "hue": 0.916010498687664,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Deep Orange",
+          "dmxFrom": 158,
+          "dmxTo": 158,
+          "color": {
+            "hue": 0.08366013071895424,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "No Colour Straw",
+          "dmxFrom": 159,
+          "dmxTo": 160
+        },
+        {
+          "name": "Slate Blue",
+          "dmxFrom": 161,
+          "dmxTo": 161
+        },
+        {
+          "name": "Bastard Amber",
+          "dmxFrom": 162,
+          "dmxTo": 163
+        },
+        {
+          "name": "Flame Red",
+          "dmxFrom": 164,
+          "dmxTo": 164
+        },
+        {
+          "name": "Daylight Blue",
+          "dmxFrom": 165,
+          "dmxTo": 168
+        },
+        {
+          "name": "Lilac Tint",
+          "dmxFrom": 169,
+          "dmxTo": 169
+        },
+        {
+          "name": "Deep Lavender",
+          "dmxFrom": 170,
+          "dmxTo": 171
+        },
+        {
+          "name": "Lagoon Blue",
+          "dmxFrom": 172,
+          "dmxTo": 173
+        },
+        {
+          "name": "Dark Steel Blue",
+          "dmxFrom": 174,
+          "dmxTo": 175
+        },
+        {
+          "name": "Loving Amber",
+          "dmxFrom": 176,
+          "dmxTo": 178
+        },
+        {
+          "name": "Chrome Orange",
+          "dmxFrom": 179,
+          "dmxTo": 179
+        },
+        {
+          "name": "Dark Lavender",
+          "dmxFrom": 180,
+          "dmxTo": 180
+        },
+        {
+          "name": "Congo Blue",
+          "dmxFrom": 181,
+          "dmxTo": 181
+        },
+        {
+          "name": "Light Red",
+          "dmxFrom": 182,
+          "dmxTo": 182
+        },
+        {
+          "name": "Moonlight Blue",
+          "dmxFrom": 183,
+          "dmxTo": 183
+        },
+        {
+          "name": "Cosmetic Peach",
+          "dmxFrom": 184,
+          "dmxTo": 185
+        },
+        {
+          "name": "Cosmetic Silver Rose",
+          "dmxFrom": 186,
+          "dmxTo": 186
+        },
+        {
+          "name": "Cosmetic Rouge",
+          "dmxFrom": 187,
+          "dmxTo": 187
+        },
+        {
+          "name": "Cosmetic Highlight",
+          "dmxFrom": 188,
+          "dmxTo": 188
+        },
+        {
+          "name": "Cosmetic Silver Moss",
+          "dmxFrom": 189,
+          "dmxTo": 190
+        },
+        {
+          "name": "Cosmetic Aqua Blue",
+          "dmxFrom": 191,
+          "dmxTo": 191
+        },
+        {
+          "name": "Flesh Pink",
+          "dmxFrom": 192,
+          "dmxTo": 193
+        },
+        {
+          "name": "Surprise Pink",
+          "dmxFrom": 194,
+          "dmxTo": 194
+        },
+        {
+          "name": "Zenith Blue",
+          "dmxFrom": 195,
+          "dmxTo": 195
+        },
+        {
+          "name": "True Blue",
+          "dmxFrom": 196,
+          "dmxTo": 196
+        },
+        {
+          "name": "Alice Blue",
+          "dmxFrom": 197,
+          "dmxTo": 197
+        },
+        {
+          "name": "Palace Blue",
+          "dmxFrom": 198,
+          "dmxTo": 198
+        },
+        {
+          "name": "Regal Blue",
+          "dmxFrom": 199,
+          "dmxTo": 199
+        },
+        {
+          "name": "Double CT Blue",
+          "dmxFrom": 200,
+          "dmxTo": 200
+        },
+        {
+          "name": "Full CT Blue",
+          "dmxFrom": 201,
+          "dmxTo": 201
+        },
+        {
+          "name": "1/2 CT Blue",
+          "dmxFrom": 202,
+          "dmxTo": 202
+        },
+        {
+          "name": "1/4 CT Blue",
+          "dmxFrom": 203,
+          "dmxTo": 203
+        },
+        {
+          "name": "Full CT Orange",
+          "dmxFrom": 204,
+          "dmxTo": 204
+        },
+        {
+          "name": "1/2 CT Orange",
+          "dmxFrom": 205,
+          "dmxTo": 205
+        },
+        {
+          "name": "1/4 CT Orange",
+          "dmxFrom": 206,
+          "dmxTo": 206
+        },
+        {
+          "name": "Full CT Orange +",
+          "dmxFrom": 207,
+          "dmxTo": 207
+        },
+        {
+          "name": "Full CT Orange +",
+          "dmxFrom": 208,
+          "dmxTo": 208
+        },
+        {
+          "name": "0.3 Neutral Density",
+          "dmxFrom": 209,
+          "dmxTo": 209
+        },
+        {
+          "name": "0.6 Neutral Density",
+          "dmxFrom": 210,
+          "dmxTo": 210
+        },
+        {
+          "name": "0.9 Neutral Density",
+          "dmxFrom": 211,
+          "dmxTo": 211
+        },
+        {
+          "name": "LCT Yellow",
+          "dmxFrom": 212,
+          "dmxTo": 212
+        },
+        {
+          "name": "White Flame Green",
+          "dmxFrom": 213,
+          "dmxTo": 215
+        },
+        {
+          "name": "White Diffusion",
+          "dmxFrom": 216,
+          "dmxTo": 216
+        },
+        {
+          "name": "Blue Diffusion",
+          "dmxFrom": 217,
+          "dmxTo": 217
+        },
+        {
+          "name": "1/8 CT Blue",
+          "dmxFrom": 218,
+          "dmxTo": 218
+        },
+        {
+          "name": "LEE Fluorescent Green",
+          "dmxFrom": 219,
+          "dmxTo": 219
+        },
+        {
+          "name": "White Frost",
+          "dmxFrom": 220,
+          "dmxTo": 220
+        },
+        {
+          "name": "Blue Frost",
+          "dmxFrom": 221,
+          "dmxTo": 222
+        },
+        {
+          "name": "1/8 CT Orange",
+          "dmxFrom": 223,
+          "dmxTo": 223
+        },
+        {
+          "name": "Daylight Blue Frost",
+          "dmxFrom": 224,
+          "dmxTo": 224
+        },
+        {
+          "name": "LEE N.D. Frost",
+          "dmxFrom": 225,
+          "dmxTo": 225
+        },
+        {
+          "name": "LEE U.V.",
+          "dmxFrom": 226,
+          "dmxTo": 227
+        },
+        {
+          "name": "Brushed Silk",
+          "dmxFrom": 228,
+          "dmxTo": 228
+        },
+        {
+          "name": "1/4 Tough Spun",
+          "dmxFrom": 229,
+          "dmxTo": 229
+        },
+        {
+          "name": "Super Correction",
+          "dmxFrom": 230,
+          "dmxTo": 231
+        },
+        {
+          "name": "Super White Flame Green",
+          "dmxFrom": 232,
+          "dmxTo": 235
+        },
+        {
+          "name": "H.M.I (To Tungsten)",
+          "dmxFrom": 236,
+          "dmxTo": 236
+        },
+        {
+          "name": "C.I.D. (To Tungsten)",
+          "dmxFrom": 237,
+          "dmxTo": 237
+        },
+        {
+          "name": "C.S.I. (To Tungsten)",
+          "dmxFrom": 238,
+          "dmxTo": 238
+        },
+        {
+          "name": "Polariser",
+          "dmxFrom": 239,
+          "dmxTo": 240
+        },
+        {
+          "name": "LEE Fluorescent 5700 K",
+          "dmxFrom": 241,
+          "dmxTo": 241
+        },
+        {
+          "name": "LEE Fluorescent 4300 K",
+          "dmxFrom": 242,
+          "dmxTo": 242
+        },
+        {
+          "name": "LEE Fluorescent 3600 K",
+          "dmxFrom": 243,
+          "dmxTo": 243
+        },
+        {
+          "name": "LEE Plus Green",
+          "dmxFrom": 244,
+          "dmxTo": 244
+        },
+        {
+          "name": "1/2 Plus Green",
+          "dmxFrom": 245,
+          "dmxTo": 245
+        },
+        {
+          "name": "1/4 Plus Green",
+          "dmxFrom": 246,
+          "dmxTo": 246
+        },
+        {
+          "name": "LEE Minus Green",
+          "dmxFrom": 247,
+          "dmxTo": 247
+        },
+        {
+          "name": "1/2 Minus Green",
+          "dmxFrom": 248,
+          "dmxTo": 248
+        },
+        {
+          "name": "1/4 Minus Green",
+          "dmxFrom": 249,
+          "dmxTo": 249
+        },
+        {
+          "name": "1/2 White Diffusion",
+          "dmxFrom": 250,
+          "dmxTo": 250
+        },
+        {
+          "name": "1/4 White Diffusion",
+          "dmxFrom": 251,
+          "dmxTo": 251
+        },
+        {
+          "name": "1/8 White Diffusion",
+          "dmxFrom": 252,
+          "dmxTo": 252
+        },
+        {
+          "name": "Hampshire Frost",
+          "dmxFrom": 253,
+          "dmxTo": 253
+        },
+        {
+          "name": "New Hampshire Frost",
+          "dmxFrom": 254,
+          "dmxTo": 254
+        },
+        {
+          "name": "Hollywood Frost",
+          "dmxFrom": 255,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 11
+      },
+      "settings": [
+        {
+          "name": "No effect",
+          "dmxFrom": 0,
+          "dmxTo": 1
+        },
+        {
+          "name": "Rose Pink",
+          "dmxFrom": 2,
+          "dmxTo": 2
+        },
+        {
+          "name": "Lavender Tint",
+          "dmxFrom": 3,
+          "dmxTo": 3
+        },
+        {
+          "name": "Medium Bastard Amber",
+          "dmxFrom": 4,
+          "dmxTo": 6
+        },
+        {
+          "name": "Pale Yellow",
+          "dmxFrom": 7,
+          "dmxTo": 7
+        },
+        {
+          "name": "Dark Salmon",
+          "dmxFrom": 8,
+          "dmxTo": 8
+        },
+        {
+          "name": "Pale Amber Gold",
+          "dmxFrom": 9,
+          "dmxTo": 9
+        },
+        {
+          "name": "Medium Yellow",
+          "dmxFrom": 10,
+          "dmxTo": 12
+        },
+        {
+          "name": "Straw Tint",
+          "dmxFrom": 13,
+          "dmxTo": 14
+        },
+        {
+          "name": "Deep Straw",
+          "dmxFrom": 15,
+          "dmxTo": 16
+        },
+        {
+          "name": "Surprise Peach",
+          "dmxFrom": 17,
+          "dmxTo": 18
+        },
+        {
+          "name": "Fire",
+          "dmxFrom": 19,
+          "dmxTo": 19
+        },
+        {
+          "name": "Medium Amber",
+          "dmxFrom": 20,
+          "dmxTo": 20
+        },
+        {
+          "name": "Gold Amber",
+          "dmxFrom": 21,
+          "dmxTo": 21
+        },
+        {
+          "name": "Dark Amber",
+          "dmxFrom": 22,
+          "dmxTo": 23,
+          "color": {
+            "hue": 0.12483660130718954,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Scarlet",
+          "dmxFrom": 24,
+          "dmxTo": 24
+        },
+        {
+          "name": "Sunset Red",
+          "dmxFrom": 25,
+          "dmxTo": 25
+        },
+        {
+          "name": "Bright Red",
+          "dmxFrom": 26,
+          "dmxTo": 26
+        },
+        {
+          "name": "Medium Red",
+          "dmxFrom": 27,
+          "dmxTo": 28
+        },
+        {
+          "name": "Plasa Red",
+          "dmxFrom": 29,
+          "dmxTo": 34
+        },
+        {
+          "name": "Light Pink",
+          "dmxFrom": 35,
+          "dmxTo": 35
+        },
+        {
+          "name": "Medium Pink",
+          "dmxFrom": 36,
+          "dmxTo": 45
+        },
+        {
+          "name": "Dark Magenta",
+          "dmxFrom": 46,
+          "dmxTo": 47,
+          "color": {
+            "hue": 0.8333333333333334,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Rose Purple",
+          "dmxFrom": 48,
+          "dmxTo": 48
+        },
+        {
+          "name": "Medium Purple",
+          "dmxFrom": 49,
+          "dmxTo": 51
+        },
+        {
+          "name": "Light Lavender",
+          "dmxFrom": 52,
+          "dmxTo": 52
+        },
+        {
+          "name": "Paler Lavender",
+          "dmxFrom": 53,
+          "dmxTo": 57
+        },
+        {
+          "name": "Lavender",
+          "dmxFrom": 58,
+          "dmxTo": 60
+        },
+        {
+          "name": "Mist Blue",
+          "dmxFrom": 61,
+          "dmxTo": 62
+        },
+        {
+          "name": "Pale Blue",
+          "dmxFrom": 63,
+          "dmxTo": 67
+        },
+        {
+          "name": "Sky Blue",
+          "dmxFrom": 68,
+          "dmxTo": 70,
+          "color": {
+            "hue": 0.5826771653543307,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Tokyo Blue",
+          "dmxFrom": 71,
+          "dmxTo": 74
+        },
+        {
+          "name": "Evening Blue",
+          "dmxFrom": 75,
+          "dmxTo": 78
+        },
+        {
+          "name": "Just Blue",
+          "dmxFrom": 79,
+          "dmxTo": 84
+        },
+        {
+          "name": "Deeper Blue",
+          "dmxFrom": 85,
+          "dmxTo": 87
+        },
+        {
+          "name": "Lime Green",
+          "dmxFrom": 88,
+          "dmxTo": 88,
+          "color": {
+            "hue": 0.2496732026143791,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Moss Green",
+          "dmxFrom": 89,
+          "dmxTo": 89
+        },
+        {
+          "name": "Dark Yellow Green",
+          "dmxFrom": 90,
+          "dmxTo": 99
+        },
+        {
+          "name": "Spring Yellow",
+          "dmxFrom": 100,
+          "dmxTo": 100
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 101,
+          "dmxTo": 101,
+          "color": {
+            "hue": 0.16666666666666666,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Light Amber",
+          "dmxFrom": 102,
+          "dmxTo": 102
+        },
+        {
+          "name": "Straw",
+          "dmxFrom": 103,
+          "dmxTo": 103
+        },
+        {
+          "name": "Deep Amber",
+          "dmxFrom": 104,
+          "dmxTo": 104,
+          "color": {
+            "hue": 0.12483660130718954,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Orange",
+          "dmxFrom": 105,
+          "dmxTo": 105,
+          "color": {
+            "hue": 0.08366013071895424,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Primary Red",
+          "dmxFrom": 106,
+          "dmxTo": 106,
+          "color": {
+            "hue": 0,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Light Rose",
+          "dmxFrom": 107,
+          "dmxTo": 107
+        },
+        {
+          "name": "English Rose",
+          "dmxFrom": 108,
+          "dmxTo": 108
+        },
+        {
+          "name": "Light Salmon",
+          "dmxFrom": 109,
+          "dmxTo": 109
+        },
+        {
+          "name": "Middle Rose",
+          "dmxFrom": 110,
+          "dmxTo": 110
+        },
+        {
+          "name": "Dark Pink",
+          "dmxFrom": 111,
+          "dmxTo": 112,
+          "color": {
+            "hue": 0.916010498687664,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Magenta",
+          "dmxFrom": 113,
+          "dmxTo": 114,
+          "color": {
+            "hue": 0.8333333333333334,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Peacock Blue",
+          "dmxFrom": 115,
+          "dmxTo": 115
+        },
+        {
+          "name": "Medium Blue-Green",
+          "dmxFrom": 116,
+          "dmxTo": 116
+        },
+        {
+          "name": "Steel Blue",
+          "dmxFrom": 117,
+          "dmxTo": 117
+        },
+        {
+          "name": "Light Blue",
+          "dmxFrom": 118,
+          "dmxTo": 118,
+          "color": {
+            "hue": 0.5826771653543307,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Dark Blue",
+          "dmxFrom": 119,
+          "dmxTo": 119,
+          "color": {
+            "hue": 0.6666666666666666,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Deep Blue",
+          "dmxFrom": 120,
+          "dmxTo": 120,
+          "color": {
+            "hue": 0.6666666666666666,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "LEE Green",
+          "dmxFrom": 121,
+          "dmxTo": 121
+        },
+        {
+          "name": "Fern Green",
+          "dmxFrom": 122,
+          "dmxTo": 123
+        },
+        {
+          "name": "Dark Green",
+          "dmxFrom": 124,
+          "dmxTo": 125,
+          "color": {
+            "hue": 0.3333333333333333,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Mauve",
+          "dmxFrom": 126,
+          "dmxTo": 126
+        },
+        {
+          "name": "Smokey Pink",
+          "dmxFrom": 127,
+          "dmxTo": 127
+        },
+        {
+          "name": "Bright Pink",
+          "dmxFrom": 128,
+          "dmxTo": 128
+        },
+        {
+          "name": "Heavy Frost",
+          "dmxFrom": 129,
+          "dmxTo": 129
+        },
+        {
+          "name": "Clear",
+          "dmxFrom": 130,
+          "dmxTo": 130,
+          "color": {
+            "hue": 0,
+            "saturation": 0
+          }
+        },
+        {
+          "name": "Marine Blue",
+          "dmxFrom": 131,
+          "dmxTo": 131
+        },
+        {
+          "name": "Medium Blue",
+          "dmxFrom": 132,
+          "dmxTo": 133
+        },
+        {
+          "name": "Golden Amber",
+          "dmxFrom": 134,
+          "dmxTo": 134
+        },
+        {
+          "name": "Deep Golden Amber",
+          "dmxFrom": 135,
+          "dmxTo": 135
+        },
+        {
+          "name": "Pale Lavender",
+          "dmxFrom": 136,
+          "dmxTo": 136
+        },
+        {
+          "name": "Special Lavender",
+          "dmxFrom": 137,
+          "dmxTo": 137
+        },
+        {
+          "name": "Pale Green",
+          "dmxFrom": 138,
+          "dmxTo": 138
+        },
+        {
+          "name": "Primary Green",
+          "dmxFrom": 139,
+          "dmxTo": 139,
+          "color": {
+            "hue": 0.3333333333333333,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Summer Blue",
+          "dmxFrom": 140,
+          "dmxTo": 140
+        },
+        {
+          "name": "Bright Blue",
+          "dmxFrom": 141,
+          "dmxTo": 141,
+          "color": {
+            "hue": 0.5826771653543307,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Pale Violet",
+          "dmxFrom": 142,
+          "dmxTo": 142
+        },
+        {
+          "name": "Pale Navy Blue",
+          "dmxFrom": 143,
+          "dmxTo": 143
+        },
+        {
+          "name": "No Colour Blue",
+          "dmxFrom": 144,
+          "dmxTo": 146
+        },
+        {
+          "name": "Apricot",
+          "dmxFrom": 147,
+          "dmxTo": 147
+        },
+        {
+          "name": "Bright Rose",
+          "dmxFrom": 148,
+          "dmxTo": 150
+        },
+        {
+          "name": "Gold Tint",
+          "dmxFrom": 151,
+          "dmxTo": 151
+        },
+        {
+          "name": "Pale Gold",
+          "dmxFrom": 152,
+          "dmxTo": 152
+        },
+        {
+          "name": "Pale Salmon",
+          "dmxFrom": 153,
+          "dmxTo": 153
+        },
+        {
+          "name": "Pale Rose",
+          "dmxFrom": 154,
+          "dmxTo": 155
+        },
+        {
+          "name": "Chocolate",
+          "dmxFrom": 156,
+          "dmxTo": 156
+        },
+        {
+          "name": "Pink",
+          "dmxFrom": 157,
+          "dmxTo": 157,
+          "color": {
+            "hue": 0.916010498687664,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Deep Orange",
+          "dmxFrom": 158,
+          "dmxTo": 158,
+          "color": {
+            "hue": 0.08366013071895424,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "No Colour Straw",
+          "dmxFrom": 159,
+          "dmxTo": 160
+        },
+        {
+          "name": "Slate Blue",
+          "dmxFrom": 161,
+          "dmxTo": 161
+        },
+        {
+          "name": "Bastard Amber",
+          "dmxFrom": 162,
+          "dmxTo": 163
+        },
+        {
+          "name": "Flame Red",
+          "dmxFrom": 164,
+          "dmxTo": 164
+        },
+        {
+          "name": "Daylight Blue",
+          "dmxFrom": 165,
+          "dmxTo": 168
+        },
+        {
+          "name": "Lilac Tint",
+          "dmxFrom": 169,
+          "dmxTo": 169
+        },
+        {
+          "name": "Deep Lavender",
+          "dmxFrom": 170,
+          "dmxTo": 171
+        },
+        {
+          "name": "Lagoon Blue",
+          "dmxFrom": 172,
+          "dmxTo": 173
+        },
+        {
+          "name": "Dark Steel Blue",
+          "dmxFrom": 174,
+          "dmxTo": 175
+        },
+        {
+          "name": "Loving Amber",
+          "dmxFrom": 176,
+          "dmxTo": 178
+        },
+        {
+          "name": "Chrome Orange",
+          "dmxFrom": 179,
+          "dmxTo": 179
+        },
+        {
+          "name": "Dark Lavender",
+          "dmxFrom": 180,
+          "dmxTo": 180
+        },
+        {
+          "name": "Congo Blue",
+          "dmxFrom": 181,
+          "dmxTo": 181
+        },
+        {
+          "name": "Light Red",
+          "dmxFrom": 182,
+          "dmxTo": 182
+        },
+        {
+          "name": "Moonlight Blue",
+          "dmxFrom": 183,
+          "dmxTo": 183
+        },
+        {
+          "name": "Cosmetic Peach",
+          "dmxFrom": 184,
+          "dmxTo": 185
+        },
+        {
+          "name": "Cosmetic Silver Rose",
+          "dmxFrom": 186,
+          "dmxTo": 186
+        },
+        {
+          "name": "Cosmetic Rouge",
+          "dmxFrom": 187,
+          "dmxTo": 187
+        },
+        {
+          "name": "Cosmetic Highlight",
+          "dmxFrom": 188,
+          "dmxTo": 188
+        },
+        {
+          "name": "Cosmetic Silver Moss",
+          "dmxFrom": 189,
+          "dmxTo": 190
+        },
+        {
+          "name": "Cosmetic Aqua Blue",
+          "dmxFrom": 191,
+          "dmxTo": 191
+        },
+        {
+          "name": "Flesh Pink",
+          "dmxFrom": 192,
+          "dmxTo": 193
+        },
+        {
+          "name": "Surprise Pink",
+          "dmxFrom": 194,
+          "dmxTo": 194
+        },
+        {
+          "name": "Zenith Blue",
+          "dmxFrom": 195,
+          "dmxTo": 195
+        },
+        {
+          "name": "True Blue",
+          "dmxFrom": 196,
+          "dmxTo": 196
+        },
+        {
+          "name": "Alice Blue",
+          "dmxFrom": 197,
+          "dmxTo": 197
+        },
+        {
+          "name": "Palace Blue",
+          "dmxFrom": 198,
+          "dmxTo": 198
+        },
+        {
+          "name": "Regal Blue",
+          "dmxFrom": 199,
+          "dmxTo": 199
+        },
+        {
+          "name": "Double CT Blue",
+          "dmxFrom": 200,
+          "dmxTo": 200
+        },
+        {
+          "name": "Full CT Blue",
+          "dmxFrom": 201,
+          "dmxTo": 201
+        },
+        {
+          "name": "1/2 CT Blue",
+          "dmxFrom": 202,
+          "dmxTo": 202
+        },
+        {
+          "name": "1/4 CT Blue",
+          "dmxFrom": 203,
+          "dmxTo": 203
+        },
+        {
+          "name": "Full CT Orange",
+          "dmxFrom": 204,
+          "dmxTo": 204
+        },
+        {
+          "name": "1/2 CT Orange",
+          "dmxFrom": 205,
+          "dmxTo": 205
+        },
+        {
+          "name": "1/4 CT Orange",
+          "dmxFrom": 206,
+          "dmxTo": 206
+        },
+        {
+          "name": "Full CT Orange +",
+          "dmxFrom": 207,
+          "dmxTo": 207
+        },
+        {
+          "name": "Full CT Orange +",
+          "dmxFrom": 208,
+          "dmxTo": 208
+        },
+        {
+          "name": "0.3 Neutral Density",
+          "dmxFrom": 209,
+          "dmxTo": 209
+        },
+        {
+          "name": "0.6 Neutral Density",
+          "dmxFrom": 210,
+          "dmxTo": 210
+        },
+        {
+          "name": "0.9 Neutral Density",
+          "dmxFrom": 211,
+          "dmxTo": 211
+        },
+        {
+          "name": "LCT Yellow",
+          "dmxFrom": 212,
+          "dmxTo": 212
+        },
+        {
+          "name": "White Flame Green",
+          "dmxFrom": 213,
+          "dmxTo": 215
+        },
+        {
+          "name": "White Diffusion",
+          "dmxFrom": 216,
+          "dmxTo": 216
+        },
+        {
+          "name": "Blue Diffusion",
+          "dmxFrom": 217,
+          "dmxTo": 217
+        },
+        {
+          "name": "1/8 CT Blue",
+          "dmxFrom": 218,
+          "dmxTo": 218
+        },
+        {
+          "name": "LEE Fluorescent Green",
+          "dmxFrom": 219,
+          "dmxTo": 219
+        },
+        {
+          "name": "White Frost",
+          "dmxFrom": 220,
+          "dmxTo": 220
+        },
+        {
+          "name": "Blue Frost",
+          "dmxFrom": 221,
+          "dmxTo": 222
+        },
+        {
+          "name": "1/8 CT Orange",
+          "dmxFrom": 223,
+          "dmxTo": 223
+        },
+        {
+          "name": "Daylight Blue Frost",
+          "dmxFrom": 224,
+          "dmxTo": 224
+        },
+        {
+          "name": "LEE N.D. Frost",
+          "dmxFrom": 225,
+          "dmxTo": 225
+        },
+        {
+          "name": "LEE U.V.",
+          "dmxFrom": 226,
+          "dmxTo": 227
+        },
+        {
+          "name": "Brushed Silk",
+          "dmxFrom": 228,
+          "dmxTo": 228
+        },
+        {
+          "name": "1/4 Tough Spun",
+          "dmxFrom": 229,
+          "dmxTo": 229
+        },
+        {
+          "name": "Super Correction",
+          "dmxFrom": 230,
+          "dmxTo": 231
+        },
+        {
+          "name": "Super White Flame Green",
+          "dmxFrom": 232,
+          "dmxTo": 235
+        },
+        {
+          "name": "H.M.I (To Tungsten)",
+          "dmxFrom": 236,
+          "dmxTo": 236
+        },
+        {
+          "name": "C.I.D. (To Tungsten)",
+          "dmxFrom": 237,
+          "dmxTo": 237
+        },
+        {
+          "name": "C.S.I. (To Tungsten)",
+          "dmxFrom": 238,
+          "dmxTo": 238
+        },
+        {
+          "name": "Polariser",
+          "dmxFrom": 239,
+          "dmxTo": 240
+        },
+        {
+          "name": "LEE Fluorescent 5700 K",
+          "dmxFrom": 241,
+          "dmxTo": 241
+        },
+        {
+          "name": "LEE Fluorescent 4300 K",
+          "dmxFrom": 242,
+          "dmxTo": 242
+        },
+        {
+          "name": "LEE Fluorescent 3600 K",
+          "dmxFrom": 243,
+          "dmxTo": 243
+        },
+        {
+          "name": "LEE Plus Green",
+          "dmxFrom": 244,
+          "dmxTo": 244
+        },
+        {
+          "name": "1/2 Plus Green",
+          "dmxFrom": 245,
+          "dmxTo": 245
+        },
+        {
+          "name": "1/4 Plus Green",
+          "dmxFrom": 246,
+          "dmxTo": 246
+        },
+        {
+          "name": "LEE Minus Green",
+          "dmxFrom": 247,
+          "dmxTo": 247
+        },
+        {
+          "name": "1/2 Minus Green",
+          "dmxFrom": 248,
+          "dmxTo": 248
+        },
+        {
+          "name": "1/4 Minus Green",
+          "dmxFrom": 249,
+          "dmxTo": 249
+        },
+        {
+          "name": "1/2 White Diffusion",
+          "dmxFrom": 250,
+          "dmxTo": 250
+        },
+        {
+          "name": "1/4 White Diffusion",
+          "dmxFrom": 251,
+          "dmxTo": 251
+        },
+        {
+          "name": "1/8 White Diffusion",
+          "dmxFrom": 252,
+          "dmxTo": 252
+        },
+        {
+          "name": "Hampshire Frost",
+          "dmxFrom": 253,
+          "dmxTo": 253
+        },
+        {
+          "name": "New Hampshire Frost",
+          "dmxFrom": 254,
+          "dmxTo": 254
+        },
+        {
+          "name": "Hollywood Frost",
+          "dmxFrom": 255,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 12
+      },
+      "settings": [
+        {
+          "name": "No effect",
+          "dmxFrom": 0,
+          "dmxTo": 1
+        },
+        {
+          "name": "Rose Pink",
+          "dmxFrom": 2,
+          "dmxTo": 2
+        },
+        {
+          "name": "Lavender Tint",
+          "dmxFrom": 3,
+          "dmxTo": 3
+        },
+        {
+          "name": "Medium Bastard Amber",
+          "dmxFrom": 4,
+          "dmxTo": 6
+        },
+        {
+          "name": "Pale Yellow",
+          "dmxFrom": 7,
+          "dmxTo": 7
+        },
+        {
+          "name": "Dark Salmon",
+          "dmxFrom": 8,
+          "dmxTo": 8
+        },
+        {
+          "name": "Pale Amber Gold",
+          "dmxFrom": 9,
+          "dmxTo": 9
+        },
+        {
+          "name": "Medium Yellow",
+          "dmxFrom": 10,
+          "dmxTo": 12
+        },
+        {
+          "name": "Straw Tint",
+          "dmxFrom": 13,
+          "dmxTo": 14
+        },
+        {
+          "name": "Deep Straw",
+          "dmxFrom": 15,
+          "dmxTo": 16
+        },
+        {
+          "name": "Surprise Peach",
+          "dmxFrom": 17,
+          "dmxTo": 18
+        },
+        {
+          "name": "Fire",
+          "dmxFrom": 19,
+          "dmxTo": 19
+        },
+        {
+          "name": "Medium Amber",
+          "dmxFrom": 20,
+          "dmxTo": 20
+        },
+        {
+          "name": "Gold Amber",
+          "dmxFrom": 21,
+          "dmxTo": 21
+        },
+        {
+          "name": "Dark Amber",
+          "dmxFrom": 22,
+          "dmxTo": 23,
+          "color": {
+            "hue": 0.12483660130718954,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Scarlet",
+          "dmxFrom": 24,
+          "dmxTo": 24
+        },
+        {
+          "name": "Sunset Red",
+          "dmxFrom": 25,
+          "dmxTo": 25
+        },
+        {
+          "name": "Bright Red",
+          "dmxFrom": 26,
+          "dmxTo": 26
+        },
+        {
+          "name": "Medium Red",
+          "dmxFrom": 27,
+          "dmxTo": 28
+        },
+        {
+          "name": "Plasa Red",
+          "dmxFrom": 29,
+          "dmxTo": 34
+        },
+        {
+          "name": "Light Pink",
+          "dmxFrom": 35,
+          "dmxTo": 35
+        },
+        {
+          "name": "Medium Pink",
+          "dmxFrom": 36,
+          "dmxTo": 45
+        },
+        {
+          "name": "Dark Magenta",
+          "dmxFrom": 46,
+          "dmxTo": 47,
+          "color": {
+            "hue": 0.8333333333333334,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Rose Purple",
+          "dmxFrom": 48,
+          "dmxTo": 48
+        },
+        {
+          "name": "Medium Purple",
+          "dmxFrom": 49,
+          "dmxTo": 51
+        },
+        {
+          "name": "Light Lavender",
+          "dmxFrom": 52,
+          "dmxTo": 52
+        },
+        {
+          "name": "Paler Lavender",
+          "dmxFrom": 53,
+          "dmxTo": 57
+        },
+        {
+          "name": "Lavender",
+          "dmxFrom": 58,
+          "dmxTo": 60
+        },
+        {
+          "name": "Mist Blue",
+          "dmxFrom": 61,
+          "dmxTo": 62
+        },
+        {
+          "name": "Pale Blue",
+          "dmxFrom": 63,
+          "dmxTo": 67
+        },
+        {
+          "name": "Sky Blue",
+          "dmxFrom": 68,
+          "dmxTo": 70,
+          "color": {
+            "hue": 0.5826771653543307,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Tokyo Blue",
+          "dmxFrom": 71,
+          "dmxTo": 74
+        },
+        {
+          "name": "Evening Blue",
+          "dmxFrom": 75,
+          "dmxTo": 78
+        },
+        {
+          "name": "Just Blue",
+          "dmxFrom": 79,
+          "dmxTo": 84
+        },
+        {
+          "name": "Deeper Blue",
+          "dmxFrom": 85,
+          "dmxTo": 87
+        },
+        {
+          "name": "Lime Green",
+          "dmxFrom": 88,
+          "dmxTo": 88,
+          "color": {
+            "hue": 0.2496732026143791,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Moss Green",
+          "dmxFrom": 89,
+          "dmxTo": 89
+        },
+        {
+          "name": "Dark Yellow Green",
+          "dmxFrom": 90,
+          "dmxTo": 99
+        },
+        {
+          "name": "Spring Yellow",
+          "dmxFrom": 100,
+          "dmxTo": 100
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 101,
+          "dmxTo": 101,
+          "color": {
+            "hue": 0.16666666666666666,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Light Amber",
+          "dmxFrom": 102,
+          "dmxTo": 102
+        },
+        {
+          "name": "Straw",
+          "dmxFrom": 103,
+          "dmxTo": 103
+        },
+        {
+          "name": "Deep Amber",
+          "dmxFrom": 104,
+          "dmxTo": 104,
+          "color": {
+            "hue": 0.12483660130718954,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Orange",
+          "dmxFrom": 105,
+          "dmxTo": 105,
+          "color": {
+            "hue": 0.08366013071895424,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Primary Red",
+          "dmxFrom": 106,
+          "dmxTo": 106,
+          "color": {
+            "hue": 0,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Light Rose",
+          "dmxFrom": 107,
+          "dmxTo": 107
+        },
+        {
+          "name": "English Rose",
+          "dmxFrom": 108,
+          "dmxTo": 108
+        },
+        {
+          "name": "Light Salmon",
+          "dmxFrom": 109,
+          "dmxTo": 109
+        },
+        {
+          "name": "Middle Rose",
+          "dmxFrom": 110,
+          "dmxTo": 110
+        },
+        {
+          "name": "Dark Pink",
+          "dmxFrom": 111,
+          "dmxTo": 112,
+          "color": {
+            "hue": 0.916010498687664,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Magenta",
+          "dmxFrom": 113,
+          "dmxTo": 114,
+          "color": {
+            "hue": 0.8333333333333334,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Peacock Blue",
+          "dmxFrom": 115,
+          "dmxTo": 115
+        },
+        {
+          "name": "Medium Blue-Green",
+          "dmxFrom": 116,
+          "dmxTo": 116
+        },
+        {
+          "name": "Steel Blue",
+          "dmxFrom": 117,
+          "dmxTo": 117
+        },
+        {
+          "name": "Light Blue",
+          "dmxFrom": 118,
+          "dmxTo": 118,
+          "color": {
+            "hue": 0.5826771653543307,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Dark Blue",
+          "dmxFrom": 119,
+          "dmxTo": 119,
+          "color": {
+            "hue": 0.6666666666666666,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Deep Blue",
+          "dmxFrom": 120,
+          "dmxTo": 120,
+          "color": {
+            "hue": 0.6666666666666666,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "LEE Green",
+          "dmxFrom": 121,
+          "dmxTo": 121
+        },
+        {
+          "name": "Fern Green",
+          "dmxFrom": 122,
+          "dmxTo": 123
+        },
+        {
+          "name": "Dark Green",
+          "dmxFrom": 124,
+          "dmxTo": 125,
+          "color": {
+            "hue": 0.3333333333333333,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Mauve",
+          "dmxFrom": 126,
+          "dmxTo": 126
+        },
+        {
+          "name": "Smokey Pink",
+          "dmxFrom": 127,
+          "dmxTo": 127
+        },
+        {
+          "name": "Bright Pink",
+          "dmxFrom": 128,
+          "dmxTo": 128
+        },
+        {
+          "name": "Heavy Frost",
+          "dmxFrom": 129,
+          "dmxTo": 129
+        },
+        {
+          "name": "Clear",
+          "dmxFrom": 130,
+          "dmxTo": 130,
+          "color": {
+            "hue": 0,
+            "saturation": 0
+          }
+        },
+        {
+          "name": "Marine Blue",
+          "dmxFrom": 131,
+          "dmxTo": 131
+        },
+        {
+          "name": "Medium Blue",
+          "dmxFrom": 132,
+          "dmxTo": 133
+        },
+        {
+          "name": "Golden Amber",
+          "dmxFrom": 134,
+          "dmxTo": 134
+        },
+        {
+          "name": "Deep Golden Amber",
+          "dmxFrom": 135,
+          "dmxTo": 135
+        },
+        {
+          "name": "Pale Lavender",
+          "dmxFrom": 136,
+          "dmxTo": 136
+        },
+        {
+          "name": "Special Lavender",
+          "dmxFrom": 137,
+          "dmxTo": 137
+        },
+        {
+          "name": "Pale Green",
+          "dmxFrom": 138,
+          "dmxTo": 138
+        },
+        {
+          "name": "Primary Green",
+          "dmxFrom": 139,
+          "dmxTo": 139,
+          "color": {
+            "hue": 0.3333333333333333,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Summer Blue",
+          "dmxFrom": 140,
+          "dmxTo": 140
+        },
+        {
+          "name": "Bright Blue",
+          "dmxFrom": 141,
+          "dmxTo": 141,
+          "color": {
+            "hue": 0.5826771653543307,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Pale Violet",
+          "dmxFrom": 142,
+          "dmxTo": 142
+        },
+        {
+          "name": "Pale Navy Blue",
+          "dmxFrom": 143,
+          "dmxTo": 143
+        },
+        {
+          "name": "No Colour Blue",
+          "dmxFrom": 144,
+          "dmxTo": 146
+        },
+        {
+          "name": "Apricot",
+          "dmxFrom": 147,
+          "dmxTo": 147
+        },
+        {
+          "name": "Bright Rose",
+          "dmxFrom": 148,
+          "dmxTo": 150
+        },
+        {
+          "name": "Gold Tint",
+          "dmxFrom": 151,
+          "dmxTo": 151
+        },
+        {
+          "name": "Pale Gold",
+          "dmxFrom": 152,
+          "dmxTo": 152
+        },
+        {
+          "name": "Pale Salmon",
+          "dmxFrom": 153,
+          "dmxTo": 153
+        },
+        {
+          "name": "Pale Rose",
+          "dmxFrom": 154,
+          "dmxTo": 155
+        },
+        {
+          "name": "Chocolate",
+          "dmxFrom": 156,
+          "dmxTo": 156
+        },
+        {
+          "name": "Pink",
+          "dmxFrom": 157,
+          "dmxTo": 157,
+          "color": {
+            "hue": 0.916010498687664,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Deep Orange",
+          "dmxFrom": 158,
+          "dmxTo": 158,
+          "color": {
+            "hue": 0.08366013071895424,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "No Colour Straw",
+          "dmxFrom": 159,
+          "dmxTo": 160
+        },
+        {
+          "name": "Slate Blue",
+          "dmxFrom": 161,
+          "dmxTo": 161
+        },
+        {
+          "name": "Bastard Amber",
+          "dmxFrom": 162,
+          "dmxTo": 163
+        },
+        {
+          "name": "Flame Red",
+          "dmxFrom": 164,
+          "dmxTo": 164
+        },
+        {
+          "name": "Daylight Blue",
+          "dmxFrom": 165,
+          "dmxTo": 168
+        },
+        {
+          "name": "Lilac Tint",
+          "dmxFrom": 169,
+          "dmxTo": 169
+        },
+        {
+          "name": "Deep Lavender",
+          "dmxFrom": 170,
+          "dmxTo": 171
+        },
+        {
+          "name": "Lagoon Blue",
+          "dmxFrom": 172,
+          "dmxTo": 173
+        },
+        {
+          "name": "Dark Steel Blue",
+          "dmxFrom": 174,
+          "dmxTo": 175
+        },
+        {
+          "name": "Loving Amber",
+          "dmxFrom": 176,
+          "dmxTo": 178
+        },
+        {
+          "name": "Chrome Orange",
+          "dmxFrom": 179,
+          "dmxTo": 179
+        },
+        {
+          "name": "Dark Lavender",
+          "dmxFrom": 180,
+          "dmxTo": 180
+        },
+        {
+          "name": "Congo Blue",
+          "dmxFrom": 181,
+          "dmxTo": 181
+        },
+        {
+          "name": "Light Red",
+          "dmxFrom": 182,
+          "dmxTo": 182
+        },
+        {
+          "name": "Moonlight Blue",
+          "dmxFrom": 183,
+          "dmxTo": 183
+        },
+        {
+          "name": "Cosmetic Peach",
+          "dmxFrom": 184,
+          "dmxTo": 185
+        },
+        {
+          "name": "Cosmetic Silver Rose",
+          "dmxFrom": 186,
+          "dmxTo": 186
+        },
+        {
+          "name": "Cosmetic Rouge",
+          "dmxFrom": 187,
+          "dmxTo": 187
+        },
+        {
+          "name": "Cosmetic Highlight",
+          "dmxFrom": 188,
+          "dmxTo": 188
+        },
+        {
+          "name": "Cosmetic Silver Moss",
+          "dmxFrom": 189,
+          "dmxTo": 190
+        },
+        {
+          "name": "Cosmetic Aqua Blue",
+          "dmxFrom": 191,
+          "dmxTo": 191
+        },
+        {
+          "name": "Flesh Pink",
+          "dmxFrom": 192,
+          "dmxTo": 193
+        },
+        {
+          "name": "Surprise Pink",
+          "dmxFrom": 194,
+          "dmxTo": 194
+        },
+        {
+          "name": "Zenith Blue",
+          "dmxFrom": 195,
+          "dmxTo": 195
+        },
+        {
+          "name": "True Blue",
+          "dmxFrom": 196,
+          "dmxTo": 196
+        },
+        {
+          "name": "Alice Blue",
+          "dmxFrom": 197,
+          "dmxTo": 197
+        },
+        {
+          "name": "Palace Blue",
+          "dmxFrom": 198,
+          "dmxTo": 198
+        },
+        {
+          "name": "Regal Blue",
+          "dmxFrom": 199,
+          "dmxTo": 199
+        },
+        {
+          "name": "Double CT Blue",
+          "dmxFrom": 200,
+          "dmxTo": 200
+        },
+        {
+          "name": "Full CT Blue",
+          "dmxFrom": 201,
+          "dmxTo": 201
+        },
+        {
+          "name": "1/2 CT Blue",
+          "dmxFrom": 202,
+          "dmxTo": 202
+        },
+        {
+          "name": "1/4 CT Blue",
+          "dmxFrom": 203,
+          "dmxTo": 203
+        },
+        {
+          "name": "Full CT Orange",
+          "dmxFrom": 204,
+          "dmxTo": 204
+        },
+        {
+          "name": "1/2 CT Orange",
+          "dmxFrom": 205,
+          "dmxTo": 205
+        },
+        {
+          "name": "1/4 CT Orange",
+          "dmxFrom": 206,
+          "dmxTo": 206
+        },
+        {
+          "name": "Full CT Orange +",
+          "dmxFrom": 207,
+          "dmxTo": 207
+        },
+        {
+          "name": "Full CT Orange +",
+          "dmxFrom": 208,
+          "dmxTo": 208
+        },
+        {
+          "name": "0.3 Neutral Density",
+          "dmxFrom": 209,
+          "dmxTo": 209
+        },
+        {
+          "name": "0.6 Neutral Density",
+          "dmxFrom": 210,
+          "dmxTo": 210
+        },
+        {
+          "name": "0.9 Neutral Density",
+          "dmxFrom": 211,
+          "dmxTo": 211
+        },
+        {
+          "name": "LCT Yellow",
+          "dmxFrom": 212,
+          "dmxTo": 212
+        },
+        {
+          "name": "White Flame Green",
+          "dmxFrom": 213,
+          "dmxTo": 215
+        },
+        {
+          "name": "White Diffusion",
+          "dmxFrom": 216,
+          "dmxTo": 216
+        },
+        {
+          "name": "Blue Diffusion",
+          "dmxFrom": 217,
+          "dmxTo": 217
+        },
+        {
+          "name": "1/8 CT Blue",
+          "dmxFrom": 218,
+          "dmxTo": 218
+        },
+        {
+          "name": "LEE Fluorescent Green",
+          "dmxFrom": 219,
+          "dmxTo": 219
+        },
+        {
+          "name": "White Frost",
+          "dmxFrom": 220,
+          "dmxTo": 220
+        },
+        {
+          "name": "Blue Frost",
+          "dmxFrom": 221,
+          "dmxTo": 222
+        },
+        {
+          "name": "1/8 CT Orange",
+          "dmxFrom": 223,
+          "dmxTo": 223
+        },
+        {
+          "name": "Daylight Blue Frost",
+          "dmxFrom": 224,
+          "dmxTo": 224
+        },
+        {
+          "name": "LEE N.D. Frost",
+          "dmxFrom": 225,
+          "dmxTo": 225
+        },
+        {
+          "name": "LEE U.V.",
+          "dmxFrom": 226,
+          "dmxTo": 227
+        },
+        {
+          "name": "Brushed Silk",
+          "dmxFrom": 228,
+          "dmxTo": 228
+        },
+        {
+          "name": "1/4 Tough Spun",
+          "dmxFrom": 229,
+          "dmxTo": 229
+        },
+        {
+          "name": "Super Correction",
+          "dmxFrom": 230,
+          "dmxTo": 231
+        },
+        {
+          "name": "Super White Flame Green",
+          "dmxFrom": 232,
+          "dmxTo": 235
+        },
+        {
+          "name": "H.M.I (To Tungsten)",
+          "dmxFrom": 236,
+          "dmxTo": 236
+        },
+        {
+          "name": "C.I.D. (To Tungsten)",
+          "dmxFrom": 237,
+          "dmxTo": 237
+        },
+        {
+          "name": "C.S.I. (To Tungsten)",
+          "dmxFrom": 238,
+          "dmxTo": 238
+        },
+        {
+          "name": "Polariser",
+          "dmxFrom": 239,
+          "dmxTo": 240
+        },
+        {
+          "name": "LEE Fluorescent 5700 K",
+          "dmxFrom": 241,
+          "dmxTo": 241
+        },
+        {
+          "name": "LEE Fluorescent 4300 K",
+          "dmxFrom": 242,
+          "dmxTo": 242
+        },
+        {
+          "name": "LEE Fluorescent 3600 K",
+          "dmxFrom": 243,
+          "dmxTo": 243
+        },
+        {
+          "name": "LEE Plus Green",
+          "dmxFrom": 244,
+          "dmxTo": 244
+        },
+        {
+          "name": "1/2 Plus Green",
+          "dmxFrom": 245,
+          "dmxTo": 245
+        },
+        {
+          "name": "1/4 Plus Green",
+          "dmxFrom": 246,
+          "dmxTo": 246
+        },
+        {
+          "name": "LEE Minus Green",
+          "dmxFrom": 247,
+          "dmxTo": 247
+        },
+        {
+          "name": "1/2 Minus Green",
+          "dmxFrom": 248,
+          "dmxTo": 248
+        },
+        {
+          "name": "1/4 Minus Green",
+          "dmxFrom": 249,
+          "dmxTo": 249
+        },
+        {
+          "name": "1/2 White Diffusion",
+          "dmxFrom": 250,
+          "dmxTo": 250
+        },
+        {
+          "name": "1/4 White Diffusion",
+          "dmxFrom": 251,
+          "dmxTo": 251
+        },
+        {
+          "name": "1/8 White Diffusion",
+          "dmxFrom": 252,
+          "dmxTo": 252
+        },
+        {
+          "name": "Hampshire Frost",
+          "dmxFrom": 253,
+          "dmxTo": 253
+        },
+        {
+          "name": "New Hampshire Frost",
+          "dmxFrom": 254,
+          "dmxTo": 254
+        },
+        {
+          "name": "Hollywood Frost",
+          "dmxFrom": 255,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 13
+      },
+      "settings": [
+        {
+          "name": "No effect",
+          "dmxFrom": 0,
+          "dmxTo": 1
+        },
+        {
+          "name": "Rose Pink",
+          "dmxFrom": 2,
+          "dmxTo": 2
+        },
+        {
+          "name": "Lavender Tint",
+          "dmxFrom": 3,
+          "dmxTo": 3
+        },
+        {
+          "name": "Medium Bastard Amber",
+          "dmxFrom": 4,
+          "dmxTo": 6
+        },
+        {
+          "name": "Pale Yellow",
+          "dmxFrom": 7,
+          "dmxTo": 7
+        },
+        {
+          "name": "Dark Salmon",
+          "dmxFrom": 8,
+          "dmxTo": 8
+        },
+        {
+          "name": "Pale Amber Gold",
+          "dmxFrom": 9,
+          "dmxTo": 9
+        },
+        {
+          "name": "Medium Yellow",
+          "dmxFrom": 10,
+          "dmxTo": 12
+        },
+        {
+          "name": "Straw Tint",
+          "dmxFrom": 13,
+          "dmxTo": 14
+        },
+        {
+          "name": "Deep Straw",
+          "dmxFrom": 15,
+          "dmxTo": 16
+        },
+        {
+          "name": "Surprise Peach",
+          "dmxFrom": 17,
+          "dmxTo": 18
+        },
+        {
+          "name": "Fire",
+          "dmxFrom": 19,
+          "dmxTo": 19
+        },
+        {
+          "name": "Medium Amber",
+          "dmxFrom": 20,
+          "dmxTo": 20
+        },
+        {
+          "name": "Gold Amber",
+          "dmxFrom": 21,
+          "dmxTo": 21
+        },
+        {
+          "name": "Dark Amber",
+          "dmxFrom": 22,
+          "dmxTo": 23,
+          "color": {
+            "hue": 0.12483660130718954,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Scarlet",
+          "dmxFrom": 24,
+          "dmxTo": 24
+        },
+        {
+          "name": "Sunset Red",
+          "dmxFrom": 25,
+          "dmxTo": 25
+        },
+        {
+          "name": "Bright Red",
+          "dmxFrom": 26,
+          "dmxTo": 26
+        },
+        {
+          "name": "Medium Red",
+          "dmxFrom": 27,
+          "dmxTo": 28
+        },
+        {
+          "name": "Plasa Red",
+          "dmxFrom": 29,
+          "dmxTo": 34
+        },
+        {
+          "name": "Light Pink",
+          "dmxFrom": 35,
+          "dmxTo": 35
+        },
+        {
+          "name": "Medium Pink",
+          "dmxFrom": 36,
+          "dmxTo": 45
+        },
+        {
+          "name": "Dark Magenta",
+          "dmxFrom": 46,
+          "dmxTo": 47,
+          "color": {
+            "hue": 0.8333333333333334,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Rose Purple",
+          "dmxFrom": 48,
+          "dmxTo": 48
+        },
+        {
+          "name": "Medium Purple",
+          "dmxFrom": 49,
+          "dmxTo": 51
+        },
+        {
+          "name": "Light Lavender",
+          "dmxFrom": 52,
+          "dmxTo": 52
+        },
+        {
+          "name": "Paler Lavender",
+          "dmxFrom": 53,
+          "dmxTo": 57
+        },
+        {
+          "name": "Lavender",
+          "dmxFrom": 58,
+          "dmxTo": 60
+        },
+        {
+          "name": "Mist Blue",
+          "dmxFrom": 61,
+          "dmxTo": 62
+        },
+        {
+          "name": "Pale Blue",
+          "dmxFrom": 63,
+          "dmxTo": 67
+        },
+        {
+          "name": "Sky Blue",
+          "dmxFrom": 68,
+          "dmxTo": 70,
+          "color": {
+            "hue": 0.5826771653543307,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Tokyo Blue",
+          "dmxFrom": 71,
+          "dmxTo": 74
+        },
+        {
+          "name": "Evening Blue",
+          "dmxFrom": 75,
+          "dmxTo": 78
+        },
+        {
+          "name": "Just Blue",
+          "dmxFrom": 79,
+          "dmxTo": 84
+        },
+        {
+          "name": "Deeper Blue",
+          "dmxFrom": 85,
+          "dmxTo": 87
+        },
+        {
+          "name": "Lime Green",
+          "dmxFrom": 88,
+          "dmxTo": 88,
+          "color": {
+            "hue": 0.2496732026143791,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Moss Green",
+          "dmxFrom": 89,
+          "dmxTo": 89
+        },
+        {
+          "name": "Dark Yellow Green",
+          "dmxFrom": 90,
+          "dmxTo": 99
+        },
+        {
+          "name": "Spring Yellow",
+          "dmxFrom": 100,
+          "dmxTo": 100
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 101,
+          "dmxTo": 101,
+          "color": {
+            "hue": 0.16666666666666666,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Light Amber",
+          "dmxFrom": 102,
+          "dmxTo": 102
+        },
+        {
+          "name": "Straw",
+          "dmxFrom": 103,
+          "dmxTo": 103
+        },
+        {
+          "name": "Deep Amber",
+          "dmxFrom": 104,
+          "dmxTo": 104,
+          "color": {
+            "hue": 0.12483660130718954,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Orange",
+          "dmxFrom": 105,
+          "dmxTo": 105,
+          "color": {
+            "hue": 0.08366013071895424,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Primary Red",
+          "dmxFrom": 106,
+          "dmxTo": 106,
+          "color": {
+            "hue": 0,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Light Rose",
+          "dmxFrom": 107,
+          "dmxTo": 107
+        },
+        {
+          "name": "English Rose",
+          "dmxFrom": 108,
+          "dmxTo": 108
+        },
+        {
+          "name": "Light Salmon",
+          "dmxFrom": 109,
+          "dmxTo": 109
+        },
+        {
+          "name": "Middle Rose",
+          "dmxFrom": 110,
+          "dmxTo": 110
+        },
+        {
+          "name": "Dark Pink",
+          "dmxFrom": 111,
+          "dmxTo": 112,
+          "color": {
+            "hue": 0.916010498687664,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Magenta",
+          "dmxFrom": 113,
+          "dmxTo": 114,
+          "color": {
+            "hue": 0.8333333333333334,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Peacock Blue",
+          "dmxFrom": 115,
+          "dmxTo": 115
+        },
+        {
+          "name": "Medium Blue-Green",
+          "dmxFrom": 116,
+          "dmxTo": 116
+        },
+        {
+          "name": "Steel Blue",
+          "dmxFrom": 117,
+          "dmxTo": 117
+        },
+        {
+          "name": "Light Blue",
+          "dmxFrom": 118,
+          "dmxTo": 118,
+          "color": {
+            "hue": 0.5826771653543307,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Dark Blue",
+          "dmxFrom": 119,
+          "dmxTo": 119,
+          "color": {
+            "hue": 0.6666666666666666,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Deep Blue",
+          "dmxFrom": 120,
+          "dmxTo": 120,
+          "color": {
+            "hue": 0.6666666666666666,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "LEE Green",
+          "dmxFrom": 121,
+          "dmxTo": 121
+        },
+        {
+          "name": "Fern Green",
+          "dmxFrom": 122,
+          "dmxTo": 123
+        },
+        {
+          "name": "Dark Green",
+          "dmxFrom": 124,
+          "dmxTo": 125,
+          "color": {
+            "hue": 0.3333333333333333,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Mauve",
+          "dmxFrom": 126,
+          "dmxTo": 126
+        },
+        {
+          "name": "Smokey Pink",
+          "dmxFrom": 127,
+          "dmxTo": 127
+        },
+        {
+          "name": "Bright Pink",
+          "dmxFrom": 128,
+          "dmxTo": 128
+        },
+        {
+          "name": "Heavy Frost",
+          "dmxFrom": 129,
+          "dmxTo": 129
+        },
+        {
+          "name": "Clear",
+          "dmxFrom": 130,
+          "dmxTo": 130,
+          "color": {
+            "hue": 0,
+            "saturation": 0
+          }
+        },
+        {
+          "name": "Marine Blue",
+          "dmxFrom": 131,
+          "dmxTo": 131
+        },
+        {
+          "name": "Medium Blue",
+          "dmxFrom": 132,
+          "dmxTo": 133
+        },
+        {
+          "name": "Golden Amber",
+          "dmxFrom": 134,
+          "dmxTo": 134
+        },
+        {
+          "name": "Deep Golden Amber",
+          "dmxFrom": 135,
+          "dmxTo": 135
+        },
+        {
+          "name": "Pale Lavender",
+          "dmxFrom": 136,
+          "dmxTo": 136
+        },
+        {
+          "name": "Special Lavender",
+          "dmxFrom": 137,
+          "dmxTo": 137
+        },
+        {
+          "name": "Pale Green",
+          "dmxFrom": 138,
+          "dmxTo": 138
+        },
+        {
+          "name": "Primary Green",
+          "dmxFrom": 139,
+          "dmxTo": 139,
+          "color": {
+            "hue": 0.3333333333333333,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Summer Blue",
+          "dmxFrom": 140,
+          "dmxTo": 140
+        },
+        {
+          "name": "Bright Blue",
+          "dmxFrom": 141,
+          "dmxTo": 141,
+          "color": {
+            "hue": 0.5826771653543307,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Pale Violet",
+          "dmxFrom": 142,
+          "dmxTo": 142
+        },
+        {
+          "name": "Pale Navy Blue",
+          "dmxFrom": 143,
+          "dmxTo": 143
+        },
+        {
+          "name": "No Colour Blue",
+          "dmxFrom": 144,
+          "dmxTo": 146
+        },
+        {
+          "name": "Apricot",
+          "dmxFrom": 147,
+          "dmxTo": 147
+        },
+        {
+          "name": "Bright Rose",
+          "dmxFrom": 148,
+          "dmxTo": 150
+        },
+        {
+          "name": "Gold Tint",
+          "dmxFrom": 151,
+          "dmxTo": 151
+        },
+        {
+          "name": "Pale Gold",
+          "dmxFrom": 152,
+          "dmxTo": 152
+        },
+        {
+          "name": "Pale Salmon",
+          "dmxFrom": 153,
+          "dmxTo": 153
+        },
+        {
+          "name": "Pale Rose",
+          "dmxFrom": 154,
+          "dmxTo": 155
+        },
+        {
+          "name": "Chocolate",
+          "dmxFrom": 156,
+          "dmxTo": 156
+        },
+        {
+          "name": "Pink",
+          "dmxFrom": 157,
+          "dmxTo": 157,
+          "color": {
+            "hue": 0.916010498687664,
+            "saturation": 0.4980392156862745
+          }
+        },
+        {
+          "name": "Deep Orange",
+          "dmxFrom": 158,
+          "dmxTo": 158,
+          "color": {
+            "hue": 0.08366013071895424,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "No Colour Straw",
+          "dmxFrom": 159,
+          "dmxTo": 160
+        },
+        {
+          "name": "Slate Blue",
+          "dmxFrom": 161,
+          "dmxTo": 161
+        },
+        {
+          "name": "Bastard Amber",
+          "dmxFrom": 162,
+          "dmxTo": 163
+        },
+        {
+          "name": "Flame Red",
+          "dmxFrom": 164,
+          "dmxTo": 164
+        },
+        {
+          "name": "Daylight Blue",
+          "dmxFrom": 165,
+          "dmxTo": 168
+        },
+        {
+          "name": "Lilac Tint",
+          "dmxFrom": 169,
+          "dmxTo": 169
+        },
+        {
+          "name": "Deep Lavender",
+          "dmxFrom": 170,
+          "dmxTo": 171
+        },
+        {
+          "name": "Lagoon Blue",
+          "dmxFrom": 172,
+          "dmxTo": 173
+        },
+        {
+          "name": "Dark Steel Blue",
+          "dmxFrom": 174,
+          "dmxTo": 175
+        },
+        {
+          "name": "Loving Amber",
+          "dmxFrom": 176,
+          "dmxTo": 178
+        },
+        {
+          "name": "Chrome Orange",
+          "dmxFrom": 179,
+          "dmxTo": 179
+        },
+        {
+          "name": "Dark Lavender",
+          "dmxFrom": 180,
+          "dmxTo": 180
+        },
+        {
+          "name": "Congo Blue",
+          "dmxFrom": 181,
+          "dmxTo": 181
+        },
+        {
+          "name": "Light Red",
+          "dmxFrom": 182,
+          "dmxTo": 182
+        },
+        {
+          "name": "Moonlight Blue",
+          "dmxFrom": 183,
+          "dmxTo": 183
+        },
+        {
+          "name": "Cosmetic Peach",
+          "dmxFrom": 184,
+          "dmxTo": 185
+        },
+        {
+          "name": "Cosmetic Silver Rose",
+          "dmxFrom": 186,
+          "dmxTo": 186
+        },
+        {
+          "name": "Cosmetic Rouge",
+          "dmxFrom": 187,
+          "dmxTo": 187
+        },
+        {
+          "name": "Cosmetic Highlight",
+          "dmxFrom": 188,
+          "dmxTo": 188
+        },
+        {
+          "name": "Cosmetic Silver Moss",
+          "dmxFrom": 189,
+          "dmxTo": 190
+        },
+        {
+          "name": "Cosmetic Aqua Blue",
+          "dmxFrom": 191,
+          "dmxTo": 191
+        },
+        {
+          "name": "Flesh Pink",
+          "dmxFrom": 192,
+          "dmxTo": 193
+        },
+        {
+          "name": "Surprise Pink",
+          "dmxFrom": 194,
+          "dmxTo": 194
+        },
+        {
+          "name": "Zenith Blue",
+          "dmxFrom": 195,
+          "dmxTo": 195
+        },
+        {
+          "name": "True Blue",
+          "dmxFrom": 196,
+          "dmxTo": 196
+        },
+        {
+          "name": "Alice Blue",
+          "dmxFrom": 197,
+          "dmxTo": 197
+        },
+        {
+          "name": "Palace Blue",
+          "dmxFrom": 198,
+          "dmxTo": 198
+        },
+        {
+          "name": "Regal Blue",
+          "dmxFrom": 199,
+          "dmxTo": 199
+        },
+        {
+          "name": "Double CT Blue",
+          "dmxFrom": 200,
+          "dmxTo": 200
+        },
+        {
+          "name": "Full CT Blue",
+          "dmxFrom": 201,
+          "dmxTo": 201
+        },
+        {
+          "name": "1/2 CT Blue",
+          "dmxFrom": 202,
+          "dmxTo": 202
+        },
+        {
+          "name": "1/4 CT Blue",
+          "dmxFrom": 203,
+          "dmxTo": 203
+        },
+        {
+          "name": "Full CT Orange",
+          "dmxFrom": 204,
+          "dmxTo": 204
+        },
+        {
+          "name": "1/2 CT Orange",
+          "dmxFrom": 205,
+          "dmxTo": 205
+        },
+        {
+          "name": "1/4 CT Orange",
+          "dmxFrom": 206,
+          "dmxTo": 206
+        },
+        {
+          "name": "Full CT Orange +",
+          "dmxFrom": 207,
+          "dmxTo": 207
+        },
+        {
+          "name": "Full CT Orange +",
+          "dmxFrom": 208,
+          "dmxTo": 208
+        },
+        {
+          "name": "0.3 Neutral Density",
+          "dmxFrom": 209,
+          "dmxTo": 209
+        },
+        {
+          "name": "0.6 Neutral Density",
+          "dmxFrom": 210,
+          "dmxTo": 210
+        },
+        {
+          "name": "0.9 Neutral Density",
+          "dmxFrom": 211,
+          "dmxTo": 211
+        },
+        {
+          "name": "LCT Yellow",
+          "dmxFrom": 212,
+          "dmxTo": 212
+        },
+        {
+          "name": "White Flame Green",
+          "dmxFrom": 213,
+          "dmxTo": 215
+        },
+        {
+          "name": "White Diffusion",
+          "dmxFrom": 216,
+          "dmxTo": 216
+        },
+        {
+          "name": "Blue Diffusion",
+          "dmxFrom": 217,
+          "dmxTo": 217
+        },
+        {
+          "name": "1/8 CT Blue",
+          "dmxFrom": 218,
+          "dmxTo": 218
+        },
+        {
+          "name": "LEE Fluorescent Green",
+          "dmxFrom": 219,
+          "dmxTo": 219
+        },
+        {
+          "name": "White Frost",
+          "dmxFrom": 220,
+          "dmxTo": 220
+        },
+        {
+          "name": "Blue Frost",
+          "dmxFrom": 221,
+          "dmxTo": 222
+        },
+        {
+          "name": "1/8 CT Orange",
+          "dmxFrom": 223,
+          "dmxTo": 223
+        },
+        {
+          "name": "Daylight Blue Frost",
+          "dmxFrom": 224,
+          "dmxTo": 224
+        },
+        {
+          "name": "LEE N.D. Frost",
+          "dmxFrom": 225,
+          "dmxTo": 225
+        },
+        {
+          "name": "LEE U.V.",
+          "dmxFrom": 226,
+          "dmxTo": 227
+        },
+        {
+          "name": "Brushed Silk",
+          "dmxFrom": 228,
+          "dmxTo": 228
+        },
+        {
+          "name": "1/4 Tough Spun",
+          "dmxFrom": 229,
+          "dmxTo": 229
+        },
+        {
+          "name": "Super Correction",
+          "dmxFrom": 230,
+          "dmxTo": 231
+        },
+        {
+          "name": "Super White Flame Green",
+          "dmxFrom": 232,
+          "dmxTo": 235
+        },
+        {
+          "name": "H.M.I (To Tungsten)",
+          "dmxFrom": 236,
+          "dmxTo": 236
+        },
+        {
+          "name": "C.I.D. (To Tungsten)",
+          "dmxFrom": 237,
+          "dmxTo": 237
+        },
+        {
+          "name": "C.S.I. (To Tungsten)",
+          "dmxFrom": 238,
+          "dmxTo": 238
+        },
+        {
+          "name": "Polariser",
+          "dmxFrom": 239,
+          "dmxTo": 240
+        },
+        {
+          "name": "LEE Fluorescent 5700 K",
+          "dmxFrom": 241,
+          "dmxTo": 241
+        },
+        {
+          "name": "LEE Fluorescent 4300 K",
+          "dmxFrom": 242,
+          "dmxTo": 242
+        },
+        {
+          "name": "LEE Fluorescent 3600 K",
+          "dmxFrom": 243,
+          "dmxTo": 243
+        },
+        {
+          "name": "LEE Plus Green",
+          "dmxFrom": 244,
+          "dmxTo": 244
+        },
+        {
+          "name": "1/2 Plus Green",
+          "dmxFrom": 245,
+          "dmxTo": 245
+        },
+        {
+          "name": "1/4 Plus Green",
+          "dmxFrom": 246,
+          "dmxTo": 246
+        },
+        {
+          "name": "LEE Minus Green",
+          "dmxFrom": 247,
+          "dmxTo": 247
+        },
+        {
+          "name": "1/2 Minus Green",
+          "dmxFrom": 248,
+          "dmxTo": 248
+        },
+        {
+          "name": "1/4 Minus Green",
+          "dmxFrom": 249,
+          "dmxTo": 249
+        },
+        {
+          "name": "1/2 White Diffusion",
+          "dmxFrom": 250,
+          "dmxTo": 250
+        },
+        {
+          "name": "1/4 White Diffusion",
+          "dmxFrom": 251,
+          "dmxTo": 251
+        },
+        {
+          "name": "1/8 White Diffusion",
+          "dmxFrom": 252,
+          "dmxTo": 252
+        },
+        {
+          "name": "Hampshire Frost",
+          "dmxFrom": 253,
+          "dmxTo": 253
+        },
+        {
+          "name": "New Hampshire Frost",
+          "dmxFrom": 254,
+          "dmxTo": 254
+        },
+        {
+          "name": "Hollywood Frost",
+          "dmxFrom": 255,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 7,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 7,
+          "dmxTo": 255
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 3
+        }
+      ]
+    }
+  ]
+}

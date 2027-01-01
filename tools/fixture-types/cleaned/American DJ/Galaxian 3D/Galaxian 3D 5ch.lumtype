@@ -1,0 +1,165 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "American DJ",
+  "parts": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "name": "Red",
+      "offset": {
+        "x": -0.0605,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "parts": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "name": "Green",
+      "offset": {
+        "x": 0.0605,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "parts": []
+    }
+  ],
+  "defaults": [
+    0,
+    0,
+    190,
+    190,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "partId": "00000000-0000-0000-0000-000000000001",
+      "kind": "custom",
+      "name": "Laser",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Off",
+          "dmxFrom": 0,
+          "dmxTo": 7
+        },
+        {
+          "name": "On",
+          "dmxFrom": 8,
+          "dmxTo": 15
+        },
+        {
+          "name": "Strobe",
+          "dmxFrom": 16,
+          "dmxTo": 239
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "partId": "00000000-0000-0000-0000-000000000001",
+      "kind": "custom",
+      "name": "Rotation",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Counterclockwise",
+          "dmxFrom": 128,
+          "dmxTo": 189
+        },
+        {
+          "name": "Stop",
+          "dmxFrom": 190,
+          "dmxTo": 193
+        },
+        {
+          "name": "Clockwise",
+          "dmxFrom": 194,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "partId": "00000000-0000-0000-0000-000000000002",
+      "kind": "custom",
+      "name": "Laser",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Off",
+          "dmxFrom": 0,
+          "dmxTo": 7
+        },
+        {
+          "name": "On",
+          "dmxFrom": 8,
+          "dmxTo": 15
+        },
+        {
+          "name": "Strobe",
+          "dmxFrom": 16,
+          "dmxTo": 239
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "partId": "00000000-0000-0000-0000-000000000002",
+      "kind": "custom",
+      "name": "Rotation",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Counterclockwise",
+          "dmxFrom": 128,
+          "dmxTo": 189
+        },
+        {
+          "name": "Stop",
+          "dmxFrom": 190,
+          "dmxTo": 193
+        },
+        {
+          "name": "Clockwise",
+          "dmxFrom": 194,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

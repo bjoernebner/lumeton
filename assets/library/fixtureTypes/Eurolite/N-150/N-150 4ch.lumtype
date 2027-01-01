@@ -1,0 +1,89 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Eurolite",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "fog",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 127
+      },
+      "settings": [
+        {
+          "name": "Select volume on channel 2",
+          "dmxFrom": 14,
+          "dmxTo": 127
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "fog",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "permanent",
+          "dmxFrom": 71,
+          "dmxTo": 75
+        },
+        {
+          "name": "50sec",
+          "dmxFrom": 76,
+          "dmxTo": 100
+        },
+        {
+          "name": "43sec",
+          "dmxFrom": 101,
+          "dmxTo": 125
+        },
+        {
+          "name": "34sec",
+          "dmxFrom": 126,
+          "dmxTo": 150
+        },
+        {
+          "name": "29sec",
+          "dmxFrom": 151,
+          "dmxTo": 175
+        },
+        {
+          "name": "25sec",
+          "dmxFrom": 176,
+          "dmxTo": 200
+        },
+        {
+          "name": "23sec",
+          "dmxFrom": 201,
+          "dmxTo": 225
+        },
+        {
+          "name": "21sec",
+          "dmxFrom": 226,
+          "dmxTo": 245
+        },
+        {
+          "name": "20sec",
+          "dmxFrom": 246,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

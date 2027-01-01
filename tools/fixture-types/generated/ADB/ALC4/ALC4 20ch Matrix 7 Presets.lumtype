@@ -1,0 +1,454 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "ADB",
+  "parts": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "name": "Pixel 1",
+      "offset": {
+        "x": 0.186,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "parts": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "name": "Pixel 2",
+      "offset": {
+        "x": 0.062,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "parts": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "name": "Pixel 3",
+      "offset": {
+        "x": -0.062,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "parts": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "name": "Pixel 4",
+      "offset": {
+        "x": -0.186,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "parts": []
+    }
+  ],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "partId": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "partId": "00000000-0000-0000-0000-000000000001",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "red": {
+          "ch": {
+            "coarse": 3
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "green": {
+          "ch": {
+            "coarse": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "blue": {
+          "ch": {
+            "coarse": 5
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "partId": "00000000-0000-0000-0000-000000000001",
+      "kind": "colorTemperature",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 77,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "2700K",
+          "dmxFrom": 77,
+          "dmxTo": 101
+        },
+        {
+          "name": "3000K",
+          "dmxFrom": 102,
+          "dmxTo": 127
+        },
+        {
+          "name": "3200K",
+          "dmxFrom": 128,
+          "dmxTo": 152
+        },
+        {
+          "name": "4200K",
+          "dmxFrom": 153,
+          "dmxTo": 178
+        },
+        {
+          "name": "5600K",
+          "dmxFrom": 179,
+          "dmxTo": 203
+        },
+        {
+          "name": "6000K",
+          "dmxFrom": 204,
+          "dmxTo": 229
+        },
+        {
+          "name": "6500K",
+          "dmxFrom": 230,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000008",
+      "partId": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 6
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000009",
+      "partId": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "red": {
+          "ch": {
+            "coarse": 8
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "green": {
+          "ch": {
+            "coarse": 9
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "blue": {
+          "ch": {
+            "coarse": 10
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000a",
+      "partId": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorTemperature",
+      "range": {
+        "ch": {
+          "coarse": 7
+        },
+        "dmxFrom": 77,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "2700K",
+          "dmxFrom": 77,
+          "dmxTo": 101
+        },
+        {
+          "name": "3000K",
+          "dmxFrom": 102,
+          "dmxTo": 127
+        },
+        {
+          "name": "3200K",
+          "dmxFrom": 128,
+          "dmxTo": 152
+        },
+        {
+          "name": "4200K",
+          "dmxFrom": 153,
+          "dmxTo": 178
+        },
+        {
+          "name": "5600K",
+          "dmxFrom": 179,
+          "dmxTo": 203
+        },
+        {
+          "name": "6000K",
+          "dmxFrom": 204,
+          "dmxTo": 229
+        },
+        {
+          "name": "6500K",
+          "dmxFrom": 230,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000b",
+      "partId": "00000000-0000-0000-0000-000000000003",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 11
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000c",
+      "partId": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "red": {
+          "ch": {
+            "coarse": 13
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "green": {
+          "ch": {
+            "coarse": 14
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "blue": {
+          "ch": {
+            "coarse": 15
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000d",
+      "partId": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorTemperature",
+      "range": {
+        "ch": {
+          "coarse": 12
+        },
+        "dmxFrom": 77,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "2700K",
+          "dmxFrom": 77,
+          "dmxTo": 101
+        },
+        {
+          "name": "3000K",
+          "dmxFrom": 102,
+          "dmxTo": 127
+        },
+        {
+          "name": "3200K",
+          "dmxFrom": 128,
+          "dmxTo": 152
+        },
+        {
+          "name": "4200K",
+          "dmxFrom": 153,
+          "dmxTo": 178
+        },
+        {
+          "name": "5600K",
+          "dmxFrom": 179,
+          "dmxTo": 203
+        },
+        {
+          "name": "6000K",
+          "dmxFrom": 204,
+          "dmxTo": 229
+        },
+        {
+          "name": "6500K",
+          "dmxFrom": 230,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000e",
+      "partId": "00000000-0000-0000-0000-000000000004",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 16
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000000f",
+      "partId": "00000000-0000-0000-0000-000000000004",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "red": {
+          "ch": {
+            "coarse": 18
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "green": {
+          "ch": {
+            "coarse": 19
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "blue": {
+          "ch": {
+            "coarse": 20
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000010",
+      "partId": "00000000-0000-0000-0000-000000000004",
+      "kind": "colorTemperature",
+      "range": {
+        "ch": {
+          "coarse": 17
+        },
+        "dmxFrom": 77,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "2700K",
+          "dmxFrom": 77,
+          "dmxTo": 101
+        },
+        {
+          "name": "3000K",
+          "dmxFrom": 102,
+          "dmxTo": 127
+        },
+        {
+          "name": "3200K",
+          "dmxFrom": 128,
+          "dmxTo": 152
+        },
+        {
+          "name": "4200K",
+          "dmxFrom": 153,
+          "dmxTo": 178
+        },
+        {
+          "name": "5600K",
+          "dmxFrom": 179,
+          "dmxTo": 203
+        },
+        {
+          "name": "6000K",
+          "dmxFrom": 204,
+          "dmxTo": 229
+        },
+        {
+          "name": "6500K",
+          "dmxFrom": 230,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

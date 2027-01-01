@@ -1,0 +1,139 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Chauvet Professional",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "custom",
+      "name": "Color",
+      "range": {
+        "ch": {
+          "coarse": 5
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "No function",
+          "dmxFrom": 0,
+          "dmxTo": 10
+        },
+        {
+          "name": "White 1",
+          "dmxFrom": 11,
+          "dmxTo": 30
+        },
+        {
+          "name": "White 2",
+          "dmxFrom": 31,
+          "dmxTo": 50
+        },
+        {
+          "name": "White 3",
+          "dmxFrom": 51,
+          "dmxTo": 70
+        },
+        {
+          "name": "White 4",
+          "dmxFrom": 71,
+          "dmxTo": 90
+        },
+        {
+          "name": "White 5",
+          "dmxFrom": 91,
+          "dmxTo": 110
+        },
+        {
+          "name": "White 6",
+          "dmxFrom": 111,
+          "dmxTo": 130
+        },
+        {
+          "name": "White 7",
+          "dmxFrom": 131,
+          "dmxTo": 150
+        },
+        {
+          "name": "White 8",
+          "dmxFrom": 151,
+          "dmxTo": 170
+        },
+        {
+          "name": "White 9",
+          "dmxFrom": 171,
+          "dmxTo": 190
+        },
+        {
+          "name": "White 10",
+          "dmxFrom": 191,
+          "dmxTo": 210
+        },
+        {
+          "name": "White 11",
+          "dmxFrom": 211,
+          "dmxTo": 230
+        },
+        {
+          "name": "White 12",
+          "dmxFrom": 231,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 6
+        },
+        "dmxFrom": 10,
+        "dmxTo": 99
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 10,
+          "dmxTo": 99
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "zoom",
+      "range": {
+        "ch": {
+          "coarse": 7
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Chauvet",
+  "parts": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "name": "Head 1",
+      "offset": {
+        "x": -0.0467,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "parts": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "name": "Head 2",
+      "offset": {
+        "x": 0.0468,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "parts": []
+    }
+  ],
+  "defaults": [
+    128,
+    128,
+    0,
+    0,
+    0,
+    0,
+    5,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -180,
+        "toDeg": 180
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -135,
+        "toDeg": 135
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 3
+      },
+      "settings": [
+        {
+          "name": "White",
+          "dmxFrom": 0,
+          "dmxTo": 15,
+          "color": {
+            "hue": 0,
+            "saturation": 0
+          }
+        },
+        {
+          "name": "Orange",
+          "dmxFrom": 16,
+          "dmxTo": 31,
+          "color": {
+            "hue": 0.05218855,
+            "saturation": 0.8181818
+          }
+        },
+        {
+          "name": "Light Blue",
+          "dmxFrom": 32,
+          "dmxTo": 47,
+          "color": {
+            "hue": 0.5498442,
+            "saturation": 0.4314516
+          }
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 48,
+          "dmxTo": 63,
+          "color": {
+            "hue": 0.990566,
+            "saturation": 0.8071066
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 64,
+          "dmxTo": 79,
+          "color": {
+            "hue": 0.21140939,
+            "saturation": 0.723301
+          }
+        },
+        {
+          "name": "Pink",
+          "dmxFrom": 80,
+          "dmxTo": 95,
+          "color": {
+            "hue": 0.9269406,
+            "saturation": 0.29674795
+          }
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 96,
+          "dmxTo": 111,
+          "color": {
+            "hue": 0.15816994,
+            "saturation": 1
+          }
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 112,
+          "dmxTo": 127,
+          "color": {
+            "hue": 0.5753623,
+            "saturation": 0.8846154
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 5
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [],
+      "partId": "00000000-0000-0000-0000-000000000001"
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 6
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [],
+      "partId": "00000000-0000-0000-0000-000000000002"
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 0,
+        "dmxTo": 63
+      },
+      "settings": [
+        {
+          "name": "Static Circle",
+          "dmxFrom": 0,
+          "dmxTo": 9
+        },
+        {
+          "name": "Small Circle",
+          "dmxFrom": 10,
+          "dmxTo": 15,
+          "image": "c3ff57f8b447045f19a528c270e80c3d60086d02f83aeff688b8867ae65c84b7"
+        },
+        {
+          "name": "Spiral 1",
+          "dmxFrom": 16,
+          "dmxTo": 21,
+          "image": "62f2bc6bd3f27754c7161aba0601d7aec49d89449c202a378d7b7b4106617192"
+        },
+        {
+          "name": "Spiral 2",
+          "dmxFrom": 22,
+          "dmxTo": 27,
+          "image": "036de31999f10a0d88bf514a530ee3f8174d1d1f4e684126e3dbaba8e5ce76cc"
+        },
+        {
+          "name": "Lightning 1",
+          "dmxFrom": 28,
+          "dmxTo": 33,
+          "image": "4f369b8a5809aacac7300d8c5b9f2c47b73ab5f69b0c82c1a4d5b73077c99dc1"
+        },
+        {
+          "name": "Triangle 1",
+          "dmxFrom": 34,
+          "dmxTo": 39,
+          "image": "bb4fe36651ce54db6807426ba2fc44db07cfdbdae155d2d51c58db35467face2"
+        },
+        {
+          "name": "Arrow 1",
+          "dmxFrom": 40,
+          "dmxTo": 45,
+          "image": "bf4d2d0c9143e479b033aa0d851cc44807481a5fd337032f93964087c9abe2c5"
+        },
+        {
+          "name": "Wave 1",
+          "dmxFrom": 46,
+          "dmxTo": 51,
+          "image": "454b4d0263cf55e0a92029121ec3fd334508d6f9fb14de3f19b82f0c154f1195"
+        },
+        {
+          "name": "Fan Wave 1",
+          "dmxFrom": 52,
+          "dmxTo": 57,
+          "image": "a36c77411f042e2b80f2d7d15e1a6135786d3f24a72d2788871c50a9d2d19bc6"
+        },
+        {
+          "name": "Snowflake",
+          "dmxFrom": 58,
+          "dmxTo": 63,
+          "image": "e4d51f933d92e5df7f743fca11ed9301f72073d04c175987ec6f21705994603f"
+        },
+        {
+          "name": "White",
+          "dmxFrom": 118,
+          "dmxTo": 127
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000008",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 7
+        },
+        "dmxFrom": 8,
+        "dmxTo": 76
+      },
+      "settings": [
+        {
+          "name": "Light off",
+          "dmxFrom": 0,
+          "dmxTo": 3,
+          "dark": true
+        },
+        {
+          "name": "Light on",
+          "dmxFrom": 4,
+          "dmxTo": 7
+        },
+        {
+          "name": "Light on",
+          "dmxFrom": 216,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

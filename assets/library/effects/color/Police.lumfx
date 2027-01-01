@@ -1,0 +1,150 @@
+{
+  "formatVersion": 1,
+  "description": "Red and blue switch hard, one half against the other. Quantize splits the line in two, the halves run half a cycle apart.",
+  "type": "color",
+  "nodes": [
+    {
+      "id": "95328268-9d3e-5aba-8f00-4df050f9b822",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "c21dd425-1faa-51e8-97da-2da4ab5963cc",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 1,
+                "denominator": 2
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "ddb4624f-e1a4-52d4-885d-78fe639c5b09",
+      "type": "Place",
+      "place": {
+        "form": "line"
+      }
+    },
+    {
+      "id": "d5ee4fe3-8447-54eb-a2db-9f2ee7733d10",
+      "type": "Quantize",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Left or right half",
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "ddb4624f-e1a4-52d4-885d-78fe639c5b09",
+            "result": "x"
+          }
+        },
+        "steps": {
+          "assign": {
+            "step": 2
+          }
+        }
+      }
+    },
+    {
+      "id": "05a63816-9cf3-5b80-a183-a4b6b08c53ae",
+      "type": "PhaseShift",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "label": "Right half later",
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "95328268-9d3e-5aba-8f00-4df050f9b822",
+            "result": "phase"
+          }
+        },
+        "shift": {
+          "wire": {
+            "node": "d5ee4fe3-8447-54eb-a2db-9f2ee7733d10",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "b1fd7cb9-b736-5078-8bc4-45f72b6f9ade",
+      "type": "Square",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "pins": {
+        "duty": {
+          "assign": {
+            "percent": 0.5
+          }
+        },
+        "phase": {
+          "wire": {
+            "node": "05a63816-9cf3-5b80-a183-a4b6b08c53ae",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "468f1e5d-dccf-5dbf-8e23-43441c6d3d00",
+      "type": "ColorMix",
+      "position": {
+        "x": 760.0,
+        "y": 40.0
+      },
+      "label": "Blue, then red",
+      "pins": {
+        "aHue": {
+          "assign": {
+            "percent": 0.6666667
+          }
+        },
+        "aSaturation": {
+          "assign": {
+            "percent": 1.0
+          }
+        },
+        "amount": {
+          "wire": {
+            "node": "b1fd7cb9-b736-5078-8bc4-45f72b6f9ade",
+            "result": "out"
+          }
+        },
+        "bHue": {
+          "assign": {
+            "percent": 0.0
+          }
+        },
+        "bSaturation": {
+          "assign": {
+            "percent": 1.0
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "hue": {
+      "wire": {
+        "node": "468f1e5d-dccf-5dbf-8e23-43441c6d3d00",
+        "result": "hue"
+      }
+    },
+    "saturation": {
+      "wire": {
+        "node": "468f1e5d-dccf-5dbf-8e23-43441c6d3d00",
+        "result": "saturation"
+      }
+    }
+  }
+}

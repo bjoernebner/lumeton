@@ -1,0 +1,84 @@
+[package]
+name = "lumeton-host"
+edition = "2024"
+publish = false
+
+[[bin]]
+name = "lumeton"
+path = "src/main.rs"
+
+[dependencies]
+# The audio callback takes the decoded file with an atomic load instead of a lock.
+arc-swap = "1"
+# Real-time priority without root: RealtimeKit on Linux, MMCSS on Windows, Mach on macOS.
+audio_thread_priority = "0.38"
+# Audio output for ALSA, WASAPI and CoreAudio that tells when a written frame is heard. Leave its `realtime`
+# features off: `realtime-dbus` would change the real-time budget of the process on Linux, and
+# `realtime` brings a second `audio_thread_priority` (0.35) whose C symbols collide with ours when
+# linking for Windows.
+cpal = "0.18"
+# Parses the HTTP request each connection opens with. tungstenite uses it too.
+httparse = "1"
+# The addresses of every network interface, for the Art-Net polls.
+if-addrs = "0.16"
+# The time of day in host.log, in the zone of this computer.
+jiff = { version = "1", default-features = false, features = ["std", "tz-system", "tzdb-zoneinfo"] }
+# The driver of the IMG Stageline DMX-1USB: pure Rust over nusb, no libusb.
+img-dmx1usb = { git = "https://github.com/bjoernebner/img-dmx1usb", tag = "v0.1.0" }
+lumeton-engine = { path = "../engine" }
+# MIDI input for ALSA, WinMM and CoreMIDI, with a virtual input except on Windows.
+midir = "0.11"
+# Ableton Link, the C++ library of Ableton with its bindings: the beat of DJ software in the network.
+rusty_link = "0.4.9"
+# The serial ports of the Enttec interfaces, with USB ids, serial numbers and the break that starts
+# a DMX frame.
+serialport = { version = "4.10", default-features = false }
+# Decodes WAV and MP3 without the codecs of the system.
+symphonia = { version = "0.5", default-features = false, features = ["wav", "pcm", "mp3"] }
+# Shares the port of Link with the other programs on this computer, which the standard library cannot.
+socket2 = "0.6"
+thiserror = "2"
+# Hands frames to the output threads without a lock or an allocation.
+triple_buffer = "9"
+# WebSocket without an async runtime.
+tungstenite = "0.26"
+uuid = { version = "1", features = ["v4"] }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+# The name of an ALSA MIDI port; midir only gives `client:port 20:0`. Keep the version that cpal and
+# midir use, so ALSA is linked once.
+alsa = "0.11"
+# Asks the desktop portal for real-time priority in the Flatpak.
+dbus = "0.9"
+# The real-time budget of the process, thread ids, and whether the user may open a serial port.
+rustix = { version = "1", features = ["fs", "process", "thread"] }
+# A flag on SIGXCPU without unsafe code.
+signal-hook = { version = "0.4", default-features = false }
+
+[target.'cfg(windows)'.dependencies]
+# The product text and serial number of USB devices on Windows, where a COM port only has the
+# display name of its driver.
+nusb = "0.2"
+# Assigns the DMX-1USB its driver, for which no safe crate exists. Keep the version of nusb, which
+# brings the crate anyway.
+windows-sys = { version = "0.61", features = [
+    "Win32_Devices_DeviceAndDriverInstallation",
+    "Win32_Devices_Properties",
+    "Win32_Foundation",
+    "Win32_System_Com",
+    "Win32_System_Registry",
+    "Win32_System_SystemInformation",
+    "Win32_System_Threading",
+    "Win32_UI_Shell",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+[build-dependencies]
+# Writes the name into the Windows exe, without its feature for Cargo.toml.
+winresource = { version = "0.1", default-features = false }
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+tempfile = "3"

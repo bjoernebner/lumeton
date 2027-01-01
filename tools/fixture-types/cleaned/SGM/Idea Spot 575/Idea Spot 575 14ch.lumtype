@@ -1,0 +1,273 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "SGM",
+  "parts": [],
+  "defaults": [
+    128,
+    128,
+    0,
+    0,
+    0,
+    47,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -270,
+        "toDeg": 270
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -132.5,
+        "toDeg": 132.5
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 7
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "custom",
+      "name": "Color",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 0,
+        "dmxTo": 127
+      },
+      "settings": [
+        {
+          "name": "Open / white",
+          "dmxFrom": 0,
+          "dmxTo": 13
+        },
+        {
+          "name": "Color 1",
+          "dmxFrom": 14,
+          "dmxTo": 27
+        },
+        {
+          "name": "Color 2",
+          "dmxFrom": 28,
+          "dmxTo": 41
+        },
+        {
+          "name": "Color 3",
+          "dmxFrom": 42,
+          "dmxTo": 55
+        },
+        {
+          "name": "Color 4",
+          "dmxFrom": 56,
+          "dmxTo": 69
+        },
+        {
+          "name": "Color 5",
+          "dmxFrom": 70,
+          "dmxTo": 83
+        },
+        {
+          "name": "Color 6",
+          "dmxFrom": 84,
+          "dmxTo": 97
+        },
+        {
+          "name": "Color 7",
+          "dmxFrom": 98,
+          "dmxTo": 111
+        },
+        {
+          "name": "Color 8",
+          "dmxFrom": 112,
+          "dmxTo": 127
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 5
+        },
+        "dmxFrom": 0,
+        "dmxTo": 69
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 9
+        },
+        {
+          "name": "Rot. Gobo 1",
+          "dmxFrom": 10,
+          "dmxTo": 19,
+          "image": "Rot. Gobo 1"
+        },
+        {
+          "name": "Rot. Gobo 2",
+          "dmxFrom": 20,
+          "dmxTo": 29,
+          "image": "Rot. Gobo 2"
+        },
+        {
+          "name": "Rot. Gobo 3",
+          "dmxFrom": 30,
+          "dmxTo": 39,
+          "image": "Rot. Gobo 3"
+        },
+        {
+          "name": "Rot. Gobo 4",
+          "dmxFrom": 40,
+          "dmxTo": 49,
+          "image": "Rot. Gobo 4"
+        },
+        {
+          "name": "Rot. Gobo 5",
+          "dmxFrom": 50,
+          "dmxTo": 59,
+          "image": "Rot. Gobo 5"
+        },
+        {
+          "name": "Rot. Gobo 6",
+          "dmxFrom": 60,
+          "dmxTo": 69,
+          "image": "Rot. Gobo 6"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 6
+        },
+        "dmxFrom": 64,
+        "dmxTo": 95
+      },
+      "settings": [
+        {
+          "name": "Shutter closed",
+          "dmxFrom": 0,
+          "dmxTo": 31,
+          "dark": true
+        },
+        {
+          "name": "Dimmer control (shutter open)",
+          "dmxFrom": 32,
+          "dmxTo": 63
+        },
+        {
+          "name": "No function (shutter open)",
+          "dmxFrom": 96,
+          "dmxTo": 127
+        },
+        {
+          "name": "No function (shutter open)",
+          "dmxFrom": 160,
+          "dmxTo": 191
+        },
+        {
+          "name": "No function (shutter open)",
+          "dmxFrom": 224,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 10
+        },
+        "dmxFrom": 0,
+        "dmxTo": 111
+      },
+      "settings": [
+        {
+          "name": "Open/Hole",
+          "dmxFrom": 0,
+          "dmxTo": 13
+        },
+        {
+          "name": "Gobo 1",
+          "dmxFrom": 14,
+          "dmxTo": 27,
+          "image": "Gobo 1"
+        },
+        {
+          "name": "Gobo 2",
+          "dmxFrom": 28,
+          "dmxTo": 41,
+          "image": "Gobo 2"
+        },
+        {
+          "name": "Gobo 3",
+          "dmxFrom": 42,
+          "dmxTo": 55,
+          "image": "Gobo 3"
+        },
+        {
+          "name": "Gobo 4",
+          "dmxFrom": 56,
+          "dmxTo": 69,
+          "image": "Gobo 4"
+        },
+        {
+          "name": "Gobo 5",
+          "dmxFrom": 70,
+          "dmxTo": 83,
+          "image": "Gobo 5"
+        },
+        {
+          "name": "Gobo 6",
+          "dmxFrom": 84,
+          "dmxTo": 97,
+          "image": "Gobo 6"
+        },
+        {
+          "name": "Gobo 7",
+          "dmxFrom": 98,
+          "dmxTo": 111,
+          "image": "Gobo 7"
+        }
+      ]
+    }
+  ]
+}

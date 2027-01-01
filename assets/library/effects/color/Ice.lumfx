@@ -1,0 +1,176 @@
+{
+  "formatVersion": 1,
+  "description": "Cyan and light blue with white glints. Twinkle as the place on a Gradient that ends in white.",
+  "type": "color",
+  "nodes": [
+    {
+      "id": "f16f2054-6ad6-51ce-a323-f82a9c5f0715",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "a5c52a1d-e1dc-5bb4-a31f-99f831c2eec9",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 2,
+                "denominator": 1
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "d95c4732-4d0c-516b-be87-65df5c38abdf",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "015d6391-531b-50e2-9c6e-2d645945d736",
+            "name": "Width",
+            "default": {
+              "percent": 0.4
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2fd8f54-e472-5b28-84f6-b56ca448c74f",
+      "type": "Place",
+      "place": {
+        "form": "area"
+      }
+    },
+    {
+      "id": "82d35986-00df-578f-aff2-2153ba6ac689",
+      "type": "Random",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Own time",
+      "seed": 174,
+      "pins": {
+        "x": {
+          "wire": {
+            "node": "a2fd8f54-e472-5b28-84f6-b56ca448c74f",
+            "result": "x"
+          }
+        },
+        "y": {
+          "wire": {
+            "node": "a2fd8f54-e472-5b28-84f6-b56ca448c74f",
+            "result": "y"
+          }
+        }
+      }
+    },
+    {
+      "id": "e5ed87cd-ed61-54e6-a29f-ebd837505680",
+      "type": "PhaseShift",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "f16f2054-6ad6-51ce-a323-f82a9c5f0715",
+            "result": "phase"
+          }
+        },
+        "shift": {
+          "wire": {
+            "node": "82d35986-00df-578f-aff2-2153ba6ac689",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "254b3e96-fb7b-5779-a1fc-33c91d0069df",
+      "type": "Window",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "label": "Glint for Width",
+      "pins": {
+        "center": {
+          "assign": {
+            "percent": 0.5
+          }
+        },
+        "feather": {
+          "assign": {
+            "percent": 0.6
+          }
+        },
+        "pos": {
+          "wire": {
+            "node": "e5ed87cd-ed61-54e6-a29f-ebd837505680",
+            "result": "out"
+          }
+        },
+        "width": {
+          "wire": {
+            "node": "d95c4732-4d0c-516b-be87-65df5c38abdf",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "8bbfc19d-e693-53d7-8d5c-c5f5174a407d",
+      "type": "Gradient",
+      "position": {
+        "x": 760.0,
+        "y": 40.0
+      },
+      "label": "Cyan to white",
+      "stops": [
+        {
+          "position": 0.0,
+          "hue": 0.5277778,
+          "saturation": 1.0
+        },
+        {
+          "position": 0.5,
+          "hue": 0.5694444,
+          "saturation": 0.6
+        },
+        {
+          "position": 1.0,
+          "hue": 0.5694444,
+          "saturation": 0.0
+        }
+      ],
+      "pins": {
+        "position": {
+          "wire": {
+            "node": "254b3e96-fb7b-5779-a1fc-33c91d0069df",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "hue": {
+      "wire": {
+        "node": "8bbfc19d-e693-53d7-8d5c-c5f5174a407d",
+        "result": "hue"
+      }
+    },
+    "saturation": {
+      "wire": {
+        "node": "8bbfc19d-e693-53d7-8d5c-c5f5174a407d",
+        "result": "saturation"
+      }
+    }
+  }
+}

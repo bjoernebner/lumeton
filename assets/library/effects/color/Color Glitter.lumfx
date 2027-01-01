@@ -1,0 +1,133 @@
+{
+  "formatVersion": 1,
+  "description": "Every light glitters in gold, orange and red. Random Step rolls per light, Quantize picks one of the three Gradient stops.",
+  "type": "color",
+  "nodes": [
+    {
+      "id": "ffc83e37-9701-59d1-b3f2-5dbc99a2774a",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "cd9e4ab6-956b-5851-9e78-d92c99abf147",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 1,
+                "denominator": 8
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "8f1c6594-43ac-5abf-85ec-3ef8083e2855",
+      "type": "Place",
+      "place": {
+        "form": "area"
+      }
+    },
+    {
+      "id": "503b868e-2c2b-5026-8e3c-be8466f34e4b",
+      "type": "RandomStep",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Roll per light",
+      "seed": 0,
+      "pins": {
+        "step": {
+          "wire": {
+            "node": "ffc83e37-9701-59d1-b3f2-5dbc99a2774a",
+            "result": "step"
+          }
+        },
+        "x": {
+          "wire": {
+            "node": "8f1c6594-43ac-5abf-85ec-3ef8083e2855",
+            "result": "x"
+          }
+        },
+        "y": {
+          "wire": {
+            "node": "8f1c6594-43ac-5abf-85ec-3ef8083e2855",
+            "result": "y"
+          }
+        }
+      }
+    },
+    {
+      "id": "3a4a27f4-b9ba-5ae2-979d-75348d8dcddb",
+      "type": "Quantize",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "label": "Three colors",
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "503b868e-2c2b-5026-8e3c-be8466f34e4b",
+            "result": "out"
+          }
+        },
+        "steps": {
+          "assign": {
+            "step": 3
+          }
+        }
+      }
+    },
+    {
+      "id": "2009fe3a-e1af-51ab-a355-06db7713b695",
+      "type": "Gradient",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "label": "One stop per color",
+      "stops": [
+        {
+          "position": 0.0,
+          "hue": 0.125,
+          "saturation": 0.9
+        },
+        {
+          "position": 0.3333333,
+          "hue": 0.0694444,
+          "saturation": 1.0
+        },
+        {
+          "position": 0.6666667,
+          "hue": 0.0,
+          "saturation": 1.0
+        }
+      ],
+      "pins": {
+        "position": {
+          "wire": {
+            "node": "3a4a27f4-b9ba-5ae2-979d-75348d8dcddb",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "hue": {
+      "wire": {
+        "node": "2009fe3a-e1af-51ab-a355-06db7713b695",
+        "result": "hue"
+      }
+    },
+    "saturation": {
+      "wire": {
+        "node": "2009fe3a-e1af-51ab-a355-06db7713b695",
+        "result": "saturation"
+      }
+    }
+  }
+}

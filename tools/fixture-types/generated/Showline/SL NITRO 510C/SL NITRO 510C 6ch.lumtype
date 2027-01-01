@@ -1,0 +1,470 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Showline",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 2
+      },
+      "settings": [
+        {
+          "name": "Preset 0 (off)",
+          "dmxFrom": 5,
+          "dmxTo": 6,
+          "dark": true
+        },
+        {
+          "name": "Preset 1",
+          "dmxFrom": 7,
+          "dmxTo": 8
+        },
+        {
+          "name": "Preset 2",
+          "dmxFrom": 9,
+          "dmxTo": 10
+        },
+        {
+          "name": "Preset 3",
+          "dmxFrom": 11,
+          "dmxTo": 12
+        },
+        {
+          "name": "Preset 4",
+          "dmxFrom": 13,
+          "dmxTo": 14
+        },
+        {
+          "name": "Preset 5",
+          "dmxFrom": 15,
+          "dmxTo": 16
+        },
+        {
+          "name": "Preset 6",
+          "dmxFrom": 17,
+          "dmxTo": 18
+        },
+        {
+          "name": "Preset 7",
+          "dmxFrom": 19,
+          "dmxTo": 20
+        },
+        {
+          "name": "Preset 8",
+          "dmxFrom": 21,
+          "dmxTo": 22
+        },
+        {
+          "name": "Preset 9",
+          "dmxFrom": 23,
+          "dmxTo": 24
+        },
+        {
+          "name": "Preset 10",
+          "dmxFrom": 25,
+          "dmxTo": 26
+        },
+        {
+          "name": "Preset 11",
+          "dmxFrom": 27,
+          "dmxTo": 28
+        },
+        {
+          "name": "Preset 12",
+          "dmxFrom": 29,
+          "dmxTo": 30
+        },
+        {
+          "name": "Preset 13",
+          "dmxFrom": 31,
+          "dmxTo": 32
+        },
+        {
+          "name": "Preset 14",
+          "dmxFrom": 33,
+          "dmxTo": 34
+        },
+        {
+          "name": "Preset 15",
+          "dmxFrom": 35,
+          "dmxTo": 36
+        },
+        {
+          "name": "Preset 16",
+          "dmxFrom": 37,
+          "dmxTo": 38
+        },
+        {
+          "name": "Preset 17",
+          "dmxFrom": 39,
+          "dmxTo": 40
+        },
+        {
+          "name": "Preset 18",
+          "dmxFrom": 41,
+          "dmxTo": 42
+        },
+        {
+          "name": "Preset 19",
+          "dmxFrom": 43,
+          "dmxTo": 44
+        },
+        {
+          "name": "Preset 20",
+          "dmxFrom": 45,
+          "dmxTo": 46
+        },
+        {
+          "name": "Preset 21",
+          "dmxFrom": 47,
+          "dmxTo": 48
+        },
+        {
+          "name": "Preset 22",
+          "dmxFrom": 49,
+          "dmxTo": 50
+        },
+        {
+          "name": "Preset 23",
+          "dmxFrom": 51,
+          "dmxTo": 52
+        },
+        {
+          "name": "Preset 24",
+          "dmxFrom": 53,
+          "dmxTo": 54
+        },
+        {
+          "name": "Preset 25",
+          "dmxFrom": 55,
+          "dmxTo": 56
+        },
+        {
+          "name": "Preset 26",
+          "dmxFrom": 57,
+          "dmxTo": 58
+        },
+        {
+          "name": "Preset 27",
+          "dmxFrom": 59,
+          "dmxTo": 60
+        },
+        {
+          "name": "Preset 28",
+          "dmxFrom": 61,
+          "dmxTo": 62
+        },
+        {
+          "name": "Preset 29",
+          "dmxFrom": 63,
+          "dmxTo": 64
+        },
+        {
+          "name": "Preset 30",
+          "dmxFrom": 65,
+          "dmxTo": 66
+        },
+        {
+          "name": "Preset 31",
+          "dmxFrom": 67,
+          "dmxTo": 68
+        },
+        {
+          "name": "CF_0 Color off",
+          "dmxFrom": 69,
+          "dmxTo": 70,
+          "dark": true
+        },
+        {
+          "name": "CF_1 White",
+          "dmxFrom": 71,
+          "dmxTo": 72,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "CF_2 White",
+          "dmxFrom": 73,
+          "dmxTo": 74,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "CF_3 White",
+          "dmxFrom": 75,
+          "dmxTo": 76,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "CF_4 White",
+          "dmxFrom": 77,
+          "dmxTo": 78,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "CF_5 White",
+          "dmxFrom": 79,
+          "dmxTo": 80,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "CF_6 White",
+          "dmxFrom": 81,
+          "dmxTo": 82,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "CF_7 White",
+          "dmxFrom": 83,
+          "dmxTo": 84,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "CF_8 White",
+          "dmxFrom": 85,
+          "dmxTo": 86,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "CF_9 White",
+          "dmxFrom": 87,
+          "dmxTo": 88,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "CF_10 White",
+          "dmxFrom": 89,
+          "dmxTo": 90,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "CF_11 Moroccan Pink",
+          "dmxFrom": 91,
+          "dmxTo": 92
+        },
+        {
+          "name": "CF_12 Pink",
+          "dmxFrom": 93,
+          "dmxTo": 94
+        },
+        {
+          "name": "CF_13 Flesh Pink",
+          "dmxFrom": 95,
+          "dmxTo": 96
+        },
+        {
+          "name": "CF_14 Bright Rose",
+          "dmxFrom": 97,
+          "dmxTo": 98
+        },
+        {
+          "name": "CF_15 Follies Pink",
+          "dmxFrom": 99,
+          "dmxTo": 100
+        },
+        {
+          "name": "CF_16 Fuchsia Pink",
+          "dmxFrom": 101,
+          "dmxTo": 102
+        },
+        {
+          "name": "CF_17 Surprise Pink",
+          "dmxFrom": 103,
+          "dmxTo": 104
+        },
+        {
+          "name": "CF_18 Congo Blue",
+          "dmxFrom": 105,
+          "dmxTo": 106
+        },
+        {
+          "name": "CF_19 Blue",
+          "dmxFrom": 107,
+          "dmxTo": 108
+        },
+        {
+          "name": "CF_20 Virgin Blue",
+          "dmxFrom": 109,
+          "dmxTo": 110
+        },
+        {
+          "name": "CF_21 Midnight Maya",
+          "dmxFrom": 111,
+          "dmxTo": 112
+        },
+        {
+          "name": "CF_22 Double C.T Blue",
+          "dmxFrom": 113,
+          "dmxTo": 114
+        },
+        {
+          "name": "CF_23 Slate Blue",
+          "dmxFrom": 115,
+          "dmxTo": 116
+        },
+        {
+          "name": "CF_24 Regal Blue",
+          "dmxFrom": 117,
+          "dmxTo": 118
+        },
+        {
+          "name": "CF_25 Full C.T Blue",
+          "dmxFrom": 119,
+          "dmxTo": 120
+        },
+        {
+          "name": "CF_26 Steel Blue",
+          "dmxFrom": 121,
+          "dmxTo": 122
+        },
+        {
+          "name": "CF_27 Lighter Blue",
+          "dmxFrom": 123,
+          "dmxTo": 124
+        },
+        {
+          "name": "CF_28 Cyan",
+          "dmxFrom": 125,
+          "dmxTo": 126
+        },
+        {
+          "name": "CF_29 Marine Blue",
+          "dmxFrom": 127,
+          "dmxTo": 128
+        },
+        {
+          "name": "CF_30 Soft Green",
+          "dmxFrom": 129,
+          "dmxTo": 130
+        },
+        {
+          "name": "CF_31 Moss Green",
+          "dmxFrom": 131,
+          "dmxTo": 132
+        },
+        {
+          "name": "CF_32 Green",
+          "dmxFrom": 133,
+          "dmxTo": 134
+        },
+        {
+          "name": "CF_33 Fem Green",
+          "dmxFrom": 135,
+          "dmxTo": 136
+        },
+        {
+          "name": "CF_34 JAS Green",
+          "dmxFrom": 137,
+          "dmxTo": 138
+        },
+        {
+          "name": "CF_35 Pale Green",
+          "dmxFrom": 139,
+          "dmxTo": 140
+        },
+        {
+          "name": "CF_36 Spring Yellow",
+          "dmxFrom": 141,
+          "dmxTo": 142
+        },
+        {
+          "name": "CF_37 Yellow",
+          "dmxFrom": 143,
+          "dmxTo": 144
+        },
+        {
+          "name": "CF_38 Deep Amber",
+          "dmxFrom": 145,
+          "dmxTo": 146
+        },
+        {
+          "name": "CF_39 Chrome Orange",
+          "dmxFrom": 147,
+          "dmxTo": 148
+        },
+        {
+          "name": "CF_40 Orange",
+          "dmxFrom": 149,
+          "dmxTo": 150
+        },
+        {
+          "name": "CF_41 Magenta",
+          "dmxFrom": 151,
+          "dmxTo": 152
+        },
+        {
+          "name": "CF_42 Flame Red",
+          "dmxFrom": 153,
+          "dmxTo": 154
+        },
+        {
+          "name": "CF_43 Purple",
+          "dmxFrom": 155,
+          "dmxTo": 156
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 6,
+        "dmxTo": 255
+      },
+      "settings": []
+    }
+  ]
+}

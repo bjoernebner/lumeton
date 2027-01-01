@@ -1,0 +1,813 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Eurolite",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 1
+      },
+      "settings": [
+        {
+          "name": "Red on",
+          "dmxFrom": 11,
+          "dmxTo": 24,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green on",
+          "dmxFrom": 25,
+          "dmxTo": 38,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue on",
+          "dmxFrom": 39,
+          "dmxTo": 52,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Group 1 white on",
+          "dmxFrom": 53,
+          "dmxTo": 66,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Group 2 white on",
+          "dmxFrom": 67,
+          "dmxTo": 80,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Group 3 white on",
+          "dmxFrom": 81,
+          "dmxTo": 94,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "White on",
+          "dmxFrom": 95,
+          "dmxTo": 108,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Red and green on",
+          "dmxFrom": 109,
+          "dmxTo": 122
+        },
+        {
+          "name": "Red and blue on",
+          "dmxFrom": 123,
+          "dmxTo": 136
+        },
+        {
+          "name": "Green and blue on",
+          "dmxFrom": 137,
+          "dmxTo": 150
+        },
+        {
+          "name": "Red and white on",
+          "dmxFrom": 151,
+          "dmxTo": 164
+        },
+        {
+          "name": "Green and white on",
+          "dmxFrom": 165,
+          "dmxTo": 178
+        },
+        {
+          "name": "Blue and white on",
+          "dmxFrom": 179,
+          "dmxTo": 192
+        },
+        {
+          "name": "Red, green and blue on",
+          "dmxFrom": 193,
+          "dmxTo": 206,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 2
+      },
+      "settings": [
+        {
+          "name": "Red on",
+          "dmxFrom": 11,
+          "dmxTo": 24,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green on",
+          "dmxFrom": 25,
+          "dmxTo": 38,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue on",
+          "dmxFrom": 39,
+          "dmxTo": 52,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Group 1 white on",
+          "dmxFrom": 53,
+          "dmxTo": 66,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Group 2 white on",
+          "dmxFrom": 67,
+          "dmxTo": 80,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Group 3 white on",
+          "dmxFrom": 81,
+          "dmxTo": 94,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "White on",
+          "dmxFrom": 95,
+          "dmxTo": 108,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Red and green on",
+          "dmxFrom": 109,
+          "dmxTo": 122
+        },
+        {
+          "name": "Red and blue on",
+          "dmxFrom": 123,
+          "dmxTo": 136
+        },
+        {
+          "name": "Green and blue on",
+          "dmxFrom": 137,
+          "dmxTo": 150
+        },
+        {
+          "name": "Red and white on",
+          "dmxFrom": 151,
+          "dmxTo": 164
+        },
+        {
+          "name": "Green and white on",
+          "dmxFrom": 165,
+          "dmxTo": 178
+        },
+        {
+          "name": "Blue and white on",
+          "dmxFrom": 179,
+          "dmxTo": 192
+        },
+        {
+          "name": "Red, green and blue on",
+          "dmxFrom": 193,
+          "dmxTo": 206,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 3
+      },
+      "settings": [
+        {
+          "name": "Red on",
+          "dmxFrom": 11,
+          "dmxTo": 24,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green on",
+          "dmxFrom": 25,
+          "dmxTo": 38,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue on",
+          "dmxFrom": 39,
+          "dmxTo": 52,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Group 1 white on",
+          "dmxFrom": 53,
+          "dmxTo": 66,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Group 2 white on",
+          "dmxFrom": 67,
+          "dmxTo": 80,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Group 3 white on",
+          "dmxFrom": 81,
+          "dmxTo": 94,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "White on",
+          "dmxFrom": 95,
+          "dmxTo": 108,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Red and green on",
+          "dmxFrom": 109,
+          "dmxTo": 122
+        },
+        {
+          "name": "Red and blue on",
+          "dmxFrom": 123,
+          "dmxTo": 136
+        },
+        {
+          "name": "Green and blue on",
+          "dmxFrom": 137,
+          "dmxTo": 150
+        },
+        {
+          "name": "Red and white on",
+          "dmxFrom": 151,
+          "dmxTo": 164
+        },
+        {
+          "name": "Green and white on",
+          "dmxFrom": 165,
+          "dmxTo": 178
+        },
+        {
+          "name": "Blue and white on",
+          "dmxFrom": 179,
+          "dmxTo": 192
+        },
+        {
+          "name": "Red, green and blue on",
+          "dmxFrom": 193,
+          "dmxTo": 206,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 4
+      },
+      "settings": [
+        {
+          "name": "Red on",
+          "dmxFrom": 11,
+          "dmxTo": 24,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green on",
+          "dmxFrom": 25,
+          "dmxTo": 38,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue on",
+          "dmxFrom": 39,
+          "dmxTo": 52,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Group 1 white on",
+          "dmxFrom": 53,
+          "dmxTo": 66,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Group 2 white on",
+          "dmxFrom": 67,
+          "dmxTo": 80,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Group 3 white on",
+          "dmxFrom": 81,
+          "dmxTo": 94,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "White on",
+          "dmxFrom": 95,
+          "dmxTo": 108,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Red and green on",
+          "dmxFrom": 109,
+          "dmxTo": 122
+        },
+        {
+          "name": "Red and blue on",
+          "dmxFrom": 123,
+          "dmxTo": 136
+        },
+        {
+          "name": "Green and blue on",
+          "dmxFrom": 137,
+          "dmxTo": 150
+        },
+        {
+          "name": "Red and white on",
+          "dmxFrom": 151,
+          "dmxTo": 164
+        },
+        {
+          "name": "Green and white on",
+          "dmxFrom": 165,
+          "dmxTo": 178
+        },
+        {
+          "name": "Blue and white on",
+          "dmxFrom": 179,
+          "dmxTo": 192
+        },
+        {
+          "name": "Red, green and blue on",
+          "dmxFrom": 193,
+          "dmxTo": 206,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 5
+      },
+      "settings": [
+        {
+          "name": "Red on",
+          "dmxFrom": 11,
+          "dmxTo": 24,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green on",
+          "dmxFrom": 25,
+          "dmxTo": 38,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue on",
+          "dmxFrom": 39,
+          "dmxTo": 52,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Group 1 white on",
+          "dmxFrom": 53,
+          "dmxTo": 66,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Group 2 white on",
+          "dmxFrom": 67,
+          "dmxTo": 80,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Group 3 white on",
+          "dmxFrom": 81,
+          "dmxTo": 94,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "White on",
+          "dmxFrom": 95,
+          "dmxTo": 108,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Red and green on",
+          "dmxFrom": 109,
+          "dmxTo": 122
+        },
+        {
+          "name": "Red and blue on",
+          "dmxFrom": 123,
+          "dmxTo": 136
+        },
+        {
+          "name": "Green and blue on",
+          "dmxFrom": 137,
+          "dmxTo": 150
+        },
+        {
+          "name": "Red and white on",
+          "dmxFrom": 151,
+          "dmxTo": 164
+        },
+        {
+          "name": "Green and white on",
+          "dmxFrom": 165,
+          "dmxTo": 178
+        },
+        {
+          "name": "Blue and white on",
+          "dmxFrom": 179,
+          "dmxTo": 192
+        },
+        {
+          "name": "Red, green and blue on",
+          "dmxFrom": 193,
+          "dmxTo": 206,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 6
+      },
+      "settings": [
+        {
+          "name": "Red on",
+          "dmxFrom": 11,
+          "dmxTo": 24,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green on",
+          "dmxFrom": 25,
+          "dmxTo": 38,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue on",
+          "dmxFrom": 39,
+          "dmxTo": 52,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Group 1 white on",
+          "dmxFrom": 53,
+          "dmxTo": 66,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Group 2 white on",
+          "dmxFrom": 67,
+          "dmxTo": 80,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Group 3 white on",
+          "dmxFrom": 81,
+          "dmxTo": 94,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "White on",
+          "dmxFrom": 95,
+          "dmxTo": 108,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Red and green on",
+          "dmxFrom": 109,
+          "dmxTo": 122
+        },
+        {
+          "name": "Red and blue on",
+          "dmxFrom": 123,
+          "dmxTo": 136
+        },
+        {
+          "name": "Green and blue on",
+          "dmxFrom": 137,
+          "dmxTo": 150
+        },
+        {
+          "name": "Red and white on",
+          "dmxFrom": 151,
+          "dmxTo": 164
+        },
+        {
+          "name": "Green and white on",
+          "dmxFrom": 165,
+          "dmxTo": 178
+        },
+        {
+          "name": "Blue and white on",
+          "dmxFrom": 179,
+          "dmxTo": 192
+        },
+        {
+          "name": "Red, green and blue on",
+          "dmxFrom": 193,
+          "dmxTo": 206,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 7
+      },
+      "settings": [
+        {
+          "name": "Red on",
+          "dmxFrom": 11,
+          "dmxTo": 24,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green on",
+          "dmxFrom": 25,
+          "dmxTo": 38,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue on",
+          "dmxFrom": 39,
+          "dmxTo": 52,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Group 1 white on",
+          "dmxFrom": 53,
+          "dmxTo": 66,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Group 2 white on",
+          "dmxFrom": 67,
+          "dmxTo": 80,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Group 3 white on",
+          "dmxFrom": 81,
+          "dmxTo": 94,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "White on",
+          "dmxFrom": 95,
+          "dmxTo": 108,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Red and green on",
+          "dmxFrom": 109,
+          "dmxTo": 122
+        },
+        {
+          "name": "Red and blue on",
+          "dmxFrom": 123,
+          "dmxTo": 136
+        },
+        {
+          "name": "Green and blue on",
+          "dmxFrom": 137,
+          "dmxTo": 150
+        },
+        {
+          "name": "Red and white on",
+          "dmxFrom": 151,
+          "dmxTo": 164
+        },
+        {
+          "name": "Green and white on",
+          "dmxFrom": 165,
+          "dmxTo": 178
+        },
+        {
+          "name": "Blue and white on",
+          "dmxFrom": 179,
+          "dmxTo": 192
+        },
+        {
+          "name": "Red, green and blue on",
+          "dmxFrom": 193,
+          "dmxTo": 206,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000008",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 8
+        },
+        "dmxFrom": 11,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Off",
+          "dmxFrom": 0,
+          "dmxTo": 10
+        }
+      ]
+    }
+  ]
+}

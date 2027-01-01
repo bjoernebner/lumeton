@@ -1,0 +1,1625 @@
+{
+  "formatVersion": 1,
+  "width": 7.5,
+  "depth": 6.0,
+  "height": 3.8,
+  "universes": [
+    1
+  ],
+  "fixtureTypes": [
+    {
+      "id": "83430586-06e5-5482-b921-7fc3971b93a8",
+      "manufacturer": "Martin",
+      "name": "MAC Aura 14ch Standard",
+      "parts": [],
+      "defaults": [
+        22,
+        0,
+        0,
+        127,
+        255,
+        127,
+        255,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "capabilities": [
+        {
+          "id": "70189b24-53ef-5f3a-8002-295cb2d9a871",
+          "kind": "motion",
+          "pan": {
+            "range": {
+              "ch": {
+                "coarse": 4,
+                "fine": 5
+              },
+              "dmxFrom": 0,
+              "dmxTo": 65535
+            },
+            "fromDeg": -270.0,
+            "toDeg": 270.0
+          },
+          "tilt": {
+            "range": {
+              "ch": {
+                "coarse": 6,
+                "fine": 7
+              },
+              "dmxFrom": 0,
+              "dmxTo": 65535
+            },
+            "fromDeg": -116.0,
+            "toDeg": 116.0
+          }
+        },
+        {
+          "id": "1c914852-dc30-5d35-9ba6-8d9992ecd9bc",
+          "kind": "dim",
+          "range": {
+            "ch": {
+              "coarse": 2
+            },
+            "dmxFrom": 0,
+            "dmxTo": 255
+          },
+          "settings": []
+        },
+        {
+          "id": "0bcef2bf-ee49-59bd-a455-bed0e233fa80",
+          "kind": "colorMixer",
+          "colorSpace": "rgb",
+          "ranges": {
+            "red": {
+              "ch": {
+                "coarse": 10
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            },
+            "green": {
+              "ch": {
+                "coarse": 11
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            },
+            "blue": {
+              "ch": {
+                "coarse": 12
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            }
+          }
+        },
+        {
+          "id": "d37cd05c-a841-5750-9c49-7b6e9b779ace",
+          "kind": "colorTemperature",
+          "range": {
+            "ch": {
+              "coarse": 14
+            },
+            "dmxFrom": 255,
+            "dmxTo": 20
+          },
+          "settings": []
+        },
+        {
+          "id": "3d8beb80-c1ba-5671-b6cc-5c4e619d4840",
+          "kind": "strobe",
+          "range": {
+            "ch": {
+              "coarse": 1
+            },
+            "dmxFrom": 64,
+            "dmxTo": 25
+          },
+          "settings": [
+            {
+              "name": "Strobe",
+              "dmxFrom": 25,
+              "dmxTo": 64
+            },
+            {
+              "name": "Closed",
+              "dmxFrom": 0,
+              "dmxTo": 19,
+              "dark": true
+            },
+            {
+              "name": "Open",
+              "dmxFrom": 20,
+              "dmxTo": 24
+            },
+            {
+              "name": "Open",
+              "dmxFrom": 65,
+              "dmxTo": 69
+            },
+            {
+              "name": "Open",
+              "dmxFrom": 85,
+              "dmxTo": 89
+            },
+            {
+              "name": "Open",
+              "dmxFrom": 105,
+              "dmxTo": 109
+            },
+            {
+              "name": "Open",
+              "dmxFrom": 125,
+              "dmxTo": 129
+            },
+            {
+              "name": "Open",
+              "dmxFrom": 145,
+              "dmxTo": 149
+            },
+            {
+              "name": "Open",
+              "dmxFrom": 165,
+              "dmxTo": 169
+            },
+            {
+              "name": "Open",
+              "dmxFrom": 185,
+              "dmxTo": 189
+            },
+            {
+              "name": "Open",
+              "dmxFrom": 205,
+              "dmxTo": 209
+            },
+            {
+              "name": "Open",
+              "dmxFrom": 225,
+              "dmxTo": 229
+            },
+            {
+              "name": "Open",
+              "dmxFrom": 245,
+              "dmxTo": 255
+            }
+          ]
+        },
+        {
+          "id": "35c3865c-5010-5912-b877-ea0725882d7d",
+          "kind": "zoom",
+          "range": {
+            "ch": {
+              "coarse": 3
+            },
+            "dmxFrom": 255,
+            "dmxTo": 0
+          },
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "cc57a064-7920-58ee-871d-ed0119c169ae",
+      "manufacturer": "cameo",
+      "name": "Auro Spot 300 15ch",
+      "parts": [],
+      "defaults": [
+        127,
+        255,
+        127,
+        255,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "capabilities": [
+        {
+          "id": "561a427a-0153-568b-80f6-48a62d6de3b0",
+          "kind": "motion",
+          "pan": {
+            "range": {
+              "ch": {
+                "coarse": 1,
+                "fine": 2
+              },
+              "dmxFrom": 0,
+              "dmxTo": 65535
+            },
+            "fromDeg": -315.0,
+            "toDeg": 315.0
+          },
+          "tilt": {
+            "range": {
+              "ch": {
+                "coarse": 3,
+                "fine": 4
+              },
+              "dmxFrom": 0,
+              "dmxTo": 65535
+            },
+            "fromDeg": -117.5,
+            "toDeg": 117.5
+          }
+        },
+        {
+          "id": "7ec4d3c6-f148-5a93-9a89-5341b075fdfb",
+          "kind": "dim",
+          "range": {
+            "ch": {
+              "coarse": 5
+            },
+            "dmxFrom": 0,
+            "dmxTo": 255
+          },
+          "settings": []
+        },
+        {
+          "id": "19b3a991-1dd5-5943-b486-c3e1829efc80",
+          "kind": "colorWheel",
+          "ch": {
+            "coarse": 7
+          },
+          "settings": [
+            {
+              "name": "Open",
+              "dmxFrom": 0,
+              "dmxTo": 5,
+              "color": {
+                "hue": 0.0,
+                "saturation": 0.0
+              }
+            },
+            {
+              "name": "Open / Red",
+              "dmxFrom": 6,
+              "dmxTo": 10
+            },
+            {
+              "name": "Red",
+              "dmxFrom": 11,
+              "dmxTo": 15,
+              "color": {
+                "hue": 0.0,
+                "saturation": 1.0
+              }
+            },
+            {
+              "name": "Red / Orange",
+              "dmxFrom": 16,
+              "dmxTo": 20
+            },
+            {
+              "name": "Orange",
+              "dmxFrom": 21,
+              "dmxTo": 28,
+              "color": {
+                "hue": 0.11111111,
+                "saturation": 1.0
+              }
+            },
+            {
+              "name": "Orange / Yellow",
+              "dmxFrom": 29,
+              "dmxTo": 35
+            },
+            {
+              "name": "Yellow",
+              "dmxFrom": 36,
+              "dmxTo": 43,
+              "color": {
+                "hue": 0.16666667,
+                "saturation": 1.0
+              }
+            },
+            {
+              "name": "Yellow / Green",
+              "dmxFrom": 44,
+              "dmxTo": 50
+            },
+            {
+              "name": "Green",
+              "dmxFrom": 51,
+              "dmxTo": 58,
+              "color": {
+                "hue": 0.33333334,
+                "saturation": 1.0
+              }
+            },
+            {
+              "name": "Green / Cyan",
+              "dmxFrom": 59,
+              "dmxTo": 65
+            },
+            {
+              "name": "Cyan",
+              "dmxFrom": 66,
+              "dmxTo": 73,
+              "color": {
+                "hue": 0.5,
+                "saturation": 1.0
+              }
+            },
+            {
+              "name": "Cyan / Blue",
+              "dmxFrom": 74,
+              "dmxTo": 80
+            },
+            {
+              "name": "Blue",
+              "dmxFrom": 81,
+              "dmxTo": 88,
+              "color": {
+                "hue": 0.6666667,
+                "saturation": 1.0
+              }
+            },
+            {
+              "name": "Blue / Lavender",
+              "dmxFrom": 89,
+              "dmxTo": 95
+            },
+            {
+              "name": "Lavender",
+              "dmxFrom": 96,
+              "dmxTo": 103,
+              "color": {
+                "hue": 0.7005208,
+                "saturation": 0.25098038
+              }
+            },
+            {
+              "name": "Lavender / Magenta",
+              "dmxFrom": 104,
+              "dmxTo": 110
+            },
+            {
+              "name": "Magenta",
+              "dmxFrom": 111,
+              "dmxTo": 118,
+              "color": {
+                "hue": 0.8333333,
+                "saturation": 1.0
+              }
+            },
+            {
+              "name": "Magenta / Open",
+              "dmxFrom": 119,
+              "dmxTo": 125
+            }
+          ]
+        },
+        {
+          "id": "4a04ef53-bfb9-5c39-ab6c-d4c958bf72bc",
+          "kind": "strobe",
+          "range": {
+            "ch": {
+              "coarse": 6
+            },
+            "dmxFrom": 128,
+            "dmxTo": 250
+          },
+          "settings": [
+            {
+              "name": "Strobe",
+              "dmxFrom": 128,
+              "dmxTo": 250
+            },
+            {
+              "name": "Open",
+              "dmxFrom": 0,
+              "dmxTo": 5
+            },
+            {
+              "name": "Closed",
+              "dmxFrom": 6,
+              "dmxTo": 10,
+              "dark": true
+            },
+            {
+              "name": "Open",
+              "dmxFrom": 251,
+              "dmxTo": 255
+            }
+          ]
+        },
+        {
+          "id": "cd04cf5d-db82-5f04-af12-a3074faf63c0",
+          "kind": "gobo",
+          "range": {
+            "ch": {
+              "coarse": 8
+            },
+            "dmxFrom": 0,
+            "dmxTo": 127
+          },
+          "settings": [
+            {
+              "name": "Open",
+              "dmxFrom": 0,
+              "dmxTo": 5
+            },
+            {
+              "name": "Gobo 2",
+              "dmxFrom": 6,
+              "dmxTo": 25,
+              "image": "Gobo 2"
+            },
+            {
+              "name": "Gobo 3",
+              "dmxFrom": 26,
+              "dmxTo": 45,
+              "image": "Gobo 3"
+            },
+            {
+              "name": "Gobo 4",
+              "dmxFrom": 46,
+              "dmxTo": 65,
+              "image": "Gobo 4"
+            },
+            {
+              "name": "Gobo 5",
+              "dmxFrom": 66,
+              "dmxTo": 85,
+              "image": "Gobo 5"
+            },
+            {
+              "name": "Gobo 6",
+              "dmxFrom": 86,
+              "dmxTo": 105,
+              "image": "Gobo 6"
+            },
+            {
+              "name": "Gobo 7",
+              "dmxFrom": 106,
+              "dmxTo": 127,
+              "image": "Gobo 7"
+            }
+          ]
+        },
+        {
+          "id": "65e146f6-acba-5672-b5af-fc8fc0b9f76b",
+          "kind": "goboRotation",
+          "range": {
+            "ch": {
+              "coarse": 9
+            },
+            "dmxFrom": 6,
+            "dmxTo": 127
+          },
+          "settings": []
+        },
+        {
+          "id": "7233848d-839a-5f3f-91cf-406727a6b3c0",
+          "kind": "gobo",
+          "range": {
+            "ch": {
+              "coarse": 11
+            },
+            "dmxFrom": 0,
+            "dmxTo": 127
+          },
+          "settings": [
+            {
+              "name": "Open",
+              "dmxFrom": 0,
+              "dmxTo": 5
+            },
+            {
+              "name": "Gobo 2",
+              "dmxFrom": 6,
+              "dmxTo": 20,
+              "image": "Gobo 2"
+            },
+            {
+              "name": "Gobo 3",
+              "dmxFrom": 21,
+              "dmxTo": 35,
+              "image": "Gobo 3"
+            },
+            {
+              "name": "Gobo 4",
+              "dmxFrom": 36,
+              "dmxTo": 50,
+              "image": "Gobo 4"
+            },
+            {
+              "name": "Gobo 5",
+              "dmxFrom": 51,
+              "dmxTo": 65,
+              "image": "Gobo 5"
+            },
+            {
+              "name": "Gobo 6",
+              "dmxFrom": 66,
+              "dmxTo": 80,
+              "image": "Gobo 6"
+            },
+            {
+              "name": "Gobo 7",
+              "dmxFrom": 81,
+              "dmxTo": 95,
+              "image": "Gobo 7"
+            },
+            {
+              "name": "Gobo 8",
+              "dmxFrom": 96,
+              "dmxTo": 110,
+              "image": "Gobo 8"
+            },
+            {
+              "name": "Gobo 9",
+              "dmxFrom": 111,
+              "dmxTo": 127,
+              "image": "Gobo 9"
+            }
+          ]
+        },
+        {
+          "id": "548aae42-71aa-5f63-93b1-9903e7b938f3",
+          "kind": "prism",
+          "range": {
+            "ch": {
+              "coarse": 13
+            },
+            "dmxFrom": 0,
+            "dmxTo": 255
+          },
+          "settings": [
+            {
+              "name": "Open",
+              "dmxFrom": 0,
+              "dmxTo": 5
+            },
+            {
+              "name": "Prism",
+              "dmxFrom": 6,
+              "dmxTo": 10
+            },
+            {
+              "name": "Prism 0deg to 360deg",
+              "dmxFrom": 11,
+              "dmxTo": 127
+            },
+            {
+              "name": "Prism stop",
+              "dmxFrom": 128,
+              "dmxTo": 128
+            },
+            {
+              "name": "Prism slow CW to fast CW",
+              "dmxFrom": 129,
+              "dmxTo": 191
+            },
+            {
+              "name": "Prism fast CCW to slow CCW",
+              "dmxFrom": 192,
+              "dmxTo": 250
+            },
+            {
+              "name": "Prism stop",
+              "dmxFrom": 251,
+              "dmxTo": 255
+            }
+          ]
+        },
+        {
+          "id": "fa75226f-3564-5b5e-8040-f87cf12c2647",
+          "kind": "focus",
+          "range": {
+            "ch": {
+              "coarse": 14
+            },
+            "dmxFrom": 0,
+            "dmxTo": 255
+          },
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "44b65286-4f8d-5b38-b6b4-6e953506a074",
+      "manufacturer": "Martin",
+      "name": "Rush PAR 2 RGBW Zoom 9ch",
+      "parts": [],
+      "defaults": [
+        0,
+        0,
+        11,
+        0,
+        0,
+        0,
+        0,
+        0,
+        128
+      ],
+      "capabilities": [
+        {
+          "id": "1f9331b6-ab65-5d26-aa3a-a6f9f2b26a23",
+          "kind": "dim",
+          "range": {
+            "ch": {
+              "coarse": 1,
+              "fine": 2
+            },
+            "dmxFrom": 0,
+            "dmxTo": 65535
+          },
+          "settings": []
+        },
+        {
+          "id": "c2fbfc58-a58a-5254-9836-8d5b05356f5f",
+          "kind": "colorMixer",
+          "colorSpace": "rgb",
+          "ranges": {
+            "red": {
+              "ch": {
+                "coarse": 4
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            },
+            "green": {
+              "ch": {
+                "coarse": 5
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            },
+            "blue": {
+              "ch": {
+                "coarse": 6
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            },
+            "white": {
+              "ch": {
+                "coarse": 7
+              },
+              "dmxFrom": 0,
+              "dmxTo": 255
+            }
+          }
+        },
+        {
+          "id": "ee40ef80-d10f-54ca-95e5-21e9a0d044da",
+          "kind": "strobe",
+          "range": {
+            "ch": {
+              "coarse": 3
+            },
+            "dmxFrom": 16,
+            "dmxTo": 131
+          },
+          "settings": [
+            {
+              "name": "Strobe",
+              "dmxFrom": 16,
+              "dmxTo": 131
+            },
+            {
+              "name": "Closed",
+              "dmxFrom": 0,
+              "dmxTo": 7,
+              "dark": true
+            },
+            {
+              "name": "Open",
+              "dmxFrom": 8,
+              "dmxTo": 15
+            },
+            {
+              "name": "Open",
+              "dmxFrom": 132,
+              "dmxTo": 139
+            },
+            {
+              "name": "Open",
+              "dmxFrom": 182,
+              "dmxTo": 189
+            },
+            {
+              "name": "Open",
+              "dmxFrom": 232,
+              "dmxTo": 239
+            },
+            {
+              "name": "Open",
+              "dmxFrom": 248,
+              "dmxTo": 255
+            }
+          ]
+        },
+        {
+          "id": "8de995c8-3209-5399-8623-75aee3b4bde4",
+          "kind": "zoom",
+          "range": {
+            "ch": {
+              "coarse": 9
+            },
+            "dmxFrom": 255,
+            "dmxTo": 0
+          },
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "06f6a1d2-6ced-5106-843e-e0bb9d156910",
+      "manufacturer": "cameo",
+      "name": "TS 100 WW 1ch",
+      "parts": [],
+      "defaults": [
+        0
+      ],
+      "capabilities": [
+        {
+          "id": "4d4a474a-8bea-502b-8767-44e7941c6dd4",
+          "kind": "dim",
+          "range": {
+            "ch": {
+              "coarse": 1
+            },
+            "dmxFrom": 0,
+            "dmxTo": 255
+          },
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "891dd5d5-1a88-5b5b-89b8-6d789de8a0f9",
+      "manufacturer": "Showtec",
+      "name": "LED Blinder 2 COB 2ch",
+      "parts": [
+        {
+          "id": "ab93660b-a76a-57c0-9eb2-7c3412dc2ed2",
+          "name": "Pixel L",
+          "offset": {
+            "x": -0.0345,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "parts": []
+        },
+        {
+          "id": "11db8de9-b875-52ac-945e-8ba6a0c1678d",
+          "name": "Pixel R",
+          "offset": {
+            "x": 0.0345,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "parts": []
+        }
+      ],
+      "defaults": [
+        0,
+        0
+      ],
+      "capabilities": [
+        {
+          "id": "2f5fbc32-fb24-5192-b4e2-2871f3ca44e9",
+          "partId": "ab93660b-a76a-57c0-9eb2-7c3412dc2ed2",
+          "kind": "dim",
+          "range": {
+            "ch": {
+              "coarse": 1
+            },
+            "dmxFrom": 0,
+            "dmxTo": 255
+          },
+          "settings": []
+        },
+        {
+          "id": "24fb4dad-4402-50ba-9588-9bb3ce34143e",
+          "partId": "11db8de9-b875-52ac-945e-8ba6a0c1678d",
+          "kind": "dim",
+          "range": {
+            "ch": {
+              "coarse": 2
+            },
+            "dmxFrom": 0,
+            "dmxTo": 255
+          },
+          "settings": []
+        }
+      ]
+    },
+    {
+      "id": "1436962b-754d-5df9-93c3-3f2107496cf8",
+      "manufacturer": "Martin",
+      "name": "Atomic 3000 4ch",
+      "parts": [],
+      "defaults": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "capabilities": [
+        {
+          "id": "702471a2-e296-5985-bd1c-68f8a73d41f6",
+          "kind": "dim",
+          "range": {
+            "ch": {
+              "coarse": 1
+            },
+            "dmxFrom": 0,
+            "dmxTo": 255
+          },
+          "settings": []
+        },
+        {
+          "id": "665172dd-7413-584a-9ff3-e04d78b10ca2",
+          "kind": "strobe",
+          "range": {
+            "ch": {
+              "coarse": 3
+            },
+            "dmxFrom": 6,
+            "dmxTo": 255
+          },
+          "settings": []
+        }
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "f7f74099-89b2-564b-8486-3bebf0b32dfd",
+      "number": 1,
+      "fixtureTypeId": "83430586-06e5-5482-b921-7fc3971b93a8",
+      "startAddress": {
+        "universe": 1,
+        "address": 1
+      },
+      "x": -3.3,
+      "y": 2.6,
+      "z": 3.5,
+      "rotationXDeg": 0.0,
+      "rotationYDeg": 0.0,
+      "rotationZDeg": 0.0,
+      "capabilityInstances": [
+        {
+          "id": "0ca7fe12-d1dc-5591-a80c-f41dd0a6c9cd",
+          "capabilityId": "70189b24-53ef-5f3a-8002-295cb2d9a871"
+        },
+        {
+          "id": "6f4a24c8-364e-507b-877c-10de3a39e404",
+          "capabilityId": "1c914852-dc30-5d35-9ba6-8d9992ecd9bc"
+        },
+        {
+          "id": "86314484-9974-573f-a51f-6e8f85c091b8",
+          "capabilityId": "0bcef2bf-ee49-59bd-a455-bed0e233fa80"
+        },
+        {
+          "id": "5e01f27c-259d-5c4e-9868-caaafa678e16",
+          "capabilityId": "d37cd05c-a841-5750-9c49-7b6e9b779ace"
+        },
+        {
+          "id": "d4918b35-91ee-5a22-adb9-79c08bc283d6",
+          "capabilityId": "3d8beb80-c1ba-5671-b6cc-5c4e619d4840"
+        },
+        {
+          "id": "7fa805dd-4ad4-552d-b135-d62cf454b3a8",
+          "capabilityId": "35c3865c-5010-5912-b877-ea0725882d7d"
+        }
+      ]
+    },
+    {
+      "id": "1bb473d4-c410-5e53-a4ef-248018da6334",
+      "number": 2,
+      "fixtureTypeId": "83430586-06e5-5482-b921-7fc3971b93a8",
+      "startAddress": {
+        "universe": 1,
+        "address": 15
+      },
+      "x": -1.5,
+      "y": 2.6,
+      "z": 3.5,
+      "rotationXDeg": 0.0,
+      "rotationYDeg": 0.0,
+      "rotationZDeg": 0.0,
+      "capabilityInstances": [
+        {
+          "id": "638b0c08-4b86-5fe1-bc9f-0a1d1415d74f",
+          "capabilityId": "70189b24-53ef-5f3a-8002-295cb2d9a871"
+        },
+        {
+          "id": "bcc1dd04-bc4c-5ab7-800a-705516c40afb",
+          "capabilityId": "1c914852-dc30-5d35-9ba6-8d9992ecd9bc"
+        },
+        {
+          "id": "76ca535c-6160-5ae7-b779-38f754371054",
+          "capabilityId": "0bcef2bf-ee49-59bd-a455-bed0e233fa80"
+        },
+        {
+          "id": "59836bf0-ff72-52f6-b765-7380d5c26fde",
+          "capabilityId": "d37cd05c-a841-5750-9c49-7b6e9b779ace"
+        },
+        {
+          "id": "8b695d5c-9136-5053-a07f-3637645686e0",
+          "capabilityId": "3d8beb80-c1ba-5671-b6cc-5c4e619d4840"
+        },
+        {
+          "id": "63f508ec-d7ab-586c-b269-2a73b5dce3c0",
+          "capabilityId": "35c3865c-5010-5912-b877-ea0725882d7d"
+        }
+      ]
+    },
+    {
+      "id": "49e6be9d-ef97-5061-ad06-377b3514e4e5",
+      "number": 3,
+      "fixtureTypeId": "83430586-06e5-5482-b921-7fc3971b93a8",
+      "startAddress": {
+        "universe": 1,
+        "address": 29
+      },
+      "x": 1.5,
+      "y": 2.6,
+      "z": 3.5,
+      "rotationXDeg": 0.0,
+      "rotationYDeg": 0.0,
+      "rotationZDeg": 0.0,
+      "capabilityInstances": [
+        {
+          "id": "c095d491-4c37-5eb9-9fac-b494e43ce837",
+          "capabilityId": "70189b24-53ef-5f3a-8002-295cb2d9a871"
+        },
+        {
+          "id": "06dde0ad-cd4a-5980-a28b-9a460e2d2e82",
+          "capabilityId": "1c914852-dc30-5d35-9ba6-8d9992ecd9bc"
+        },
+        {
+          "id": "8abc8a88-094a-5793-ace8-29d577a7e394",
+          "capabilityId": "0bcef2bf-ee49-59bd-a455-bed0e233fa80"
+        },
+        {
+          "id": "ddaad2c8-c649-56d4-a0b6-dc8d220a40ec",
+          "capabilityId": "d37cd05c-a841-5750-9c49-7b6e9b779ace"
+        },
+        {
+          "id": "9880edb4-4135-5dd4-a297-d2b472f2305c",
+          "capabilityId": "3d8beb80-c1ba-5671-b6cc-5c4e619d4840"
+        },
+        {
+          "id": "41231848-b898-5145-8da2-7a01cf7eb712",
+          "capabilityId": "35c3865c-5010-5912-b877-ea0725882d7d"
+        }
+      ]
+    },
+    {
+      "id": "3a0deb01-50a2-50a6-ba7e-d9fd0c7e5066",
+      "number": 4,
+      "fixtureTypeId": "83430586-06e5-5482-b921-7fc3971b93a8",
+      "startAddress": {
+        "universe": 1,
+        "address": 43
+      },
+      "x": 3.3,
+      "y": 2.6,
+      "z": 3.5,
+      "rotationXDeg": 0.0,
+      "rotationYDeg": 0.0,
+      "rotationZDeg": 0.0,
+      "capabilityInstances": [
+        {
+          "id": "4cfcb681-0958-530b-8de8-89b5928b6e69",
+          "capabilityId": "70189b24-53ef-5f3a-8002-295cb2d9a871"
+        },
+        {
+          "id": "0bc384b1-27e7-5659-a29a-7d14a45dd06f",
+          "capabilityId": "1c914852-dc30-5d35-9ba6-8d9992ecd9bc"
+        },
+        {
+          "id": "abf26501-baa6-5ef1-bc93-69461a802f6f",
+          "capabilityId": "0bcef2bf-ee49-59bd-a455-bed0e233fa80"
+        },
+        {
+          "id": "7d5a5cb8-f7d4-5e34-9ec9-e3e18eafa445",
+          "capabilityId": "d37cd05c-a841-5750-9c49-7b6e9b779ace"
+        },
+        {
+          "id": "f93f4070-3801-547f-b26f-368b3130275d",
+          "capabilityId": "3d8beb80-c1ba-5671-b6cc-5c4e619d4840"
+        },
+        {
+          "id": "00fd7b17-b9b6-53fb-8c31-29caa8c5ec98",
+          "capabilityId": "35c3865c-5010-5912-b877-ea0725882d7d"
+        }
+      ]
+    },
+    {
+      "id": "0fcfdc40-ad2b-550b-8a80-4be10e5a3630",
+      "number": 11,
+      "fixtureTypeId": "cc57a064-7920-58ee-871d-ed0119c169ae",
+      "startAddress": {
+        "universe": 1,
+        "address": 57
+      },
+      "x": -2.4,
+      "y": 2.6,
+      "z": 3.5,
+      "rotationXDeg": 0.0,
+      "rotationYDeg": 0.0,
+      "rotationZDeg": 0.0,
+      "capabilityInstances": [
+        {
+          "id": "b91cf612-14b3-5366-9d9a-d1220ccabbb1",
+          "capabilityId": "561a427a-0153-568b-80f6-48a62d6de3b0"
+        },
+        {
+          "id": "a2c8d789-5ac3-54d6-87c6-e809eb8abc53",
+          "capabilityId": "7ec4d3c6-f148-5a93-9a89-5341b075fdfb"
+        },
+        {
+          "id": "7bc4e9cb-f4b7-5c35-af17-41eb249b5000",
+          "capabilityId": "19b3a991-1dd5-5943-b486-c3e1829efc80"
+        },
+        {
+          "id": "6960feed-f354-5645-8478-ede3212bfdc7",
+          "capabilityId": "4a04ef53-bfb9-5c39-ab6c-d4c958bf72bc"
+        },
+        {
+          "id": "d5afdaf2-1a7d-59c5-84cd-499abb86c0c7",
+          "capabilityId": "cd04cf5d-db82-5f04-af12-a3074faf63c0"
+        },
+        {
+          "id": "8b390cf8-521d-5b52-8848-6cfb41ae8b2d",
+          "capabilityId": "65e146f6-acba-5672-b5af-fc8fc0b9f76b"
+        },
+        {
+          "id": "289988d5-88ac-5c0e-b8e9-52f91202cda6",
+          "capabilityId": "7233848d-839a-5f3f-91cf-406727a6b3c0"
+        },
+        {
+          "id": "dd2d4bc6-a1af-59db-af5f-3f263f1e0e8e",
+          "capabilityId": "548aae42-71aa-5f63-93b1-9903e7b938f3"
+        },
+        {
+          "id": "bbc2abc6-3f1f-5684-84ed-dcf072ea7fcf",
+          "capabilityId": "fa75226f-3564-5b5e-8040-f87cf12c2647"
+        }
+      ]
+    },
+    {
+      "id": "883ccef7-e1e5-5178-bca0-ebecfc3d5d66",
+      "number": 12,
+      "fixtureTypeId": "cc57a064-7920-58ee-871d-ed0119c169ae",
+      "startAddress": {
+        "universe": 1,
+        "address": 72
+      },
+      "x": -0.5,
+      "y": 2.6,
+      "z": 3.5,
+      "rotationXDeg": 0.0,
+      "rotationYDeg": 0.0,
+      "rotationZDeg": 0.0,
+      "capabilityInstances": [
+        {
+          "id": "f32dc05e-67f8-5407-9de9-8444cd760155",
+          "capabilityId": "561a427a-0153-568b-80f6-48a62d6de3b0"
+        },
+        {
+          "id": "5a0d12ae-db62-5f26-a1b9-5091488e3761",
+          "capabilityId": "7ec4d3c6-f148-5a93-9a89-5341b075fdfb"
+        },
+        {
+          "id": "850981a9-2f66-54c7-b6c7-e00c9f3af696",
+          "capabilityId": "19b3a991-1dd5-5943-b486-c3e1829efc80"
+        },
+        {
+          "id": "097091ed-2c14-5f84-ad48-82c7801069e7",
+          "capabilityId": "4a04ef53-bfb9-5c39-ab6c-d4c958bf72bc"
+        },
+        {
+          "id": "1c621d49-12d6-5f9e-9ff5-6d5ee67c20aa",
+          "capabilityId": "cd04cf5d-db82-5f04-af12-a3074faf63c0"
+        },
+        {
+          "id": "c1bd7b50-149a-598a-a10f-11713a2351f9",
+          "capabilityId": "65e146f6-acba-5672-b5af-fc8fc0b9f76b"
+        },
+        {
+          "id": "c7fdc231-0857-57cc-81fc-98290a44bc95",
+          "capabilityId": "7233848d-839a-5f3f-91cf-406727a6b3c0"
+        },
+        {
+          "id": "39fa53d8-3dd4-5b18-a3b3-83063b2cfa14",
+          "capabilityId": "548aae42-71aa-5f63-93b1-9903e7b938f3"
+        },
+        {
+          "id": "136a17c7-f74b-5059-b108-d6cf65532695",
+          "capabilityId": "fa75226f-3564-5b5e-8040-f87cf12c2647"
+        }
+      ]
+    },
+    {
+      "id": "c63bce37-29dd-5d36-b04a-01d444dc9f89",
+      "number": 13,
+      "fixtureTypeId": "cc57a064-7920-58ee-871d-ed0119c169ae",
+      "startAddress": {
+        "universe": 1,
+        "address": 87
+      },
+      "x": 0.5,
+      "y": 2.6,
+      "z": 3.5,
+      "rotationXDeg": 0.0,
+      "rotationYDeg": 0.0,
+      "rotationZDeg": 0.0,
+      "capabilityInstances": [
+        {
+          "id": "067066a9-2015-5760-940c-c5c8c3e7267c",
+          "capabilityId": "561a427a-0153-568b-80f6-48a62d6de3b0"
+        },
+        {
+          "id": "6e303644-9c75-5dd0-9c9f-3a38b38179ba",
+          "capabilityId": "7ec4d3c6-f148-5a93-9a89-5341b075fdfb"
+        },
+        {
+          "id": "74a7099e-0f3d-5cfb-b579-fbbcbe63522b",
+          "capabilityId": "19b3a991-1dd5-5943-b486-c3e1829efc80"
+        },
+        {
+          "id": "4062b9d8-6773-5458-a251-300973b244f7",
+          "capabilityId": "4a04ef53-bfb9-5c39-ab6c-d4c958bf72bc"
+        },
+        {
+          "id": "4d7f596b-dc7a-5afa-ac15-be1a9ec155fe",
+          "capabilityId": "cd04cf5d-db82-5f04-af12-a3074faf63c0"
+        },
+        {
+          "id": "3b99ae23-629c-5b7b-be6b-4f87357cde58",
+          "capabilityId": "65e146f6-acba-5672-b5af-fc8fc0b9f76b"
+        },
+        {
+          "id": "41634cc8-260d-540f-8021-6782a403fccf",
+          "capabilityId": "7233848d-839a-5f3f-91cf-406727a6b3c0"
+        },
+        {
+          "id": "afebb954-82a8-5d61-9a9e-1eed33b3d5a6",
+          "capabilityId": "548aae42-71aa-5f63-93b1-9903e7b938f3"
+        },
+        {
+          "id": "0a041563-ba07-564c-9ee3-f6736aa0287f",
+          "capabilityId": "fa75226f-3564-5b5e-8040-f87cf12c2647"
+        }
+      ]
+    },
+    {
+      "id": "cb35a10c-7698-546c-9db5-8ad2b09b99d4",
+      "number": 14,
+      "fixtureTypeId": "cc57a064-7920-58ee-871d-ed0119c169ae",
+      "startAddress": {
+        "universe": 1,
+        "address": 102
+      },
+      "x": 2.4,
+      "y": 2.6,
+      "z": 3.5,
+      "rotationXDeg": 0.0,
+      "rotationYDeg": 0.0,
+      "rotationZDeg": 0.0,
+      "capabilityInstances": [
+        {
+          "id": "7f6c5e7c-11e6-5829-818e-2c597dfc1fdf",
+          "capabilityId": "561a427a-0153-568b-80f6-48a62d6de3b0"
+        },
+        {
+          "id": "0970c844-b94d-53af-90f3-fcc86f420f39",
+          "capabilityId": "7ec4d3c6-f148-5a93-9a89-5341b075fdfb"
+        },
+        {
+          "id": "8c7305b6-1ffd-5172-95f6-844f20a1c09f",
+          "capabilityId": "19b3a991-1dd5-5943-b486-c3e1829efc80"
+        },
+        {
+          "id": "d59bd77b-d8bb-50a3-ac06-98f903011184",
+          "capabilityId": "4a04ef53-bfb9-5c39-ab6c-d4c958bf72bc"
+        },
+        {
+          "id": "910029cc-9544-550c-b235-7117c322d7bb",
+          "capabilityId": "cd04cf5d-db82-5f04-af12-a3074faf63c0"
+        },
+        {
+          "id": "6f023120-0509-554e-8d18-8133cc1c065a",
+          "capabilityId": "65e146f6-acba-5672-b5af-fc8fc0b9f76b"
+        },
+        {
+          "id": "41a0157f-dd46-533e-99ee-c9404b6b0a40",
+          "capabilityId": "7233848d-839a-5f3f-91cf-406727a6b3c0"
+        },
+        {
+          "id": "4baa4559-0fdd-5fc3-acb5-8f4fe5cbb0e1",
+          "capabilityId": "548aae42-71aa-5f63-93b1-9903e7b938f3"
+        },
+        {
+          "id": "4f190829-c725-504f-8f66-d8d57c2ddd0a",
+          "capabilityId": "fa75226f-3564-5b5e-8040-f87cf12c2647"
+        }
+      ]
+    },
+    {
+      "id": "12356c23-192a-57e6-94d2-244950d2c438",
+      "number": 21,
+      "fixtureTypeId": "44b65286-4f8d-5b38-b6b4-6e953506a074",
+      "startAddress": {
+        "universe": 1,
+        "address": 117
+      },
+      "x": -3.5,
+      "y": -0.8,
+      "z": 3.5,
+      "rotationXDeg": 0.0,
+      "rotationYDeg": -45.0,
+      "rotationZDeg": 0.0,
+      "capabilityInstances": [
+        {
+          "id": "dc32f570-5478-52b6-bf42-0e719a09f522",
+          "capabilityId": "1f9331b6-ab65-5d26-aa3a-a6f9f2b26a23"
+        },
+        {
+          "id": "3c56cfe6-bd9b-5db8-a0b1-e372c92dcba8",
+          "capabilityId": "c2fbfc58-a58a-5254-9836-8d5b05356f5f"
+        },
+        {
+          "id": "9dd5baa5-b77c-5a48-bd9a-ce426a01d20b",
+          "capabilityId": "ee40ef80-d10f-54ca-95e5-21e9a0d044da"
+        },
+        {
+          "id": "56d29f91-fc69-5750-a96b-3ef45689f46b",
+          "capabilityId": "8de995c8-3209-5399-8623-75aee3b4bde4"
+        }
+      ]
+    },
+    {
+      "id": "d2b298c0-2ccc-55f4-ae0e-291bb1d8aca5",
+      "number": 22,
+      "fixtureTypeId": "44b65286-4f8d-5b38-b6b4-6e953506a074",
+      "startAddress": {
+        "universe": 1,
+        "address": 126
+      },
+      "x": -3.5,
+      "y": 0.4,
+      "z": 3.5,
+      "rotationXDeg": 0.0,
+      "rotationYDeg": -45.0,
+      "rotationZDeg": 0.0,
+      "capabilityInstances": [
+        {
+          "id": "290ccc76-9888-5990-bc1b-103b25b0557e",
+          "capabilityId": "1f9331b6-ab65-5d26-aa3a-a6f9f2b26a23"
+        },
+        {
+          "id": "e250750d-57fe-5f62-806e-e1f9c8d40020",
+          "capabilityId": "c2fbfc58-a58a-5254-9836-8d5b05356f5f"
+        },
+        {
+          "id": "7a5551d0-956c-5e55-88d0-e91081fb98a2",
+          "capabilityId": "ee40ef80-d10f-54ca-95e5-21e9a0d044da"
+        },
+        {
+          "id": "74b114fc-bd48-5ff7-9699-509bbeb2e3d7",
+          "capabilityId": "8de995c8-3209-5399-8623-75aee3b4bde4"
+        }
+      ]
+    },
+    {
+      "id": "a2ee8f8f-4fa3-573c-be55-4a23fb42d352",
+      "number": 23,
+      "fixtureTypeId": "44b65286-4f8d-5b38-b6b4-6e953506a074",
+      "startAddress": {
+        "universe": 1,
+        "address": 135
+      },
+      "x": -3.5,
+      "y": 1.6,
+      "z": 3.5,
+      "rotationXDeg": 0.0,
+      "rotationYDeg": -45.0,
+      "rotationZDeg": 0.0,
+      "capabilityInstances": [
+        {
+          "id": "6bf38778-4514-52a4-b869-09bb60552a08",
+          "capabilityId": "1f9331b6-ab65-5d26-aa3a-a6f9f2b26a23"
+        },
+        {
+          "id": "395bc263-2ec9-56c9-b0dc-5f29a8082051",
+          "capabilityId": "c2fbfc58-a58a-5254-9836-8d5b05356f5f"
+        },
+        {
+          "id": "6ba7c302-645e-57c7-ad33-fc2165c4b4e3",
+          "capabilityId": "ee40ef80-d10f-54ca-95e5-21e9a0d044da"
+        },
+        {
+          "id": "7c92d85f-1569-5f12-a303-169b9c0727e2",
+          "capabilityId": "8de995c8-3209-5399-8623-75aee3b4bde4"
+        }
+      ]
+    },
+    {
+      "id": "6be8e3b1-8512-5a2b-a9e3-cdc6a8672f2c",
+      "number": 24,
+      "fixtureTypeId": "44b65286-4f8d-5b38-b6b4-6e953506a074",
+      "startAddress": {
+        "universe": 1,
+        "address": 144
+      },
+      "x": 3.5,
+      "y": -0.8,
+      "z": 3.5,
+      "rotationXDeg": 0.0,
+      "rotationYDeg": 45.0,
+      "rotationZDeg": 0.0,
+      "capabilityInstances": [
+        {
+          "id": "5717c86e-7cc8-56cd-85fc-2f2f2661ba00",
+          "capabilityId": "1f9331b6-ab65-5d26-aa3a-a6f9f2b26a23"
+        },
+        {
+          "id": "f29f62ba-4175-523e-b098-543bdc63364a",
+          "capabilityId": "c2fbfc58-a58a-5254-9836-8d5b05356f5f"
+        },
+        {
+          "id": "91137fca-a921-59ad-9d52-03a995a44109",
+          "capabilityId": "ee40ef80-d10f-54ca-95e5-21e9a0d044da"
+        },
+        {
+          "id": "998f66de-c4b8-505c-9b7f-122c7419c805",
+          "capabilityId": "8de995c8-3209-5399-8623-75aee3b4bde4"
+        }
+      ]
+    },
+    {
+      "id": "41231f01-dab0-5854-b292-fa810372dfdf",
+      "number": 25,
+      "fixtureTypeId": "44b65286-4f8d-5b38-b6b4-6e953506a074",
+      "startAddress": {
+        "universe": 1,
+        "address": 153
+      },
+      "x": 3.5,
+      "y": 0.4,
+      "z": 3.5,
+      "rotationXDeg": 0.0,
+      "rotationYDeg": 45.0,
+      "rotationZDeg": 0.0,
+      "capabilityInstances": [
+        {
+          "id": "784a34d4-6c82-5a04-8c7d-253d9e6db3c1",
+          "capabilityId": "1f9331b6-ab65-5d26-aa3a-a6f9f2b26a23"
+        },
+        {
+          "id": "a3771040-e494-5f45-9659-5ac6aff652a0",
+          "capabilityId": "c2fbfc58-a58a-5254-9836-8d5b05356f5f"
+        },
+        {
+          "id": "2e48fd33-e00c-50c4-9b24-b5b80d15e31c",
+          "capabilityId": "ee40ef80-d10f-54ca-95e5-21e9a0d044da"
+        },
+        {
+          "id": "4db90ec6-3cfb-5057-9585-c5267523a605",
+          "capabilityId": "8de995c8-3209-5399-8623-75aee3b4bde4"
+        }
+      ]
+    },
+    {
+      "id": "34f1828c-b49b-5f60-b617-64c37d778f22",
+      "number": 26,
+      "fixtureTypeId": "44b65286-4f8d-5b38-b6b4-6e953506a074",
+      "startAddress": {
+        "universe": 1,
+        "address": 162
+      },
+      "x": 3.5,
+      "y": 1.6,
+      "z": 3.5,
+      "rotationXDeg": 0.0,
+      "rotationYDeg": 45.0,
+      "rotationZDeg": 0.0,
+      "capabilityInstances": [
+        {
+          "id": "af7c6c30-ead3-57b4-8d8a-1e6032021f76",
+          "capabilityId": "1f9331b6-ab65-5d26-aa3a-a6f9f2b26a23"
+        },
+        {
+          "id": "a0111a95-7c63-5378-bf4c-8717b1d6da70",
+          "capabilityId": "c2fbfc58-a58a-5254-9836-8d5b05356f5f"
+        },
+        {
+          "id": "7e6664ce-967c-5635-a387-150cb11101af",
+          "capabilityId": "ee40ef80-d10f-54ca-95e5-21e9a0d044da"
+        },
+        {
+          "id": "45628338-f0ac-5a81-bf53-1819f89289e4",
+          "capabilityId": "8de995c8-3209-5399-8623-75aee3b4bde4"
+        }
+      ]
+    },
+    {
+      "id": "64f1d255-5354-5eed-bfb7-92a257ddbc9a",
+      "number": 31,
+      "fixtureTypeId": "06f6a1d2-6ced-5106-843e-e0bb9d156910",
+      "startAddress": {
+        "universe": 1,
+        "address": 171
+      },
+      "x": -2.4,
+      "y": -2.7,
+      "z": 3.5,
+      "rotationXDeg": 45.0,
+      "rotationYDeg": 0.0,
+      "rotationZDeg": 0.0,
+      "capabilityInstances": [
+        {
+          "id": "f7f09f9e-ed0d-5fea-bd1c-7484d705a940",
+          "capabilityId": "4d4a474a-8bea-502b-8767-44e7941c6dd4"
+        }
+      ]
+    },
+    {
+      "id": "4f8ae075-b553-511c-9e86-eeac2b915c66",
+      "number": 32,
+      "fixtureTypeId": "06f6a1d2-6ced-5106-843e-e0bb9d156910",
+      "startAddress": {
+        "universe": 1,
+        "address": 172
+      },
+      "x": -0.8,
+      "y": -2.7,
+      "z": 3.5,
+      "rotationXDeg": 45.0,
+      "rotationYDeg": 0.0,
+      "rotationZDeg": 0.0,
+      "capabilityInstances": [
+        {
+          "id": "d9dee524-013f-5bbc-9023-31d3510bc0e2",
+          "capabilityId": "4d4a474a-8bea-502b-8767-44e7941c6dd4"
+        }
+      ]
+    },
+    {
+      "id": "85215396-7049-57a8-b2f5-5298f670957f",
+      "number": 33,
+      "fixtureTypeId": "06f6a1d2-6ced-5106-843e-e0bb9d156910",
+      "startAddress": {
+        "universe": 1,
+        "address": 173
+      },
+      "x": 0.8,
+      "y": -2.7,
+      "z": 3.5,
+      "rotationXDeg": 45.0,
+      "rotationYDeg": 0.0,
+      "rotationZDeg": 0.0,
+      "capabilityInstances": [
+        {
+          "id": "2c7a8efd-59de-5cc5-9f8e-1afb013f4521",
+          "capabilityId": "4d4a474a-8bea-502b-8767-44e7941c6dd4"
+        }
+      ]
+    },
+    {
+      "id": "1c5598ac-0520-5b9c-b4bf-8f86679df98b",
+      "number": 34,
+      "fixtureTypeId": "06f6a1d2-6ced-5106-843e-e0bb9d156910",
+      "startAddress": {
+        "universe": 1,
+        "address": 174
+      },
+      "x": 2.4,
+      "y": -2.7,
+      "z": 3.5,
+      "rotationXDeg": 45.0,
+      "rotationYDeg": 0.0,
+      "rotationZDeg": 0.0,
+      "capabilityInstances": [
+        {
+          "id": "df089e31-b776-5b57-a80f-5ba8b7af3c13",
+          "capabilityId": "4d4a474a-8bea-502b-8767-44e7941c6dd4"
+        }
+      ]
+    },
+    {
+      "id": "862be07a-d57b-5658-b26e-2a9f0c183f47",
+      "number": 41,
+      "fixtureTypeId": "891dd5d5-1a88-5b5b-89b8-6d789de8a0f9",
+      "startAddress": {
+        "universe": 1,
+        "address": 175
+      },
+      "x": -3.2,
+      "y": -2.7,
+      "z": 3.5,
+      "rotationXDeg": -75.0,
+      "rotationYDeg": 0.0,
+      "rotationZDeg": 0.0,
+      "capabilityInstances": [
+        {
+          "id": "008b110d-15c2-58e0-826a-d02c45b5dab0",
+          "capabilityId": "2f5fbc32-fb24-5192-b4e2-2871f3ca44e9"
+        },
+        {
+          "id": "2adbb3b6-2ef1-5f3e-9c08-529886d962f4",
+          "capabilityId": "24fb4dad-4402-50ba-9588-9bb3ce34143e"
+        }
+      ]
+    },
+    {
+      "id": "f92e3c73-d4ba-5316-b61b-bdae3d0681fa",
+      "number": 42,
+      "fixtureTypeId": "891dd5d5-1a88-5b5b-89b8-6d789de8a0f9",
+      "startAddress": {
+        "universe": 1,
+        "address": 177
+      },
+      "x": 3.2,
+      "y": -2.7,
+      "z": 3.5,
+      "rotationXDeg": -75.0,
+      "rotationYDeg": 0.0,
+      "rotationZDeg": 0.0,
+      "capabilityInstances": [
+        {
+          "id": "a77b8a4c-3026-5ace-bb9f-cde88283151c",
+          "capabilityId": "2f5fbc32-fb24-5192-b4e2-2871f3ca44e9"
+        },
+        {
+          "id": "9a770e43-23aa-5923-a0e1-7730423dae14",
+          "capabilityId": "24fb4dad-4402-50ba-9588-9bb3ce34143e"
+        }
+      ]
+    },
+    {
+      "id": "814116a6-2774-53cc-a749-13e6475811c1",
+      "number": 51,
+      "fixtureTypeId": "1436962b-754d-5df9-93c3-3f2107496cf8",
+      "startAddress": {
+        "universe": 1,
+        "address": 179
+      },
+      "x": 0.0,
+      "y": -2.7,
+      "z": 3.5,
+      "rotationXDeg": -75.0,
+      "rotationYDeg": 0.0,
+      "rotationZDeg": 0.0,
+      "capabilityInstances": [
+        {
+          "id": "5ca46876-59fa-5c64-9828-fbc0ec8b1147",
+          "capabilityId": "702471a2-e296-5985-bd1c-68f8a73d41f6"
+        },
+        {
+          "id": "256a21a8-c3ff-5a19-9891-b3a640caf9a8",
+          "capabilityId": "665172dd-7413-584a-9ff3-e04d78b10ca2"
+        }
+      ]
+    }
+  ]
+}

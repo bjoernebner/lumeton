@@ -1,0 +1,95 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "KOOLlight",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "custom",
+      "name": "Laser",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Off",
+          "dmxFrom": 0,
+          "dmxTo": 73
+        },
+        {
+          "name": "On",
+          "dmxFrom": 222,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "custom",
+      "name": "Color",
+      "range": {
+        "ch": {
+          "coarse": 12
+        },
+        "dmxFrom": 0,
+        "dmxTo": 118
+      },
+      "settings": [
+        {
+          "name": "White",
+          "dmxFrom": 0,
+          "dmxTo": 16
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 17,
+          "dmxTo": 33
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 34,
+          "dmxTo": 50
+        },
+        {
+          "name": "Blue",
+          "dmxFrom": 51,
+          "dmxTo": 67
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 68,
+          "dmxTo": 84
+        },
+        {
+          "name": "Violet",
+          "dmxFrom": 85,
+          "dmxTo": 101
+        },
+        {
+          "name": "Cyan",
+          "dmxFrom": 102,
+          "dmxTo": 118
+        }
+      ]
+    }
+  ]
+}

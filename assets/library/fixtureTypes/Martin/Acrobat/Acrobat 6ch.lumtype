@@ -1,0 +1,200 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Martin",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    128,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 154
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "custom",
+      "name": "Rotation",
+      "range": {
+        "ch": {
+          "coarse": 5
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Stop",
+          "dmxFrom": 0,
+          "dmxTo": 1
+        },
+        {
+          "name": "Clockwise",
+          "dmxFrom": 2,
+          "dmxTo": 122
+        },
+        {
+          "name": "Counterclockwise",
+          "dmxFrom": 133,
+          "dmxTo": 253
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 229,
+        "dmxTo": 170
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 0,
+        "dmxTo": 227
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 11
+        },
+        {
+          "name": "Worms",
+          "dmxFrom": 12,
+          "dmxTo": 23,
+          "image": "Worms"
+        },
+        {
+          "name": "Web",
+          "dmxFrom": 24,
+          "dmxTo": 35,
+          "image": "Web"
+        },
+        {
+          "name": "Petals",
+          "dmxFrom": 36,
+          "dmxTo": 47,
+          "image": "Petals"
+        },
+        {
+          "name": "Spokes",
+          "dmxFrom": 48,
+          "dmxTo": 59,
+          "image": "Spokes"
+        },
+        {
+          "name": "Cone",
+          "dmxFrom": 60,
+          "dmxTo": 71,
+          "image": "Cone"
+        },
+        {
+          "name": "Maze",
+          "dmxFrom": 72,
+          "dmxTo": 83,
+          "image": "Maze"
+        },
+        {
+          "name": "Crater",
+          "dmxFrom": 84,
+          "dmxTo": 95,
+          "image": "Crater"
+        },
+        {
+          "name": "Holes",
+          "dmxFrom": 96,
+          "dmxTo": 107,
+          "image": "Holes"
+        },
+        {
+          "name": "Cross",
+          "dmxFrom": 108,
+          "dmxTo": 119,
+          "image": "Cross"
+        },
+        {
+          "name": "Jagged Cross",
+          "dmxFrom": 120,
+          "dmxTo": 131,
+          "image": "Jagged Cross"
+        },
+        {
+          "name": "Atomic",
+          "dmxFrom": 132,
+          "dmxTo": 143,
+          "image": "Atomic"
+        },
+        {
+          "name": "Dot Circle",
+          "dmxFrom": 144,
+          "dmxTo": 155,
+          "image": "Dot Circle"
+        },
+        {
+          "name": "Nordic",
+          "dmxFrom": 156,
+          "dmxTo": 167,
+          "image": "Nordic"
+        },
+        {
+          "name": "Aim",
+          "dmxFrom": 168,
+          "dmxTo": 179,
+          "image": "Aim"
+        },
+        {
+          "name": "Pie",
+          "dmxFrom": 180,
+          "dmxTo": 191,
+          "image": "Pie"
+        },
+        {
+          "name": "Tie",
+          "dmxFrom": 192,
+          "dmxTo": 203,
+          "image": "Tie"
+        },
+        {
+          "name": "Nova",
+          "dmxFrom": 204,
+          "dmxTo": 215,
+          "image": "Nova"
+        },
+        {
+          "name": "Triple Beam",
+          "dmxFrom": 216,
+          "dmxTo": 227,
+          "image": "Triple Beam"
+        },
+        {
+          "name": "Blackout",
+          "dmxFrom": 228,
+          "dmxTo": 239,
+          "dark": true
+        }
+      ]
+    }
+  ]
+}

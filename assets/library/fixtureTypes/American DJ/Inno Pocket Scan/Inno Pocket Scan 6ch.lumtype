@@ -1,0 +1,189 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "American DJ",
+  "parts": [],
+  "defaults": [
+    128,
+    128,
+    11,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -90.0,
+        "toDeg": 90.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -45.0,
+        "toDeg": 45.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 5
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 4
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 7,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Gobo 1 yellow",
+          "dmxFrom": 8,
+          "dmxTo": 14,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Gobo 2 red",
+          "dmxFrom": 15,
+          "dmxTo": 21,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Gobo 3 green",
+          "dmxFrom": 22,
+          "dmxTo": 28,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Gobo 4 blue",
+          "dmxFrom": 29,
+          "dmxTo": 35,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Gobo 6 UV",
+          "dmxFrom": 43,
+          "dmxTo": 49,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Gobo 7 light blue",
+          "dmxFrom": 50,
+          "dmxTo": 56,
+          "color": {
+            "hue": 0.5,
+            "saturation": 0.6
+          }
+        },
+        {
+          "name": "Gobo 8 UV & light blue",
+          "dmxFrom": 57,
+          "dmxTo": 63
+        },
+        {
+          "name": "Gobo 1 yellow shake",
+          "dmxFrom": 72,
+          "dmxTo": 78,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Gobo 2 red shake",
+          "dmxFrom": 79,
+          "dmxTo": 85,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Gobo 3 green shake",
+          "dmxFrom": 86,
+          "dmxTo": 92,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Gobo 4 blue shake",
+          "dmxFrom": 93,
+          "dmxTo": 99,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Gobo 6 UV shake",
+          "dmxFrom": 107,
+          "dmxTo": 113,
+          "color": {
+            "hue": 0.7503268,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Gobo 7 light blue shake",
+          "dmxFrom": 114,
+          "dmxTo": 120,
+          "color": {
+            "hue": 0.5,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Gobo 8 UV & light blue shake",
+          "dmxFrom": 121,
+          "dmxTo": 127
+        }
+      ]
+    }
+  ]
+}

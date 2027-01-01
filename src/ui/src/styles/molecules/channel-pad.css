@@ -1,0 +1,29 @@
+.channel-pad {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 24px;
+  height: 20px;
+  border: 1px solid var(--ui-print-line);
+  border-radius: var(--ui-radius-key);
+  color: var(--ui-ink);
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+  line-height: var(--ui-lh-none);
+}
+
+.channel-pad:enabled:not(.is-on):hover {
+  border-color: var(--ui-ink-muted);
+}
+
+.channel-pad.is-on {
+  background: var(--ui-ink);
+  border-color: var(--ui-ink);
+  color: var(--ui-clip-ink);
+}
+
+.channel-pad:disabled {
+  opacity: 0.4;
+  cursor: default;
+}

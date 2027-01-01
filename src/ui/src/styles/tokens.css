@@ -1,0 +1,90 @@
+/* electron/oops.html links this file too, so it may only hold custom properties. */
+:root {
+  /* electron/main.cjs repeats this color for the window background. */
+  --ui-panel-deep: #111214;
+  /* The room of `monitor` and the small stage, so the light stands out. */
+  --ui-stage-dark: #050506;
+  /* Behind the clips. */
+  --ui-panel-ground: #18191b;
+  --ui-panel: #1e1f22;
+  --ui-panel-raised: #26272a;
+  --ui-panel-control: #313236;
+  /* A field or list on hover. */
+  --ui-well-hover: color-mix(in srgb, var(--ui-panel-deep) 70%, var(--ui-panel-control));
+  /* Outlines of keys, lamps and fields. Lines between areas use `--ui-panel-deep`. */
+  --ui-print-line: #45474b;
+  /* Text and all states, e.g. a selection, a lit lamp or a pressed key. */
+  --ui-ink: #eeeeec;
+  --ui-ink-muted: #b3b4b6;
+  /* Not on `--ui-panel-control`, where the contrast is below 4.5:1. */
+  --ui-ink-faint: #8e9094;
+  /* Only for the wordmark, the open tab and the tour. */
+  --ui-lit: #ffffff;
+  --ui-lit-glow: 0 0 10px color-mix(in srgb, var(--ui-lit) 75%, transparent);
+  /* Text on a color or on a pressed key. */
+  --ui-clip-ink: #121314;
+  /* A control that follows its curve. */
+  --ui-control-auto: #6e7075;
+  /* Only for messages and the output status. */
+  --ui-status-bad: #ff4d5e;
+  --control-h: 24px;
+  /* The small one for clips and for parts inside a field. */
+  --ui-radius-clip: 2px;
+  --ui-radius-key: 3px;
+  --ui-space-1: 2px;
+  --ui-space-2: 4px;
+  --ui-space-3: 6px;
+  --ui-space-4: 8px;
+  --ui-space-5: 10px;
+  --ui-space-6: 12px;
+  --ui-space-7: 16px;
+  /* The same for a track in Arrange and a pad in Perform. An unfolded track has three rows. */
+  --ui-row-h: 32px;
+  /* The time strip in Arrange and the column heads in Perform. */
+  --ui-top-row-h: 62px;
+  --ui-clip-h: 28px;
+  --ui-clip-gap: 4px;
+  --ui-row-unfolded-h: 96px;
+  --ui-scrollbar: 12px;
+  --ui-graph-rail-w: 184px;
+  /* 13px for content, 12px for labels, 11px only for small figures. */
+  --ui-fs-figure-small: 11px;
+  --ui-fs-label: 12px;
+  --ui-fs-body: 13px;
+  --ui-fs-title: 15px;
+  --ui-fs-readout: 19px;
+  --ui-fw-regular: 400;
+  --ui-fw-medium: 500;
+  --ui-fw-bold: 700;
+  --ui-lh-none: 1;
+  --ui-lh-tight: 1.2;
+  --ui-lh-normal: 1.35;
+  /* Mono for every number that changes. */
+  --ui-font: 'Chivo Variable', system-ui, sans-serif;
+  --ui-font-mono: 'Chivo Mono Variable', ui-monospace, monospace;
+  /* The show stores the name of the color. */
+  --ui-accent-red: #ff7f73;
+  --ui-accent-orange: #ff812a;
+  --ui-accent-amber: #f3a504;
+  --ui-accent-yellow: #e2c804;
+  --ui-accent-lime: #90cc0e;
+  --ui-accent-green: #11d770;
+  --ui-accent-teal: #06ead2;
+  --ui-accent-cyan: #02d6f8;
+  --ui-accent-blue: #60a7ff;
+  --ui-accent-indigo: #979cff;
+  --ui-accent-violet: #c38aff;
+  --ui-accent-pink: #fe74c1;
+  /* A dot of 1.6px in a tile of 8px. */
+  --ui-panel-dots: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8'%3E%3Crect x='3.2' y='3.2' width='1.6' height='1.6' fill='%23fff' fill-opacity='.085'/%3E%3C/svg%3E")
+    0 0 / 8px 8px;
+  --ui-focus: 2px solid var(--ui-ink);
+  /* Only for menus, dialogs and other popovers. */
+  --ui-popover-shadow: 0 8px 24px color-mix(in srgb, var(--ui-panel-deep) 35%, transparent);
+  /* Only for global layers. Local ones use plain numbers. */
+  --ui-z-transport: 10;
+  --ui-z-palette: 40;
+  --ui-z-menu: 50;
+  --ui-z-popover: 1000;
+  --ui-snap: 60ms linear;
+}

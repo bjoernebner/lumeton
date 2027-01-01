@@ -1,0 +1,120 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Contest",
+  "parts": [],
+  "defaults": [
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 1
+      },
+      "settings": [
+        {
+          "name": "Off",
+          "dmxFrom": 0,
+          "dmxTo": 10,
+          "dark": true
+        },
+        {
+          "name": "Red: R255 - G000 - B000",
+          "dmxFrom": 11,
+          "dmxTo": 20,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Orange: R255 - G070 - B000",
+          "dmxFrom": 21,
+          "dmxTo": 30,
+          "color": {
+            "hue": 0.045751635,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Yellow: R255 - G255 - B000",
+          "dmxFrom": 31,
+          "dmxTo": 40,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Green: R000 - G255 - B000",
+          "dmxFrom": 41,
+          "dmxTo": 51,
+          "color": {
+            "hue": 0.33333334,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Cyan: R000 - G255 - B255",
+          "dmxFrom": 52,
+          "dmxTo": 61,
+          "color": {
+            "hue": 0.5,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Blue: R000 - G000 - B255",
+          "dmxFrom": 62,
+          "dmxTo": 71,
+          "color": {
+            "hue": 0.6666667,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Pink: R255 - G000 - B100",
+          "dmxFrom": 72,
+          "dmxTo": 81,
+          "color": {
+            "hue": 0.93464047,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Magenta: R255 - G000 - B255",
+          "dmxFrom": 82,
+          "dmxTo": 92,
+          "color": {
+            "hue": 0.8333333,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Cool white: R255 - G255 - B255",
+          "dmxFrom": 93,
+          "dmxTo": 102,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Warm white: R255 - G255 - B200",
+          "dmxFrom": 103,
+          "dmxTo": 112,
+          "color": {
+            "hue": 0.16666667,
+            "saturation": 0.21568626
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "virtualDimmer"
+    }
+  ]
+}

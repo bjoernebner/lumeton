@@ -1,0 +1,221 @@
+/* The grid of all settings: label, control and value. */
+.setting-row {
+  display: grid;
+  grid-template-columns: 88px minmax(0, 1fr) 78px;
+  column-gap: var(--ui-space-4);
+  align-items: center;
+  min-height: 28px;
+}
+
+/* A single value may reach into the empty control column instead of wrapping. */
+.setting-row > * {
+  grid-row: 1;
+}
+
+/* The field takes a full row below its label. */
+.setting-row.is-stacked {
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: var(--ui-space-1);
+  padding-top: var(--ui-space-2);
+}
+
+.setting-row.is-stacked > .setting-row-label {
+  grid-row: 1;
+}
+
+.setting-row.is-stacked > .setting-row-control {
+  grid-row: 2;
+  grid-column: 1;
+}
+
+/* `.reset-menu` can wrap a row but has no box of its own. */
+:is(.setting-row, .reset-menu) + .setting-row,
+:is(.setting-row, .reset-menu) + .reset-menu > .setting-row {
+  margin-top: var(--ui-space-1);
+}
+
+.setting-row-label {
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-2);
+  min-width: 0;
+  overflow: hidden;
+  color: var(--ui-ink-muted);
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.setting-row.is-inactive .setting-row-label {
+  color: var(--ui-ink-faint);
+}
+
+.setting-row-control {
+  grid-column: 2;
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-3);
+  min-width: 0;
+}
+
+.setting-row-control.is-wide {
+  grid-column: 2 / span 2;
+}
+
+.setting-row-value {
+  grid-column: 3;
+  display: flex;
+  min-width: 0;
+}
+
+/* A number without a control may grow to the left, for figures wider than the value column. */
+.setting-row-value.is-alone {
+  grid-column: 2 / span 2;
+  justify-content: flex-end;
+}
+
+.setting-row-value.is-alone > * {
+  flex: none;
+  width: 78px;
+}
+
+.setting-row-value.is-alone > .number-field {
+  width: auto;
+  min-width: 78px;
+}
+
+/* Aligned with the numbers above. */
+.setting-row-value > .value-field {
+  padding-right: var(--ui-space-3);
+  text-align: right;
+}
+
+.setting-joined {
+  display: flex;
+  flex: 1;
+  gap: 1px;
+  min-width: 0;
+}
+
+.setting-joined-field {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: var(--ui-space-3);
+  min-width: 0;
+}
+
+.setting-joined-field
+  > :is(
+    .select-input,
+    .segmented,
+    .number-field,
+    .number-field-group,
+    .value-field,
+    .setting-well
+  ) {
+  flex: 1;
+  min-width: 0;
+}
+
+.setting-joined-field
+  :is(
+    .number-field,
+    .number-field-group,
+    .select-input-trigger,
+    .select-input-linked,
+    .select-input-chevron,
+    .value-field,
+    .setting-well
+  ) {
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+/* Only the last of two keys has round corners. */
+.setting-joined > .button-field-key:not(:last-child) {
+  border-radius: 0;
+}
+
+.setting-row-control > :is(.select-input, .segmented, .percent-slider, .value-field) {
+  flex: 1;
+  min-width: 0;
+}
+
+.section-head {
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-3);
+  height: 28px;
+  color: var(--ui-ink-faint);
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+}
+
+.section-head-keys {
+  display: flex;
+  gap: var(--ui-space-2);
+  margin-left: auto;
+}
+
+.setting-text {
+  color: var(--ui-ink-muted);
+  font-size: var(--ui-fs-body);
+}
+
+/* Aligned with the numbers in the fields. */
+.setting-text.is-figure {
+  margin-left: auto;
+  padding-right: var(--ui-space-3);
+  font-family: var(--ui-font-mono);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.setting-row-value > .setting-text.is-figure {
+  flex: 1;
+}
+
+/* A button that looks like a field, e.g. for the audio file. */
+.setting-well {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  height: var(--control-h);
+  padding: 0 var(--ui-space-4);
+  overflow: hidden;
+  border-radius: var(--ui-radius-key);
+  background: var(--ui-panel-deep);
+  color: var(--ui-ink);
+  font-size: var(--ui-fs-body);
+  text-align: left;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.setting-well:hover:not(:disabled) {
+  background: var(--ui-well-hover);
+}
+
+.setting-well:disabled {
+  color: var(--ui-ink-faint);
+  cursor: default;
+}
+
+.setting-well-none {
+  color: var(--ui-ink-faint);
+}
+
+.setting-hint {
+  padding: var(--ui-space-2) 0;
+  color: var(--ui-ink-faint);
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+  line-height: 1.4;
+}
+
+.setting-hint b {
+  color: var(--ui-ink-muted);
+  font-weight: var(--ui-fw-medium);
+}

@@ -1,0 +1,187 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "ARRI",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 5
+      },
+      "settings": [
+        {
+          "name": "Preset 01 - User Defined",
+          "dmxFrom": 12,
+          "dmxTo": 23
+        },
+        {
+          "name": "Preset 02 - User Defined",
+          "dmxFrom": 24,
+          "dmxTo": 35
+        },
+        {
+          "name": "Preset 03 - User Defined",
+          "dmxFrom": 36,
+          "dmxTo": 47
+        },
+        {
+          "name": "Preset 04 - User Defined",
+          "dmxFrom": 48,
+          "dmxTo": 59
+        },
+        {
+          "name": "Preset 05 - User Defined",
+          "dmxFrom": 60,
+          "dmxTo": 71
+        },
+        {
+          "name": "Preset 06 - User Defined",
+          "dmxFrom": 72,
+          "dmxTo": 83
+        },
+        {
+          "name": "Preset 07 - User Defined",
+          "dmxFrom": 84,
+          "dmxTo": 95
+        },
+        {
+          "name": "Preset 08 - User Defined",
+          "dmxFrom": 96,
+          "dmxTo": 107
+        },
+        {
+          "name": "Preset 09 - User Defined",
+          "dmxFrom": 108,
+          "dmxTo": 119
+        },
+        {
+          "name": "Preset 10 - User Defined",
+          "dmxFrom": 120,
+          "dmxTo": 131
+        },
+        {
+          "name": "Preset 01",
+          "dmxFrom": 132,
+          "dmxTo": 143,
+          "color": {
+            "hue": 0.082251094,
+            "saturation": 0.60392153
+          }
+        },
+        {
+          "name": "Preset 02",
+          "dmxFrom": 144,
+          "dmxTo": 155,
+          "color": {
+            "hue": 0.08271605,
+            "saturation": 0.5294118
+          }
+        },
+        {
+          "name": "Preset 03",
+          "dmxFrom": 156,
+          "dmxTo": 167,
+          "color": {
+            "hue": 0.07539683,
+            "saturation": 0.16470587
+          }
+        },
+        {
+          "name": "Preset 04",
+          "dmxFrom": 168,
+          "dmxTo": 179,
+          "color": {
+            "hue": 0.8888889,
+            "saturation": 0.02352941
+          }
+        },
+        {
+          "name": "Preset 05 - 120° Hue, 100% Saturation",
+          "dmxFrom": 180,
+          "dmxTo": 191
+        },
+        {
+          "name": "Preset 06 - 240° Hue, 100% Saturation",
+          "dmxFrom": 192,
+          "dmxTo": 203
+        },
+        {
+          "name": "Preset 07 - Rosco 3408",
+          "dmxFrom": 204,
+          "dmxTo": 215,
+          "color": {
+            "hue": 0.084745765,
+            "saturation": 0.46825394
+          }
+        },
+        {
+          "name": "Preset 08 - Lee 187",
+          "dmxFrom": 216,
+          "dmxTo": 227,
+          "color": {
+            "hue": 0.072222225,
+            "saturation": 0.12244897
+          }
+        },
+        {
+          "name": "Preset 09 - Rosco 3152",
+          "dmxFrom": 228,
+          "dmxTo": 239,
+          "color": {
+            "hue": 0.069651745,
+            "saturation": 0.82040817
+          }
+        },
+        {
+          "name": "Preset 10 - Lee 162",
+          "dmxFrom": 240,
+          "dmxTo": 255,
+          "color": {
+            "hue": 0.027777778,
+            "saturation": 0.14285713
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 6
+        },
+        "dmxFrom": 20,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 20,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

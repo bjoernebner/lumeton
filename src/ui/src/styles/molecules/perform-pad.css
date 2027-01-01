@@ -1,0 +1,148 @@
+.perform-pad {
+  position: relative;
+  flex: none;
+  width: 100%;
+  height: var(--ui-clip-h);
+  border-radius: var(--ui-radius-clip);
+  background: color-mix(in srgb, var(--track-color) 90%, var(--ui-panel-ground));
+  color: var(--ui-clip-ink);
+  text-align: left;
+  display: flex;
+  align-items: stretch;
+  overflow: hidden;
+}
+
+.perform-pad.is-empty {
+  background: transparent;
+}
+
+.perform-pad.is-empty:hover {
+  background: var(--ui-panel-raised);
+}
+
+/* A muted clip is drawn as an outline, so its name stays readable. */
+.perform-column.is-silenced .perform-pad:not(.is-empty) {
+  background: transparent;
+  color: var(--track-color);
+}
+
+/* An overlay, so the content does not move. */
+.perform-column.is-silenced .perform-pad:not(.is-empty)::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 1.5px solid var(--track-color);
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+.perform-pad.is-picked {
+  outline: 2px solid var(--ui-ink);
+  outline-offset: 1px;
+}
+
+/* The target for Ctrl+V. */
+.perform-pad.is-empty.is-picked {
+  outline-width: 1px;
+}
+
+.perform-pad.is-drop-target {
+  outline: 2px dashed var(--ui-ink);
+  outline-offset: 1px;
+}
+
+.perform-pad.is-empty.is-drop-target {
+  background: var(--ui-panel-raised);
+}
+
+.perform-pad.is-dragged {
+  outline: 1px dashed var(--ui-ink);
+  outline-offset: 1px;
+}
+
+.perform-pad:is(:focus-visible, [data-focus-visible]) {
+  outline: var(--ui-focus);
+  outline-offset: 1px;
+}
+
+.perform-pad-start {
+  position: relative;
+  flex: none;
+  width: 20px;
+  display: grid;
+  place-items: center start;
+  padding-left: 5px;
+  border-right: 1px solid color-mix(in srgb, var(--ui-clip-ink) 35%, transparent);
+}
+
+.perform-pad-start:hover {
+  background: color-mix(in srgb, var(--ui-clip-ink) 18%, transparent);
+}
+
+.perform-pad-start:active {
+  background: color-mix(in srgb, var(--ui-clip-ink) 35%, transparent);
+}
+
+.perform-column.is-silenced .perform-pad-start {
+  border-right-color: color-mix(in srgb, var(--track-color) 60%, transparent);
+}
+
+.perform-pad.is-playing .perform-pad-start {
+  border-right-color: var(--ui-clip-ink);
+  background: var(--ui-clip-ink);
+  color: var(--track-color);
+}
+
+/* Above the count-in. */
+.perform-pad-start .play-mode-glyph {
+  position: relative;
+}
+
+/* `PadCountIn` scales it from the bottom. */
+.perform-pad-count-in {
+  position: absolute;
+  inset: 0;
+  background: color-mix(in srgb, var(--ui-clip-ink) 40%, transparent);
+  transform-origin: bottom;
+  pointer-events: none;
+}
+
+/* A darker tone would not be visible on a dark cell. */
+.perform-pad.is-playing .perform-pad-count-in,
+.perform-column.is-silenced .perform-pad-count-in {
+  background: color-mix(in srgb, var(--track-color) 45%, var(--ui-clip-ink));
+}
+
+.perform-pad-name {
+  position: relative;
+  flex: 0 1 auto;
+  align-self: center;
+  padding: 0 var(--ui-space-3);
+  font-size: var(--ui-fs-body);
+  font-weight: var(--ui-fw-medium);
+}
+
+.perform-pad-progress-track {
+  position: absolute;
+  inset: 0 0 0 20px;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.perform-pad-progress {
+  position: absolute;
+  inset: 0;
+  /* Any darker and the name would have less than 4.5:1 contrast on some track colors. */
+  background: color-mix(in srgb, currentColor 18%, transparent);
+  pointer-events: none;
+}
+
+.perform-pad-progress::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: -1px;
+  bottom: 0;
+  width: 2px;
+  background: currentColor;
+}

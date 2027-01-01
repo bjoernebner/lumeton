@@ -1,0 +1,65 @@
+.modal-dialog {
+  min-width: 360px;
+  max-width: min(560px, calc(100vw - 32px));
+  padding: var(--ui-space-7);
+  border: 1px solid var(--ui-panel-deep);
+  border-radius: var(--ui-radius-key);
+  background: var(--ui-panel);
+  box-shadow: var(--ui-popover-shadow);
+  color: var(--ui-ink);
+  font-size: var(--ui-fs-body);
+  line-height: var(--ui-lh-normal);
+}
+
+.modal-dialog.is-wide {
+  width: min(720px, calc(100vw - 32px));
+  max-width: none;
+  max-height: calc(100vh - 64px);
+}
+
+.modal-dialog.is-wide[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.modal-dialog.is-wide .modal-dialog-body {
+  min-height: 0;
+  overflow: auto;
+}
+
+.modal-dialog::backdrop {
+  background: color-mix(in srgb, var(--ui-panel-deep) 60%, transparent);
+}
+
+.modal-dialog-title {
+  margin: 0 0 var(--ui-space-6);
+  font-size: var(--ui-fs-title);
+  font-weight: var(--ui-fw-bold);
+}
+
+.modal-dialog-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ui-space-4);
+}
+
+/* Why the last action failed. */
+.modal-dialog-text.is-error {
+  color: color-mix(in srgb, var(--ui-status-bad) 55%, var(--ui-ink));
+  overflow-wrap: anywhere;
+}
+
+.modal-dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--ui-space-4);
+  margin-top: var(--ui-space-7);
+}
+
+/* The safe answer. */
+.modal-dialog-actions .is-main,
+.tour-card .is-main {
+  border-color: var(--ui-ink);
+  background: var(--ui-ink);
+  color: var(--ui-clip-ink);
+}

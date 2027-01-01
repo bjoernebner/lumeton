@@ -1,0 +1,31 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Fun Generation",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 2
+        },
+        "dmxFrom": 9,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Stroboscope Effect off",
+          "dmxFrom": 0,
+          "dmxTo": 8
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "formatVersion": 1,
+  "description": "Every light flashes at its own moments. Random Step rolls per light and flash, Less Than picks those under Width, a Square keeps a dark gap.",
+  "type": "dim",
+  "nodes": [
+    {
+      "id": "cb8148b2-898f-59be-82f4-754a36d7d516",
+      "type": "Control",
+      "control": {
+        "kind": "timeCycle",
+        "parameters": [
+          {
+            "id": "98426e79-b340-54b2-b600-e0d3db8520df",
+            "name": "Rate",
+            "default": {
+              "milliseconds": 90
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "db443a96-9831-5f65-8132-2e5e2e1ba681",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "a9029b30-99a1-5989-9cd1-d629038404d8",
+            "name": "Width",
+            "default": {
+              "percent": 0.35
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "eabafd5c-a873-5368-93c9-007804c0fed7",
+      "type": "Place",
+      "place": {
+        "form": "area"
+      }
+    },
+    {
+      "id": "54d77ee9-b20b-5bce-94ee-1fb1bbc1473b",
+      "type": "RandomStep",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Roll per light",
+      "seed": 0,
+      "pins": {
+        "step": {
+          "wire": {
+            "node": "cb8148b2-898f-59be-82f4-754a36d7d516",
+            "result": "step"
+          }
+        },
+        "x": {
+          "wire": {
+            "node": "eabafd5c-a873-5368-93c9-007804c0fed7",
+            "result": "x"
+          }
+        },
+        "y": {
+          "wire": {
+            "node": "eabafd5c-a873-5368-93c9-007804c0fed7",
+            "result": "y"
+          }
+        }
+      }
+    },
+    {
+      "id": "7b716fc5-cb96-5e92-80b7-b9ba86248d13",
+      "type": "LessThan",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "label": "Flash under Width",
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "54d77ee9-b20b-5bce-94ee-1fb1bbc1473b",
+            "result": "out"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "db443a96-9831-5f65-8132-2e5e2e1ba681",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "fd8daf14-7f8a-53f3-a5a2-95fcec54da1c",
+      "type": "Square",
+      "position": {
+        "x": 40.0,
+        "y": 240.0
+      },
+      "label": "Dark in between",
+      "pins": {
+        "duty": {
+          "assign": {
+            "percent": 0.5
+          }
+        },
+        "phase": {
+          "wire": {
+            "node": "cb8148b2-898f-59be-82f4-754a36d7d516",
+            "result": "phase"
+          }
+        }
+      }
+    },
+    {
+      "id": "47da405f-ad23-5d0f-9faa-b9d35a5ec5de",
+      "type": "Multiply",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "7b716fc5-cb96-5e92-80b7-b9ba86248d13",
+            "result": "out"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "fd8daf14-7f8a-53f3-a5a2-95fcec54da1c",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "level": {
+      "wire": {
+        "node": "47da405f-ad23-5d0f-9faa-b9d35a5ec5de",
+        "result": "out"
+      }
+    }
+  }
+}

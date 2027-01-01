@@ -1,0 +1,229 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Futurelight",
+  "parts": [],
+  "defaults": [
+    128,
+    128,
+    0,
+    0,
+    251
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -80,
+        "toDeg": 80
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -40,
+        "toDeg": 40
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "onOff",
+      "ch": {
+        "coarse": 5
+      },
+      "settings": [
+        {
+          "name": "Closed",
+          "dmxFrom": 0,
+          "dmxTo": 7,
+          "dark": true
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 248,
+          "dmxTo": 255
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 3
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Gobo 1",
+          "dmxFrom": 0,
+          "dmxTo": 7,
+          "image": "Gobo 1"
+        },
+        {
+          "name": "Gobo 2",
+          "dmxFrom": 8,
+          "dmxTo": 15,
+          "image": "Gobo 2"
+        },
+        {
+          "name": "Gobo 3",
+          "dmxFrom": 16,
+          "dmxTo": 23,
+          "image": "Gobo 3"
+        },
+        {
+          "name": "Gobo 4",
+          "dmxFrom": 24,
+          "dmxTo": 31,
+          "image": "Gobo 4"
+        },
+        {
+          "name": "Gobo 5",
+          "dmxFrom": 32,
+          "dmxTo": 39,
+          "image": "Gobo 5"
+        },
+        {
+          "name": "Gobo 6",
+          "dmxFrom": 40,
+          "dmxTo": 47,
+          "image": "Gobo 6"
+        },
+        {
+          "name": "Gobo 7",
+          "dmxFrom": 48,
+          "dmxTo": 55,
+          "image": "Gobo 7"
+        },
+        {
+          "name": "Gobo 8",
+          "dmxFrom": 56,
+          "dmxTo": 63,
+          "image": "Gobo 8"
+        },
+        {
+          "name": "Gobo 9",
+          "dmxFrom": 64,
+          "dmxTo": 71,
+          "image": "Gobo 9"
+        },
+        {
+          "name": "Gobo 10",
+          "dmxFrom": 72,
+          "dmxTo": 79,
+          "image": "Gobo 10"
+        },
+        {
+          "name": "Gobo 11",
+          "dmxFrom": 80,
+          "dmxTo": 87,
+          "image": "Gobo 11"
+        },
+        {
+          "name": "Gobo 12",
+          "dmxFrom": 88,
+          "dmxTo": 95,
+          "image": "Gobo 12"
+        },
+        {
+          "name": "Gobo 13",
+          "dmxFrom": 96,
+          "dmxTo": 103,
+          "image": "Gobo 13"
+        },
+        {
+          "name": "Gobo 14",
+          "dmxFrom": 104,
+          "dmxTo": 111,
+          "image": "Gobo 14"
+        },
+        {
+          "name": "Gobo 15",
+          "dmxFrom": 112,
+          "dmxTo": 119,
+          "image": "Gobo 15"
+        },
+        {
+          "name": "Gobo 16",
+          "dmxFrom": 120,
+          "dmxTo": 127,
+          "image": "Gobo 16"
+        },
+        {
+          "name": "Rotating Gobo 1",
+          "dmxFrom": 128,
+          "dmxTo": 143,
+          "image": "Rotating Gobo 1"
+        },
+        {
+          "name": "Rotating Gobo 2",
+          "dmxFrom": 144,
+          "dmxTo": 159,
+          "image": "Rotating Gobo 2"
+        },
+        {
+          "name": "Rotating Gobo 3",
+          "dmxFrom": 160,
+          "dmxTo": 175,
+          "image": "Rotating Gobo 3"
+        },
+        {
+          "name": "Rotating Gobo 4",
+          "dmxFrom": 176,
+          "dmxTo": 191,
+          "image": "Rotating Gobo 4"
+        },
+        {
+          "name": "Rotating Gobo 5",
+          "dmxFrom": 192,
+          "dmxTo": 207,
+          "image": "Rotating Gobo 5"
+        },
+        {
+          "name": "Rotating Gobo 6",
+          "dmxFrom": 208,
+          "dmxTo": 223,
+          "image": "Rotating Gobo 6"
+        },
+        {
+          "name": "Rotating Gobo 7",
+          "dmxFrom": 224,
+          "dmxTo": 239,
+          "image": "Rotating Gobo 7"
+        },
+        {
+          "name": "Rotating Gobo 8",
+          "dmxFrom": 240,
+          "dmxTo": 255,
+          "image": "Rotating Gobo 8"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 5
+        },
+        "dmxFrom": 8,
+        "dmxTo": 247
+      },
+      "settings": []
+    }
+  ]
+}

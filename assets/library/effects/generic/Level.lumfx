@@ -1,0 +1,38 @@
+{
+  "formatVersion": 1,
+  "description": "One fixed value. The Level control feeds the Output.",
+  "type": "generic",
+  "nodes": [
+    {
+      "id": "0ba1f139-bd5f-5016-af07-25326c63b65c",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "a2c4e57f-2777-579d-8168-c8921bb85f0a",
+            "name": "Level",
+            "default": {
+              "percent": 1.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "ab009d38-7552-5296-8e6f-f2056a75cc10",
+      "type": "Place",
+      "place": {
+        "form": "point"
+      }
+    }
+  ],
+  "output": {
+    "level": {
+      "wire": {
+        "node": "0ba1f139-bd5f-5016-af07-25326c63b65c",
+        "result": "out"
+      }
+    }
+  }
+}

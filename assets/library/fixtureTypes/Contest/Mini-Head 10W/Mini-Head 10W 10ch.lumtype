@@ -1,0 +1,212 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Contest",
+  "parts": [],
+  "defaults": [
+    128,
+    0,
+    128,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1,
+            "fine": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -305.0,
+        "toDeg": 305.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 3,
+            "fine": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 65535
+        },
+        "fromDeg": -110.0,
+        "toDeg": 110.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 5
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorWheel",
+      "ch": {
+        "coarse": 7
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 15,
+          "color": {
+            "hue": 0.0,
+            "saturation": 0.0
+          }
+        },
+        {
+          "name": "Red",
+          "dmxFrom": 16,
+          "dmxTo": 50,
+          "color": {
+            "hue": 0.0,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Orange",
+          "dmxFrom": 51,
+          "dmxTo": 85,
+          "color": {
+            "hue": 0.11111111,
+            "saturation": 1.0
+          }
+        },
+        {
+          "name": "Purple",
+          "dmxFrom": 86,
+          "dmxTo": 115,
+          "color": {
+            "hue": 0.8915344,
+            "saturation": 0.6666667
+          }
+        },
+        {
+          "name": "Blue sky",
+          "dmxFrom": 116,
+          "dmxTo": 150,
+          "color": {
+            "hue": 0.57593685,
+            "saturation": 0.9941177
+          }
+        },
+        {
+          "name": "Violet",
+          "dmxFrom": 151,
+          "dmxTo": 185,
+          "color": {
+            "hue": 0.90061164,
+            "saturation": 0.5317073
+          }
+        },
+        {
+          "name": "Green",
+          "dmxFrom": 186,
+          "dmxTo": 215,
+          "color": {
+            "hue": 0.40087143,
+            "saturation": 0.9935065
+          }
+        },
+        {
+          "name": "Yellow",
+          "dmxFrom": 216,
+          "dmxTo": 255,
+          "color": {
+            "hue": 0.1577135,
+            "saturation": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 6
+        },
+        "dmxFrom": 16,
+        "dmxTo": 131
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 8
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 14
+        },
+        {
+          "name": "Circle small",
+          "dmxFrom": 15,
+          "dmxTo": 50,
+          "image": "7ce59165961b9388ea75fd0e3cda8631ba26494d8499a8e0d9681c2b43f22e05"
+        },
+        {
+          "name": "Twist",
+          "dmxFrom": 51,
+          "dmxTo": 85,
+          "image": "4020123595a7989586b9cf768e2c8f9fe7dfdb8cfab6ff0bee0b7e99c93b972f"
+        },
+        {
+          "name": "Scratch",
+          "dmxFrom": 86,
+          "dmxTo": 115,
+          "image": "11374742367c8fd4a35a872df3c62a68737e348fa4ee0c5ac989a17de8f06ceb"
+        },
+        {
+          "name": "Line",
+          "dmxFrom": 116,
+          "dmxTo": 150,
+          "image": "31461374361ec37df2c2da967321d5db3a4c9adc75c2305bd55234d6e703cc6c"
+        },
+        {
+          "name": "Triangle",
+          "dmxFrom": 151,
+          "dmxTo": 185,
+          "image": "6b91162b0c3157d0c240f47e112311c84d607e46c27d1014d77ffed06522b083"
+        },
+        {
+          "name": "Circle open",
+          "dmxFrom": 186,
+          "dmxTo": 215,
+          "image": "e2a0c141f25ecf84e5421c72b1b73aea3bf1bf8ff05fb397d4717307ccc07425"
+        },
+        {
+          "name": "Star open",
+          "dmxFrom": 216,
+          "dmxTo": 255,
+          "image": "53b9b8097f7e8e4706296a89a8a26ec9e5c197b6c1c29825c77ba9e7e1a0a6d0"
+        }
+      ]
+    }
+  ]
+}

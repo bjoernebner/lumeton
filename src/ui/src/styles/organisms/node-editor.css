@@ -1,0 +1,402 @@
+.node-editor-pane {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  height: 100%;
+  min-height: 0;
+  min-width: 0;
+  background: var(--ui-panel);
+}
+
+.node-editor-body {
+  flex: 1;
+  display: flex;
+  min-height: 0;
+  min-width: 0;
+  position: relative;
+}
+
+.node-canvas-frame {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  min-width: 0;
+}
+
+.node-canvas {
+  position: absolute;
+  inset: 0;
+  overflow: auto;
+  cursor: default;
+  background: var(--ui-panel-ground);
+}
+
+.node-canvas.is-panning {
+  cursor: grabbing;
+}
+
+/* Gives the scaled world its scroll size. It clips the empty parts of the world and rounding errors of the
+   zoom, which would otherwise cause scrollbars. */
+.node-canvas-zoom-spacer {
+  overflow: clip;
+  background-image: radial-gradient(
+    circle at var(--graph-dot-px) var(--graph-dot-px),
+    color-mix(in srgb, var(--ui-ink) 7%, transparent) var(--graph-dot-px),
+    transparent 0
+  );
+  background-position: var(--graph-origin-x) var(--graph-origin-y);
+  background-size: var(--graph-snap-px) var(--graph-snap-px);
+}
+
+.node-canvas-world {
+  position: relative;
+}
+
+.graph-marquee {
+  position: absolute;
+  z-index: 2;
+  pointer-events: none;
+  border: 1px solid var(--ui-ink);
+  background: color-mix(in srgb, var(--ui-ink) 18%, transparent);
+}
+
+/* Below the cards, except for the wires of selected cards and the one being drawn. */
+.node-wires {
+  position: absolute;
+  left: 0;
+  top: 0;
+  overflow: visible;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.node-wires.over {
+  z-index: 2;
+}
+
+.node-wires.preview {
+  z-index: 3;
+}
+
+/* The lines keep their width at every zoom. */
+.node-wire-hit,
+.node-wire,
+.node-wire-preview {
+  vector-effect: non-scaling-stroke;
+}
+
+.node-wire-hit {
+  fill: none;
+  stroke: transparent;
+  stroke-width: 12;
+  pointer-events: stroke;
+  cursor: pointer;
+}
+
+.node-wire,
+.node-wire-preview {
+  fill: none;
+  pointer-events: none;
+}
+
+.node-wire {
+  stroke: var(--ui-ink-faint);
+  stroke-width: 1.5;
+}
+
+/* The wire leads to no output. */
+.node-wire.dead {
+  stroke: var(--ui-print-line);
+}
+
+.node-wire.selected {
+  stroke: var(--ui-ink);
+  stroke-width: 2;
+}
+
+.node-wire-preview {
+  stroke: var(--ui-ink);
+  stroke-width: 1.5;
+  stroke-dasharray: 4 3;
+}
+
+.graph-node {
+  position: absolute;
+  z-index: 1;
+  width: 168px;
+  background: var(--ui-panel-raised);
+  border: 1px solid var(--ui-print-line);
+  border-radius: var(--ui-radius-key);
+}
+
+.graph-node.draggable {
+  cursor: grab;
+}
+
+.graph-node.dragging {
+  cursor: grabbing;
+  z-index: 2;
+}
+
+/* Where a moved card will land. The border stays one screen pixel wide at every zoom. */
+.graph-landing {
+  position: absolute;
+  z-index: 1;
+  border: 1px dashed var(--ui-ink-muted);
+  border-radius: var(--ui-radius-key);
+  pointer-events: none;
+}
+
+/* The card reaches no output. The background keeps the dots of the grid out of its text. */
+.graph-node.dead {
+  background: var(--ui-panel-ground);
+}
+
+.graph-node.dead .graph-node-head {
+  border-bottom-color: var(--ui-print-line);
+}
+
+/* An input of this card needs a value. */
+.graph-node.missing {
+  border-color: var(--ui-ink);
+}
+
+.graph-node.selected,
+.graph-place.selected,
+.graph-control.selected {
+  outline: 2px solid var(--ui-ink);
+  outline-offset: 1px;
+}
+
+/* Drawn in screen pixels, so the text stays readable. */
+.graph-node.overview {
+  transform-origin: 0 0;
+}
+
+.graph-node.overview .graph-node-head {
+  gap: var(--ui-space-2);
+  padding: 0 3px 0 var(--ui-space-3);
+  border-bottom: 0;
+  font-size: var(--ui-fs-label);
+}
+
+.graph-overview-socket {
+  position: absolute;
+  left: 0;
+  line-height: 0;
+  transform: translate(-50%, -50%);
+}
+
+.graph-overview-socket .pin-glyph {
+  width: 10px;
+  height: 10px;
+}
+
+.graph-overview-socket.out {
+  cursor: crosshair;
+}
+
+.graph-node-label {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: calc(100% + 3px);
+  height: 16px;
+  overflow: hidden;
+  color: var(--ui-ink);
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+  line-height: 16px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.graph-node-label.editing {
+  overflow: visible;
+}
+
+/* The field is 2px higher than the label. */
+.graph-node-label .inline-edit {
+  margin-top: -1px;
+  font-size: inherit;
+}
+
+:is(.graph-node-label, .graph-control-name) .inline-edit-field {
+  height: 18px;
+}
+
+.graph-node-head {
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-3);
+  height: 26px;
+  padding: 0 var(--ui-space-4);
+  border-bottom: 1px solid var(--ui-panel-deep);
+  color: var(--ui-ink);
+  font-size: var(--ui-fs-body);
+  font-weight: var(--ui-fw-medium);
+  white-space: nowrap;
+}
+
+.graph-node.output .graph-node-head {
+  background: var(--ui-panel);
+  border-radius: var(--ui-radius-clip) var(--ui-radius-clip) 0 0;
+}
+
+.graph-node.dead.output .graph-node-head {
+  background: transparent;
+}
+
+.graph-node-head .type-symbol,
+.graph-node-head .category-symbol {
+  color: var(--ui-ink-muted);
+}
+
+.graph-node-head .missing-mark {
+  margin-left: auto;
+}
+
+.graph-node-pins {
+  display: flex;
+  flex-direction: column;
+  padding: var(--ui-space-2) 0;
+}
+
+.graph-pin {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-2);
+  height: 22px;
+  padding: 0 var(--ui-space-5);
+  color: var(--ui-ink-muted);
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+  white-space: nowrap;
+  text-align: left;
+}
+
+.graph-pin.out {
+  justify-content: flex-end;
+}
+
+.graph-pin:hover,
+.graph-pin.active,
+.graph-pin.accepts,
+.graph-pin.missing {
+  color: var(--ui-ink);
+}
+
+.graph-pin-socket {
+  position: absolute;
+  top: 50%;
+  line-height: 0;
+  transform: translate(-50%, -50%);
+}
+
+/* On the edge of the card, half outside. */
+.graph-pin.in .graph-pin-socket {
+  left: -1px;
+}
+
+.graph-pin.out .graph-pin-socket {
+  left: calc(100% + 1px);
+}
+
+.graph-node .pin-glyph:not(.plugged) .pin-glyph-ring {
+  fill: var(--ui-panel-raised);
+}
+
+.graph-node.dead .pin-glyph:not(.plugged) .pin-glyph-ring {
+  fill: var(--ui-panel-ground);
+}
+
+.graph-node .pin-glyph.plugged .pin-glyph-ring,
+.graph-rail-socket .pin-glyph.plugged .pin-glyph-ring {
+  fill: var(--ui-ink-muted);
+  stroke: var(--ui-ink-muted);
+}
+
+:is(.graph-pin, .graph-rail-socket, .graph-overview-socket):is(.active, .accepts) .pin-glyph-ring {
+  stroke: var(--ui-ink);
+}
+
+.graph-pin.active .pin-glyph.plugged .pin-glyph-ring,
+.graph-rail-socket.active .pin-glyph.plugged .pin-glyph-ring {
+  fill: var(--ui-ink);
+}
+
+:is(.graph-pin, .graph-rail-socket).accepts .pin-glyph-ring {
+  stroke-width: 2;
+}
+
+/* The pin accepts the wire that is being drawn. The ring is narrow, so it does not touch the name. */
+:is(.graph-pin, .graph-rail-socket).accepts .graph-pin-socket,
+.graph-overview-socket.accepts {
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 1px var(--ui-panel-ground),
+    0 0 0 2.5px var(--ui-ink);
+}
+
+.graph-pin-missing {
+  margin-left: auto;
+  color: var(--ui-ink);
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+}
+
+.graph-pin > .number-field--small {
+  flex-shrink: 0;
+  margin-left: auto;
+}
+
+/* The Output neither zooms nor scrolls. The ring sets it apart from cards below it. */
+.graph-output-dock {
+  position: absolute;
+  right: var(--ui-space-7);
+  z-index: 3;
+  width: 168px;
+}
+
+.graph-output-dock .graph-node {
+  position: relative;
+  box-shadow: 0 0 0 6px var(--ui-panel-ground);
+}
+
+button.graph-pin-missing {
+  text-decoration: underline;
+  text-decoration-color: var(--ui-ink-faint);
+  text-underline-offset: 3px;
+}
+
+/* At the pointer: why the pin does not accept the wire. */
+.graph-wire-refusal {
+  position: fixed;
+  z-index: var(--ui-z-popover);
+  padding: var(--ui-space-3) 9px;
+  border: 1px solid var(--ui-ink);
+  border-radius: var(--ui-radius-key);
+  background: var(--ui-panel-deep);
+  color: var(--ui-ink);
+  font-size: var(--ui-fs-label);
+  font-weight: var(--ui-fw-medium);
+  line-height: 1.45;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.graph-wire-refusal span {
+  display: block;
+  color: var(--ui-ink-muted);
+}
+
+.graph-pin.graph-gradient {
+  padding: 0 var(--ui-space-4);
+}
+
+.graph-gradient-bar {
+  flex: 1;
+  height: 12px;
+  border-radius: var(--ui-radius-clip);
+}

@@ -1,0 +1,163 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Litecraft",
+  "parts": [],
+  "defaults": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 1
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "red": {
+          "ch": {
+            "coarse": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "green": {
+          "ch": {
+            "coarse": 3
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "blue": {
+          "ch": {
+            "coarse": 4
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "white": {
+          "ch": {
+            "coarse": 5
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "colorTemperature",
+      "range": {
+        "ch": {
+          "coarse": 8
+        },
+        "dmxFrom": 6,
+        "dmxTo": 245
+      },
+      "settings": [
+        {
+          "name": "3000K",
+          "dmxFrom": 6,
+          "dmxTo": 29
+        },
+        {
+          "name": "4000K",
+          "dmxFrom": 30,
+          "dmxTo": 53
+        },
+        {
+          "name": "4000K",
+          "dmxFrom": 54,
+          "dmxTo": 77
+        },
+        {
+          "name": "5000K",
+          "dmxFrom": 78,
+          "dmxTo": 101
+        },
+        {
+          "name": "5000K",
+          "dmxFrom": 102,
+          "dmxTo": 125
+        },
+        {
+          "name": "6000K",
+          "dmxFrom": 126,
+          "dmxTo": 149
+        },
+        {
+          "name": "7000K",
+          "dmxFrom": 150,
+          "dmxTo": 173
+        },
+        {
+          "name": "8000K",
+          "dmxFrom": 174,
+          "dmxTo": 197
+        },
+        {
+          "name": "9000K",
+          "dmxFrom": 198,
+          "dmxTo": 221
+        },
+        {
+          "name": "10000K",
+          "dmxFrom": 222,
+          "dmxTo": 245
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 6
+        },
+        "dmxFrom": 31,
+        "dmxTo": 100
+      },
+      "settings": [
+        {
+          "name": "Strobe",
+          "dmxFrom": 31,
+          "dmxTo": 100
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 30
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 101,
+          "dmxTo": 130
+        },
+        {
+          "name": "Open",
+          "dmxFrom": 201,
+          "dmxTo": 255
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+.fx-chain-card {
+  position: relative;
+  width: 100%;
+  min-height: 56px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  padding: var(--ui-space-5) var(--ui-space-6) var(--ui-space-5) var(--ui-space-7);
+  border: 1px solid transparent;
+  border-radius: var(--ui-radius-clip);
+  background: var(--ui-panel-raised);
+  color: var(--ui-ink);
+  text-align: left;
+}
+
+button.fx-chain-card {
+  transition: background var(--ui-snap);
+}
+
+button.fx-chain-card:hover {
+  background: var(--ui-panel-control);
+}
+
+/* The color of the track; white for the master. */
+.fx-chain-card.is-track::before,
+.fx-chain-card.is-off::before,
+.fx-chain-card.is-master::before {
+  content: '';
+  position: absolute;
+  inset: -1px auto -1px -1px;
+  width: 4px;
+  border-radius: var(--ui-radius-clip) 0 0 var(--ui-radius-clip);
+  background: var(--fx-chain-accent);
+}
+
+.fx-chain-card.is-master::before {
+  background: var(--ui-ink);
+}
+
+/* A track without an effect on the value. */
+.fx-chain-card.is-off {
+  background: transparent;
+  border: 1px dashed var(--ui-print-line);
+}
+
+button.fx-chain-card.is-off:hover {
+  background: var(--ui-panel-raised);
+}
+
+.fx-chain-card.is-output {
+  background: var(--ui-panel-deep);
+}
+
+.fx-chain-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--ui-space-2);
+  height: 18px;
+  min-width: 0;
+  font-size: var(--ui-fs-body);
+  font-weight: var(--ui-fw-medium);
+  white-space: nowrap;
+}
+
+.fx-chain-card-tag {
+  flex: none;
+  padding: 0 var(--ui-space-2);
+  border: 1px solid var(--ui-print-line);
+  border-radius: var(--ui-radius-clip);
+  font-size: var(--ui-fs-figure-small);
+  font-weight: var(--ui-fw-regular);
+  line-height: 14px;
+}
+
+.fx-chain-card-sub {
+  height: 16px;
+  margin-bottom: var(--ui-space-4);
+  font-size: var(--ui-fs-label);
+  line-height: 16px;
+  color: var(--ui-ink-muted);
+}
+
+.fx-chain-card.is-off .fx-chain-card-sub {
+  height: auto;
+  white-space: normal;
+}
+
+.fx-chain-card-rows {
+  display: grid;
+  /* As wide as `-180°`, so nothing moves with the value. */
+  grid-template-columns: auto 1fr auto minmax(31px, auto);
+  grid-auto-rows: 19px;
+  align-items: center;
+  column-gap: var(--ui-space-3);
+  min-width: 0;
+  font-size: var(--ui-fs-label);
+  white-space: nowrap;
+}
+
+/* The master has no line for a clip. */
+.fx-chain-card.is-master .fx-chain-card-rows {
+  margin-top: var(--ui-space-4);
+}
+
+.fx-chain-key {
+  color: var(--ui-ink-faint);
+}
+
+.fx-chain-key.is-moved {
+  color: var(--ui-ink-muted);
+}
+
+.fx-chain-key-wide {
+  grid-column: span 3;
+}
+
+.fx-chain-pair-value {
+  color: var(--ui-ink-faint);
+  font-family: var(--ui-font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.fx-chain-pair-value.is-word {
+  font-family: var(--ui-font);
+}
+
+.fx-chain-pair-value.is-moved {
+  color: var(--ui-ink);
+}
+
+.fx-chain-pair-value.is-alone {
+  grid-column: span 3;
+}
+
+.fx-chain-pair-value.is-end {
+  text-align: right;
+}
+
+.fx-chain-row-note {
+  grid-column: span 2;
+  color: var(--ui-ink-muted);
+}
+
+.fx-chain-row-line {
+  grid-column: 1 / -1;
+}
+
+.fx-chain-row-line.is-note {
+  color: var(--ui-ink);
+}
+
+.fx-chain-row-line.is-bytes {
+  font-family: var(--ui-font-mono);
+  color: var(--ui-ink-muted);
+}
+
+.fx-chain-byte + .fx-chain-byte {
+  margin-left: var(--ui-space-4);
+}
+
+.fx-chain-byte-label,
+.fx-chain-value-label {
+  margin-right: 3px;
+  font-family: var(--ui-font);
+  font-size: var(--ui-fs-figure-small);
+  font-weight: var(--ui-fw-regular);
+  color: var(--ui-ink-faint);
+}
+
+.fx-chain-value-part + .fx-chain-value-part {
+  margin-left: var(--ui-space-4);
+}
+
+.fx-chain-value-label.is-unit {
+  margin: 0 0 0 3px;
+}
+
+.fx-chain-link {
+  color: var(--ui-ink);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.fx-chain-card-result {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--ui-space-4);
+  height: 24px;
+  min-width: 0;
+}
+
+.fx-chain-value {
+  font-family: var(--ui-font-mono);
+  font-size: var(--ui-fs-title);
+  font-weight: var(--ui-fw-medium);
+  font-variant-numeric: tabular-nums;
+}
+
+.fx-chain-value.is-parts {
+  font-size: var(--ui-fs-body);
+}
+
+.fx-chain-value-before {
+  font-weight: var(--ui-fw-regular);
+  color: var(--ui-ink-faint);
+}
+
+.fx-chain-lens {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--ui-print-line);
+  border-radius: 50%;
+}
+
+/* Pan to the right, tilt up. */
+.fx-chain-square {
+  position: relative;
+  flex: none;
+  width: 24px;
+  height: 24px;
+  border: 1px solid var(--ui-print-line);
+  border-radius: 1px;
+  background: var(--ui-panel-deep);
+}
+
+.fx-chain-square-aim {
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--ui-ink);
+  transform: translate(-50%, 50%);
+}
+
+/* A DMX value from 0 to 255. */
+.fx-chain-bar {
+  position: relative;
+  flex: none;
+  width: 44px;
+  height: 4px;
+  border-radius: var(--ui-radius-clip);
+  background: var(--ui-panel-control);
+}
+
+.fx-chain-bar-fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  border-radius: var(--ui-radius-clip);
+  background: var(--ui-ink-muted);
+}

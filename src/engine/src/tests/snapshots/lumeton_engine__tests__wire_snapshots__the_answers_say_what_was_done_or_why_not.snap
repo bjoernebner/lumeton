@@ -1,0 +1,29 @@
+---
+source: engine/src/tests/wire_snapshots.rs
+expression: text
+---
+{"error":"Tempo 1200 is outside 40 to 240.","formatVersion":1,"log":[],"ok":false,"requestId":"session.setTempoAtPlayhead","type":"ack"}
+{
+  "error": "New clip 073 on track 105 overlaps clip 070; a new clip takes only free beats."
+  "formatVersion": 1
+  "log": []
+  "ok": false
+  "requestId": "clip.add"
+  "type": "ack"
+}
+{"error":"Clip 073 of track 105: Its length is not above 0.","formatVersion":1,"log":[],"ok":false,"requestId":"clip.add","type":"ack"}
+{"error":"Address 513 is outside 1 to 512.","formatVersion":1,"log":[],"ok":false,"requestId":"fixture.patch","type":"ack"}
+{
+  "error": "Fixture 1 is patched in universe 2, but stage 020 has universes 1 and 3."
+  "formatVersion": 1
+  "log": []
+  "ok": false
+  "requestId": "fixture.patch"
+  "type": "ack"
+}
+{"error":"Zone 030 is still in use.","formatVersion":1,"log":[],"ok":false,"requestId":"zone.remove","type":"ack"}
+{"error":"A show needs at least one program.","formatVersion":1,"log":[],"ok":false,"requestId":"program.remove","type":"ack"}
+{"error":"Effect 099 was not found.","formatVersion":1,"log":[],"ok":false,"requestId":"effect.remove","type":"ack"}
+{"error":"Show has no path yet.","formatVersion":1,"log":[],"ok":false,"requestId":"show.save","type":"ack"}
+{"formatVersion":1,"log":[],"message":"Deleted \"All Dim\" with 1 clip in 1 program","ok":true,"requestId":"group.remove","type":"ack"}
+{"formatVersion":1,"message":"the value is outside its range","toEveryone":false,"type":"error"}

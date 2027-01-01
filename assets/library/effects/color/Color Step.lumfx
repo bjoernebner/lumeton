@@ -1,0 +1,201 @@
+{
+  "formatVersion": 1,
+  "description": "Switches hard between A and B on the beat. A Square picks A or B.",
+  "type": "color",
+  "nodes": [
+    {
+      "id": "201a987d-3057-5d4a-833f-b4606bb01217",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "7a2c1ddc-8433-549c-aaa4-c8a7458d2a4f",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 1,
+                "denominator": 2
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "9b86f7ac-4aa1-5ff7-8310-4a432e503fff",
+      "type": "Control",
+      "control": {
+        "kind": "color",
+        "parameters": [
+          {
+            "id": "901bc93a-c518-563a-8804-ac1b56b334be",
+            "name": "A",
+            "default": {
+              "percent": 0.1111111
+            }
+          },
+          {
+            "id": "4728ef75-b29b-5c08-b376-1dfbca900a44",
+            "name": "A Sat",
+            "default": {
+              "percent": 1.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "8c580556-7301-5ae6-b415-f7b0814bd7d9",
+      "type": "Control",
+      "control": {
+        "kind": "color",
+        "parameters": [
+          {
+            "id": "4ec2443c-4ec3-52c8-a7ba-d8f394ac2dac",
+            "name": "B",
+            "default": {
+              "percent": 0.7638889
+            }
+          },
+          {
+            "id": "a51de37d-2944-5537-af28-eb88021b1b68",
+            "name": "B Sat",
+            "default": {
+              "percent": 1.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "44c685c2-b0c6-5804-b092-fe9c14188f1f",
+      "type": "Control",
+      "control": {
+        "kind": "level",
+        "parameters": [
+          {
+            "id": "3f08cc0f-4d35-5371-832f-542dae4c2ded",
+            "name": "Spread",
+            "default": {
+              "percent": 0.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "12e696d6-5fba-5644-9aca-750a0d2b4b4b",
+      "type": "Place",
+      "place": {
+        "form": "line"
+      }
+    },
+    {
+      "id": "41880561-ad51-5dfb-b07c-c11c87f8b129",
+      "type": "Spread",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Phase per light",
+      "pins": {
+        "phase": {
+          "wire": {
+            "node": "201a987d-3057-5d4a-833f-b4606bb01217",
+            "result": "phase"
+          }
+        },
+        "position": {
+          "wire": {
+            "node": "12e696d6-5fba-5644-9aca-750a0d2b4b4b",
+            "result": "x"
+          }
+        },
+        "spread": {
+          "wire": {
+            "node": "44c685c2-b0c6-5804-b092-fe9c14188f1f",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "b6808947-a553-556c-b60b-e3d7d3590b28",
+      "type": "Square",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "label": "A first",
+      "pins": {
+        "duty": {
+          "assign": {
+            "percent": 0.5
+          }
+        },
+        "phase": {
+          "wire": {
+            "node": "41880561-ad51-5dfb-b07c-c11c87f8b129",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "ccda4824-79f9-5e1d-82fe-34b727bb8941",
+      "type": "ColorMix",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "label": "A, then B",
+      "pins": {
+        "aHue": {
+          "wire": {
+            "node": "8c580556-7301-5ae6-b415-f7b0814bd7d9",
+            "result": "hue"
+          }
+        },
+        "aSaturation": {
+          "wire": {
+            "node": "8c580556-7301-5ae6-b415-f7b0814bd7d9",
+            "result": "saturation"
+          }
+        },
+        "amount": {
+          "wire": {
+            "node": "b6808947-a553-556c-b60b-e3d7d3590b28",
+            "result": "out"
+          }
+        },
+        "bHue": {
+          "wire": {
+            "node": "9b86f7ac-4aa1-5ff7-8310-4a432e503fff",
+            "result": "hue"
+          }
+        },
+        "bSaturation": {
+          "wire": {
+            "node": "9b86f7ac-4aa1-5ff7-8310-4a432e503fff",
+            "result": "saturation"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "hue": {
+      "wire": {
+        "node": "ccda4824-79f9-5e1d-82fe-34b727bb8941",
+        "result": "hue"
+      }
+    },
+    "saturation": {
+      "wire": {
+        "node": "ccda4824-79f9-5e1d-82fe-34b727bb8941",
+        "result": "saturation"
+      }
+    }
+  }
+}

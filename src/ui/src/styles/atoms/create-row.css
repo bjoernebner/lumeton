@@ -1,0 +1,16 @@
+/* The dashed outline of everything that adds an item, e.g. `+ group`. The sizes are set where it is used. */
+.ghost-track,
+.graph-rail-add-row,
+.mixer-add,
+.perform-create-row {
+  width: 100%;
+  border: 1px dashed var(--ui-print-line);
+  color: var(--ui-ink-faint);
+  font-size: var(--ui-fs-label);
+  cursor: pointer;
+}
+
+:is(.ghost-track, .graph-rail-add-row, .mixer-add, .perform-create-row):hover {
+  border-color: var(--ui-ink-muted);
+  color: var(--ui-ink);
+}

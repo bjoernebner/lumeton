@@ -1,0 +1,152 @@
+{
+  "formatVersion": 1,
+  "description": "Columns jump like a level meter and sink. For a matrix. Random Step gives each column a height per step, Less Than lights the rows below it.",
+  "type": "dim",
+  "nodes": [
+    {
+      "id": "96c2797c-c7bb-595a-8040-93bd9d13a006",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "f2f58ac1-ca72-58ca-9ef5-b0d06a6ff8de",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 1,
+                "denominator": 4
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "115b2cd9-6b48-5562-9220-f99877d6d438",
+      "type": "Place",
+      "place": {
+        "form": "area"
+      }
+    },
+    {
+      "id": "202d007b-def0-58e2-aaba-9dd1e8d4dd34",
+      "type": "RandomStep",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Height per column",
+      "seed": 0,
+      "pins": {
+        "step": {
+          "wire": {
+            "node": "96c2797c-c7bb-595a-8040-93bd9d13a006",
+            "result": "step"
+          }
+        },
+        "x": {
+          "wire": {
+            "node": "115b2cd9-6b48-5562-9220-f99877d6d438",
+            "result": "x"
+          }
+        },
+        "y": {
+          "assign": {
+            "percent": 0.0
+          }
+        }
+      }
+    },
+    {
+      "id": "7e7e2616-5f9c-50cf-888b-1a42712f1307",
+      "type": "Map",
+      "position": {
+        "x": 40.0,
+        "y": 220.0
+      },
+      "label": "Sink until next",
+      "pins": {
+        "inMax": {
+          "assign": {
+            "percent": 1.0
+          }
+        },
+        "inMin": {
+          "assign": {
+            "percent": 0.0
+          }
+        },
+        "input": {
+          "wire": {
+            "node": "96c2797c-c7bb-595a-8040-93bd9d13a006",
+            "result": "phase"
+          }
+        },
+        "outMax": {
+          "assign": {
+            "percent": 0.4
+          }
+        },
+        "outMin": {
+          "assign": {
+            "percent": 1.0
+          }
+        }
+      }
+    },
+    {
+      "id": "e102a357-e43d-56e3-855e-daf1efc67bee",
+      "type": "Multiply",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "202d007b-def0-58e2-aaba-9dd1e8d4dd34",
+            "result": "out"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "7e7e2616-5f9c-50cf-888b-1a42712f1307",
+            "result": "out"
+          }
+        }
+      }
+    },
+    {
+      "id": "e465bbe1-120f-5f36-a793-bc0b1c8f69c8",
+      "type": "LessThan",
+      "position": {
+        "x": 520.0,
+        "y": 40.0
+      },
+      "label": "Lit below the top",
+      "pins": {
+        "a": {
+          "wire": {
+            "node": "115b2cd9-6b48-5562-9220-f99877d6d438",
+            "result": "y"
+          }
+        },
+        "b": {
+          "wire": {
+            "node": "e102a357-e43d-56e3-855e-daf1efc67bee",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "level": {
+      "wire": {
+        "node": "e465bbe1-120f-5f36-a793-bc0b1c8f69c8",
+        "result": "out"
+      }
+    }
+  }
+}

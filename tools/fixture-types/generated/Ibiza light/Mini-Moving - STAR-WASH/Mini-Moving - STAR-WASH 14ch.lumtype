@@ -1,0 +1,186 @@
+{
+  "formatVersion": 1,
+  "manufacturer": "Ibiza light",
+  "parts": [],
+  "defaults": [
+    128,
+    128,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-0000-0000-000000000001",
+      "kind": "motion",
+      "pan": {
+        "range": {
+          "ch": {
+            "coarse": 1
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -270.0,
+        "toDeg": 270.0
+      },
+      "tilt": {
+        "range": {
+          "ch": {
+            "coarse": 2
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "fromDeg": -90.0,
+        "toDeg": 90.0
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000002",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 4
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000003",
+      "kind": "dim",
+      "range": {
+        "ch": {
+          "coarse": 5
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "kind": "colorMixer",
+      "colorSpace": "rgb",
+      "ranges": {
+        "red": {
+          "ch": {
+            "coarse": 8
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "green": {
+          "ch": {
+            "coarse": 9
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "blue": {
+          "ch": {
+            "coarse": 10
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        },
+        "white": {
+          "ch": {
+            "coarse": 11
+          },
+          "dmxFrom": 0,
+          "dmxTo": 255
+        }
+      }
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "kind": "gobo",
+      "range": {
+        "ch": {
+          "coarse": 7
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": [
+        {
+          "name": "Open",
+          "dmxFrom": 0,
+          "dmxTo": 15
+        },
+        {
+          "name": "Arc Segments",
+          "dmxFrom": 16,
+          "dmxTo": 31,
+          "image": "08c1a8f09bb9031d055fa4d0c425a6cb4898b28bed3c3b43421f727f791d1fd7"
+        },
+        {
+          "name": "Jazzy Sun",
+          "dmxFrom": 32,
+          "dmxTo": 47,
+          "image": "50a524ebcd584093e693f3874b413826481cce23b0e620aa2078e63c7b86d629"
+        },
+        {
+          "name": "Stars and blobs",
+          "dmxFrom": 48,
+          "dmxTo": 63,
+          "image": "3859849739367771a6d968d44438ba8a9c6a4a0fa995e950bae4dddb23d3b530"
+        },
+        {
+          "name": "Star and radial",
+          "dmxFrom": 64,
+          "dmxTo": 79,
+          "image": "3ca50391275ef687740d1361306372ac94d82002e92fda727852396466505769"
+        },
+        {
+          "name": "Three Rings",
+          "dmxFrom": 80,
+          "dmxTo": 95,
+          "image": "b8896d549742448d65b907a5382f04929a0c05c44cec2c1db5272468db12cf7e"
+        },
+        {
+          "name": "Broad swirl",
+          "dmxFrom": 96,
+          "dmxTo": 111,
+          "image": "5362050a8dfb0d96d9884901b329f3f716804ff41dd36f6a5ee1e18858483975"
+        },
+        {
+          "name": "Donut",
+          "dmxFrom": 112,
+          "dmxTo": 127,
+          "image": "b5dcfe1eb067a252a4a337560a96485a17e5bc8bab8c7ff9fac1e913e577c29c"
+        },
+        {
+          "name": "Cycle Gobos (slow -> fast)",
+          "dmxFrom": 128,
+          "dmxTo": 255,
+          "image": "Cycle Gobos (slow -> fast)"
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-0000-0000-000000000006",
+      "kind": "strobe",
+      "range": {
+        "ch": {
+          "coarse": 12
+        },
+        "dmxFrom": 0,
+        "dmxTo": 255
+      },
+      "settings": []
+    }
+  ]
+}

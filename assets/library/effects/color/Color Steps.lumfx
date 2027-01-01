@@ -1,0 +1,108 @@
+{
+  "formatVersion": 1,
+  "description": "Jumps through four fixed colors. Quantize holds the phase on four steps, one Gradient stop each.",
+  "type": "color",
+  "nodes": [
+    {
+      "id": "1804a262-59ed-59b5-8b19-ad7cb6ff52d0",
+      "type": "Control",
+      "control": {
+        "kind": "beatCycle",
+        "parameters": [
+          {
+            "id": "cd82f8bd-6e6a-5364-84b5-7a2393ad3c0d",
+            "name": "Rate",
+            "default": {
+              "noteValue": {
+                "numerator": 1,
+                "denominator": 1
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "9377d6ca-af3b-52a1-9083-29d300ef0ff8",
+      "type": "Place",
+      "place": {
+        "form": "point"
+      }
+    },
+    {
+      "id": "8f57e7f5-b8f6-5d49-a1b3-d89dc9d53bc4",
+      "type": "Quantize",
+      "position": {
+        "x": 40.0,
+        "y": 40.0
+      },
+      "label": "Four steps",
+      "pins": {
+        "input": {
+          "wire": {
+            "node": "1804a262-59ed-59b5-8b19-ad7cb6ff52d0",
+            "result": "phase"
+          }
+        },
+        "steps": {
+          "assign": {
+            "step": 4
+          }
+        }
+      }
+    },
+    {
+      "id": "ff50079f-30e4-585d-a501-94b085c6892f",
+      "type": "Gradient",
+      "position": {
+        "x": 280.0,
+        "y": 40.0
+      },
+      "label": "One stop per step",
+      "stops": [
+        {
+          "position": 0.0,
+          "hue": 0.6666667,
+          "saturation": 1.0
+        },
+        {
+          "position": 0.25,
+          "hue": 0.8888889,
+          "saturation": 1.0
+        },
+        {
+          "position": 0.5,
+          "hue": 0.0,
+          "saturation": 1.0
+        },
+        {
+          "position": 0.75,
+          "hue": 0.083333336,
+          "saturation": 1.0
+        }
+      ],
+      "pins": {
+        "position": {
+          "wire": {
+            "node": "8f57e7f5-b8f6-5d49-a1b3-d89dc9d53bc4",
+            "result": "out"
+          }
+        }
+      }
+    }
+  ],
+  "output": {
+    "hue": {
+      "wire": {
+        "node": "ff50079f-30e4-585d-a501-94b085c6892f",
+        "result": "hue"
+      }
+    },
+    "saturation": {
+      "wire": {
+        "node": "ff50079f-30e4-585d-a501-94b085c6892f",
+        "result": "saturation"
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+.dim {
+  color: var(--ui-ink-faint);
+}
+
+.mono,
+.mono * {
+  font-family: var(--ui-font-mono);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0;
+}
+
+/* A word beside a figure, e.g. `44 Hz`. */
+.figure-word {
+  margin: 0 3px;
+  font-family: var(--ui-font);
+}
+
+.shortens {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
