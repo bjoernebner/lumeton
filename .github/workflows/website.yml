@@ -1,9 +1,10 @@
-# Puts the folder `website` online as it is, on GitHub Pages. Runs when a push to `main` changes it, and by hand.
+# Puts the folder `website` online as it is, on GitHub Pages. Runs when a push to `dev` changes it, and by hand. Not on
+# `main`, where every push builds a release.
 name: Website
 
 on:
   push:
-    branches: [main]
+    branches: [dev]
     paths: [website/**, .github/workflows/website.yml]
   workflow_dispatch:
 
